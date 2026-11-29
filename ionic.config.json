@@ -1,0 +1,7 @@
+{
+  "name": "ambo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
