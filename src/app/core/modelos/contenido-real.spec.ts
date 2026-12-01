@@ -5,6 +5,8 @@ import { filtrarFichas } from '../utilidades/filtrar-fichas';
 import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
 import escalas from '../../../assets/escalas/escalas.json';
+import checklists from '../../../assets/checklists/checklists.json';
+import { PaqueteChecklists } from './checklist.model';
 import { PaqueteEscalas } from './escala.model';
 import { calcularPuntaje } from '../utilidades/puntaje-escala';
 
@@ -121,4 +123,36 @@ describe('Escalas reales (assets/escalas/escalas.json)', () => {
       });
     });
   }
+});
+
+describe('Listas de control reales (assets/checklists/checklists.json)', () => {
+  const paquete = checklists as unknown as PaqueteChecklists;
+
+  it('no tiene ids de lista repetidos', () => {
+    const ids = paquete.checklists.map((l) => l.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  for (const lista of paquete.checklists) {
+    describe(lista.id, () => {
+      it('tiene fuente, autor y un módulo válido', () => {
+        expect(lista.fuente.trim()).not.toBe('');
+        expect(lista.autor.trim()).not.toBe('');
+        expect(MODULOS_VALIDOS).toContain(lista.modulo);
+      });
+
+      it('cada sección tiene ítems y los ids de ítem no se repiten', () => {
+        expect(lista.secciones.every((s) => s.items.length > 0 && s.titulo.trim() !== '')).toBe(true);
+        const ids = lista.secciones.flatMap((s) => s.items.map((i) => i.id));
+        expect(new Set(ids).size).toBe(ids.length);
+      });
+    });
+  }
+
+  it('el carro de paro no lista dosis: la medicación remite al listado del servicio', () => {
+    const carro = paquete.checklists.find((l) => l.id === 'carro-de-paro')!;
+    const textos = carro.secciones.flatMap((s) => s.items.map((i) => i.texto)).join(' ');
+    expect(textos).not.toMatch(/\d+\s*(mg|mcg|ml|UI)\b/i);
+    expect(textos).toContain('listado del servicio');
+  });
 });

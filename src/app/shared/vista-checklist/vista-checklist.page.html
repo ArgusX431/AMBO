@@ -1,0 +1,56 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="volverA()" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ checklist()?.titulo ?? 'Lista de control' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (checklist(); as c) {
+    <h1>{{ c.titulo }}</h1>
+    <p class="descripcion">{{ c.descripcion }}</p>
+
+    <app-checklist [checklist]="c"></app-checklist>
+
+    @if (c.notas.length) {
+      <section class="notas">
+        <h2>Para tener en cuenta</h2>
+        <ul>
+          @for (nota of c.notas; track $index) {
+            <li>{{ nota }}</li>
+          }
+        </ul>
+      </section>
+    }
+
+    <section class="respaldo">
+      <h2>Respaldo</h2>
+      <dl>
+        <dt>Fuente</dt>
+        <dd>{{ c.fuente }}</dd>
+        <dt>Redactó</dt>
+        <dd>{{ c.autor }}</dd>
+        <dt>Revisó</dt>
+        <dd>
+          @if (c.revisor) {
+            {{ c.revisor }}
+          } @else {
+            <span class="pendiente">Pendiente de revisión</span>
+          }
+        </dd>
+        <dt>Última revisión</dt>
+        <dd>{{ formatearFecha(c.fecha) }}</dd>
+        <dt>Versión</dt>
+        <dd>{{ c.version }}</dd>
+      </dl>
+    </section>
+  } @else {
+    <p class="ion-padding">No se encontró la lista.</p>
+  }
+</ion-content>

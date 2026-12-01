@@ -1,0 +1,59 @@
+import { describe, it, expect, beforeEach } from 'vitest';
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { ChecklistComponent } from './checklist.component';
+import { Checklist } from '../../core/modelos/checklist.model';
+
+const LISTA: Checklist = {
+  id: 'prueba',
+  titulo: 'Lista de prueba',
+  modulo: 'emergencias',
+  descripcion: '',
+  secciones: [
+    { titulo: 'Sección 1', items: [{ id: 'a', texto: 'Ítem A' }, { id: 'b', texto: 'Ítem B', ayuda: 'Ayuda B' }] },
+    { titulo: 'Sección 2', items: [{ id: 'c', texto: 'Ítem C' }] },
+  ],
+  notas: [],
+  fuente: 'Fuente',
+  autor: 'Test',
+  revisor: null,
+  fecha: '2026-12-01',
+  version: 1,
+};
+
+describe('ChecklistComponent', () => {
+  let fixture: ComponentFixture<ChecklistComponent>;
+  let componente: ChecklistComponent;
+  const avance = () => (fixture.nativeElement.querySelector('.avance') as HTMLElement).textContent ?? '';
+
+  beforeEach(() => {
+    localStorage.clear();
+    fixture = TestBed.createComponent(ChecklistComponent);
+    componente = fixture.componentInstance;
+    fixture.componentRef.setInput('checklist', LISTA);
+    fixture.detectChanges();
+  });
+
+  it('muestra las secciones y todos los ítems', () => {
+    expect(fixture.nativeElement.querySelectorAll('.seccion').length).toBe(2);
+    expect(fixture.nativeElement.querySelectorAll('.item-control').length).toBe(3);
+    expect(avance()).toContain('0');
+    expect(avance()).toContain('de 3');
+  });
+
+  it('cuenta los ítems tildados y avisa cuando el control está completo', () => {
+    componente.alternar('a');
+    componente.alternar('b');
+    fixture.detectChanges();
+    expect(avance()).not.toContain('Control completo');
+    componente.alternar('c');
+    fixture.detectChanges();
+    expect(avance()).toContain('Control completo');
+  });
+
+  it('reiniciar destilda todo', () => {
+    componente.alternar('a');
+    componente.reiniciar();
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.avance strong').textContent).toBe('0');
+  });
+});

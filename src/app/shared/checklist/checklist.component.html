@@ -1,0 +1,31 @@
+<p class="avance" aria-live="polite">
+  Controlados <strong>{{ marcados().size }}</strong> de {{ total() }}
+  @if (completa()) {
+    <span class="completa">· Control completo</span>
+  }
+</p>
+
+@for (seccion of checklist().secciones; track seccion.titulo) {
+  <ion-list class="seccion">
+    <ion-list-header>
+      <ion-label>{{ seccion.titulo }}</ion-label>
+    </ion-list-header>
+    @for (item of seccion.items; track item.id) {
+      <ion-item class="item-control">
+        <ion-checkbox
+          justify="start"
+          label-placement="end"
+          [checked]="marcados().has(item.id)"
+          (ionChange)="alternar(item.id)"
+        >
+          <span class="texto">{{ item.texto }}</span>
+          @if (item.ayuda) {
+            <br /><ion-note>{{ item.ayuda }}</ion-note>
+          }
+        </ion-checkbox>
+      </ion-item>
+    }
+  </ion-list>
+}
+
+<ion-button class="reiniciar" fill="outline" expand="block" (click)="reiniciar()">Reiniciar control</ion-button>

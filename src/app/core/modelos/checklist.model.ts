@@ -1,0 +1,32 @@
+import { ModuloId } from './ficha.model';
+
+/** Un ítem a tildar. */
+export interface ItemChecklist {
+  id: string;
+  texto: string;
+  ayuda?: string;
+}
+
+export interface SeccionChecklist {
+  titulo: string;
+  items: ItemChecklist[];
+}
+
+/** Lista de control genérica (carro de paro, bandejas, etc.). */
+export interface Checklist {
+  id: string;
+  titulo: string;
+  modulo: ModuloId;
+  descripcion: string;
+  secciones: SeccionChecklist[];
+  notas: string[];
+  fuente: string;
+  autor: string;
+  revisor: string | null;
+  fecha: string;
+  version: number;
+}
+
+export interface PaqueteChecklists {
+  checklists: Checklist[];
+}

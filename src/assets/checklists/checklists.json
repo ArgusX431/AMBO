@@ -1,0 +1,140 @@
+{
+  "checklists": [
+    {
+      "id": "carro-de-paro",
+      "titulo": "Control del carro de paro",
+      "modulo": "emergencias",
+      "descripcion": "Lista genérica para revisar el carro de paro al inicio del turno o después de usarlo.",
+      "secciones": [
+        {
+          "titulo": "General",
+          "items": [
+            {
+              "id": "precinto",
+              "texto": "Carro precintado y número de precinto registrado"
+            },
+            {
+              "id": "ubicacion",
+              "texto": "En su lugar, accesible y sin obstáculos"
+            },
+            {
+              "id": "planilla",
+              "texto": "Planilla de control firmada en el último control"
+            }
+          ]
+        },
+        {
+          "titulo": "Desfibrilador y monitoreo",
+          "items": [
+            {
+              "id": "desfibrilador-carga",
+              "texto": "Desfibrilador enchufado y con batería cargada"
+            },
+            {
+              "id": "desfibrilador-prueba",
+              "texto": "Prueba de funcionamiento hecha y registrada",
+              "ayuda": "Según las indicaciones del fabricante."
+            },
+            {
+              "id": "parches",
+              "texto": "Parches o palas y gel conductor (adulto y pediátrico si corresponde)"
+            },
+            {
+              "id": "electrodos",
+              "texto": "Electrodos de monitoreo y papel de registro"
+            },
+            {
+              "id": "oximetro",
+              "texto": "Oxímetro de pulso funcionando"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía aérea y ventilación",
+          "items": [
+            {
+              "id": "bolsa",
+              "texto": "Bolsa-válvula-máscara con reservorio (adulto y pediátrica)"
+            },
+            {
+              "id": "mascaras",
+              "texto": "Máscaras faciales de distintos tamaños"
+            },
+            {
+              "id": "canulas",
+              "texto": "Cánulas orofaríngeas de distintos tamaños"
+            },
+            {
+              "id": "laringoscopio",
+              "texto": "Laringoscopio con ramas, pilas de repuesto y luz probada"
+            },
+            {
+              "id": "tubos",
+              "texto": "Tubos endotraqueales de distintos tamaños, guía y jeringa para el balón"
+            },
+            {
+              "id": "aspiracion",
+              "texto": "Aspirador funcionando y sondas de aspiración"
+            },
+            {
+              "id": "oxigeno",
+              "texto": "Fuente de oxígeno con carga y tubuladuras"
+            }
+          ]
+        },
+        {
+          "titulo": "Accesos vasculares",
+          "items": [
+            {
+              "id": "cateteres",
+              "texto": "Catéteres periféricos de distintos calibres"
+            },
+            {
+              "id": "equipos",
+              "texto": "Equipos de infusión y prolongadores"
+            },
+            {
+              "id": "soluciones",
+              "texto": "Soluciones según el listado del servicio"
+            },
+            {
+              "id": "jeringas",
+              "texto": "Jeringas y agujas de distintos tamaños"
+            },
+            {
+              "id": "fijacion",
+              "texto": "Ligadura, apósitos de fijación y descartador de cortopunzantes"
+            }
+          ]
+        },
+        {
+          "titulo": "Medicación",
+          "items": [
+            {
+              "id": "medicacion-completa",
+              "texto": "Completa según el listado del servicio"
+            },
+            {
+              "id": "vencimientos",
+              "texto": "Sin ampollas vencidas",
+              "ayuda": "Revisar las fechas de vencimiento en cada control."
+            },
+            {
+              "id": "lasa",
+              "texto": "Medicamentos de nombre o aspecto parecido (LASA) separados e identificados"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Este listado es genérico. Usá siempre el listado aprobado por tu institución.",
+        "Después de cada uso: reponer, controlar y volver a precintar."
+      ],
+      "fuente": "Recomendaciones generales sobre la dotación y el control del carro de paro (Medicina Intensiva, 2003; protocolo de carro de paro del Servicio Madrileño de Salud). A contrastar con la normativa local (Ministerio de Salud de CABA, Res. 127/2026).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    }
+  ]
+}
