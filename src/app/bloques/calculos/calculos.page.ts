@@ -1,16 +1,64 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonMenuButton } from '@ionic/angular';
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import {
+  IonBadge,
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonIcon,
+  IonItem,
+  IonLabel,
+  IonList,
+  IonMenuButton,
+  IonRouterLink,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { addIcons } from 'ionicons';
+import {
+  barChartOutline,
+  eyedropOutline,
+  handLeftOutline,
+  medicalOutline,
+  speedometerOutline,
+  swapHorizontalOutline,
+  waterOutline,
+} from 'ionicons/icons';
+import { CALCULADORAS } from '../../core/modelos/calculadoras';
 
+/** Inicio del bloque "Herramientas de cálculo": el menú con todas las calculadoras. */
 @Component({
   selector: 'app-calculos',
   templateUrl: './calculos.page.html',
   styleUrls: ['./calculos.page.scss'],
-  imports: [IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
+  imports: [
+    RouterLink,
+    IonRouterLink,
+    IonHeader,
+    IonToolbar,
+    IonButtons,
+    IonMenuButton,
+    IonTitle,
+    IonContent,
+    IonList,
+    IonItem,
+    IonIcon,
+    IonLabel,
+    IonBadge,
+  ],
 })
-export class CalculosPage implements OnInit {
-  constructor() {}
+export class CalculosPage {
+  protected readonly calculadoras = CALCULADORAS;
 
-  ngOnInit() {}
+  constructor() {
+    addIcons({
+      speedometerOutline,
+      waterOutline,
+      eyedropOutline,
+      swapHorizontalOutline,
+      medicalOutline,
+      handLeftOutline,
+      barChartOutline,
+    });
+  }
 }

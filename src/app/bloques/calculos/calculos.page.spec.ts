@@ -1,17 +1,28 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { describe, it, expect, beforeEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { CalculosPage } from './calculos.page';
+import { CALCULADORAS } from '../../core/modelos/calculadoras';
 
 describe('CalculosPage', () => {
-  let component: CalculosPage;
-  let fixture: ComponentFixture<CalculosPage>;
-
   beforeEach(() => {
-    fixture = TestBed.createComponent(CalculosPage);
-    component = fixture.componentInstance;
-    fixture.detectChanges();
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  it('lista todas las calculadoras del bloque', () => {
+    const fixture = TestBed.createComponent(CalculosPage);
+    fixture.detectChanges();
+    const titulos = Array.from(fixture.nativeElement.querySelectorAll('.calculadora h2')).map(
+      (h) => (h as HTMLElement).textContent,
+    );
+    expect(titulos).toEqual(CALCULADORAS.map((c) => c.titulo));
+    expect(titulos.length).toBe(7);
+  });
+
+  it('las que todavía no están hechas dicen "Próximamente"', () => {
+    const fixture = TestBed.createComponent(CalculosPage);
+    fixture.detectChanges();
+    const pendientes = CALCULADORAS.filter((c) => !c.ruta).length;
+    expect(fixture.nativeElement.querySelectorAll('.proximamente ion-badge').length).toBe(pendientes);
   });
 });
