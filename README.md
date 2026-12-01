@@ -52,7 +52,7 @@ para consultar.
 
 ## Cómo correrlo
 
-Requisitos: Node.js 22 o superior, npm e Ionic CLI (`npm install -g @ionic/cli`).
+Requisitos: Node.js 24 (la versión que usa el CI), npm e Ionic CLI (`npm install -g @ionic/cli`).
 
 ```bash
 git clone https://github.com/ArgusX431/AMBO.git
