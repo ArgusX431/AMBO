@@ -47,3 +47,17 @@ html.letra-grande {
 html.letra-muy-grande {
   font-size: 125%;
 }
+
+/* Colores de texto accesibles (contraste mínimo 4.5:1, WCAG AA).
+   Los amarillos y verdes de Ionic no llegan a ese contraste sobre fondo claro.
+   Si se cambian, actualizar también COLORES_TEXTO en core/utilidades/contraste.ts:
+   el test verifica que sigan cumpliendo. */
+:root {
+  --ambo-texto-precaucion: #8a5a00;
+  --ambo-texto-exito: #1b7a3a;
+}
+
+:root.ion-palette-dark {
+  --ambo-texto-precaucion: #ffce31;
+  --ambo-texto-exito: #2dd55b;
+}

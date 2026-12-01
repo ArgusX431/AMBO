@@ -49,9 +49,10 @@
   }
 }
 
-/* El amarillo puro se lee mal sobre fondo claro: se usa el tono oscuro (shade). */
+/* El amarillo de Ionic no llega al contraste mínimo sobre fondo claro:
+   se usa --ambo-texto-precaucion (ver global.scss y docs/accesibilidad.md). */
 .aviso-precaucion {
-  --color-aviso: var(--ion-color-warning-shade);
+  --color-aviso: var(--ambo-texto-precaucion);
   --color-aviso-rgb: var(--ion-color-warning-rgb);
 }
 

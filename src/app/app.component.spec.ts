@@ -74,4 +74,24 @@ describe('AppComponent', () => {
     const valores = Array.from(opciones).map((o) => (o as unknown as { value?: string }).value);
     expect(valores).toEqual(['claro', 'noche', 'automatico']);
   });
+
+  it('los selectores del menú tienen nombre para el lector de pantalla', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const segmentos = Array.from(fixture.nativeElement.querySelectorAll('ion-segment')) as HTMLElement[];
+    expect(segmentos.length).toBe(2);
+    for (const segmento of segmentos) {
+      const id = segmento.getAttribute('aria-labelledby');
+      expect(id).toBeTruthy();
+      expect(fixture.nativeElement.querySelector('#' + id)?.textContent?.trim()).not.toBe('');
+    }
+  });
+
+  it('los íconos del menú son decorativos (el lector lee el texto, no el ícono)', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const iconos = Array.from(fixture.nativeElement.querySelectorAll('ion-icon')) as HTMLElement[];
+    expect(iconos.length).toBeGreaterThan(0);
+    expect(iconos.every((i) => i.getAttribute('aria-hidden') === 'true')).toBe(true);
+  });
 });

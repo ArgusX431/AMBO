@@ -31,8 +31,8 @@
         </ion-list>
 
         <div class="ion-padding" id="selector-tema">
-          <ion-text color="medium"><p>Tema de la pantalla</p></ion-text>
-          <ion-segment [value]="temas.tema()" (ionChange)="cambiarTema($event)">
+          <ion-text color="medium"><p id="titulo-tema">Tema de la pantalla</p></ion-text>
+          <ion-segment aria-labelledby="titulo-tema" [value]="temas.tema()" (ionChange)="cambiarTema($event)">
             <ion-segment-button value="claro">
               <ion-icon name="sunny-outline" aria-hidden="true"></ion-icon>
               <ion-label>Claro</ion-label>
@@ -49,8 +49,8 @@
         </div>
 
         <div class="ion-padding" id="selector-letra">
-          <ion-text color="medium"><p>Tamaño de letra</p></ion-text>
-          <ion-segment [value]="letra.tamano()" (ionChange)="cambiarLetra($event)">
+          <ion-text color="medium"><p id="titulo-letra">Tamaño de letra</p></ion-text>
+          <ion-segment aria-labelledby="titulo-letra" [value]="letra.tamano()" (ionChange)="cambiarLetra($event)">
             <ion-segment-button value="normal">
               <ion-label>Normal</ion-label>
             </ion-segment-button>
