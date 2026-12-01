@@ -40,6 +40,21 @@
             </ion-segment-button>
           </ion-segment>
         </div>
+
+        <div class="ion-padding" id="selector-letra">
+          <ion-text color="medium"><p>Tamaño de letra</p></ion-text>
+          <ion-segment [value]="letra.tamano()" (ionChange)="cambiarLetra($event)">
+            <ion-segment-button value="normal">
+              <ion-label>Normal</ion-label>
+            </ion-segment-button>
+            <ion-segment-button value="grande">
+              <ion-label>Grande</ion-label>
+            </ion-segment-button>
+            <ion-segment-button value="muy-grande">
+              <ion-label>Muy grande</ion-label>
+            </ion-segment-button>
+          </ion-segment>
+        </div>
       </ion-content>
     </ion-menu>
     <ion-router-outlet id="main-content"></ion-router-outlet>

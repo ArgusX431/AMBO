@@ -37,3 +37,13 @@
    "ion-palette-dark" en <html>. Por eso se usa dark.class en lugar de dark.system. */
 @import "@ionic/angular/css/palettes/dark.class.css";
 /* @import '@ionic/angular/css/palettes/dark.system.css'; */
+
+/* Tamaño de letra (LetraService). Ionic usa rem, así que agrandar la letra base
+   agranda textos, botones y listas de toda la app. */
+html.letra-grande {
+  font-size: 112.5%;
+}
+
+html.letra-muy-grande {
+  font-size: 125%;
+}
