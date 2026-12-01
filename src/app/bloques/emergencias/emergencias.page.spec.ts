@@ -23,4 +23,8 @@ describe('EmergenciasPage', () => {
     expect(item).toBeTruthy();
     expect(item.textContent).toContain('carro de paro');
   });
+
+  it('el botón del menú tiene nombre para el lector de pantalla', () => {
+    expect(fixture.nativeElement.querySelector('ion-menu-button').getAttribute('aria-label')).toBe('Abrir menú');
+  });
 });
