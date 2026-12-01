@@ -52,6 +52,18 @@
         <dd>{{ f.version }}</dd>
       </dl>
     </section>
+
+    <ion-button
+      class="reportar"
+      fill="outline"
+      expand="block"
+      [href]="enlaceReporte()"
+      target="_blank"
+      rel="noopener"
+    >
+      <ion-icon slot="start" name="flag-outline" aria-hidden="true"></ion-icon>
+      Reportar un error en esta ficha
+    </ion-button>
   } @else {
     <p class="ion-padding">No se encontró la ficha.</p>
   }

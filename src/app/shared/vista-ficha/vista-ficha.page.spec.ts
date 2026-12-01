@@ -88,6 +88,15 @@ describe('VistaFichaPage', () => {
     expect(respaldo?.textContent).not.toContain('Pendiente de revisión');
   });
 
+  it('el botón de reportar error ya trae el id de la ficha', () => {
+    const boton = abrir('clk').querySelector('.reportar') as unknown as { href?: string } | null;
+    // Ionic pasa el enlace como propiedad del elemento (no como atributo).
+    const url = new URL(boton?.href ?? '');
+    expect(url.pathname).toContain('/issues/new');
+    expect(url.searchParams.get('title')).toContain('(clk)');
+    expect(url.searchParams.get('body')).toContain('**Versión:** 2');
+  });
+
   it('avisa si la ficha no existe', () => {
     expect(abrir('no-existe').textContent).toContain('No se encontró la ficha.');
   });
