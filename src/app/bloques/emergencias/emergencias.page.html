@@ -7,6 +7,14 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item button detail routerLink="/rcp" class="herramienta" id="item-rcp">
+      <ion-icon name="heart-outline" slot="start" aria-hidden="true"></ion-icon>
+      <ion-label>
+        <h2>RCP: relación compresiones/ventilaciones</h2>
+        <p>Elegí paciente y reanimadores</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>
