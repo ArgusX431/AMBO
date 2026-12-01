@@ -1,0 +1,36 @@
+<ion-searchbar
+  placeholder="Buscar por nombre o sigla"
+  [debounce]="150"
+  (ionInput)="buscar($event)"
+></ion-searchbar>
+
+@if (cargando()) {
+  <div class="ion-text-center ion-padding">
+    <ion-spinner></ion-spinner>
+  </div>
+} @else if (error()) {
+  <ion-text color="danger">
+    <p class="ion-padding">No se pudo cargar el contenido.</p>
+  </ion-text>
+} @else {
+  <ion-list>
+    @for (ficha of resultados(); track ficha.id) {
+      <ion-item button detail (click)="fichaSeleccionada.emit(ficha)">
+        <ion-label>
+          <h2>{{ ficha.titulo }}</h2>
+          @if (ficha.sinonimos.length) {
+            <p>{{ ficha.sinonimos.join(' · ') }}</p>
+          }
+        </ion-label>
+      </ion-item>
+    } @empty {
+      <p class="ion-padding">
+        @if (texto()) {
+          No hay fichas que coincidan con "{{ texto() }}".
+        } @else {
+          Todavía no hay fichas en este módulo.
+        }
+      </p>
+    }
+  </ion-list>
+}
