@@ -1,7 +1,21 @@
 import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
-import { IonBackButton, IonButtons, IonContent, IonHeader, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular';
+import {
+  IonBackButton,
+  IonButton,
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonIcon,
+  IonSpinner,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { addIcons } from 'ionicons';
+import { flagOutline } from 'ionicons/icons';
+import { environment } from '../../../environments/environment';
 import { Ficha } from '../../core/modelos/ficha.model';
 import { ContenidoService } from '../../core/servicios/contenido.service';
+import { armarEnlaceReporte } from '../../core/utilidades/enlace-reporte';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
 import { AvisoComponent } from '../aviso/aviso.component';
 
@@ -10,7 +24,18 @@ import { AvisoComponent } from '../aviso/aviso.component';
   selector: 'app-vista-ficha',
   templateUrl: './vista-ficha.page.html',
   styleUrls: ['./vista-ficha.page.scss'],
-  imports: [AvisoComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+  imports: [
+    AvisoComponent,
+    IonHeader,
+    IonToolbar,
+    IonButtons,
+    IonBackButton,
+    IonTitle,
+    IonContent,
+    IonSpinner,
+    IonButton,
+    IonIcon,
+  ],
 })
 export class VistaFichaPage implements OnInit {
   private readonly contenido = inject(ContenidoService);
@@ -26,7 +51,16 @@ export class VistaFichaPage implements OnInit {
     const ficha = this.ficha();
     return ficha ? `/${ficha.modulo}` : '/';
   });
+  /** Enlace al formulario de reporte, con el id y la versión de la ficha ya cargados. */
+  protected readonly enlaceReporte = computed(() => {
+    const ficha = this.ficha();
+    return ficha ? armarEnlaceReporte(environment.reporteErroresUrl, this.paquete(), ficha) : '';
+  });
   protected readonly formatearFecha = formatearFecha;
+
+  constructor() {
+    addIcons({ flagOutline });
+  }
 
   ngOnInit(): void {
     this.contenido.obtenerFicha(this.paquete(), this.id()).subscribe({

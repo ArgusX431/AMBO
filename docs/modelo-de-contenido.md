@@ -33,3 +33,6 @@ Cada archivo es un **paquete** con las fichas de un módulo. El molde en TypeScr
   Las fichas con `revisor: null` muestran **Pendiente de revisión**.
 - **Avisos:** se dibujan con `<app-aviso nivel="critico|precaucion|info">texto</app-aviso>`, que también
   se puede usar en cualquier otra pantalla (calculadoras, RCP, etc.).
+- **Reportar un error:** cada ficha tiene un botón que abre un issue nuevo en GitHub con el título, id,
+  paquete y versión de la ficha ya cargados. La dirección del formulario se configura en
+  `src/environments/environment.ts` (`reporteErroresUrl`).
