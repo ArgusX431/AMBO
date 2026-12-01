@@ -54,6 +54,25 @@ describe('ListaFichasComponent', () => {
     expect(items[0].textContent).toContain('Cloruro de potasio');
   });
 
+  it('si las fichas tienen categoría, muestra un título por grupo', () => {
+    const fixture = TestBed.createComponent(ListaFichasComponent);
+    fixture.componentRef.setInput('paquete', 'ejemplo');
+    fixture.detectChanges();
+    const conCategorias: PaqueteContenido = {
+      ...paquete,
+      fichas: [
+        { ...paquete.fichas[0], categoria: 'Cristaloides' },
+        { ...paquete.fichas[1], categoria: 'Electrolitos concentrados' },
+      ],
+    };
+    servidorFalso.expectOne('assets/contenido/ejemplo.json').flush(conCategorias);
+    fixture.detectChanges();
+    const titulos = Array.from(fixture.nativeElement.querySelectorAll('ion-item-divider')).map(
+      (t) => (t as HTMLElement).textContent?.trim(),
+    );
+    expect(titulos).toEqual(['Cristaloides', 'Electrolitos concentrados']);
+  });
+
   it('cada ficha lleva a su vista', () => {
     const fixture = crear();
     const router = TestBed.inject(Router);
