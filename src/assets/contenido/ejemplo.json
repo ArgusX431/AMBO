@@ -1,0 +1,39 @@
+{
+  "modulo": "medicacion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "sol-sf-09",
+      "modulo": "medicacion",
+      "titulo": "Solución fisiológica 0,9 %",
+      "sinonimos": ["SF", "NaCl 0,9 %", "suero fisiológico"],
+      "avisos": [],
+      "cuerpo": [
+        { "titulo": "Qué es", "puntos": ["Solución cristaloide isotónica de cloruro de sodio al 0,9 %."] },
+        { "titulo": "Cuidados de enfermería", "puntos": ["Controlar el ritmo de infusión indicado.", "Registrar en el balance hídrico."] }
+      ],
+      "fuente": "EJEMPLO: reemplazar por la fuente real",
+      "autor": "Agustina",
+      "revisor": null,
+      "fecha": "2026-11-30",
+      "version": 1
+    },
+    {
+      "id": "elec-clk",
+      "modulo": "medicacion",
+      "titulo": "Cloruro de potasio concentrado",
+      "sinonimos": ["ClK", "KCl", "potasio"],
+      "avisos": [
+        { "nivel": "critico", "texto": "Nunca en bolo. Siempre diluido y con bomba de infusión." }
+      ],
+      "cuerpo": [
+        { "titulo": "Cuidados de enfermería", "puntos": ["Verificar la dilución antes de conectar.", "Controlar el sitio de punción."] }
+      ],
+      "fuente": "EJEMPLO: reemplazar por la fuente real",
+      "autor": "Agustina",
+      "revisor": null,
+      "fecha": "2026-11-30",
+      "version": 1
+    }
+  ]
+}
