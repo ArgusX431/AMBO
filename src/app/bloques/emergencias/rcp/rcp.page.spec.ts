@@ -15,7 +15,7 @@ describe('RcpPage', () => {
   });
 
   it('arranca en adulto con un reanimador: 30:2', () => {
-    expect(texto('.escenario')).toBe('Adulto · 1 reanimador');
+    expect(texto('.escenario')).toBe('Adulto · 1 reanimador · 30:2');
     expect(texto('.relacion')).toBe('30:2');
   });
 
@@ -23,8 +23,12 @@ describe('RcpPage', () => {
     pagina.elegirPaciente(cambio('pediatrico'));
     pagina.elegirReanimadores(cambio('2'));
     fixture.detectChanges();
-    expect(texto('.escenario')).toBe('Pediátrico · 2 o más reanimadores');
+    expect(texto('.escenario')).toBe('Pediátrico · 2 o más reanimadores · 15:2');
     expect(texto('.relacion')).toBe('15:2');
+  });
+
+  it('el escenario está en el encabezado fijo, no en el contenido que se desplaza', () => {
+    expect(fixture.nativeElement.querySelector('ion-header .escenario')).toBeTruthy();
   });
 
   it('ignora valores desconocidos', () => {
