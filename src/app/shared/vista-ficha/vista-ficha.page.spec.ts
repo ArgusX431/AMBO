@@ -1,0 +1,94 @@
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter } from '@angular/router';
+import { VistaFichaPage } from './vista-ficha.page';
+import { PaqueteContenido } from '../../core/modelos/ficha.model';
+
+describe('VistaFichaPage', () => {
+  let servidorFalso: HttpTestingController;
+
+  const paquete: PaqueteContenido = {
+    modulo: 'medicacion',
+    version: 1,
+    fichas: [
+      {
+        id: 'clk',
+        modulo: 'medicacion',
+        titulo: 'Cloruro de potasio',
+        sinonimos: ['KCl'],
+        avisos: [{ nivel: 'critico', texto: 'Nunca en bolo.' }],
+        cuerpo: [{ titulo: 'Cuidados de enfermería', puntos: ['Verificar la dilución.'] }],
+        fuente: 'Guía de prueba',
+        autor: 'Agustina',
+        revisor: null,
+        fecha: '2026-11-30',
+        version: 2,
+      },
+      {
+        id: 'sf',
+        modulo: 'medicacion',
+        titulo: 'Solución fisiológica',
+        sinonimos: [],
+        avisos: [],
+        cuerpo: [],
+        fuente: 'Guía de prueba',
+        autor: 'Agustina',
+        revisor: 'Nahuel',
+        fecha: '2026-12-01',
+        version: 1,
+      },
+    ],
+  };
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [VistaFichaPage],
+      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
+    });
+    servidorFalso = TestBed.inject(HttpTestingController);
+  });
+
+  afterEach(() => servidorFalso.verify());
+
+  function abrir(id: string): HTMLElement {
+    const fixture = TestBed.createComponent(VistaFichaPage);
+    fixture.componentRef.setInput('paquete', 'ejemplo');
+    fixture.componentRef.setInput('id', id);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/contenido/ejemplo.json').flush(paquete);
+    fixture.detectChanges();
+    return fixture.nativeElement as HTMLElement;
+  }
+
+  it('muestra el título y el contenido de la ficha', () => {
+    const pantalla = abrir('clk');
+    expect(pantalla.querySelector('h1')?.textContent).toContain('Cloruro de potasio');
+    expect(pantalla.textContent).toContain('Cuidados de enfermería');
+    expect(pantalla.textContent).toContain('Verificar la dilución.');
+  });
+
+  it('muestra los avisos destacados', () => {
+    const aviso = abrir('clk').querySelector('.aviso-critico');
+    expect(aviso?.textContent).toContain('Crítico');
+    expect(aviso?.textContent).toContain('Nunca en bolo.');
+  });
+
+  it('muestra el respaldo y marca las fichas sin revisar', () => {
+    const respaldo = abrir('clk').querySelector('.respaldo');
+    expect(respaldo?.textContent).toContain('Guía de prueba');
+    expect(respaldo?.textContent).toContain('30/11/2026');
+    expect(respaldo?.textContent).toContain('Pendiente de revisión');
+  });
+
+  it('muestra quién revisó cuando la ficha está validada', () => {
+    const respaldo = abrir('sf').querySelector('.respaldo');
+    expect(respaldo?.textContent).toContain('Nahuel');
+    expect(respaldo?.textContent).not.toContain('Pendiente de revisión');
+  });
+
+  it('avisa si la ficha no existe', () => {
+    expect(abrir('no-existe').textContent).toContain('No se encontró la ficha.');
+  });
+});

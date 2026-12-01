@@ -1,0 +1,55 @@
+.sinonimos {
+  margin-top: -8px;
+  color: var(--ion-color-medium);
+}
+
+/* Versión simple de los avisos. AMBO-24 los convierte en un componente propio. */
+.aviso {
+  margin: 12px 0;
+  padding: 12px;
+  border-left: 4px solid var(--color-aviso);
+  border-radius: 8px;
+  background: rgba(var(--color-aviso-rgb), 0.12);
+}
+
+.aviso-critico {
+  --color-aviso: var(--ion-color-danger);
+  --color-aviso-rgb: var(--ion-color-danger-rgb);
+}
+
+.aviso-precaucion {
+  --color-aviso: var(--ion-color-warning);
+  --color-aviso-rgb: var(--ion-color-warning-rgb);
+}
+
+.aviso-info {
+  --color-aviso: var(--ion-color-primary);
+  --color-aviso-rgb: var(--ion-color-primary-rgb);
+}
+
+.respaldo {
+  margin-top: 24px;
+  padding-top: 8px;
+  border-top: 1px solid var(--ion-color-step-150, #d7d8da);
+  font-size: 0.9em;
+  color: var(--ion-color-medium);
+
+  dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 4px 12px;
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.pendiente {
+  font-weight: 600;
+  color: var(--ion-color-warning-shade);
+}

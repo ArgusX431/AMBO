@@ -16,4 +16,5 @@ export const routes: Routes = [
   { path: 'estudio', loadComponent: () => import('./bloques/estudio/estudio.page').then((m) => m.EstudioPage) },
   { path: 'legislacion', loadComponent: () => import('./bloques/legislacion/legislacion.page').then((m) => m.LegislacionPage) },
   { path: 'cuenta', loadComponent: () => import('./bloques/cuenta/cuenta.page').then((m) => m.CuentaPage) },
+  { path: 'ficha/:paquete/:id', loadComponent: () => import('./shared/vista-ficha/vista-ficha.page').then((m) => m.VistaFichaPage) },
 ];
