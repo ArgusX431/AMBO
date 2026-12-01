@@ -1,0 +1,43 @@
+# Integración continua: en cada push a develop/main y en cada pull request,
+# GitHub instala el proyecto desde cero, corre los tests unitarios y compila la app.
+# Si algo falla, el PR queda marcado en rojo.
+name: CI
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+    branches: [develop, main]
+
+# Si se suben commits nuevos a la misma rama, se cancela la corrida anterior.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  tests-y-build:
+    name: Tests y build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Bajar el código
+        uses: actions/checkout@v5
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Tests unitarios
+        run: npm run test:unit
+
+      - name: Compilar la app
+        run: npm run build
