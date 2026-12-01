@@ -4,6 +4,9 @@ import { MODULOS } from './modulos';
 import { filtrarFichas } from '../utilidades/filtrar-fichas';
 import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
+import escalas from '../../../assets/escalas/escalas.json';
+import { PaqueteEscalas } from './escala.model';
+import { calcularPuntaje } from '../utilidades/puntaje-escala';
 
 /**
  * Revisa los JSON de contenido reales (no datos de prueba).
@@ -82,4 +85,40 @@ describe('Contenido real (assets/contenido)', () => {
     const critico = clk?.avisos.find((a) => a.nivel === 'critico');
     expect(critico?.texto.toLowerCase()).toContain('nunca en bolo');
   });
+});
+
+describe('Escalas reales (assets/escalas/escalas.json)', () => {
+  const paquete = escalas as unknown as PaqueteEscalas;
+
+  it('no tiene ids repetidos', () => {
+    const ids = paquete.escalas.map((e) => e.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  for (const escala of paquete.escalas) {
+    describe(escala.id, () => {
+      it('tiene fuente, licencia, autor y un módulo válido', () => {
+        expect(escala.fuente.trim()).not.toBe('');
+        expect(escala.licencia.trim()).not.toBe('');
+        expect(escala.autor.trim()).not.toBe('');
+        expect(MODULOS_VALIDOS).toContain(escala.modulo);
+        expect(escala.revisor === null || escala.revisor !== escala.autor).toBe(true);
+      });
+
+      it('cada ítem tiene al menos dos opciones con puntos numéricos', () => {
+        for (const item of escala.items) {
+          expect(item.opciones.length).toBeGreaterThanOrEqual(2);
+          expect(item.opciones.every((o) => Number.isFinite(o.puntos) && o.texto.trim() !== '')).toBe(true);
+        }
+      });
+
+      it('la interpretación cubre todos los puntajes posibles, sin huecos', () => {
+        const { minimo, maximo } = calcularPuntaje(escala, {});
+        for (let puntaje = minimo; puntaje <= maximo; puntaje++) {
+          const rangos = escala.interpretacion.filter((i) => puntaje >= i.desde && puntaje <= i.hasta);
+          expect(rangos.length, `puntaje ${puntaje}`).toBe(1);
+        }
+      });
+    });
+  }
 });

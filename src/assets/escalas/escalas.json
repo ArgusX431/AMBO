@@ -1,0 +1,141 @@
+{
+  "escalas": [
+    {
+      "id": "apgar",
+      "titulo": "Puntaje de APGAR",
+      "sinonimos": [
+        "APGAR",
+        "Apgar",
+        "test de Apgar",
+        "recién nacido"
+      ],
+      "modulo": "valoracion",
+      "descripcion": "Evaluación rápida del recién nacido al minuto y a los 5 minutos de vida. Cada ítem suma de 0 a 2 puntos (total de 0 a 10).",
+      "items": [
+        {
+          "id": "frecuencia-cardiaca",
+          "titulo": "Frecuencia cardíaca",
+          "opciones": [
+            {
+              "texto": "Ausente",
+              "puntos": 0
+            },
+            {
+              "texto": "Menos de 100 por minuto",
+              "puntos": 1
+            },
+            {
+              "texto": "100 por minuto o más",
+              "puntos": 2
+            }
+          ]
+        },
+        {
+          "id": "respiracion",
+          "titulo": "Esfuerzo respiratorio",
+          "opciones": [
+            {
+              "texto": "Ausente",
+              "puntos": 0
+            },
+            {
+              "texto": "Lento o irregular, llanto débil",
+              "puntos": 1
+            },
+            {
+              "texto": "Bueno, llanto fuerte",
+              "puntos": 2
+            }
+          ]
+        },
+        {
+          "id": "tono",
+          "titulo": "Tono muscular",
+          "opciones": [
+            {
+              "texto": "Flácido",
+              "puntos": 0
+            },
+            {
+              "texto": "Alguna flexión de las extremidades",
+              "puntos": 1
+            },
+            {
+              "texto": "Movimientos activos",
+              "puntos": 2
+            }
+          ]
+        },
+        {
+          "id": "reflejos",
+          "titulo": "Irritabilidad refleja",
+          "ayuda": "Respuesta a la estimulación.",
+          "opciones": [
+            {
+              "texto": "Sin respuesta",
+              "puntos": 0
+            },
+            {
+              "texto": "Muecas",
+              "puntos": 1
+            },
+            {
+              "texto": "Llanto, tos o estornudo",
+              "puntos": 2
+            }
+          ]
+        },
+        {
+          "id": "color",
+          "titulo": "Color",
+          "opciones": [
+            {
+              "texto": "Azulado o pálido",
+              "puntos": 0
+            },
+            {
+              "texto": "Cuerpo rosado y extremidades azuladas (acrocianosis)",
+              "puntos": 1
+            },
+            {
+              "texto": "Completamente rosado",
+              "puntos": 2
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "desde": 0,
+          "hasta": 3,
+          "texto": "Bajo (0 a 3).",
+          "nivel": "critico"
+        },
+        {
+          "desde": 4,
+          "hasta": 6,
+          "texto": "Moderadamente anormal (4 a 6).",
+          "nivel": "precaucion"
+        },
+        {
+          "desde": 7,
+          "hasta": 10,
+          "texto": "Tranquilizador (7 a 10).",
+          "nivel": "info"
+        }
+      ],
+      "notas": [
+        "Se registra al minuto 1 y a los 5 minutos de vida. Si a los 5 minutos es menor de 7, se repite cada 5 minutos hasta los 20 minutos.",
+        "No se usa para decidir si iniciar la reanimación: la reanimación empieza antes del primer minuto.",
+        "El puntaje puede variar con la edad gestacional, el peso al nacer, la medicación materna y las malformaciones.",
+        "No predice por sí solo la evolución neurológica ni la mortalidad de un recién nacido."
+      ],
+      "fuente": "AAP / ACOG, The Apgar Score, Pediatrics 2015 — https://pubmed.ncbi.nlm.nih.gov/26416932/; StatPearls, APGAR Score — https://www.ncbi.nlm.nih.gov/books/NBK470569/; OpenAnesthesia, Apgar score — https://www.openanesthesia.org/keywords/apgar-score/",
+      "licencia": "Método de puntaje de uso libre (Virginia Apgar, 1952). Textos redactados por el equipo. Ver LICENCIAS.md.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    }
+  ]
+}
