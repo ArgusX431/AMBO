@@ -40,3 +40,14 @@ export interface PaqueteContenido {
   version: number;
   fichas: Ficha[];
 }
+
+/** assets/contenido/indice.json: la lista de paquetes que existen (para la búsqueda global). */
+export interface IndiceContenido {
+  paquetes: string[];
+}
+
+/** Una ficha junto con el paquete de donde salió (para poder abrirla). */
+export interface FichaEncontrada {
+  paquete: string;
+  ficha: Ficha;
+}

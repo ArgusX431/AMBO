@@ -1,7 +1,9 @@
 # Modelo de contenido
 
 Todo el contenido de Ambo se guarda en archivos JSON dentro de `src/assets/contenido/`.
-Cada archivo es un **paquete** con las fichas de un módulo. El molde en TypeScript está en
+Cada archivo es un **paquete** con las fichas de un módulo.
+Cada paquete nuevo se agrega también a `src/assets/contenido/indice.json`, que es la lista que usa
+la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde en TypeScript está en
 `src/app/core/modelos/ficha.model.ts`. Ejemplo completo: `src/assets/contenido/ejemplo.json`.
 
 ## Campos de una ficha

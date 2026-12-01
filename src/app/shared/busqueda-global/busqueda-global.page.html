@@ -1,0 +1,46 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons>
+    <ion-title>Buscar en toda la app</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-searchbar
+    placeholder="Buscar en todos los módulos"
+    [debounce]="150"
+    (ionInput)="buscar($event)"
+  ></ion-searchbar>
+
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (error()) {
+    <ion-text color="danger">
+      <p class="ion-padding">No se pudo cargar el contenido.</p>
+    </ion-text>
+  } @else if (!hayTexto()) {
+    <ion-text color="medium">
+      <p class="ion-padding ayuda">
+        Escribí un nombre, una sigla o un sinónimo. Se busca en las fichas de todos los módulos.
+      </p>
+    </ion-text>
+  } @else {
+    <ion-list>
+      @for (r of resultados(); track r.paquete + '/' + r.ficha.id) {
+        <ion-item button detail [routerLink]="['/ficha', r.paquete, r.ficha.id]">
+          <ion-icon slot="start" [name]="iconoModulo(r.ficha.modulo)" aria-hidden="true"></ion-icon>
+          <ion-label>
+            <h2>{{ r.ficha.titulo }}</h2>
+            <p>{{ nombreModulo(r.ficha.modulo) }}</p>
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <p class="ion-padding">No hay fichas que coincidan con "{{ texto() }}".</p>
+      }
+    </ion-list>
+  }
+</ion-content>

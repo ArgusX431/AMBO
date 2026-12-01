@@ -6,8 +6,15 @@
           <ion-list-header>Ambo</ion-list-header>
           <ion-note>enfermería de bolsillo</ion-note>
 
+          <ion-menu-toggle [autoHide]="false">
+            <ion-item id="item-buscar" routerDirection="root" [routerLink]="['/buscar']" lines="none" detail="false" routerLinkActive="selected">
+              <ion-icon aria-hidden="true" slot="start" name="search-outline"></ion-icon>
+              <ion-label>Buscar en toda la app</ion-label>
+            </ion-item>
+          </ion-menu-toggle>
+
           @for (p of appPages; track p.url) {
-            <ion-menu-toggle [autoHide]="false">
+            <ion-menu-toggle class="bloque" [autoHide]="false">
               <ion-item routerDirection="root" [routerLink]="[p.url]" lines="none" detail="false" routerLinkActive="selected">
                 <ion-icon aria-hidden="true" slot="start" [name]="p.icon"></ion-icon>
                 <ion-label>{{ p.title }}</ion-label>

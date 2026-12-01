@@ -10,8 +10,9 @@ import {
   calculatorOutline, medkitOutline, clipboardOutline, bandageOutline, flaskOutline,
   bodyOutline, heartOutline, pulseOutline, shieldCheckmarkOutline, timeOutline,
   documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
-  sunnyOutline, moonOutline, contrastOutline,
+  sunnyOutline, moonOutline, contrastOutline, searchOutline,
 } from 'ionicons/icons';
+import { MODULOS } from './core/modelos/modulos';
 import { Tema, TemaService } from './core/servicios/tema.service';
 
 @Component({
@@ -28,29 +29,14 @@ export class AppComponent {
   /** Se crea al abrir la app y aplica el tema guardado. */
   protected readonly temas = inject(TemaService);
 
-  protected readonly appPages = [
-    { title: 'Herramientas de cálculo', url: '/calculos', icon: 'calculator-outline' },
-    { title: 'Medicación y terapia EV', url: '/medicacion', icon: 'medkit-outline' },
-    { title: 'Valoración y escalas', url: '/valoracion', icon: 'clipboard-outline' },
-    { title: 'Procedimientos y bandejas', url: '/procedimientos', icon: 'bandage-outline' },
-    { title: 'Laboratorio y muestras', url: '/laboratorio', icon: 'flask-outline' },
-    { title: 'Patologías', url: '/patologias', icon: 'body-outline' },
-    { title: 'Cuidados generales', url: '/cuidados', icon: 'heart-outline' },
-    { title: 'Emergencias y áreas especiales', url: '/emergencias', icon: 'pulse-outline' },
-    { title: 'Bioseguridad y prevención', url: '/bioseguridad', icon: 'shield-checkmark-outline' },
-    { title: 'Mi guardia', url: '/mi-guardia', icon: 'time-outline' },
-    { title: 'PAE', url: '/pae', icon: 'document-text-outline' },
-    { title: 'Estudio y prácticas', url: '/estudio', icon: 'school-outline' },
-    { title: 'Legislación', url: '/legislacion', icon: 'library-outline' },
-    { title: 'Cuenta y privacidad', url: '/cuenta', icon: 'lock-closed-outline' },
-  ];
+  protected readonly appPages = MODULOS.map((m) => ({ title: m.titulo, url: `/${m.id}`, icon: m.icono }));
 
   constructor() {
     addIcons({
       calculatorOutline, medkitOutline, clipboardOutline, bandageOutline, flaskOutline,
       bodyOutline, heartOutline, pulseOutline, shieldCheckmarkOutline, timeOutline,
       documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
-      sunnyOutline, moonOutline, contrastOutline,
+      sunnyOutline, moonOutline, contrastOutline, searchOutline,
     });
   }
 
