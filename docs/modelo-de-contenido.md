@@ -31,3 +31,5 @@ Cada archivo es un **paquete** con las fichas de un módulo. El molde en TypeScr
 - **Ficha completa:** al tocar una ficha se abre `/ficha/<nombre-del-json>/<id>`, con los avisos arriba,
   el contenido en el medio y el respaldo (fuente, autor, revisor, fecha y versión) abajo.
   Las fichas con `revisor: null` muestran **Pendiente de revisión**.
+- **Avisos:** se dibujan con `<app-aviso nivel="critico|precaucion|info">texto</app-aviso>`, que también
+  se puede usar en cualquier otra pantalla (calculadoras, RCP, etc.).

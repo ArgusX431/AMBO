@@ -1,0 +1,61 @@
+:host {
+  display: block;
+  margin: 12px 0;
+}
+
+/*
+ * Cada nivel define dos variables: --color-aviso (borde, ícono y etiqueta)
+ * y --color-aviso-rgb (fondo transparente). Los colores de Ionic cambian solos
+ * en modo noche (dark.system.css en global.scss), así que el aviso se adapta.
+ */
+.aviso {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px 14px;
+  border: 1px solid rgba(var(--color-aviso-rgb), 0.45);
+  border-left-width: 6px;
+  border-left-color: var(--color-aviso);
+  border-radius: 10px;
+  background: rgba(var(--color-aviso-rgb), 0.14);
+  color: var(--ion-text-color);
+}
+
+.icono {
+  flex-shrink: 0;
+  font-size: 1.6rem;
+  color: var(--color-aviso);
+}
+
+.etiqueta {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-aviso);
+}
+
+.mensaje {
+  line-height: 1.4;
+}
+
+.aviso-critico {
+  --color-aviso: var(--ion-color-danger);
+  --color-aviso-rgb: var(--ion-color-danger-rgb);
+
+  .mensaje {
+    font-weight: 600;
+  }
+}
+
+/* El amarillo puro se lee mal sobre fondo claro: se usa el tono oscuro (shade). */
+.aviso-precaucion {
+  --color-aviso: var(--ion-color-warning-shade);
+  --color-aviso-rgb: var(--ion-color-warning-rgb);
+}
+
+.aviso-info {
+  --color-aviso: var(--ion-color-primary);
+  --color-aviso-rgb: var(--ion-color-primary-rgb);
+}

@@ -1,0 +1,7 @@
+<div [class]="'aviso aviso-' + nivel()" [attr.role]="rol()">
+  <ion-icon class="icono" [name]="icono()" aria-hidden="true"></ion-icon>
+  <div class="texto">
+    <strong class="etiqueta">{{ etiqueta() }}</strong>
+    <div class="mensaje"><ng-content></ng-content></div>
+  </div>
+</div>
