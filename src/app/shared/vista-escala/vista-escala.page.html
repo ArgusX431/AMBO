@@ -1,0 +1,58 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/valoracion" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ escala()?.titulo ?? 'Escala' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (escala(); as e) {
+    <h1>{{ e.titulo }}</h1>
+    <p class="descripcion">{{ e.descripcion }}</p>
+
+    <app-escala [escala]="e"></app-escala>
+
+    @if (e.notas.length) {
+      <section class="notas">
+        <h2>Para tener en cuenta</h2>
+        <ul>
+          @for (nota of e.notas; track $index) {
+            <li>{{ nota }}</li>
+          }
+        </ul>
+      </section>
+    }
+
+    <section class="respaldo">
+      <h2>Respaldo</h2>
+      <dl>
+        <dt>Fuente</dt>
+        <dd>{{ e.fuente }}</dd>
+        <dt>Licencia</dt>
+        <dd>{{ e.licencia }}</dd>
+        <dt>Redactó</dt>
+        <dd>{{ e.autor }}</dd>
+        <dt>Revisó</dt>
+        <dd>
+          @if (e.revisor) {
+            {{ e.revisor }}
+          } @else {
+            <span class="pendiente">Pendiente de revisión</span>
+          }
+        </dd>
+        <dt>Última revisión</dt>
+        <dd>{{ formatearFecha(e.fecha) }}</dd>
+        <dt>Versión</dt>
+        <dd>{{ e.version }}</dd>
+      </dl>
+    </section>
+  } @else {
+    <p class="ion-padding">No se encontró la escala.</p>
+  }
+</ion-content>

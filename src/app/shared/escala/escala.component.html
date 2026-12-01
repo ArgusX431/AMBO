@@ -1,0 +1,35 @@
+@for (item of escala().items; track item.id) {
+  <ion-list class="item-escala">
+    <ion-list-header>
+      <ion-label>
+        <h2>{{ item.titulo }}</h2>
+        @if (item.ayuda) {
+          <p>{{ item.ayuda }}</p>
+        }
+      </ion-label>
+    </ion-list-header>
+    <ion-radio-group [value]="respuestas()[item.id]" (ionChange)="elegir(item.id, $event)">
+      @for (opcion of item.opciones; track $index) {
+        <ion-item>
+          <ion-radio [value]="$index" justify="space-between">
+            {{ opcion.texto }} <span class="puntos">({{ opcion.puntos }})</span>
+          </ion-radio>
+        </ion-item>
+      }
+    </ion-radio-group>
+  </ion-list>
+}
+
+<section class="resultado" aria-live="polite">
+  <p class="total">
+    Puntaje: <strong>{{ resultado().total }}</strong> de {{ resultado().maximo }}
+  </p>
+  @if (!resultado().completa) {
+    <p class="faltan">Respondidos {{ resultado().respondidos }} de {{ escala().items.length }} ítems.</p>
+  }
+  @if (resultado().interpretacion; as interpretacion) {
+    <app-aviso [nivel]="interpretacion.nivel">{{ interpretacion.texto }}</app-aviso>
+  }
+</section>
+
+<ion-button class="reiniciar" fill="outline" expand="block" (click)="reiniciar()">Reiniciar</ion-button>

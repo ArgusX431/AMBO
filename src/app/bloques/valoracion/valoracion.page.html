@@ -8,5 +8,25 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else {
+    <ion-list>
+      <ion-list-header>
+        <ion-label>Escalas</ion-label>
+      </ion-list-header>
+      @for (e of escalas(); track e.id) {
+        <ion-item button detail [routerLink]="['/escala', e.id]" class="escala">
+          <ion-label>
+            <h2>{{ e.titulo }}</h2>
+            <p>{{ e.descripcion }}</p>
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <p class="ion-padding">Todavía no hay escalas cargadas.</p>
+      }
+    </ion-list>
+  }
 </ion-content>

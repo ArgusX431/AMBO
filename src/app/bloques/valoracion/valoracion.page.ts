@@ -1,16 +1,56 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonMenuButton } from '@ionic/angular';
+import { Component, OnInit, inject, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import {
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonItem,
+  IonLabel,
+  IonList,
+  IonListHeader,
+  IonMenuButton,
+  IonRouterLink,
+  IonSpinner,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { Escala } from '../../core/modelos/escala.model';
+import { EscalasService } from '../../core/servicios/escalas.service';
 
+/** Bloque 3: lista de escalas (cada una se arma desde assets/escalas/escalas.json). */
 @Component({
   selector: 'app-valoracion',
   templateUrl: './valoracion.page.html',
   styleUrls: ['./valoracion.page.scss'],
-  imports: [IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
+  imports: [
+    RouterLink,
+    IonRouterLink,
+    IonHeader,
+    IonToolbar,
+    IonButtons,
+    IonMenuButton,
+    IonTitle,
+    IonContent,
+    IonList,
+    IonListHeader,
+    IonItem,
+    IonLabel,
+    IonSpinner,
+  ],
 })
 export class ValoracionPage implements OnInit {
-  constructor() {}
+  private readonly servicio = inject(EscalasService);
 
-  ngOnInit() {}
+  protected readonly escalas = signal<Escala[]>([]);
+  protected readonly cargando = signal(true);
+
+  ngOnInit(): void {
+    this.servicio.obtenerEscalas().subscribe({
+      next: (escalas) => {
+        this.escalas.set(escalas.filter((e) => e.modulo === 'valoracion'));
+        this.cargando.set(false);
+      },
+      error: () => this.cargando.set(false),
+    });
+  }
 }
