@@ -19,9 +19,7 @@
     }
 
     @for (aviso of f.avisos; track $index) {
-      <div [class]="'aviso aviso-' + aviso.nivel" role="alert">
-        <strong>{{ etiqueta(aviso) }}:</strong> {{ aviso.texto }}
-      </div>
+      <app-aviso [nivel]="aviso.nivel">{{ aviso.texto }}</app-aviso>
     }
 
     @for (seccion of f.cuerpo; track $index) {

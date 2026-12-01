@@ -1,21 +1,16 @@
 import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
 import { IonBackButton, IonButtons, IonContent, IonHeader, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular';
-import { AvisoFicha, Ficha } from '../../core/modelos/ficha.model';
+import { Ficha } from '../../core/modelos/ficha.model';
 import { ContenidoService } from '../../core/servicios/contenido.service';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
-
-const ETIQUETAS_AVISO: Record<AvisoFicha['nivel'], string> = {
-  critico: 'Crítico',
-  precaucion: 'Precaución',
-  info: 'Información',
-};
+import { AvisoComponent } from '../aviso/aviso.component';
 
 /** Muestra una ficha completa: avisos, contenido y respaldo. Ruta: /ficha/:paquete/:id */
 @Component({
   selector: 'app-vista-ficha',
   templateUrl: './vista-ficha.page.html',
   styleUrls: ['./vista-ficha.page.scss'],
-  imports: [IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+  imports: [AvisoComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
 })
 export class VistaFichaPage implements OnInit {
   private readonly contenido = inject(ContenidoService);
@@ -44,9 +39,5 @@ export class VistaFichaPage implements OnInit {
         this.cargando.set(false);
       },
     });
-  }
-
-  protected etiqueta(aviso: AvisoFicha): string {
-    return ETIQUETAS_AVISO[aviso.nivel];
   }
 }
