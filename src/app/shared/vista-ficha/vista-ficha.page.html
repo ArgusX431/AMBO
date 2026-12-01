@@ -4,6 +4,18 @@
       <ion-back-button [defaultHref]="volverA()" text="Volver"></ion-back-button>
     </ion-buttons>
     <ion-title>{{ ficha()?.titulo ?? 'Ficha' }}</ion-title>
+    @if (ficha()) {
+      <ion-buttons slot="end">
+        <ion-button
+          class="favorito"
+          (click)="alternarFavorito()"
+          [attr.aria-pressed]="esFavorito()"
+          [attr.aria-label]="esFavorito() ? 'Quitar de favoritos' : 'Agregar a favoritos'"
+        >
+          <ion-icon slot="icon-only" [name]="esFavorito() ? 'star' : 'star-outline'" aria-hidden="true"></ion-icon>
+        </ion-button>
+      </ion-buttons>
+    }
   </ion-toolbar>
 </ion-header>
 

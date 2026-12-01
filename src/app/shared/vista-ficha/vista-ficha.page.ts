@@ -11,10 +11,11 @@ import {
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { flagOutline } from 'ionicons/icons';
+import { flagOutline, star, starOutline } from 'ionicons/icons';
 import { environment } from '../../../environments/environment';
 import { Ficha } from '../../core/modelos/ficha.model';
 import { ContenidoService } from '../../core/servicios/contenido.service';
+import { FavoritosService } from '../../core/servicios/favoritos.service';
 import { armarEnlaceReporte } from '../../core/utilidades/enlace-reporte';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
 import { AvisoComponent } from '../aviso/aviso.component';
@@ -39,6 +40,7 @@ import { AvisoComponent } from '../aviso/aviso.component';
 })
 export class VistaFichaPage implements OnInit {
   private readonly contenido = inject(ContenidoService);
+  private readonly favoritos = inject(FavoritosService);
 
   /** Llegan solos desde la ruta (withComponentInputBinding en main.ts). */
   readonly paquete = input.required<string>();
@@ -57,9 +59,14 @@ export class VistaFichaPage implements OnInit {
     return ficha ? armarEnlaceReporte(environment.reporteErroresUrl, this.paquete(), ficha) : '';
   });
   protected readonly formatearFecha = formatearFecha;
+  /** Si la ficha abierta está marcada como favorita. */
+  protected readonly esFavorito = computed(() => {
+    this.favoritos.claves(); // se recalcula cuando cambian los favoritos
+    return this.favoritos.esFavorito(this.paquete(), this.id());
+  });
 
   constructor() {
-    addIcons({ flagOutline });
+    addIcons({ flagOutline, star, starOutline });
   }
 
   ngOnInit(): void {
@@ -73,5 +80,9 @@ export class VistaFichaPage implements OnInit {
         this.cargando.set(false);
       },
     });
+  }
+
+  protected alternarFavorito(): void {
+    this.favoritos.alternar(this.paquete(), this.id());
   }
 }
