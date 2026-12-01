@@ -43,8 +43,23 @@ Las fichas (`src/assets/contenido/`), escalas (`src/assets/escalas/`) y listas d
 
 ## Escalas de valoración
 
-Pendiente: se completa en AMBO-69 con el estado de cada escala (Braden, Morse, Norton, Downton, EVA,
-Katz, APGAR, RASS, Glasgow y otras).
+Revisado en AMBO-69 (diciembre de 2026). Que una escala se publique en un libro o en internet **no**
+significa que sea de uso libre: muchas tienen derechos de autor aunque circulen en todos lados.
+Solo se cargan en `escalas.json` las que están en ✅.
+
+| Escala | Situación | Estado | Qué hacer |
+|---|---|---|---|
+| APGAR | Método de puntaje de uso libre (Virginia Apgar, 1952). Referencia actual: AAP/ACOG, *The Apgar Score*, Pediatrics 2015 (PMID 26416932) | ✅ | **Cargada.** Textos propios, citando AAP/ACOG y StatPearls |
+| Glasgow (GCS) | Los titulares indican que puede usarse libremente en la atención clínica sin licencia (glasgowcomascale.org) | ✅ | Citar a glasgowcomascale.org y respetar la estructura oficial. Revisar sus condiciones para uso en apps antes de cargarla |
+| EVA (escala visual analógica) | Método genérico, sin titular | ✅ | Se puede cargar con texto propio |
+| Braden | Con derechos de autor. El uso requiere licencia del titular actual (Health Sense Ai) | ⚠️ | Pedir licencia. No se carga hasta tenerla |
+| Morse (riesgo de caídas) | Con derechos de autor. Se permite el uso con permiso y cita de la autora | ⚠️ | Pedir permiso por escrito. No se carga hasta tenerlo |
+| RASS | Publicada por la American Thoracic Society, con derechos de autor (© ATS) | ⚠️ | Consultar a la ATS las condiciones para uso en una app |
+| Katz (AVD) | Con derechos de autor (Gerontological Society of America). El Hartford Institute permite su uso educativo sin fines de lucro | ⚠️ | Confirmar las condiciones del permiso y citar ambas fuentes antes de cargar |
+| Norton | Publicada en 1962 y reproducida ampliamente, pero sin licencia explícita encontrada | ⚠️ | Documentar el titular antes de cargar |
+| Downton | No se encontró licencia ni titular claro | ⚠️ | Documentar el titular antes de cargar |
+
+Para una escala que no está en la tabla: se agrega una fila con la fuente de la licencia antes de cargarla.
 
 ## Cómo agregar un recurso
 
