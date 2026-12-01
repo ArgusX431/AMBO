@@ -1,0 +1,52 @@
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter } from '@angular/router';
+import { VistaChecklistPage } from './vista-checklist.page';
+
+describe('VistaChecklistPage', () => {
+  let servidorFalso: HttpTestingController;
+  const paquete = {
+    checklists: [
+      {
+        id: 'prueba', titulo: 'Lista de prueba', modulo: 'emergencias', descripcion: 'Descripción',
+        secciones: [{ titulo: 'General', items: [{ id: 'a', texto: 'Ítem A' }] }],
+        notas: ['Nota de uso'], fuente: 'Fuente de prueba', autor: 'Test', revisor: null,
+        fecha: '2026-12-01', version: 1,
+      },
+    ],
+  };
+
+  beforeEach(() => {
+    localStorage.clear();
+    TestBed.configureTestingModule({
+      imports: [VistaChecklistPage],
+      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
+    });
+    servidorFalso = TestBed.inject(HttpTestingController);
+  });
+
+  afterEach(() => servidorFalso.verify());
+
+  function abrir(id: string): HTMLElement {
+    const fixture = TestBed.createComponent(VistaChecklistPage);
+    fixture.componentRef.setInput('id', id);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(paquete);
+    fixture.detectChanges();
+    return fixture.nativeElement as HTMLElement;
+  }
+
+  it('muestra la lista, sus notas y el respaldo', () => {
+    const pantalla = abrir('prueba');
+    expect(pantalla.querySelector('h1')?.textContent).toContain('Lista de prueba');
+    expect(pantalla.querySelector('app-checklist')).toBeTruthy();
+    expect(pantalla.querySelector('.notas')?.textContent).toContain('Nota de uso');
+    expect(pantalla.querySelector('.respaldo')?.textContent).toContain('Pendiente de revisión');
+  });
+
+  it('avisa si la lista no existe', () => {
+    expect(abrir('no-existe').textContent).toContain('No se encontró la lista.');
+  });
+});

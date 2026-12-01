@@ -1,0 +1,43 @@
+.sinonimos {
+  margin-top: -8px;
+  color: var(--ion-color-medium);
+}
+
+.respaldo {
+  margin-top: 24px;
+  padding-top: 8px;
+  border-top: 1px solid var(--ion-color-step-150, #d7d8da);
+  font-size: 0.9em;
+  color: var(--ion-color-medium);
+
+  dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 4px 12px;
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.reportar {
+  margin-top: 24px;
+}
+
+.pendiente {
+  font-weight: 600;
+  color: var(--ion-color-warning-shade);
+}
+
+.descripcion {
+  color: var(--ion-color-medium);
+}
+
+.notas {
+  margin-top: 16px;
+}

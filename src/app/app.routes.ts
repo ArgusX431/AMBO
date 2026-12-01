@@ -19,6 +19,7 @@ export const routes: Routes = [
   { path: 'rcp', loadComponent: () => import('./bloques/emergencias/rcp/rcp.page').then((m) => m.RcpPage) },
   { path: 'favoritos', loadComponent: () => import('./shared/favoritos/favoritos.page').then((m) => m.FavoritosPage) },
   { path: 'buscar', loadComponent: () => import('./shared/busqueda-global/busqueda-global.page').then((m) => m.BusquedaGlobalPage) },
+  { path: 'checklist/:id', loadComponent: () => import('./shared/vista-checklist/vista-checklist.page').then((m) => m.VistaChecklistPage) },
   { path: 'escala/:id', loadComponent: () => import('./shared/vista-escala/vista-escala.page').then((m) => m.VistaEscalaPage) },
   { path: 'ficha/:paquete/:id', loadComponent: () => import('./shared/vista-ficha/vista-ficha.page').then((m) => m.VistaFichaPage) },
 ];

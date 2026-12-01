@@ -17,4 +17,10 @@ describe('EmergenciasPage', () => {
     expect(item).toBeTruthy();
     expect(item.textContent).toContain('RCP');
   });
+
+  it('tiene un acceso al control del carro de paro', () => {
+    const item = fixture.nativeElement.querySelector('#item-carro-de-paro') as HTMLElement;
+    expect(item).toBeTruthy();
+    expect(item.textContent).toContain('carro de paro');
+  });
 });
