@@ -22,6 +22,8 @@ export interface Ficha {
   id: string;
   modulo: ModuloId;
   titulo: string;
+  /** Grupo dentro del módulo (por ejemplo, "Cristaloides"). Opcional. */
+  categoria?: string;
   sinonimos: string[];
   avisos: AvisoFicha[];
   cuerpo: SeccionFicha[];

@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { Ficha, PaqueteContenido } from './ficha.model';
 import { MODULOS } from './modulos';
+import { filtrarFichas } from '../utilidades/filtrar-fichas';
 import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
 
@@ -22,6 +23,7 @@ function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
   if (ficha.modulo !== moduloDelPaquete) p.push(`${quien}: el módulo no coincide con el del paquete`);
   if (!ficha.titulo?.trim()) p.push(`${quien}: falta el título`);
   if (!Array.isArray(ficha.sinonimos)) p.push(`${quien}: sinonimos tiene que ser una lista`);
+  if (ficha.categoria !== undefined && !ficha.categoria.trim()) p.push(`${quien}: la categoría no puede estar vacía`);
   for (const aviso of ficha.avisos ?? []) {
     if (!NIVELES_VALIDOS.includes(aviso.nivel)) p.push(`${quien}: nivel de aviso inválido "${aviso.nivel}"`);
     if (!aviso.texto?.trim()) p.push(`${quien}: aviso sin texto`);
@@ -62,6 +64,18 @@ describe('Contenido real (assets/contenido)', () => {
       });
     });
   }
+
+  it('en Medicación se encuentran las soluciones por su sigla (SF, RL, Dx 5 %)', () => {
+    const fichas = PAQUETES['medicacion'].fichas;
+    expect(filtrarFichas(fichas, 'SF').map((f) => f.id)).toContain('sol-sf-09');
+    expect(filtrarFichas(fichas, 'RL').map((f) => f.id)).toContain('sol-ringer-lactato');
+    expect(filtrarFichas(fichas, 'Dx 5 %').map((f) => f.id)).toContain('sol-dx-5');
+  });
+
+  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos', () => {
+    const categorias = new Set(PAQUETES['medicacion'].fichas.map((f) => f.categoria));
+    expect([...categorias]).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
+  });
 
   it('el ClK concentrado tiene el aviso crítico de "nunca en bolo"', () => {
     const clk = PAQUETES['medicacion'].fichas.find((f) => f.id === 'elec-clk');

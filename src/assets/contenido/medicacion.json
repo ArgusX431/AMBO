@@ -6,6 +6,7 @@
       "id": "sol-sf-09",
       "modulo": "medicacion",
       "titulo": "Solución fisiológica 0,9 %",
+      "categoria": "Cristaloides",
       "sinonimos": [
         "SF",
         "NaCl 0,9 %",
@@ -56,6 +57,7 @@
       "id": "sol-ringer-lactato",
       "modulo": "medicacion",
       "titulo": "Ringer lactato (solución de Hartmann)",
+      "categoria": "Cristaloides",
       "sinonimos": [
         "RL",
         "Hartmann",
@@ -109,6 +111,7 @@
       "id": "sol-ringer",
       "modulo": "medicacion",
       "titulo": "Solución de Ringer (sin lactato)",
+      "categoria": "Cristaloides",
       "sinonimos": [
         "Ringer común",
         "Ringer normal"
@@ -153,6 +156,7 @@
       "id": "sol-dx-5",
       "modulo": "medicacion",
       "titulo": "Dextrosa 5 %",
+      "categoria": "Cristaloides",
       "sinonimos": [
         "Dx 5 %",
         "D5",
@@ -208,6 +212,7 @@
       "id": "sol-dextrosalina",
       "modulo": "medicacion",
       "titulo": "Dextrosa 5 % en solución fisiológica (dextrosalina)",
+      "categoria": "Cristaloides",
       "sinonimos": [
         "dextrosalina",
         "Dx 5 % en SF",
@@ -260,6 +265,7 @@
       "id": "sol-nacl-045",
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 0,45 %",
+      "categoria": "Cristaloides",
       "sinonimos": [
         "NaCl 0,45 %",
         "SF al medio",
@@ -312,6 +318,7 @@
       "id": "sol-dx-10",
       "modulo": "medicacion",
       "titulo": "Dextrosa 10 %",
+      "categoria": "Soluciones hipertónicas",
       "sinonimos": [
         "Dx 10 %",
         "D10",
@@ -364,6 +371,7 @@
       "id": "sol-dx-25",
       "modulo": "medicacion",
       "titulo": "Dextrosa 25 %",
+      "categoria": "Soluciones hipertónicas",
       "sinonimos": [
         "Dx 25 %",
         "D25",
@@ -414,6 +422,7 @@
       "id": "sol-dx-50",
       "modulo": "medicacion",
       "titulo": "Dextrosa 50 %",
+      "categoria": "Soluciones hipertónicas",
       "sinonimos": [
         "Dx 50 %",
         "D50",
@@ -467,6 +476,7 @@
       "id": "sol-nacl-3",
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 3 % (salina hipertónica)",
+      "categoria": "Soluciones hipertónicas",
       "sinonimos": [
         "NaCl 3 %",
         "ClNa 3 %",
@@ -527,6 +537,7 @@
       "id": "sol-bicarbonato",
       "modulo": "medicacion",
       "titulo": "Bicarbonato de sodio",
+      "categoria": "Soluciones hipertónicas",
       "sinonimos": [
         "NaHCO3",
         "bicarbonato 1 M",
@@ -580,6 +591,7 @@
       "id": "col-albumina",
       "modulo": "medicacion",
       "titulo": "Albúmina humana",
+      "categoria": "Coloides",
       "sinonimos": [
         "albúmina 20 %",
         "albúmina 25 %",
@@ -633,6 +645,7 @@
       "id": "col-gelatinas",
       "modulo": "medicacion",
       "titulo": "Gelatinas (coloides sintéticos)",
+      "categoria": "Coloides",
       "sinonimos": [
         "gelatina succinilada",
         "Gelafundin",
@@ -687,6 +700,7 @@
       "id": "col-almidones",
       "modulo": "medicacion",
       "titulo": "Almidones (hidroxietilalmidón, HES)",
+      "categoria": "Coloides",
       "sinonimos": [
         "HES",
         "hidroxietilalmidón",
@@ -731,6 +745,7 @@
       "id": "elec-clk",
       "modulo": "medicacion",
       "titulo": "Cloruro de potasio concentrado",
+      "categoria": "Electrolitos concentrados",
       "sinonimos": [
         "ClK",
         "KCl",
@@ -793,6 +808,7 @@
       "id": "elec-gluconato-calcio",
       "modulo": "medicacion",
       "titulo": "Gluconato de calcio 10 %",
+      "categoria": "Electrolitos concentrados",
       "sinonimos": [
         "gluconato de Ca",
         "calcio",
@@ -846,6 +862,7 @@
       "id": "elec-sulfato-magnesio",
       "modulo": "medicacion",
       "titulo": "Sulfato de magnesio",
+      "categoria": "Electrolitos concentrados",
       "sinonimos": [
         "MgSO4",
         "sulfato de Mg",
@@ -900,6 +917,7 @@
       "id": "elec-nacl-20",
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 20 % (ampollas)",
+      "categoria": "Electrolitos concentrados",
       "sinonimos": [
         "ClNa 20 %",
         "NaCl 20 %",

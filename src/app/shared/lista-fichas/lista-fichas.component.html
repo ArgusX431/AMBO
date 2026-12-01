@@ -14,15 +14,22 @@
   </ion-text>
 } @else {
   <ion-list>
-    @for (ficha of resultados(); track ficha.id) {
-      <ion-item button detail [routerLink]="['/ficha', paquete(), ficha.id]">
-        <ion-label>
-          <h2>{{ ficha.titulo }}</h2>
-          @if (ficha.sinonimos.length) {
-            <p>{{ ficha.sinonimos.join(' · ') }}</p>
-          }
-        </ion-label>
-      </ion-item>
+    @for (grupo of grupos(); track grupo.categoria) {
+      @if (grupo.categoria) {
+        <ion-item-divider class="categoria">
+          <ion-label>{{ grupo.categoria }}</ion-label>
+        </ion-item-divider>
+      }
+      @for (ficha of grupo.fichas; track ficha.id) {
+        <ion-item button detail [routerLink]="['/ficha', paquete(), ficha.id]">
+          <ion-label>
+            <h2>{{ ficha.titulo }}</h2>
+            @if (ficha.sinonimos.length) {
+              <p>{{ ficha.sinonimos.join(' · ') }}</p>
+            }
+          </ion-label>
+        </ion-item>
+      }
     } @empty {
       <p class="ion-padding">
         @if (texto()) {
