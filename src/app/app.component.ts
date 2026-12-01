@@ -10,7 +10,7 @@ import {
   calculatorOutline, medkitOutline, clipboardOutline, bandageOutline, flaskOutline,
   bodyOutline, heartOutline, pulseOutline, shieldCheckmarkOutline, timeOutline,
   documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
-  sunnyOutline, moonOutline, contrastOutline, searchOutline,
+  sunnyOutline, moonOutline, contrastOutline, searchOutline, starOutline,
 } from 'ionicons/icons';
 import { MODULOS } from './core/modelos/modulos';
 import { Tema, TemaService } from './core/servicios/tema.service';
@@ -39,7 +39,7 @@ export class AppComponent {
       calculatorOutline, medkitOutline, clipboardOutline, bandageOutline, flaskOutline,
       bodyOutline, heartOutline, pulseOutline, shieldCheckmarkOutline, timeOutline,
       documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
-      sunnyOutline, moonOutline, contrastOutline, searchOutline,
+      sunnyOutline, moonOutline, contrastOutline, searchOutline, starOutline,
     });
   }
 

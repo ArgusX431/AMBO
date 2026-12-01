@@ -97,6 +97,22 @@ describe('VistaFichaPage', () => {
     expect(url.searchParams.get('body')).toContain('**Versión:** 2');
   });
 
+  it('la estrella agrega y quita la ficha de favoritos', () => {
+    localStorage.clear();
+    const fixture = TestBed.createComponent(VistaFichaPage);
+    fixture.componentRef.setInput('paquete', 'ejemplo');
+    fixture.componentRef.setInput('id', 'clk');
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/contenido/ejemplo.json').flush(paquete);
+    fixture.detectChanges();
+    const estrella = () => fixture.nativeElement.querySelector('.favorito') as HTMLElement;
+    expect(estrella().getAttribute('aria-label')).toBe('Agregar a favoritos');
+    estrella().click();
+    fixture.detectChanges();
+    expect(estrella().getAttribute('aria-label')).toBe('Quitar de favoritos');
+    expect(localStorage.getItem('ambo.favoritos')).toContain('ejemplo/clk');
+  });
+
   it('avisa si la ficha no existe', () => {
     expect(abrir('no-existe').textContent).toContain('No se encontró la ficha.');
   });

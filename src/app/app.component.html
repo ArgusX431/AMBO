@@ -13,6 +13,13 @@
             </ion-item>
           </ion-menu-toggle>
 
+          <ion-menu-toggle [autoHide]="false">
+            <ion-item id="item-favoritos" routerDirection="root" [routerLink]="['/favoritos']" lines="none" detail="false" routerLinkActive="selected">
+              <ion-icon aria-hidden="true" slot="start" name="star-outline"></ion-icon>
+              <ion-label>Favoritos</ion-label>
+            </ion-item>
+          </ion-menu-toggle>
+
           @for (p of appPages; track p.url) {
             <ion-menu-toggle class="bloque" [autoHide]="false">
               <ion-item routerDirection="root" [routerLink]="[p.url]" lines="none" detail="false" routerLinkActive="selected">

@@ -36,7 +36,7 @@ describe('AppComponent', () => {
     const enlaces = fixture.debugElement.queryAll(By.directive(RouterLink));
     const urls = enlaces
       .map((e) => router.serializeUrl(e.injector.get(RouterLink).urlTree!))
-      .filter((url) => url !== '/buscar');
+      .filter((url) => url !== '/buscar' && url !== '/favoritos');
     expect(urls.length).toBe(14);
     expect(urls[0]).toBe('/calculos');
     expect(urls[9]).toBe('/mi-guardia');
@@ -49,6 +49,14 @@ describe('AppComponent', () => {
     const router = TestBed.inject(Router);
     const primero = fixture.debugElement.queryAll(By.directive(RouterLink))[0];
     expect(router.serializeUrl(primero.injector.get(RouterLink).urlTree!)).toBe('/buscar');
+  });
+
+  it('el menú tiene la pantalla de favoritos, después de la búsqueda', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const router = TestBed.inject(Router);
+    const segundo = fixture.debugElement.queryAll(By.directive(RouterLink))[1];
+    expect(router.serializeUrl(segundo.injector.get(RouterLink).urlTree!)).toBe('/favoritos');
   });
 
   it('el menú tiene el selector de tamaño de letra con tres niveles', () => {
