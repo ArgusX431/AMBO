@@ -1,0 +1,42 @@
+/** Identificador de cada uno de los 14 bloques (coincide con las rutas). */
+export type ModuloId =
+  | 'calculos' | 'medicacion' | 'valoracion' | 'procedimientos'
+  | 'laboratorio' | 'patologias' | 'cuidados' | 'emergencias'
+  | 'bioseguridad' | 'mi-guardia' | 'pae' | 'estudio'
+  | 'legislacion' | 'cuenta';
+
+/** Una parte del cuerpo de la ficha: un subtítulo y sus puntos. */
+export interface SeccionFicha {
+  titulo: string;
+  puntos: string[];
+}
+
+/** Advertencia que se muestra destacada arriba de la ficha. */
+export interface AvisoFicha {
+  nivel: 'critico' | 'precaucion' | 'info';
+  texto: string;
+}
+
+/** Una ficha de contenido (una solución, una escala, un procedimiento...). */
+export interface Ficha {
+  id: string;
+  modulo: ModuloId;
+  titulo: string;
+  sinonimos: string[];
+  avisos: AvisoFicha[];
+  cuerpo: SeccionFicha[];
+  fuente: string;
+  autor: string;
+  /** null mientras la ficha no fue validada por la otra persona. */
+  revisor: string | null;
+  /** Fecha de la última revisión, formato AAAA-MM-DD. */
+  fecha: string;
+  version: number;
+}
+
+/** Un archivo JSON de contenido: agrupa las fichas de un módulo. */
+export interface PaqueteContenido {
+  modulo: ModuloId;
+  version: number;
+  fichas: Ficha[];
+}
