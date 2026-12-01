@@ -1,0 +1,3 @@
+# Se dejan habilitados los issues en blanco: el botón "Reportar un error" de la app
+# abre un issue con el título y el cuerpo ya completos.
+blank_issues_enabled: true

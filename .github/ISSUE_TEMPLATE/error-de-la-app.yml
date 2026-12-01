@@ -1,0 +1,30 @@
+name: Error de la app
+description: Algo no funciona (una pantalla, un botón, la búsqueda, etc.).
+title: 'Error: '
+labels: [bug]
+body:
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: |
+        1. Abrir Medicación
+        2. Buscar "potasio"
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: ¿Qué esperabas que pasara?
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo
+      description: Navegador o celular y versión de Android/iOS.
