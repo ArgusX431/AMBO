@@ -15,6 +15,24 @@
             </ion-menu-toggle>
           }
         </ion-list>
+
+        <div class="ion-padding" id="selector-tema">
+          <ion-text color="medium"><p>Tema de la pantalla</p></ion-text>
+          <ion-segment [value]="temas.tema()" (ionChange)="cambiarTema($event)">
+            <ion-segment-button value="claro">
+              <ion-icon name="sunny-outline" aria-hidden="true"></ion-icon>
+              <ion-label>Claro</ion-label>
+            </ion-segment-button>
+            <ion-segment-button value="noche">
+              <ion-icon name="moon-outline" aria-hidden="true"></ion-icon>
+              <ion-label>Noche</ion-label>
+            </ion-segment-button>
+            <ion-segment-button value="automatico">
+              <ion-icon name="contrast-outline" aria-hidden="true"></ion-icon>
+              <ion-label>Auto</ion-label>
+            </ion-segment-button>
+          </ion-segment>
+        </div>
       </ion-content>
     </ion-menu>
     <ion-router-outlet id="main-content"></ion-router-outlet>

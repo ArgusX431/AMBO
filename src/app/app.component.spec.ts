@@ -23,7 +23,7 @@ describe('AppComponent', () => {
     fixture.detectChanges();
     // ion-label es un componente de Ionic que se dibuja de forma asíncrona: hay que esperar.
     await fixture.whenStable();
-    const etiquetas = fixture.nativeElement.querySelectorAll('ion-label');
+    const etiquetas = fixture.nativeElement.querySelectorAll('#inbox-list ion-label');
     expect(etiquetas.length).toBe(14);
     expect(etiquetas[0].innerHTML).toContain('Herramientas de cálculo');
     expect(etiquetas[13].innerHTML).toContain('Cuenta y privacidad');
@@ -39,5 +39,13 @@ describe('AppComponent', () => {
     expect(urls[0]).toBe('/calculos');
     expect(urls[9]).toBe('/mi-guardia');
     expect(urls[13]).toBe('/cuenta');
+  });
+
+  it('el menú tiene el selector de tema claro, noche y automático', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const opciones = fixture.nativeElement.querySelectorAll('#selector-tema ion-segment-button');
+    const valores = Array.from(opciones).map((o) => (o as unknown as { value?: string }).value);
+    expect(valores).toEqual(['claro', 'noche', 'automatico']);
   });
 });

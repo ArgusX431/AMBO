@@ -33,5 +33,7 @@
  */
 
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.system.css';
+/* El modo noche lo maneja TemaService (claro, noche o automático) poniendo la clase
+   "ion-palette-dark" en <html>. Por eso se usa dark.class en lugar de dark.system. */
+@import "@ionic/angular/css/palettes/dark.class.css";
+/* @import '@ionic/angular/css/palettes/dark.system.css'; */
