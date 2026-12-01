@@ -51,6 +51,14 @@ describe('AppComponent', () => {
     expect(router.serializeUrl(primero.injector.get(RouterLink).urlTree!)).toBe('/buscar');
   });
 
+  it('el menú tiene el selector de tamaño de letra con tres niveles', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const opciones = fixture.nativeElement.querySelectorAll('#selector-letra ion-segment-button');
+    const valores = Array.from(opciones).map((o) => (o as unknown as { value?: string }).value);
+    expect(valores).toEqual(['normal', 'grande', 'muy-grande']);
+  });
+
   it('el menú tiene el selector de tema claro, noche y automático', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();

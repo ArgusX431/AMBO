@@ -14,6 +14,7 @@ import {
 } from 'ionicons/icons';
 import { MODULOS } from './core/modelos/modulos';
 import { Tema, TemaService } from './core/servicios/tema.service';
+import { LetraService, TamanoLetra } from './core/servicios/letra.service';
 
 @Component({
   selector: 'app-root',
@@ -28,6 +29,8 @@ import { Tema, TemaService } from './core/servicios/tema.service';
 export class AppComponent {
   /** Se crea al abrir la app y aplica el tema guardado. */
   protected readonly temas = inject(TemaService);
+  /** Aplica el tamaño de letra guardado. */
+  protected readonly letra = inject(LetraService);
 
   protected readonly appPages = MODULOS.map((m) => ({ title: m.titulo, url: `/${m.id}`, icon: m.icono }));
 
@@ -38,6 +41,13 @@ export class AppComponent {
       documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
       sunnyOutline, moonOutline, contrastOutline, searchOutline,
     });
+  }
+
+  protected cambiarLetra(evento: Event): void {
+    const valor = (evento as CustomEvent<{ value?: string | number }>).detail.value;
+    if (valor === 'normal' || valor === 'grande' || valor === 'muy-grande') {
+      this.letra.cambiar(valor as TamanoLetra);
+    }
   }
 
   protected cambiarTema(evento: Event): void {
