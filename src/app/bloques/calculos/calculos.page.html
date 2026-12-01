@@ -8,5 +8,26 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+  <ion-list>
+    @for (c of calculadoras; track c.id) {
+      @if (c.ruta) {
+        <ion-item button detail [routerLink]="[c.ruta]" class="calculadora">
+          <ion-icon slot="start" [name]="c.icono" aria-hidden="true"></ion-icon>
+          <ion-label>
+            <h2>{{ c.titulo }}</h2>
+            <p>{{ c.descripcion }}</p>
+          </ion-label>
+        </ion-item>
+      } @else {
+        <ion-item class="calculadora proximamente" [attr.aria-disabled]="true">
+          <ion-icon slot="start" [name]="c.icono" aria-hidden="true"></ion-icon>
+          <ion-label>
+            <h2>{{ c.titulo }}</h2>
+            <p>{{ c.descripcion }}</p>
+          </ion-label>
+          <ion-badge slot="end" color="medium">Próximamente</ion-badge>
+        </ion-item>
+      }
+    }
+  </ion-list>
 </ion-content>
