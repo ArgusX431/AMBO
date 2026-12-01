@@ -38,3 +38,9 @@ la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde 
 - **Reportar un error:** cada ficha tiene un botón que abre un issue nuevo en GitHub con el título, id,
   paquete y versión de la ficha ya cargados. La dirección del formulario se configura en
   `src/environments/environment.ts` (`reporteErroresUrl`).
+
+## Paquetes existentes
+| Paquete | Módulo | Estado |
+|---|---|---|
+| `medicacion.json` | Medicación y terapia EV | 18 fichas de soluciones (AMBO-60, 61 y 62). Borrador hecho con IA a partir de fuentes web: **todas pendientes de revisión** (AMBO-63). |
+| `ejemplo.json` | — | Solo como ejemplo del formato. No figura en `indice.json`. |
