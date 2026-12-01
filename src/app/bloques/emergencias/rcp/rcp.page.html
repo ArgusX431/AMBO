@@ -1,0 +1,48 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/emergencias" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>RCP: escenario</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <h2 class="pregunta" id="titulo-paciente">Paciente</h2>
+  <ion-segment
+    id="selector-paciente"
+    aria-labelledby="titulo-paciente"
+    [value]="paciente()"
+    (ionChange)="elegirPaciente($event)"
+  >
+    <ion-segment-button value="adulto"><ion-label>Adulto</ion-label></ion-segment-button>
+    <ion-segment-button value="pediatrico"><ion-label>Pediátrico</ion-label></ion-segment-button>
+  </ion-segment>
+
+  <h2 class="pregunta" id="titulo-reanimadores">Reanimadores</h2>
+  <ion-segment
+    id="selector-reanimadores"
+    aria-labelledby="titulo-reanimadores"
+    [value]="'' + reanimadores()"
+    (ionChange)="elegirReanimadores($event)"
+  >
+    <ion-segment-button value="1"><ion-label>1</ion-label></ion-segment-button>
+    <ion-segment-button value="2"><ion-label>2 o más</ion-label></ion-segment-button>
+  </ion-segment>
+
+  <section class="resultado" aria-live="polite">
+    <p class="escenario">{{ escenario() }}</p>
+    <p class="relacion">{{ pauta().relacion }}</p>
+    <p class="detalle">{{ pauta().compresiones }} compresiones y {{ pauta().ventilaciones }} ventilaciones</p>
+    <p class="frecuencia">{{ pauta().frecuencia }}</p>
+  </section>
+
+  <app-aviso nivel="precaucion">
+    Contenido pendiente de revisión. Seguí siempre el protocolo de tu institución.
+  </app-aviso>
+
+  <section class="respaldo">
+    <h2>Respaldo</h2>
+    <p>{{ fuente }}</p>
+  </section>
+</ion-content>

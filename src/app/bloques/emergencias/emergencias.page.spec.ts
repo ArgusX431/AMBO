@@ -1,17 +1,20 @@
+import { describe, it, expect, beforeEach } from 'vitest';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { EmergenciasPage } from './emergencias.page';
 
 describe('EmergenciasPage', () => {
-  let component: EmergenciasPage;
   let fixture: ComponentFixture<EmergenciasPage>;
 
   beforeEach(() => {
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
     fixture = TestBed.createComponent(EmergenciasPage);
-    component = fixture.componentInstance;
     fixture.detectChanges();
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  it('tiene un acceso al selector de RCP', () => {
+    const item = fixture.nativeElement.querySelector('#item-rcp') as HTMLElement;
+    expect(item).toBeTruthy();
+    expect(item.textContent).toContain('RCP');
   });
 });

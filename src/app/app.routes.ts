@@ -16,6 +16,7 @@ export const routes: Routes = [
   { path: 'estudio', loadComponent: () => import('./bloques/estudio/estudio.page').then((m) => m.EstudioPage) },
   { path: 'legislacion', loadComponent: () => import('./bloques/legislacion/legislacion.page').then((m) => m.LegislacionPage) },
   { path: 'cuenta', loadComponent: () => import('./bloques/cuenta/cuenta.page').then((m) => m.CuentaPage) },
+  { path: 'rcp', loadComponent: () => import('./bloques/emergencias/rcp/rcp.page').then((m) => m.RcpPage) },
   { path: 'favoritos', loadComponent: () => import('./shared/favoritos/favoritos.page').then((m) => m.FavoritosPage) },
   { path: 'buscar', loadComponent: () => import('./shared/busqueda-global/busqueda-global.page').then((m) => m.BusquedaGlobalPage) },
   { path: 'escala/:id', loadComponent: () => import('./shared/vista-escala/vista-escala.page').then((m) => m.VistaEscalaPage) },
