@@ -25,3 +25,9 @@ Cada archivo es un **paquete** con las fichas de un módulo. El molde en TypeScr
 - El revisor tiene que ser distinto del autor (doble chequeo).
 - Al cambiar el contenido de una ficha: actualizar `fecha`, sumar 1 a `version` y volver a revisar.
 - No copiar textos de libros con derechos de autor: redactar con palabras propias e indicar la fuente.
+
+## Cómo se muestra
+- **Lista y buscador:** en la página del bloque, `<app-lista-fichas paquete="<nombre-del-json>"></app-lista-fichas>`.
+- **Ficha completa:** al tocar una ficha se abre `/ficha/<nombre-del-json>/<id>`, con los avisos arriba,
+  el contenido en el medio y el respaldo (fuente, autor, revisor, fecha y versión) abajo.
+  Las fichas con `revisor: null` muestran **Pendiente de revisión**.

@@ -1,0 +1,60 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="volverA()" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ ficha()?.titulo ?? 'Ficha' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (ficha(); as f) {
+    <h1>{{ f.titulo }}</h1>
+    @if (f.sinonimos.length) {
+      <p class="sinonimos">También: {{ f.sinonimos.join(' · ') }}</p>
+    }
+
+    @for (aviso of f.avisos; track $index) {
+      <div [class]="'aviso aviso-' + aviso.nivel" role="alert">
+        <strong>{{ etiqueta(aviso) }}:</strong> {{ aviso.texto }}
+      </div>
+    }
+
+    @for (seccion of f.cuerpo; track $index) {
+      <h2>{{ seccion.titulo }}</h2>
+      <ul>
+        @for (punto of seccion.puntos; track $index) {
+          <li>{{ punto }}</li>
+        }
+      </ul>
+    }
+
+    <section class="respaldo">
+      <h2>Respaldo</h2>
+      <dl>
+        <dt>Fuente</dt>
+        <dd>{{ f.fuente }}</dd>
+        <dt>Redactó</dt>
+        <dd>{{ f.autor }}</dd>
+        <dt>Revisó</dt>
+        <dd>
+          @if (f.revisor) {
+            {{ f.revisor }}
+          } @else {
+            <span class="pendiente">Pendiente de revisión</span>
+          }
+        </dd>
+        <dt>Última revisión</dt>
+        <dd>{{ formatearFecha(f.fecha) }}</dd>
+        <dt>Versión</dt>
+        <dd>{{ f.version }}</dd>
+      </dl>
+    </section>
+  } @else {
+    <p class="ion-padding">No se encontró la ficha.</p>
+  }
+</ion-content>
