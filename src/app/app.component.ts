@@ -1,15 +1,18 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import {
   IonApp, IonSplitPane, IonMenu, IonContent, IonList, IonListHeader, IonNote,
-  IonMenuToggle, IonItem, IonIcon, IonLabel, IonRouterOutlet, IonRouterLink,
+  IonMenuToggle, IonItem, IonIcon, IonLabel, IonRouterOutlet, IonRouterLink, IonSegment,
+  IonSegmentButton, IonText,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
 import {
   calculatorOutline, medkitOutline, clipboardOutline, bandageOutline, flaskOutline,
   bodyOutline, heartOutline, pulseOutline, shieldCheckmarkOutline, timeOutline,
   documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
+  sunnyOutline, moonOutline, contrastOutline,
 } from 'ionicons/icons';
+import { Tema, TemaService } from './core/servicios/tema.service';
 
 @Component({
   selector: 'app-root',
@@ -18,9 +21,13 @@ import {
   imports: [
     RouterLink, RouterLinkActive, IonApp, IonSplitPane, IonMenu, IonContent, IonList,
     IonListHeader, IonNote, IonMenuToggle, IonItem, IonIcon, IonLabel, IonRouterLink, IonRouterOutlet,
+    IonSegment, IonSegmentButton, IonText,
   ],
 })
 export class AppComponent {
+  /** Se crea al abrir la app y aplica el tema guardado. */
+  protected readonly temas = inject(TemaService);
+
   protected readonly appPages = [
     { title: 'Herramientas de cálculo', url: '/calculos', icon: 'calculator-outline' },
     { title: 'Medicación y terapia EV', url: '/medicacion', icon: 'medkit-outline' },
@@ -43,6 +50,14 @@ export class AppComponent {
       calculatorOutline, medkitOutline, clipboardOutline, bandageOutline, flaskOutline,
       bodyOutline, heartOutline, pulseOutline, shieldCheckmarkOutline, timeOutline,
       documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
+      sunnyOutline, moonOutline, contrastOutline,
     });
+  }
+
+  protected cambiarTema(evento: Event): void {
+    const valor = (evento as CustomEvent<{ value?: string | number }>).detail.value;
+    if (valor === 'claro' || valor === 'noche' || valor === 'automatico') {
+      this.temas.cambiar(valor as Tema);
+    }
   }
 }
