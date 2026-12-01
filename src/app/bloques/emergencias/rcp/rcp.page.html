@@ -5,6 +5,10 @@
     </ion-buttons>
     <ion-title>RCP: escenario</ion-title>
   </ion-toolbar>
+  <!-- El escenario elegido queda fijo arriba aunque se haga scroll. -->
+  <ion-toolbar class="barra-escenario">
+    <p class="escenario" aria-live="polite">{{ escenario() }} · {{ pauta().relacion }}</p>
+  </ion-toolbar>
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
@@ -30,8 +34,7 @@
     <ion-segment-button value="2"><ion-label>2 o más</ion-label></ion-segment-button>
   </ion-segment>
 
-  <section class="resultado" aria-live="polite">
-    <p class="escenario">{{ escenario() }}</p>
+  <section class="resultado">
     <p class="relacion">{{ pauta().relacion }}</p>
     <p class="detalle">{{ pauta().compresiones }} compresiones y {{ pauta().ventilaciones }} ventilaciones</p>
     <p class="frecuencia">{{ pauta().frecuencia }}</p>
