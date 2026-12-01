@@ -1,0 +1,944 @@
+{
+  "modulo": "medicacion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "sol-sf-09",
+      "modulo": "medicacion",
+      "titulo": "Solución fisiológica 0,9 %",
+      "sinonimos": [
+        "SF",
+        "NaCl 0,9 %",
+        "ClNa 0,9 %",
+        "suero fisiológico",
+        "solución salina normal"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Cristaloide isotónico de cloruro de sodio: 9 g por litro.",
+            "Sodio 154 mEq/L y cloro 154 mEq/L; osmolaridad aprox. 308 mOsm/L."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Reposición de volumen y de sodio.",
+            "Vehículo para diluir muchos medicamentos.",
+            "Es la solución que acompaña a las transfusiones."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar el ritmo de infusión indicado, idealmente con bomba.",
+            "Registrar lo infundido en el balance hídrico.",
+            "Vigilar signos de sobrecarga: edemas, disnea, crepitantes, aumento de peso."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Tiene más cloro que el plasma: en grandes volúmenes puede causar hipercloremia y acidosis metabólica.",
+            "Precaución en insuficiencia cardíaca, insuficiencia renal y pacientes con edemas."
+          ]
+        }
+      ],
+      "fuente": "StatPearls (NCBI Bookshelf), Crystalloid Solutions in Intravenous Fluid Therapy — https://www.ncbi.nlm.nih.gov/books/NBK500033/; UTMB Pediatric Education, Common Crystalloid Intravenous Fluids — https://utmb.edu/Pedi_Ed/CoreV2/Fluids/Fluids6.html",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-ringer-lactato",
+      "modulo": "medicacion",
+      "titulo": "Ringer lactato (solución de Hartmann)",
+      "sinonimos": [
+        "RL",
+        "Hartmann",
+        "lactato de Ringer",
+        "Ringer lactado"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Contiene calcio: no pasar junto con ceftriaxona por la misma vía. En recién nacidos, no usar con ceftriaxona ni siquiera por vías separadas."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Cristaloide balanceado, de composición parecida al plasma.",
+            "Por litro (aprox.): sodio 130, potasio 4, calcio 3, cloro 109 y lactato 28 mEq. Osmolaridad aprox. 273 mOsm/L. Varía un poco según el fabricante."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Reposición de volumen en deshidratación, cirugía, trauma y quemaduras."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar el ritmo de infusión y el balance hídrico.",
+            "Revisar la compatibilidad antes de agregar medicamentos a la solución.",
+            "Vigilar signos de sobrecarga de volumen."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "El lactato se transforma en bicarbonato en el hígado: en insuficiencia hepática grave puede no tener ese efecto.",
+            "Es levemente hipotónico: precaución en edema cerebral o hipertensión endocraneana.",
+            "Precaución en hiperpotasemia, alcalosis metabólica e insuficiencia renal."
+          ]
+        }
+      ],
+      "fuente": "StatPearls (NCBI Bookshelf), Crystalloid Solutions in Intravenous Fluid Therapy — https://www.ncbi.nlm.nih.gov/books/NBK500033/; WikEM, Lactated Ringer's (es) — https://wikem.org/wiki/Lactated_Ringer%27s/es; AEMPS, ficha técnica KabiPac Ringer Lactato — https://cima.aemps.es/cima/dochtml/ft/63629/FT_63629.html; AEMPS, ficha técnica Viaflo Hartmann (Ringer lactada) — https://cima.aemps.es/cima/dochtml/ft/65353/FT_65353.html; MSF Medical Guidelines, Ringer lactato — https://medicalguidelines.msf.org/viewport/EssDr/spanish/lactato-de-ringer-22284923.html",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-ringer",
+      "modulo": "medicacion",
+      "titulo": "Solución de Ringer (sin lactato)",
+      "sinonimos": [
+        "Ringer común",
+        "Ringer normal"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Cristaloide isotónico con sodio, potasio, calcio y cloro, sin lactato.",
+            "Por litro (aprox.): sodio 147, potasio 4, calcio 4,5 y cloro 155 mEq. Osmolaridad aprox. 309 mOsm/L."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Reposición de pérdidas de líquido extracelular (deshidratación isotónica)."
+          ]
+        },
+        {
+          "titulo": "Diferencia con el Ringer lactato",
+          "puntos": [
+            "No tiene lactato, así que no tiene efecto alcalinizante.",
+            "Su cantidad de cloro es parecida a la de la solución fisiológica."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Contiene calcio: revisar compatibilidades (por ejemplo, con ceftriaxona).",
+            "Controlar el ritmo de infusión y el balance hídrico."
+          ]
+        }
+      ],
+      "fuente": "AEMPS, ficha técnica Viaflo Ringer — https://cima.aemps.es/cima/dochtml/ft/65354/FT_65354.html; AEMPS, ficha técnica Viaflo Hartmann (Ringer lactada) — https://cima.aemps.es/cima/dochtml/ft/65353/FT_65353.html",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-dx-5",
+      "modulo": "medicacion",
+      "titulo": "Dextrosa 5 %",
+      "sinonimos": [
+        "Dx 5 %",
+        "D5",
+        "glucosa 5 %",
+        "suero glucosado 5 %",
+        "dextrosa al 5 %"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "En el envase es casi isotónica, pero en el cuerpo la glucosa se consume y queda agua libre: riesgo de hiponatremia. No sirve para reponer volumen."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "50 g de glucosa por litro, sin sodio ni cloro.",
+            "Osmolaridad aprox. 252–278 mOsm/L; aporta unas 170 kcal por litro."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Aporte de agua libre y algo de calorías.",
+            "Vehículo para diluir medicamentos compatibles.",
+            "Prevención de hipoglucemia, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia capilar según indicación, sobre todo en pacientes diabéticos.",
+            "Registrar lo infundido en el balance hídrico.",
+            "Vigilar signos de hiponatremia: cefalea, náuseas, confusión."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Evitar en trauma de cráneo e hipertensión endocraneana: el agua libre favorece el edema cerebral.",
+            "Precaución en niños y en situaciones con más hormona antidiurética (posoperatorio, dolor, náuseas)."
+          ]
+        }
+      ],
+      "fuente": "WikEM, D5W (es) — https://wikem.org/wiki/D5W/es; AEMPS, ficha técnica KabiPac Glucosado 5% en Cloruro de sodio 0,9% — https://cima.aemps.es/cima/dochtml/ft/60267/FT_60267.html; IGSS Guatemala, formulario terapéutico: dextrosa y cloruro de sodio — https://www.igssgt.org/wp-content/uploads/2026/01/14-FT-Solucion-pediatrica-736.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-dextrosalina",
+      "modulo": "medicacion",
+      "titulo": "Dextrosa 5 % en solución fisiológica (dextrosalina)",
+      "sinonimos": [
+        "dextrosalina",
+        "Dx 5 % en SF",
+        "glucosalino",
+        "D5 SF"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "El nombre \"dextrosalina\" se usa para mezclas distintas: verificar siempre en el rótulo la concentración de dextrosa y de cloruro de sodio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dextrosa 5 % y cloruro de sodio 0,9 % en la misma solución.",
+            "Sodio 154 y cloro 154 mEq/L, con 50 g de glucosa por litro. Osmolaridad aprox. 586 mOsm/L; unas 200 kcal por litro."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Aporte de agua y sodio con algo de calorías.",
+            "Vehículo de medicamentos compatibles."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar glucemia, sodio y balance hídrico según indicación.",
+            "Vigilar signos de sobrecarga de volumen y edemas."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Es hiperosmolar en el envase, pero al consumirse la glucosa se comporta como una solución más hipotónica.",
+            "Precaución en insuficiencia cardíaca, insuficiencia renal y retención de sodio."
+          ]
+        }
+      ],
+      "fuente": "AEMPS, ficha técnica KabiPac Glucosado 5% en Cloruro de sodio 0,9% — https://cima.aemps.es/cima/dochtml/ft/60267/FT_60267.html; AEMPS, ficha técnica Glucosalino Braun 5% — https://cima.aemps.es/cima/dochtml/ft/39002/FT_39002.html; NICE CG174, Composition of commonly used crystalloids — https://nice.org.uk/guidance/cg174/resources/composition-of-commonly-used-crystalloids-table-191662813",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-nacl-045",
+      "modulo": "medicacion",
+      "titulo": "Cloruro de sodio 0,45 %",
+      "sinonimos": [
+        "NaCl 0,45 %",
+        "SF al medio",
+        "solución salina hipotónica",
+        "salina 1/2 normal"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Es hipotónica: riesgo de hiponatremia y edema cerebral. Controlar el sodio según indicación."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "La mitad de concentración que la solución fisiológica: sodio 77 y cloro 77 mEq/L.",
+            "Osmolaridad aprox. 154 mOsm/L. A veces viene combinada con dextrosa."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Aporte de agua libre con algo de sodio; por ejemplo, en hipernatremia, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba al ritmo indicado.",
+            "Vigilar signos neurológicos de hiponatremia.",
+            "Registrar lo infundido en el balance hídrico."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No se usa para reponer volumen en el shock.",
+            "Evitar en hipertensión endocraneana."
+          ]
+        }
+      ],
+      "fuente": "UTMB Pediatric Education, Common Crystalloid Intravenous Fluids — https://utmb.edu/Pedi_Ed/CoreV2/Fluids/Fluids6.html; WikEM, D5W (es) — https://wikem.org/wiki/D5W/es; Manual MSD, Hipernatremia neonatal — https://www.msdmanuals.com/es/professional/pediatría/trastornos-metabólicos-electrolíticos-y-tóxicos-en-recién-nacidos/hipernatremia-neonatal",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-dx-10",
+      "modulo": "medicacion",
+      "titulo": "Dextrosa 10 %",
+      "sinonimos": [
+        "Dx 10 %",
+        "D10",
+        "glucosa 10 %"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Es hipertónica: vigilar el sitio de punción periférica por flebitis."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "100 g de glucosa por litro.",
+            "Osmolaridad aprox. 555 mOsm/L (hipertónica)."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Aporte de calorías y prevención o tratamiento de la hipoglucemia, según indicación.",
+            "Hidratación en neonatología y pediatría, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia capilar según indicación.",
+            "Infundir con bomba.",
+            "Valorar el sitio de punción: dolor, enrojecimiento o cordón venoso.",
+            "No suspender de golpe sin indicación: riesgo de hipoglucemia de rebote."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Al consumirse la glucosa puede volverse muy hipotónica: vigilar el sodio."
+          ]
+        }
+      ],
+      "fuente": "AEMPS, ficha técnica Glucosa Baxter 10% — https://cima.aemps.es/cima/dochtml/ft/53123/FT_53123.html; IGSS Guatemala, formulario terapéutico: dextrosa hipertónica — https://www.igssgt.org/wp-content/uploads/2026/01/2-FT-Dextrosa-723.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-dx-25",
+      "modulo": "medicacion",
+      "titulo": "Dextrosa 25 %",
+      "sinonimos": [
+        "Dx 25 %",
+        "D25",
+        "glucosa hipertónica 25 %"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo (glucosa al 20 % o más). Preferir vía central: por vía periférica hay riesgo de flebitis y trombosis."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "250 g de glucosa por litro. Muy hipertónica (más de 1.000 mOsm/L)."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Hipoglucemia (en pediatría, según protocolo) y aporte calórico concentrado en nutrición parenteral."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Doble control antes de administrar.",
+            "Vigilar el sitio de punción; ante extravasación, detener la infusión y avisar.",
+            "Controlar la glucemia antes y después."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No administrar por vía intramuscular ni subcutánea.",
+            "Riesgo de hiperglucemia, y de hipoglucemia de rebote al suspender."
+          ]
+        }
+      ],
+      "fuente": "SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf; IGSS Guatemala, formulario terapéutico: dextrosa hipertónica — https://www.igssgt.org/wp-content/uploads/2026/01/2-FT-Dextrosa-723.pdf; AEMPS, ficha técnica Dextrosa Fresenius Kabi 50% — https://cima.aemps.es/cima/dochtml/ft/57864/FT_57864.html",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-dx-50",
+      "modulo": "medicacion",
+      "titulo": "Dextrosa 50 %",
+      "sinonimos": [
+        "Dx 50 %",
+        "D50",
+        "glucosa 50 %",
+        "glucosa hipertónica"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo y muy irritante: la extravasación puede dañar el tejido. Preferir vía central."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "500 g de glucosa por litro. Osmolaridad aprox. 2.775 mOsm/L."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Hipoglucemia grave en adultos, según indicación.",
+            "Nutrición parenteral con restricción de volumen."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Preferir vía central. En una hipoglucemia puede pasarse lento por una vena periférica, con la vía comprobada.",
+            "Lavar la vía antes y después.",
+            "Controlar la glucemia antes y después.",
+            "Vigilar el sitio: ante dolor, edema o palidez, detener y avisar."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No administrar por vía intramuscular ni subcutánea.",
+            "Al suspender una infusión concentrada puede aparecer hipoglucemia de rebote."
+          ]
+        }
+      ],
+      "fuente": "AEMPS, ficha técnica Dextrosa Fresenius Kabi 50% — https://cima.aemps.es/cima/dochtml/ft/57864/FT_57864.html; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-nacl-3",
+      "modulo": "medicacion",
+      "titulo": "Cloruro de sodio 3 % (salina hipertónica)",
+      "sinonimos": [
+        "NaCl 3 %",
+        "ClNa 3 %",
+        "salina hipertónica",
+        "solución hipertónica 3 %"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo. Subir el sodio demasiado rápido puede causar desmielinización osmótica: respetar el ritmo indicado y los controles de sodio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "30 g de cloruro de sodio por litro: sodio y cloro aprox. 513 mEq/L.",
+            "Osmolaridad aprox. 1.027 mOsm/L."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Hiponatremia sintomática grave.",
+            "Hipertensión endocraneana o edema cerebral, según indicación."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "Si no viene lista, se prepara con SF 0,9 % y ampollas de cloruro de sodio 20 %, según el protocolo de farmacia del hospital.",
+            "Siempre con doble control y rotulada."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir siempre con bomba, por vena central o por una periférica de gran calibre.",
+            "No administrar como inyección IV directa, ni por vía IM o SC.",
+            "Controlar el sodio en los horarios indicados y avisar cualquier cambio neurológico.",
+            "Vigilar signos de sobrecarga: edemas, disnea."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Precaución en insuficiencia cardíaca, renal o hepática, y en lactantes y adultos mayores."
+          ]
+        }
+      ],
+      "fuente": "MSF Medical Guidelines, Cloruro de sodio al 3% — https://medicalguidelines.msf.org/es/node/1685; Hospital de Clínicas (UBA), Boletín de Farmacia: Sodio — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinsodio2016.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 2 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte2.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "sol-bicarbonato",
+      "modulo": "medicacion",
+      "titulo": "Bicarbonato de sodio",
+      "sinonimos": [
+        "NaHCO3",
+        "bicarbonato 1 M",
+        "bicarbonato 8,4 %",
+        "bicarbonato 1/6 M"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "La extravasación puede causar isquemia y necrosis. Por vía periférica se usa diluido (1/6 M)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Presentaciones",
+          "puntos": [
+            "1 M (8,4 %): 1 mEq de bicarbonato y 1 mEq de sodio por mL; osmolaridad aprox. 2.000 mOsm/L.",
+            "1/6 M: no es comercial. Se prepara diluyendo 1 parte de bicarbonato 1 M en 5 partes de Dx 5 % o SF."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Acidosis metabólica, hiperpotasemia y alcalinización de la orina, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "No administrar por vía intramuscular ni subcutánea.",
+            "No pasar por el mismo lumen que catecolaminas, calcio, sulfato de magnesio, midazolam ni ketamina.",
+            "Lavar la vía antes y después.",
+            "Una vez diluido, es estable 24 horas."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Con las sales de calcio precipita: nunca en la misma solución ni en la misma jeringa.",
+            "Aporta mucho sodio: vigilar signos de sobrecarga."
+          ]
+        }
+      ],
+      "fuente": "Hospital Garrahan, Electrolitos 2022 — https://docencia.garrahan.gov.ar/images/Electrolitos_2022.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 1 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte1.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "col-albumina",
+      "modulo": "medicacion",
+      "titulo": "Albúmina humana",
+      "sinonimos": [
+        "albúmina 20 %",
+        "albúmina 25 %",
+        "albúmina 5 %",
+        "coloide natural"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Es un hemoderivado: registrar el nombre comercial y el número de lote en la historia clínica."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Coloide natural obtenido de plasma humano.",
+            "Al 20–25 % es hiperoncótica: atrae líquido al vaso unas cuatro veces más que el plasma. Al 4–5 % es iso-oncótica."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Reposición de volumen y de albúmina en situaciones como cirrosis, paracentesis, quemados o síndrome nefrótico, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Puede pasarse directa o diluida en una solución isotónica (SF 0,9 % o Dx 5 %).",
+            "Nunca diluir con agua destilada: puede causar hemólisis.",
+            "Controlar presión arterial, pulso y signos de sobrecarga durante la infusión.",
+            "Una vez abierto el frasco, usarlo enseguida y descartar el sobrante (verificar en el prospecto)."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Riesgo de sobrecarga circulatoria, sobre todo con la de 20–25 %.",
+            "La de 20–25 % tiene pocos electrolitos: vigilar el ionograma."
+          ]
+        }
+      ],
+      "fuente": "AEMPS, ficha técnica Albiomin 20% — https://cima.aemps.es/cima/dochtml/ft/71446/FT_71446.html; DIGEMID Perú, ficha técnica Albúmina Humana 20% — https://www.digemid.minsa.gob.pe/Archivos/FichasTecnicas/Biologicos/FT_PB_BE00488_V02.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "col-gelatinas",
+      "modulo": "medicacion",
+      "titulo": "Gelatinas (coloides sintéticos)",
+      "sinonimos": [
+        "gelatina succinilada",
+        "Gelafundin",
+        "Gelaspan",
+        "poligelina",
+        "Haemaccel"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Pueden causar reacciones alérgicas graves (anafilaxia). Ante cualquier signo, detener la infusión y avisar."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Coloides sintéticos derivados de la gelatina, que expanden el volumen del vaso.",
+            "Hay gelatina succinilada (por ejemplo, Gelafundin o Gelaspan) y poligelina (Haemaccel). La poligelina contiene calcio."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Reposición de volumen en hipovolemia, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar al paciente, sobre todo al comienzo: urticaria, hipotensión, broncoespasmo.",
+            "No infundir al mismo tiempo que sangre o hemoderivados por la misma vía.",
+            "Controlar signos de sobrecarga."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Contraindicadas en alergia a la gelatina y en alergia a la carne roja (anticuerpos anti alfa-Gal).",
+            "Precaución en asma y antecedentes alérgicos.",
+            "Pueden alterar algunos análisis de proteínas en orina."
+          ]
+        }
+      ],
+      "fuente": "AEMPS, ficha técnica Gelaspan — https://cima.aemps.es/cima/dochtml/ft/76222/FT_76222.html; AEMPS, ficha técnica Geloplasma — https://cima.aemps.es/cima/dochtml/ft/68045/FT_68045.html; DIGEMID Perú, ficha técnica Haemaccel — https://www.digemid.minsa.gob.pe/Archivos/FichasTecnicas/Biologicos/FT_PB_BE01236_V01.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "col-almidones",
+      "modulo": "medicacion",
+      "titulo": "Almidones (hidroxietilalmidón, HES)",
+      "sinonimos": [
+        "HES",
+        "hidroxietilalmidón",
+        "HEA",
+        "almidón",
+        "Hessico"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "En Argentina, ANMAT canceló el registro de todos los medicamentos con hidroxietilalmidón (Disposición 2847/26). No deben usarse."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Coloide sintético a base de almidón que se usaba como expansor plasmático."
+          ]
+        },
+        {
+          "titulo": "Por qué se retiró",
+          "puntos": [
+            "Se asoció con más insuficiencia renal grave y más mortalidad, sobre todo en sepsis, pacientes críticos y quemados.",
+            "Europa lo restringió desde 2013 y luego suspendió su uso. ANMAT canceló los registros en línea con esas medidas."
+          ]
+        },
+        {
+          "titulo": "Qué hacer si aparece un envase",
+          "puntos": [
+            "No usarlo: separarlo y avisar a farmacia."
+          ]
+        }
+      ],
+      "fuente": "ANMAT, prohibición de lote de hidroxietilalmidón (menciona la Disposición 2847/26) — https://www.argentina.gob.ar/node/511923; EMA (2013), Cese del uso de soluciones con HES en sepsis, quemados o pacientes críticos — https://www.ema.europa.eu/es/documents/referral/hydroxyethyl-starch-solutions-hes-no-longer-be-used-patients-sepsis-or-burn-injuries-or-critically-ill-patients_es.pdf; AEMPS (2013), Soluciones de hidroxietil-almidón: restricciones de uso — https://www.aemps.gob.es/informa/notasinformativas/medicamentosusohumano-3/seguridad-1/2013/ni-muh_fv_29-hidroxietil-almidon/",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "elec-clk",
+      "modulo": "medicacion",
+      "titulo": "Cloruro de potasio concentrado",
+      "sinonimos": [
+        "ClK",
+        "KCl",
+        "potasio",
+        "cloruro de potasio 3 M"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Nunca en bolo ni por vía IV directa: puede causar un paro cardíaco. Siempre diluido y con bomba de infusión."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Presentación",
+          "puntos": [
+            "En hospitales de Argentina: ampollas de 5 mL con 3 mEq de potasio por mL (ClK 3 M).",
+            "Existen otras concentraciones: leer siempre la etiqueta."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Doble control: indicación, concentración, dilución y velocidad.",
+            "Diluir en SF 0,9 % (preferido) o Dx 5 %.",
+            "Después de agregarlo, invertir el frasco varias veces: si no se mezcla bien, el potasio queda concentrado en una parte de la solución.",
+            "Rotular la solución con la cantidad de potasio agregada.",
+            "Por vía periférica se usan concentraciones más bajas que por vía central: respetar el máximo del protocolo del hospital.",
+            "Controlar el sitio de punción: es irritante."
+          ]
+        },
+        {
+          "titulo": "Seguridad",
+          "puntos": [
+            "Medicamento de alto riesgo.",
+            "Guardar separado de otras ampollas: se puede confundir con agua destilada o con SF.",
+            "Cuando existan, preferir las soluciones con potasio ya preparadas."
+          ]
+        },
+        {
+          "titulo": "Si se extravasa",
+          "puntos": [
+            "Puede causar isquemia y necrosis: detener la infusión, aspirar lo extravasado, aplicar compresas frías secas, elevar el miembro y avisar."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Precaución en insuficiencia renal y con medicamentos que suben el potasio."
+          ]
+        }
+      ],
+      "fuente": "Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 2 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte2.pdf; Hospital Garrahan, Electrolitos 2022 — https://docencia.garrahan.gov.ar/images/Electrolitos_2022.pdf; Hospital Garrahan, GAP Uso seguro de potasio — https://www.garrahan.gov.ar/images/intranet/guias_atencion/gap_historico/GAP2015-USO-SEGURO-DE-POTASIO.pdf; MSF Medical Guidelines, Cloruro de potasio al 10% — https://medicalguidelines.msf.org/es/viewport/EssDr/spanish/cloruro-de-potasio-al-10-kcl-al-10-inyectable-22284719.html; SERGAS, Procedimiento de utilización del cloruro potásico — https://runa.sergas.gal/xmlui/bitstream/handle/20.500.11940/10701/procedemento%20de%20utlizaci%c3%b3n%20do%20cloruro%20pot%c3%a1sico%203pdf.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "elec-gluconato-calcio",
+      "modulo": "medicacion",
+      "titulo": "Gluconato de calcio 10 %",
+      "sinonimos": [
+        "gluconato de Ca",
+        "calcio",
+        "Ca gluconato"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Muy irritante: la extravasación puede causar necrosis. No administrar por vía IM ni SC."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Presentación",
+          "puntos": [
+            "Ampollas al 10 % (100 mg de gluconato por mL), de 5 o 10 mL.",
+            "Aporta aprox. 0,46–0,48 mEq de calcio por mL (unos 9 mg de calcio elemental)."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Hipocalcemia.",
+            "Antídoto de la intoxicación por sulfato de magnesio."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Para la vía EV se diluye en Dx 5 % o SF, salvo indicación médica en una urgencia.",
+            "Administrar lento y con monitoreo si está indicado: puede causar bradicardia, hipotensión y arritmias.",
+            "Controlar el sitio de punción.",
+            "Si se extravasa: detener la infusión, aspirar, aplicar compresas frías secas, elevar el miembro y avisar."
+          ]
+        },
+        {
+          "titulo": "Incompatibilidades",
+          "puntos": [
+            "Bicarbonato de sodio, fosfatos, sulfatos (como el sulfato de magnesio) y lípidos.",
+            "En recién nacidos, no administrar con ceftriaxona: precipita."
+          ]
+        }
+      ],
+      "fuente": "Hospital Garrahan, Electrolitos 2022 — https://docencia.garrahan.gov.ar/images/Electrolitos_2022.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Calcio — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletincalcio2016.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 1 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte1.pdf; MSF Medical Guidelines, Gluconato de calcio — https://medicalguidelines.msf.org/viewport/EssDr/spanish/gluconato-de-calcio-inyectable-22283874.html",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "elec-sulfato-magnesio",
+      "modulo": "medicacion",
+      "titulo": "Sulfato de magnesio",
+      "sinonimos": [
+        "MgSO4",
+        "sulfato de Mg",
+        "magnesio"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo. Por vía EV, siempre diluido y con bomba. Tener a mano gluconato de calcio, que es el antídoto."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Presentación",
+          "puntos": [
+            "Ampollas al 25 %: 2 mEq de magnesio por mL (1 g de sulfato equivale a 8 mEq de magnesio).",
+            "Existen otras concentraciones (por ejemplo, al 50 %): leer siempre la etiqueta."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Preeclampsia grave y eclampsia: prevención y tratamiento de las convulsiones.",
+            "Hipomagnesemia y algunas arritmias, según indicación."
+          ]
+        },
+        {
+          "titulo": "Controles de enfermería",
+          "puntos": [
+            "Reflejo rotuliano: que disminuya o desaparezca es un signo temprano de toxicidad.",
+            "Frecuencia respiratoria: avisar si baja de 12 por minuto.",
+            "Diuresis horaria: avisar si disminuye (menos de 30 mL por hora).",
+            "Presión arterial, pulso y nivel de conciencia.",
+            "Frecuencia de los controles: según el protocolo (más seguido durante la primera hora)."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No mezclar con sales de calcio ni con fosfatos, salvo en soluciones muy diluidas.",
+            "En el recién nacido de una madre tratada: vigilar hipotonía y depresión respiratoria."
+          ]
+        }
+      ],
+      "fuente": "MSF Medical Guidelines, Sulfato de magnesio — https://medicalguidelines.msf.org/es/node/861; Hospital Garrahan, Electrolitos 2022 — https://docencia.garrahan.gov.ar/images/Electrolitos_2022.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 1 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte1.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "elec-nacl-20",
+      "modulo": "medicacion",
+      "titulo": "Cloruro de sodio 20 % (ampollas)",
+      "sinonimos": [
+        "ClNa 20 %",
+        "NaCl 20 %",
+        "cloruro de sodio hipertónico",
+        "sodio concentrado"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Nunca sin diluir. Es un aditivo para preparar soluciones: no se administra directo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Presentación",
+          "puntos": [
+            "Ampollas al 20 %, de 10 o 20 mL: 3,4 mEq de sodio por mL."
+          ]
+        },
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Preparar soluciones de sodio de otra concentración (por ejemplo, la salina al 3 %), según el protocolo de farmacia."
+          ]
+        },
+        {
+          "titulo": "Seguridad",
+          "puntos": [
+            "Medicamento de alto riesgo (cloruro de sodio de más de 0,9 %).",
+            "Guardar separado de las ampollas de SF 0,9 % y de agua destilada: se parecen.",
+            "Doble control al preparar, y rotular la solución final."
+          ]
+        }
+      ],
+      "fuente": "Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 2 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte2.pdf; Hospital Garrahan, Electrolitos 2022 — https://docencia.garrahan.gov.ar/images/Electrolitos_2022.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Sodio — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinsodio2016.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    }
+  ]
+}

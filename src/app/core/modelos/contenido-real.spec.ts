@@ -1,0 +1,71 @@
+import { describe, it, expect } from 'vitest';
+import { Ficha, PaqueteContenido } from './ficha.model';
+import { MODULOS } from './modulos';
+import indice from '../../../assets/contenido/indice.json';
+import medicacion from '../../../assets/contenido/medicacion.json';
+
+/**
+ * Revisa los JSON de contenido reales (no datos de prueba).
+ * Al agregar un paquete nuevo: sumarlo a indice.json y también acá.
+ */
+const PAQUETES: Record<string, PaqueteContenido> = {
+  medicacion: medicacion as unknown as PaqueteContenido,
+};
+
+const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
+const NIVELES_VALIDOS = ['critico', 'precaucion', 'info'];
+
+function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
+  const p: string[] = [];
+  const quien = ficha.id || '(sin id)';
+  if (!/^[a-z0-9-]+$/.test(ficha.id ?? '')) p.push(`${quien}: el id debe tener solo minúsculas, números y guiones`);
+  if (ficha.modulo !== moduloDelPaquete) p.push(`${quien}: el módulo no coincide con el del paquete`);
+  if (!ficha.titulo?.trim()) p.push(`${quien}: falta el título`);
+  if (!Array.isArray(ficha.sinonimos)) p.push(`${quien}: sinonimos tiene que ser una lista`);
+  for (const aviso of ficha.avisos ?? []) {
+    if (!NIVELES_VALIDOS.includes(aviso.nivel)) p.push(`${quien}: nivel de aviso inválido "${aviso.nivel}"`);
+    if (!aviso.texto?.trim()) p.push(`${quien}: aviso sin texto`);
+  }
+  if (!Array.isArray(ficha.cuerpo) || ficha.cuerpo.length === 0) p.push(`${quien}: el cuerpo está vacío`);
+  for (const seccion of ficha.cuerpo ?? []) {
+    if (!seccion.titulo?.trim()) p.push(`${quien}: una sección no tiene título`);
+    if (!seccion.puntos?.length || seccion.puntos.some((x) => !x.trim())) p.push(`${quien}: sección "${seccion.titulo}" sin puntos`);
+  }
+  if (!ficha.fuente?.trim()) p.push(`${quien}: falta la fuente (es obligatoria)`);
+  if (!ficha.autor?.trim()) p.push(`${quien}: falta el autor`);
+  if (ficha.revisor !== null && !ficha.revisor?.trim()) p.push(`${quien}: revisor tiene que ser un nombre o null`);
+  if (ficha.revisor && ficha.revisor === ficha.autor) p.push(`${quien}: el revisor tiene que ser distinto del autor`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(ficha.fecha ?? '')) p.push(`${quien}: la fecha tiene que ser AAAA-MM-DD`);
+  if (!Number.isInteger(ficha.version) || ficha.version < 1) p.push(`${quien}: la versión tiene que ser un entero desde 1`);
+  return p;
+}
+
+describe('Contenido real (assets/contenido)', () => {
+  it('indice.json lista exactamente los paquetes que se revisan acá', () => {
+    expect([...indice.paquetes].sort()).toEqual(Object.keys(PAQUETES).sort());
+  });
+
+  for (const [nombre, paquete] of Object.entries(PAQUETES)) {
+    describe(`${nombre}.json`, () => {
+      it('pertenece a un módulo que existe', () => {
+        expect(MODULOS_VALIDOS).toContain(paquete.modulo);
+      });
+
+      it('no tiene ids repetidos', () => {
+        const ids = paquete.fichas.map((f) => f.id);
+        expect(new Set(ids).size).toBe(ids.length);
+      });
+
+      it('todas las fichas cumplen el modelo de contenido', () => {
+        const problemas = paquete.fichas.flatMap((f) => problemasDeFicha(f, paquete.modulo));
+        expect(problemas).toEqual([]);
+      });
+    });
+  }
+
+  it('el ClK concentrado tiene el aviso crítico de "nunca en bolo"', () => {
+    const clk = PAQUETES['medicacion'].fichas.find((f) => f.id === 'elec-clk');
+    const critico = clk?.avisos.find((a) => a.nivel === 'critico');
+    expect(critico?.texto.toLowerCase()).toContain('nunca en bolo');
+  });
+});
