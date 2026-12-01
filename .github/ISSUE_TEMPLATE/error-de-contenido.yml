@@ -1,0 +1,35 @@
+name: Error en una ficha
+description: Algo en el contenido clínico está mal, desactualizado o incompleto.
+title: 'Error en la ficha "<título>" (<id>)'
+labels: [contenido]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. **No incluyas datos de pacientes.**
+        Si llegaste desde el botón "Reportar un error" de la app, el título ya trae la ficha.
+  - type: input
+    id: ficha
+    attributes:
+      label: Ficha
+      description: Nombre o id de la ficha (por ejemplo, elec-clk).
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué está mal?
+    validations:
+      required: true
+  - type: textarea
+    id: correccion
+    attributes:
+      label: ¿Qué debería decir?
+      description: Si podés, indicá la fuente (guía, protocolo, bibliografía).
+  - type: checkboxes
+    id: privacidad
+    attributes:
+      label: Privacidad
+      options:
+        - label: Confirmo que el reporte no contiene datos de pacientes.
+          required: true
