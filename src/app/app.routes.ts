@@ -3,6 +3,7 @@ import type { Routes } from '@angular/router';
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
   { path: 'calculos', loadComponent: () => import('./bloques/calculos/calculos.page').then((m) => m.CalculosPage) },
+  { path: 'calculos/ml-h', loadComponent: () => import('./bloques/calculos/ml-h/ml-h.page').then((m) => m.MlHPage) },
   { path: 'medicacion', loadComponent: () => import('./bloques/medicacion/medicacion.page').then((m) => m.MedicacionPage) },
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },
