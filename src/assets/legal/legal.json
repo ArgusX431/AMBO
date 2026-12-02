@@ -3,8 +3,8 @@
     {
       "id": "privacidad",
       "titulo": "Política de privacidad",
-      "version": 1,
-      "fecha": "2026-12-01",
+      "version": 2,
+      "fecha": "2026-12-02",
       "resumen": "Ambo no pide datos personales, no tiene publicidad y no rastrea lo que hacés. Lo que guarda (tus preferencias y favoritos) queda en tu teléfono.",
       "secciones": [
         {
@@ -17,7 +17,7 @@
           "titulo": "Qué datos guarda la app",
           "parrafos": [
             "Ambo no te pide nombre, email, teléfono ni ningún otro dato personal para usarla.",
-            "Para funcionar, guarda en tu teléfono: el tema de pantalla y el tamaño de letra que elegiste, las fichas que marcaste como favoritas, el avance de las listas de control (por ejemplo, el carro de paro) y si aceptaste el aviso de uso.",
+            "Para funcionar, guarda en tu teléfono: el tema de pantalla y el tamaño de letra que elegiste, las fichas que marcaste como favoritas, el avance de las listas de control (por ejemplo, el carro de paro), las fechas de vencimiento que cargues en el carro de paro y si aceptaste el aviso de uso.",
             "Esos datos no salen de tu teléfono: no se envían a ningún servidor ni los vemos nosotros."
           ]
         },

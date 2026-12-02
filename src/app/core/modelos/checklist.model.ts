@@ -19,6 +19,8 @@ export interface Checklist {
   modulo: ModuloId;
   descripcion: string;
   secciones: SeccionChecklist[];
+  /** Si muestra la sección de vencimientos (AMBO-97). */
+  conVencimientos?: boolean;
   notas: string[];
   fuente: string;
   autor: string;

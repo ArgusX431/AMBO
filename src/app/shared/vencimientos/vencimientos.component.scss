@@ -1,0 +1,37 @@
+.vencimientos {
+  margin-top: 24px;
+}
+
+.resumen-alertas {
+  margin: 4px 16px;
+  font-weight: 600;
+  color: var(--ambo-texto-precaucion);
+}
+
+.vencimiento.vencido {
+  --background: rgba(var(--ion-color-danger-rgb), 0.12);
+
+  .detalle {
+    font-weight: 700;
+    color: var(--ion-color-danger);
+  }
+}
+
+.vencimiento.por-vencer {
+  --background: rgba(var(--ion-color-warning-rgb), 0.15);
+
+  .detalle {
+    font-weight: 700;
+    color: var(--ambo-texto-precaucion);
+  }
+}
+
+.error {
+  margin: 4px 16px 0;
+  color: var(--ion-color-danger);
+}
+
+.vacio {
+  color: var(--ion-color-medium);
+  white-space: normal;
+}

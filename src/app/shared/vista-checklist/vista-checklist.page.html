@@ -18,6 +18,10 @@
 
     <app-checklist [checklist]="c"></app-checklist>
 
+    @if (c.conVencimientos) {
+      <app-vencimientos [lista]="c.id"></app-vencimientos>
+    }
+
     @if (c.notas.length) {
       <section class="notas">
         <h2>Para tener en cuenta</h2>
