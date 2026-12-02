@@ -101,8 +101,9 @@ export function compararGoteo(medido: number, objetivo: number): Comparacion | n
   const diferencia = redondear(medido - objetivo, 1);
   const porcentaje = redondear(((medido - objetivo) / objetivo) * 100);
   const estado = redondear(diferencia) === 0 ? 'coincide' : diferencia > 0 ? 'rapido' : 'lento';
-  const signo = diferencia > 0 ? '+' : '';
-  const detalle = `${signo}${formatearNumero(diferencia, 1)} gotas/min (${signo}${porcentaje} %)`;
+  // El signo se escribe a mano: el formato regional podría usar otro carácter para el menos.
+  const signo = diferencia > 0 ? '+' : '-';
+  const detalle = `${signo}${formatearNumero(Math.abs(diferencia), 1)} gotas/min (${signo}${Math.abs(porcentaje)} %)`;
   const texto =
     estado === 'coincide'
       ? 'Coincide con el goteo indicado.'
