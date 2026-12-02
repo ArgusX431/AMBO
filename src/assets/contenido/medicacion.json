@@ -1255,6 +1255,160 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "seg-alto-riesgo",
+      "modulo": "medicacion",
+      "titulo": "Medicamentos de alto riesgo",
+      "categoria": "Alto riesgo y LASA",
+      "sinonimos": [
+        "alto riesgo",
+        "alta alerta",
+        "high-alert",
+        "MAR"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Un error con estos medicamentos puede causar daño grave o la muerte. Hacé el doble chequeo independiente que indique el protocolo de tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué son",
+          "puntos": [
+            "Medicamentos que, usados por error, tienen un riesgo mayor de causar daño grave al paciente.",
+            "No es que se equivoquen más con ellos: es que cuando hay un error, las consecuencias son peores."
+          ]
+        },
+        {
+          "titulo": "Grupos principales (lista propia a partir de ISMP 2024)",
+          "puntos": [
+            "Insulinas, por cualquier vía.",
+            "Anticoagulantes (por ejemplo, heparina y enoxaparina) y trombolíticos.",
+            "Opioides por vía endovenosa.",
+            "Electrolitos concentrados: cloruro de potasio, cloruro de sodio mayor al 0,9 %, fosfato de potasio, sulfato de magnesio.",
+            "Glucosa al 20 % o más.",
+            "Vasoactivos e inotrópicos por vía endovenosa (por ejemplo, adrenalina, noradrenalina, dopamina, dobutamina).",
+            "Sedantes endovenosos y bloqueantes neuromusculares.",
+            "Quimioterápicos, oxitocina endovenosa y ácido tranexámico inyectable (agregado en 2024)."
+          ]
+        },
+        {
+          "titulo": "Medidas de seguridad",
+          "puntos": [
+            "Guardarlos separados, rotulados y con acceso limitado; los electrolitos concentrados, fuera del stock de las salas.",
+            "Usar concentraciones estandarizadas y bombas de infusión.",
+            "Doble chequeo independiente: otra persona verifica por su cuenta la indicación, la dosis, la dilución y la bomba.",
+            "Rotular las preparaciones con nombre, concentración, fecha y hora."
+          ]
+        }
+      ],
+      "fuente": "ISMP, List of High-Alert Medications in Acute Care Settings (2024) — https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings; OMS, Medicación sin daño (Tercer reto mundial por la seguridad del paciente).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "seg-lasa",
+      "modulo": "medicacion",
+      "titulo": "Medicamentos LASA (aspecto o nombre parecido)",
+      "categoria": "Alto riesgo y LASA",
+      "sinonimos": [
+        "LASA",
+        "look-alike sound-alike",
+        "nombres parecidos",
+        "envases parecidos",
+        "tall man"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Leé la etiqueta completa tres veces: al sacarlo, al prepararlo y antes de administrarlo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué son",
+          "puntos": [
+            "Medicamentos que se confunden porque tienen nombres que se escriben o suenan parecido, o envases parecidos.",
+            "Son una causa frecuente de errores de medicación."
+          ]
+        },
+        {
+          "titulo": "Ejemplos de pares que se confunden",
+          "puntos": [
+            "DOPamina y DOBUTamina.",
+            "hidrALAZINA e hidrOXIzina.",
+            "MORfina e HIDROmorfona.",
+            "vinBLAStina y vinCRIStina.",
+            "EFEDrina y EPINEFrina (adrenalina).",
+            "predniSONA y predniSOLONA.",
+            "Las mayúsculas marcan la parte del nombre que los diferencia (letras resaltadas)."
+          ]
+        },
+        {
+          "titulo": "Medidas de seguridad",
+          "puntos": [
+            "Guardarlos separados y no por orden alfabético cuando se parecen.",
+            "Usar etiquetas con letras resaltadas y avisos en el lugar donde se guardan.",
+            "Verificar siempre contra la indicación escrita; evitar las órdenes verbales y, si las hay, repetirlas en voz alta.",
+            "Ante cualquier duda, consultar con farmacia antes de administrar."
+          ]
+        }
+      ],
+      "fuente": "ISMP, List of Confused Drug Names y recomendaciones de letras mayúsculas resaltadas (tall man lettering) — https://www.ismp.org; OMS, Look-Alike, Sound-Alike Medication Names (Patient Safety Solutions, vol. 1, sol. 1, 2007).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "seg-doble-chequeo",
+      "modulo": "medicacion",
+      "titulo": "Doble chequeo independiente",
+      "categoria": "Alto riesgo y LASA",
+      "sinonimos": [
+        "doble control",
+        "verificación independiente",
+        "doble chequeo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada servicio define qué medicamentos lo requieren. Seguí siempre el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Una segunda persona verifica por su cuenta, sin que le digan el resultado, la preparación de un medicamento de alto riesgo."
+          ]
+        },
+        {
+          "titulo": "Qué se verifica",
+          "puntos": [
+            "Paciente correcto, medicamento correcto, dosis, concentración y dilución.",
+            "Vía, velocidad y programación de la bomba.",
+            "Fecha de vencimiento y rótulo de la preparación."
+          ]
+        },
+        {
+          "titulo": "Cómo hacerlo bien",
+          "puntos": [
+            "Cada persona hace la cuenta por separado y después se comparan los resultados.",
+            "Si no coinciden, no se administra hasta aclararlo.",
+            "Registrar quién hizo el doble chequeo."
+          ]
+        }
+      ],
+      "fuente": "ISMP, List of High-Alert Medications in Acute Care Settings (2024) — https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings; OMS, Medicación sin daño (Tercer reto mundial por la seguridad del paciente).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }

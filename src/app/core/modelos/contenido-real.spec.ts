@@ -82,9 +82,9 @@ describe('Contenido real (assets/contenido)', () => {
     expect(filtrarFichas(fichas, 'Dx 5 %').map((f) => f.id)).toContain('sol-dx-5');
   });
 
-  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos', () => {
+  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos (y van primero)', () => {
     const categorias = new Set(PAQUETES['medicacion'].fichas.map((f) => f.categoria));
-    expect([...categorias]).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
+    expect([...categorias].slice(0, 4)).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
   });
 
   it('el ClK concentrado tiene el aviso crítico de "nunca en bolo"', () => {
@@ -235,5 +235,20 @@ describe('Alto riesgo (AMBO-121)', () => {
 
   it('la solución fisiológica no es de alto riesgo', () => {
     expect(fichas.find((f) => f.id === 'sol-sf-09')?.altoRiesgo).toBeUndefined();
+  });
+});
+
+describe('Alto riesgo y LASA: contenido (AMBO-122)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Alto riesgo y LASA');
+
+  it('tiene alto riesgo, LASA y doble chequeo, con sus fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['seg-alto-riesgo', 'seg-lasa', 'seg-doble-chequeo']);
+    for (const f of fichas) expect(f.fuente).toMatch(/ISMP/);
+  });
+
+  it('se encuentran buscando por sigla', () => {
+    const todas = (medicacion as unknown as PaqueteContenido).fichas;
+    expect(filtrarFichas(todas, 'LASA').map((f) => f.id)).toContain('seg-lasa');
+    expect(filtrarFichas(todas, 'alta alerta').map((f) => f.id)).toContain('seg-alto-riesgo');
   });
 });
