@@ -32,6 +32,11 @@ Cada calculadora tiene tres partes:
 **Contador de goteo:** se elige el tiempo de medición (15, 30 o 60 s), se toca "Empezar" y después la pantalla con
 cada gota. Cada toque da respuesta visual y vibra si el teléfono lo permite. Si se carga el goteo indicado, muestra la diferencia.
 
+**Guía de goteo** (modo Guiar del contador): se escribe el goteo indicado y la app marca un pulso por cada gota que
+debería caer (21 gotas/min = una cada 2,86 s), con sonido y vibración que se pueden apagar. Sirve para regular la
+ruedita del suero hasta que coincida. Usa el mismo metrónomo que RCP, con su propio rango (1 a 250 gotas/min).
+Desde la calculadora de gotas/min, el botón **Guiar este goteo** la abre con el valor cargado.
+
 **Balance hídrico:** los ingresos (oral, parenteral, otros) y egresos (diuresis, drenajes, vómitos, otros) quedan
 **solo mientras la app está abierta**: no se guardan en el teléfono.
 

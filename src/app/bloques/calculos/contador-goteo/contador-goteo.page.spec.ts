@@ -67,4 +67,13 @@ describe('ContadorGoteoPage', () => {
     expect(vibrar).toHaveBeenCalledTimes(2);
     pagina.reiniciar();
   });
+
+  it('el modo Guiar muestra la guía de goteo con el goteo indicado', () => {
+    pagina.objetivo.set('21');
+    pagina.elegirModo(new CustomEvent('ionChange', { detail: { value: 'guiar' } }));
+    fixture.detectChanges();
+    expect(pantalla().querySelector('app-guia-goteo')).toBeTruthy();
+    expect(pantalla().querySelector('.zona-toque:not(.guia)')).toBeNull();
+    expect(pantalla().querySelector('.intervalo')?.textContent).toContain('2,86 s');
+  });
 });

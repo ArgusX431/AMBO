@@ -1,4 +1,4 @@
-import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
+import { Component, DestroyRef, OnInit, computed, inject, input, signal } from '@angular/core';
 import {
   IonBackButton,
   IonButton,
@@ -24,18 +24,30 @@ import { leerNumero } from '../../../core/utilidades/numeros';
 import { VibracionService } from '../../../core/servicios/vibracion.service';
 import { valorDe } from '../../../core/utilidades/campos';
 import { FormulaPasosComponent } from '../../../shared/formula-pasos/formula-pasos.component';
+import { GuiaGoteoComponent } from './guia-goteo.component';
 
-/** Contador de goteo con toques (AMBO-51) y comparación con el goteo indicado (AMBO-52). */
+/**
+ * Contador de goteo. Dos modos:
+ * - Medir: tocar con cada gota (AMBO-51) y comparar con el goteo indicado (AMBO-52).
+ * - Guiar: la app marca el ritmo de las gotas para regular el suero (AMBO-329).
+ * Acepta ?modo=guiar&gotas=21 en la URL (lo usa la calculadora de gotas/min).
+ */
 @Component({
   selector: 'app-contador-goteo',
   templateUrl: './contador-goteo.page.html',
   styleUrls: ['../calculadora.scss', './contador-goteo.page.scss'],
   imports: [
     IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSegment, IonSegmentButton, IonLabel,
-    IonButton, IonItem, IonInput, FormulaPasosComponent,
+    IonButton, IonItem, IonInput, FormulaPasosComponent, GuiaGoteoComponent,
   ],
 })
-export class ContadorGoteoPage {
+export class ContadorGoteoPage implements OnInit {
+  /** Desde la URL (?modo=guiar). */
+  readonly modoInicial = input<string | undefined>(undefined, { alias: 'modo' });
+  /** Desde la URL (?gotas=21). */
+  readonly gotasInicial = input<string | undefined>(undefined, { alias: 'gotas' });
+  readonly modo = signal<'medir' | 'guiar'>('medir');
+
   /** Reloj en ms. Se puede reemplazar en los tests. */
   ahora: () => number = () => Date.now();
 
@@ -70,6 +82,19 @@ export class ContadorGoteoPage {
 
   constructor() {
     inject(DestroyRef).onDestroy(() => this.detenerTemporizador());
+  }
+
+  ngOnInit(): void {
+    const gotas = this.gotasInicial();
+    if (gotas) this.objetivo.set(gotas);
+    if (this.modoInicial() === 'guiar') this.modo.set('guiar');
+  }
+
+  elegirModo(evento: Event): void {
+    const modo = valorDe(evento);
+    if (modo !== 'medir' && modo !== 'guiar') return;
+    this.reiniciar();
+    this.modo.set(modo);
   }
 
   elegirVentana(evento: Event): void {

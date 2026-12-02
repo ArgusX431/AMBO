@@ -39,4 +39,11 @@ describe('MetronomoSonidoService', () => {
     expect(servicio.latido()).toBe(ultimo);
     expect(servicio.funcionando()).toBe(false);
   });
+
+  it('con otros límites acepta ritmos fuera de 100 a 120', () => {
+    const servicio = TestBed.inject(MetronomoSonidoService);
+    servicio.usarLimites((n) => Math.max(1, Math.min(250, Math.round(n))));
+    servicio.cambiarBpm(21);
+    expect(servicio.bpm()).toBe(21);
+  });
 });

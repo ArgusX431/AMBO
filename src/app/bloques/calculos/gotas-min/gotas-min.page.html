@@ -47,6 +47,12 @@
   @if (calculo(); as c) {
     @if (c.ok) {
       <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
+      @if (c.resultado.redondeado && c.resultado.redondeado.valor > 0) {
+        <ion-button class="guiar" expand="block" fill="outline" routerLink="/calculos/contador-goteo"
+          [queryParams]="{ modo: 'guiar', gotas: c.resultado.redondeado.valor }">
+          Guiar este goteo ({{ c.resultado.redondeado.texto }} gotas/min)
+        </ion-button>
+      }
     } @else if (!algoEscrito()) {
       <p class="completar">Completá el volumen y el tiempo para ver el resultado.</p>
     }

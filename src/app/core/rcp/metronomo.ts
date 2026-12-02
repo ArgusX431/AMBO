@@ -21,8 +21,12 @@ export class Metronomo {
   private total = 0;
   private _bpm: number;
 
-  constructor(bpm = BPM_POR_DEFECTO) {
-    this._bpm = limitarBpm(bpm);
+  /** `limitar` define el rango permitido: por defecto, el de RCP (100 a 120). */
+  constructor(
+    bpm = BPM_POR_DEFECTO,
+    private readonly limitar: (bpm: number) => number = limitarBpm,
+  ) {
+    this._bpm = limitar(bpm);
   }
 
   get bpm(): number {
@@ -51,7 +55,7 @@ export class Metronomo {
    */
   cambiarBpm(bpm: number): void {
     const proximo = this.proximo;
-    this._bpm = limitarBpm(bpm);
+    this._bpm = this.limitar(bpm);
     this.ancla = proximo;
     this.latidosDesdeAncla = 0;
   }
