@@ -85,9 +85,9 @@ describe('Contenido real (assets/contenido)', () => {
     expect(filtrarFichas(fichas, 'Dx 5 %').map((f) => f.id)).toContain('sol-dx-5');
   });
 
-  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos', () => {
+  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos (y van primero)', () => {
     const categorias = new Set(PAQUETES['medicacion'].fichas.map((f) => f.categoria));
-    expect([...categorias]).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
+    expect([...categorias].slice(0, 4)).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
   });
 
   it('el ClK concentrado tiene el aviso crítico de "nunca en bolo"', () => {
