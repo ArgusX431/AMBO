@@ -33,7 +33,15 @@ import {
   esLatidoDeVentilacion,
   ventilacionesHasta,
 } from '../../../core/rcp/via-aerea';
-import { EVENTOS_MANUALES, RegistroRcp, TIPOS_EVENTO, TipoEvento, describirEvento } from '../../../core/rcp/registro';
+import {
+  EVENTOS_MANUALES,
+  RegistroRcp,
+  TIPOS_EVENTO,
+  TipoEvento,
+  describirEvento,
+  resumenRcp,
+} from '../../../core/rcp/registro';
+import { DOCUMENT } from '@angular/common';
 import { MetronomoSonidoService, TonoLatido } from '../../../core/servicios/metronomo-sonido.service';
 
 /**
@@ -146,6 +154,36 @@ export class RcpPage {
     return this.registro.eventos.map((e) => ({ ...e, texto: describirEvento(e) }));
   });
   protected readonly botonesEvento = EVENTOS_MANUALES.map((tipo) => ({ tipo, nombre: TIPOS_EVENTO[tipo] }));
+
+  /** Resumen final (AMBO-93): aparece al detener, si hubo una RCP registrada. */
+  protected readonly resumen = computed(() => {
+    const eventos = this.eventos();
+    return !this.metronomo.funcionando() && eventos.some((e) => e.tipo === 'fin')
+      ? resumenRcp(this.escenario(), this.registro.eventos)
+      : '';
+  });
+  protected readonly copiado = signal(false);
+  private readonly documento = inject(DOCUMENT);
+
+  /** Copia el resumen como texto. Devuelve true si se pudo. */
+  async copiarResumen(): Promise<boolean> {
+    const portapapeles = this.documento.defaultView?.navigator?.clipboard;
+    try {
+      if (!portapapeles) throw new Error('Sin portapapeles');
+      await portapapeles.writeText(this.resumen());
+      this.copiado.set(true);
+      return true;
+    } catch {
+      this.copiado.set(false);
+      return false;
+    }
+  }
+
+  nuevoRegistro(): void {
+    this.registro.limpiar();
+    this.copiado.set(false);
+    this.versionRegistro.update((v) => v + 1);
+  }
 
   anotar(tipo: TipoEvento): void {
     if (this.registro.anotar(tipo, this.ahora())) this.versionRegistro.update((v) => v + 1);
