@@ -48,6 +48,16 @@
       [class.apagado]="!metronomo.funcionando() || metronomo.latido() % 2 !== 0"
       aria-hidden="true"
     ></div>
+    @if (metronomo.funcionando() && conContador()) {
+      <div class="contador" [class.ventilar]="fase().fase === 'ventilaciones'" aria-live="assertive">
+        @if (fase().fase === 'ventilaciones') {
+          <p class="instruccion">Ventilá {{ pauta().ventilaciones }} veces</p>
+        } @else {
+          <p class="instruccion">Compresión {{ fase().compresion }} de {{ compresionesPorCiclo() }}</p>
+        }
+        <p class="ciclo">Ciclo {{ fase().ciclo }}</p>
+      </div>
+    }
     <ion-button class="alternar-metronomo" expand="block" size="large"
       [color]="metronomo.funcionando() ? 'danger' : 'primary'" (click)="alternarMetronomo()">
       {{ metronomo.funcionando() ? 'Detener' : 'Iniciar metrónomo' }}

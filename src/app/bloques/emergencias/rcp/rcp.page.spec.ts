@@ -64,5 +64,17 @@ describe('RcpPage', () => {
       expect(texto('.bpm')).toBe('118 por minuto');
       pagina.cambiarRitmo(new CustomEvent('ionChange', { detail: { value: 110 } }));
     });
+
+    it('adulto: cuenta las compresiones y avisa las ventilaciones tras la 30', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.alternarMetronomo();
+      servicio.latido.set(11);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresión 12 de 30');
+      servicio.latido.set(30);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Ventilá 2 veces');
+      expect(texto('.contador .ciclo')).toBe('Ciclo 1');
+    });
   });
 });
