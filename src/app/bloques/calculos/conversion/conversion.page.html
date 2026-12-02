@@ -42,7 +42,7 @@
       <p class="error" role="alert">{{ e }}</p>
     }
   </ion-list>
-  <button type="button" class="invertir" (click)="invertir()">⇅ Invertir</button>
+  <button type="button" class="invertir" aria-label="Invertir las unidades" (click)="invertir()">⇅ Invertir</button>
 
   @if (calculo(); as c) {
     @if (c.ok) {
