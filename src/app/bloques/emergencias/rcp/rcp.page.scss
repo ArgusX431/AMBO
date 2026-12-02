@@ -143,3 +143,45 @@
     font-size: 0.9em;
   }
 }
+
+.alternar-via-aerea {
+  margin-top: 8px;
+}
+
+.texto-via-aerea {
+  margin: 4px 0 8px;
+  font-weight: 600;
+}
+
+.registro {
+  margin: 16px 0 24px;
+}
+
+.botones-evento {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.lista-eventos {
+  margin: 12px 0 4px;
+  padding-left: 24px;
+  font-family: monospace;
+}
+
+.nota-registro {
+  font-size: 0.85em;
+  color: var(--ion-color-medium);
+}
+
+.resumen-rcp {
+  margin: 16px 0 24px;
+}
+
+.texto-resumen {
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--ion-color-step-50, #f2f2f2);
+  white-space: pre-wrap;
+  font-size: 0.85em;
+}

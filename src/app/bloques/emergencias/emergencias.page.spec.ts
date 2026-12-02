@@ -30,4 +30,12 @@ describe('EmergenciasPage', () => {
     const boton = fixture.debugElement.query(By.css('ion-menu-button'));
     expect(boton.attributes['aria-label']).toBe('Abrir menú');
   });
+
+  it('lista los algoritmos resumidos de adulto, pediátrico y neonatal', () => {
+    const titulos = Array.from(fixture.nativeElement.querySelectorAll('.algoritmo ion-label')).map((l) =>
+      (l as HTMLElement).textContent?.trim(),
+    );
+    expect(titulos.length).toBe(3);
+    expect(titulos[2]).toContain('neonatal');
+  });
 });
