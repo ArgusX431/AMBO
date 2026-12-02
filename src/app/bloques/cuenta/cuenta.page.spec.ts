@@ -19,6 +19,7 @@ describe('CuentaPage', () => {
       .queryAll(By.directive(RouterLink))
       .map((e) => router.serializeUrl(e.injector.get(RouterLink).urlTree!));
     expect(urls).toContain('/legal/privacidad');
+    expect(urls).toContain('/legal/terminos');
     expect(fixture.nativeElement.textContent).toContain('Política de privacidad');
   });
 });

@@ -36,6 +36,7 @@ interface EnlaceLegal {
 })
 export class CuentaPage {
   protected readonly documentos: EnlaceLegal[] = [
+    { id: 'terminos', titulo: 'Términos de uso y aviso legal', icono: 'document-text-outline' },
     { id: 'privacidad', titulo: 'Política de privacidad', icono: 'shield-checkmark-outline' },
   ];
 
