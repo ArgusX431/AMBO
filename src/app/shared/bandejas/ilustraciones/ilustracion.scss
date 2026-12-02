@@ -1,0 +1,36 @@
+/* Estilos comunes de los dibujos de bandejas. */
+:host {
+  display: block;
+}
+
+.ilustracion {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: manipulation;
+}
+
+/* Zona invisible que agranda el área para tocar elementos chicos (como la aguja). */
+.zona {
+  fill: transparent;
+}
+
+.elemento {
+  cursor: pointer;
+  outline: none;
+  transition: filter 120ms;
+}
+
+.elemento.resaltado {
+  filter: drop-shadow(0 0 4px #ff9800) drop-shadow(0 0 8px #ff9800);
+}
+
+.elemento:focus-visible {
+  filter: drop-shadow(0 0 3px #1e88e5) drop-shadow(0 0 6px #1e88e5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elemento {
+    transition: none;
+  }
+}

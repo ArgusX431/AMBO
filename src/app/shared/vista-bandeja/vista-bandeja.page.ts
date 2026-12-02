@@ -1,0 +1,46 @@
+import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
+import { IonBackButton, IonButtons, IonContent, IonHeader, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular';
+import { Bandeja } from '../../core/modelos/bandeja.model';
+import { BandejasService } from '../../core/servicios/bandejas.service';
+import { formatearFecha } from '../../core/utilidades/formatear-fecha';
+import { IlustracionNebulizacionComponent } from '../bandejas/ilustraciones/nebulizacion.component';
+
+/**
+ * Pantalla de una bandeja (AMBO-331, AMBO-77, AMBO-79, AMBO-80). Ruta: /bandeja/:id
+ * El dibujo, la lista de elementos y la ficha del elemento elegido.
+ */
+@Component({
+  selector: 'app-vista-bandeja',
+  templateUrl: './vista-bandeja.page.html',
+  styleUrls: ['../vista-escala/vista-escala.page.scss', './vista-bandeja.page.scss'],
+  imports: [IlustracionNebulizacionComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+})
+export class VistaBandejaPage implements OnInit {
+  private readonly bandejas = inject(BandejasService);
+
+  /** Llega desde la ruta. */
+  readonly id = input.required<string>();
+
+  protected readonly bandeja = signal<Bandeja | undefined>(undefined);
+  protected readonly cargando = signal(true);
+  readonly elegido = signal<string | null>(null);
+  protected readonly elemento = computed(() => this.bandeja()?.elementos.find((e) => e.id === this.elegido()) ?? null);
+  protected readonly nombres = computed(() =>
+    Object.fromEntries((this.bandeja()?.elementos ?? []).map((e) => [e.id, e.nombre])),
+  );
+  protected readonly formatearFecha = formatearFecha;
+
+  ngOnInit(): void {
+    this.bandejas.obtenerBandeja(this.id()).subscribe({
+      next: (b) => {
+        this.bandeja.set(b);
+        this.cargando.set(false);
+      },
+      error: () => this.cargando.set(false),
+    });
+  }
+
+  elegir(id: string): void {
+    this.elegido.set(this.elegido() === id ? null : id);
+  }
+}

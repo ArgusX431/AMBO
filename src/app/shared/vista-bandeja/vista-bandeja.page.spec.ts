@@ -1,0 +1,70 @@
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter } from '@angular/router';
+import { VistaBandejaPage } from './vista-bandeja.page';
+import bandejas from '../../../assets/bandejas/bandejas.json';
+
+describe('VistaBandejaPage', () => {
+  let servidorFalso: HttpTestingController;
+
+  beforeEach(() => {
+    TestBed.configureTestingModule({
+      imports: [VistaBandejaPage],
+      providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
+    });
+    servidorFalso = TestBed.inject(HttpTestingController);
+  });
+
+  afterEach(() => servidorFalso.verify());
+
+  function abrir(id: string) {
+    const fixture = TestBed.createComponent(VistaBandejaPage);
+    fixture.componentRef.setInput('id', id);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    fixture.detectChanges();
+    return fixture;
+  }
+
+  it('muestra el dibujo y la lista de elementos de la bandeja de nebulización', () => {
+    const pantalla = abrir('nebulizacion').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-nebulizacion')).toBeTruthy();
+    expect(pantalla.querySelectorAll('.elemento-lista').length).toBe(10);
+  });
+
+  it('al tocar un elemento en el dibujo se resalta y abre su ficha con todos los campos', () => {
+    const fixture = abrir('nebulizacion');
+    const pantalla = fixture.nativeElement as HTMLElement;
+    const pieza = pantalla.querySelector('[aria-label="Aguja de carga"]') as SVGElement;
+    pieza.dispatchEvent(new MouseEvent('click', { bubbles: true }));
+    fixture.detectChanges();
+    const ficha = pantalla.querySelector('.ficha-elemento') as HTMLElement;
+    expect(ficha.querySelector('h2')?.textContent).toBe('Aguja de carga');
+    expect(ficha.textContent).toContain('También se lo llama');
+    expect(ficha.textContent).toContain('Para qué sirve');
+    expect(ficha.textContent).toContain('18 G');
+    expect(ficha.textContent).toContain('Dónde se guarda');
+    expect(ficha.querySelector('.foto-pendiente')).toBeTruthy();
+    expect(pantalla.querySelector('.elemento.resaltado')?.getAttribute('aria-label')).toBe('Aguja de carga');
+  });
+
+  it('también se elige desde la lista, y tocar de nuevo lo cierra', () => {
+    const fixture = abrir('nebulizacion');
+    const boton = () =>
+      Array.from(fixture.nativeElement.querySelectorAll('.elemento-lista')).find((b) =>
+        (b as HTMLElement).textContent?.includes('Máscara'),
+      ) as HTMLElement;
+    boton().click();
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.ficha-elemento h2')?.textContent).toContain('Máscara');
+    boton().click();
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.ficha-elemento')).toBeNull();
+  });
+
+  it('avisa si la bandeja no existe', () => {
+    expect(abrir('otra').nativeElement.textContent).toContain('No se encontró la bandeja.');
+  });
+});
