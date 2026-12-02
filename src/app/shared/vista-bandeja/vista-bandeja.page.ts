@@ -29,6 +29,15 @@ export class VistaBandejaPage implements OnInit {
     Object.fromEntries((this.bandeja()?.elementos ?? []).map((e) => [e.id, e.nombre])),
   );
   protected readonly formatearFecha = formatearFecha;
+  /** Números de referencia (estilo lámina): el número es el orden del elemento en el JSON. */
+  readonly mostrarNumeros = signal(true);
+  protected readonly numeros = computed(() =>
+    Object.fromEntries((this.bandeja()?.elementos ?? []).map((e, i) => [e.id, i + 1])),
+  );
+
+  alternarNumeros(): void {
+    this.mostrarNumeros.set(!this.mostrarNumeros());
+  }
 
   ngOnInit(): void {
     this.bandejas.obtenerBandeja(this.id()).subscribe({

@@ -67,4 +67,16 @@ describe('VistaBandejaPage', () => {
   it('avisa si la bandeja no existe', () => {
     expect(abrir('otra').nativeElement.textContent).toContain('No se encontró la bandeja.');
   });
+
+  it('arranca con los números de referencia y el botón los oculta', () => {
+    const fixture = abrir('nebulizacion');
+    const pantalla = fixture.nativeElement as HTMLElement;
+    expect(pantalla.querySelectorAll('.numero').length).toBe(10);
+    expect(pantalla.querySelector('.numero-lista')?.textContent?.trim()).toBe('1');
+    (pantalla.querySelector('.alternar-numeros') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(0);
+    expect(pantalla.querySelector('.numero-lista')).toBeNull();
+    expect(pantalla.querySelector('.alternar-numeros')?.textContent).toContain('Mostrar números');
+  });
 });

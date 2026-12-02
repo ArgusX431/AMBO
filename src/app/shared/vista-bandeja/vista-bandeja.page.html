@@ -18,7 +18,11 @@
 
     @switch (b.id) {
       @case ('nebulizacion') {
-        <app-ilustracion-nebulizacion [resaltado]="elegido()" [nombres]="nombres()" (elegir)="elegir($event)"></app-ilustracion-nebulizacion>
+        <button type="button" class="alternar-numeros" [attr.aria-pressed]="mostrarNumeros()" (click)="alternarNumeros()">
+          {{ mostrarNumeros() ? 'Ocultar números' : 'Mostrar números' }}
+        </button>
+        <app-ilustracion-nebulizacion [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-nebulizacion>
       }
       @default {
         <p class="sin-dibujo">El dibujo de esta bandeja todavía no está.</p>
@@ -53,12 +57,17 @@
     }
 
     <section class="lista-elementos" aria-labelledby="titulo-lista">
-      <h2 id="titulo-lista">Elementos de la bandeja</h2>
+      <h2 id="titulo-lista">{{ mostrarNumeros() ? 'Referencias' : 'Elementos de la bandeja' }}</h2>
       <ul>
         @for (e of b.elementos; track e.id) {
           <li>
             <button type="button" class="elemento-lista" [class.elegido]="elegido() === e.id" [attr.aria-pressed]="elegido() === e.id"
-              (click)="elegir(e.id)">{{ e.nombre }}</button>
+              (click)="elegir(e.id)">
+              @if (mostrarNumeros()) {
+                <span class="numero-lista" aria-hidden="true">{{ numeros()[e.id] }}</span>
+              }
+              {{ e.nombre }}
+            </button>
           </li>
         }
       </ul>

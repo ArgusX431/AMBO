@@ -34,3 +34,21 @@
     transition: none;
   }
 }
+
+/* Números de referencia, estilo lámina de libro. */
+.numero circle {
+  fill: #263238;
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.numero text {
+  fill: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.numero.resaltado circle {
+  fill: #e65100;
+}

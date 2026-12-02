@@ -45,4 +45,26 @@ describe('IlustracionNebulizacionComponent', () => {
     expect(resaltados.length).toBe(1);
     expect(resaltados[0].getAttribute('aria-label')).toBe('Máscara para nebulizar');
   });
+
+  it('muestra los números de referencia solo si están prendidos', () => {
+    const fixture = crear();
+    const numeros = Object.fromEntries(nebulizacion.elementos.map((e, i) => [e.id, i + 1]));
+    fixture.componentRef.setInput('numeros', numeros);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelectorAll('.numero').length).toBe(0);
+    fixture.componentRef.setInput('mostrarNumeros', true);
+    fixture.detectChanges();
+    const textos = Array.from(fixture.nativeElement.querySelectorAll('.numero text')).map((t) => (t as Element).textContent?.trim());
+    expect(textos.length).toBe(10);
+    expect(textos).toContain('10');
+  });
+
+  it('cada elemento del JSON tiene posición para su número', () => {
+    const conPosicion = (fixtureComponente() as unknown as { posiciones: { id: string }[] }).posiciones.map((p) => p.id);
+    expect(conPosicion.sort()).toEqual(nebulizacion.elementos.map((e) => e.id).sort());
+  });
+
+  function fixtureComponente() {
+    return TestBed.createComponent(IlustracionNebulizacionComponent).componentInstance;
+  }
 });

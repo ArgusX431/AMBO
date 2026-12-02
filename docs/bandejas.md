@@ -1,6 +1,6 @@
 # Bandejas
 
-Cada bandeja se muestra como un **dibujo vectorial** (SVG) donde cada elemento se puede tocar. Al tocarlo se resalta
+Cada bandeja se muestra como una **lámina numerada**: un dibujo vectorial (SVG) con números de referencia que se pueden ocultar, donde cada elemento se puede tocar. Al tocarlo se resalta
 y abre su ficha: foto real (cuando exista), nombre, cómo se lo llama en el hospital, para qué sirve, calibres y dónde
 se guarda. También hay una lista de elementos debajo del dibujo.
 
@@ -25,5 +25,6 @@ se guarda. También hay una lista de elementos debajo del dibujo.
 2. Dibujar cada elemento dentro de un `<g>` con las mismas propiedades que los de nebulización (`class="elemento"`,
    `role="button"`, `tabindex="0"`, `aria-label` y los eventos de click y teclado). Para elementos finos, agregar un
    `<rect class="zona">` invisible que agrande el área para tocar.
-3. Agregar el `@case` en `vista-bandeja.page.html` y poner `"disponible": true` en el JSON.
-4. El test del dibujo verifica que cada elemento del JSON tenga su pieza y que no sobre ninguna.
+3. Agregar la posición del número de cada elemento en `posiciones` (estilo lámina: el número es el orden del elemento en el JSON).
+4. Agregar el `@case` en `vista-bandeja.page.html` y poner `"disponible": true` en el JSON.
+5. El test del dibujo verifica que cada elemento del JSON tenga su pieza y que no sobre ninguna.
