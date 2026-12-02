@@ -16,12 +16,13 @@ export const TEXTO_VIA_AEREA: Record<PacienteRcp, string> = {
 /** Si en este latido toca ventilar: el primer latido de cada intervalo (sin contar el latido 0). */
 export function esLatidoDeVentilacion(indice: number, bpm: number, intervalo: number): boolean {
   if (indice <= 0) return false;
-  const periodo = 60 / bpm;
-  return Math.floor((indice * periodo) / intervalo) > Math.floor(((indice - 1) * periodo) / intervalo);
+  return ventilacionesHasta(indice, bpm, intervalo) > ventilacionesHasta(indice - 1, bpm, intervalo);
 }
 
 /** Cuántas ventilaciones se marcaron hasta este latido inclusive. */
 export function ventilacionesHasta(indice: number, bpm: number, intervalo: number): number {
   if (indice <= 0) return 0;
-  return Math.floor((indice * (60 / bpm)) / intervalo);
+  // Se multiplica antes de dividir y se suma un margen mínimo, para que 110 × 60 / 110 dé 60 y no 59,999…
+  const segundos = (indice * 60) / bpm;
+  return Math.floor(segundos / intervalo + 1e-9);
 }
