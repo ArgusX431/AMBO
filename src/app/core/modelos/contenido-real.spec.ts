@@ -310,3 +310,20 @@ describe('Oxigenoterapia (AMBO-154)', () => {
     expect(tabla.avisos.some((a) => a.texto.includes('Venturi') && a.texto.includes('fabricante'))).toBe(true);
   });
 });
+
+describe('Tubos de laboratorio (AMBO-167)', () => {
+  const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'tubos-laboratorio')!;
+
+  it('cada tubo tiene color, aditivo y estudios', () => {
+    for (const f of tabla.filas) {
+      expect(f.color?.hex, f.celdas['tapa']).toBeTruthy();
+      expect(f.celdas['aditivo']).toBeTruthy();
+      expect(f.celdas['estudios']).toBeTruthy();
+    }
+  });
+
+  it('el citrato (celeste) va antes que el EDTA (lila) en el orden de extracción', () => {
+    const tapas = tabla.filas.map((f) => f.celdas['tapa']);
+    expect(tapas.indexOf('Celeste')).toBeLessThan(tapas.indexOf('Lila'));
+  });
+});

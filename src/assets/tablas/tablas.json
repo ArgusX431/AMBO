@@ -174,6 +174,138 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "tubos-laboratorio",
+      "titulo": "Tubos de laboratorio por color",
+      "modulo": "laboratorio",
+      "descripcion": "Color de tapa, aditivo y estudios habituales de cada tubo, en el orden de extracción.",
+      "columnas": [
+        {
+          "id": "tapa",
+          "titulo": "Tapa"
+        },
+        {
+          "id": "aditivo",
+          "titulo": "Aditivo"
+        },
+        {
+          "id": "estudios",
+          "titulo": "Estudios habituales"
+        },
+        {
+          "id": "orden",
+          "titulo": "Orden de extracción"
+        },
+        {
+          "id": "nota",
+          "titulo": "Ojo"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "tapa": "Celeste",
+            "aditivo": "Citrato de sodio 3,2 %",
+            "estudios": "Coagulación: tiempo de protrombina, KPTT, fibrinógeno.",
+            "orden": "1.º (después de los hemocultivos)",
+            "nota": "Llenar hasta la marca: la proporción sangre/citrato tiene que ser exacta."
+          },
+          "color": {
+            "nombre": "celeste",
+            "hex": "#4FC3F7"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Rojo",
+            "aditivo": "Sin aditivo o con activador de coágulo",
+            "estudios": "Suero: química, serología, hormonas, drogas.",
+            "orden": "2.º"
+          },
+          "color": {
+            "nombre": "rojo",
+            "hex": "#D32F2F"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Amarillo o dorado",
+            "aditivo": "Activador de coágulo y gel separador",
+            "estudios": "Suero: química, serología, hormonas.",
+            "orden": "2.º",
+            "nota": "Esperar que coagule antes de centrifugar."
+          },
+          "color": {
+            "nombre": "amarillo",
+            "hex": "#F9A825"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Verde",
+            "aditivo": "Heparina (de litio o de sodio)",
+            "estudios": "Plasma: química de urgencia, amonio.",
+            "orden": "3.º"
+          },
+          "color": {
+            "nombre": "verde",
+            "hex": "#2E7D32"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Lila",
+            "aditivo": "EDTA",
+            "estudios": "Hemograma, hemoglobina glicosilada, grupo y factor.",
+            "orden": "4.º",
+            "nota": "Invertir suavemente varias veces; no agitar."
+          },
+          "color": {
+            "nombre": "lila",
+            "hex": "#9575CD"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Gris",
+            "aditivo": "Fluoruro de sodio y oxalato",
+            "estudios": "Glucemia y lactato.",
+            "orden": "5.º"
+          },
+          "color": {
+            "nombre": "gris",
+            "hex": "#9E9E9E"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Negro",
+            "aditivo": "Citrato de sodio 3,8 %",
+            "estudios": "Eritrosedimentación (VSG).",
+            "orden": "Según el laboratorio"
+          },
+          "color": {
+            "nombre": "negro",
+            "hex": "#212121"
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Los colores y aditivos pueden cambiar según el fabricante y cada laboratorio pide sus tubos: seguí siempre las indicaciones de tu laboratorio."
+        }
+      ],
+      "notas": [
+        "El orden evita que el aditivo de un tubo contamine el siguiente.",
+        "Rotulá cada tubo junto al paciente, después de la extracción."
+      ],
+      "fuente": "CLSI GP41, Collection of Diagnostic Venous Blood Specimens (7.ª ed., 2017); OMS, WHO guidelines on drawing blood: best practices in phlebotomy (2010).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }
