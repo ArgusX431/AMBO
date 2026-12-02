@@ -1,0 +1,54 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/calculos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>ml/h</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-list>
+    <div class="campo">
+      <ion-item>
+        <ion-input
+          id="campo-volumen"
+          label="Volumen a pasar (ml)"
+          label-placement="stacked"
+          inputmode="decimal"
+          placeholder="Ej.: 1000"
+          [value]="volumen()"
+          (ionInput)="volumen.set(valorDe($event))"
+        ></ion-input>
+      </ion-item>
+      @if (error('volumen'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+    <div class="campo">
+      <ion-item>
+        <ion-input
+          id="campo-horas"
+          label="Tiempo (horas)"
+          label-placement="stacked"
+          inputmode="decimal"
+          placeholder="Ej.: 8"
+          [value]="horas()"
+          (ionInput)="horas.set(valorDe($event))"
+        ></ion-input>
+      </ion-item>
+      @if (error('horas'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+  </ion-list>
+
+  @if (calculo(); as c) {
+    @if (c.ok) {
+      <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
+    } @else if (!algoEscrito()) {
+      <p class="completar">Completá el volumen y el tiempo para ver el resultado.</p>
+    }
+  }
+  <p class="nota">Para 30 minutos, escribí 0,5 horas.</p>
+</ion-content>

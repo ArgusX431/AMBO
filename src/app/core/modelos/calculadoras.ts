@@ -12,7 +12,7 @@ export interface Calculadora {
 
 /** Todas las calculadoras del bloque 1, en el orden del documento. */
 export const CALCULADORAS: readonly Calculadora[] = [
-  { id: 'ml-h', titulo: 'ml/h', descripcion: 'Velocidad para programar la bomba de infusión.', icono: 'speedometer-outline', tarjeta: 'AMBO-46', ruta: null },
+  { id: 'ml-h', titulo: 'ml/h', descripcion: 'Velocidad para programar la bomba de infusión.', icono: 'speedometer-outline', tarjeta: 'AMBO-46', ruta: '/calculos/ml-h' },
   { id: 'gotas-min', titulo: 'Gotas por minuto (macrogotero)', descripcion: 'Goteo con macrogotero y factor de goteo ajustable.', icono: 'water-outline', tarjeta: 'AMBO-47', ruta: null },
   { id: 'microgotas-min', titulo: 'Microgotas por minuto', descripcion: 'Goteo con microgotero.', icono: 'eyedrop-outline', tarjeta: 'AMBO-48', ruta: null },
   { id: 'conversion', titulo: 'Conversión de unidades', descripcion: 'g, mg, mcg, l, ml, horas y minutos.', icono: 'swap-horizontal-outline', tarjeta: 'AMBO-49', ruta: null },
