@@ -1,0 +1,50 @@
+<ion-list [class]="'seccion-balance ' + clase()">
+  <ion-list-header>
+    <ion-label>{{ titulo() }}</ion-label>
+    <ion-note class="total-seccion">{{ formatearNumero(total()) }} ml</ion-note>
+  </ion-list-header>
+
+  @for (m of movimientos(); track m.id) {
+    <ion-item class="movimiento">
+      <ion-label>
+        <h3>{{ nombreTipo(clase(), m.tipo) }}: {{ formatearNumero(m.ml) }} ml</h3>
+        @if (m.detalle) {
+          <p>{{ m.detalle }}</p>
+        }
+      </ion-label>
+      <ion-button
+        slot="end"
+        fill="clear"
+        color="danger"
+        class="borrar"
+        [attr.aria-label]="'Borrar ' + nombreTipo(clase(), m.tipo) + ' ' + m.ml + ' ml'"
+        (click)="borrar(m.id)"
+      >
+        <ion-icon slot="icon-only" name="trash-outline" aria-hidden="true"></ion-icon>
+      </ion-button>
+    </ion-item>
+  } @empty {
+    <ion-item lines="none"><ion-label class="nota">Todavía no cargaste {{ titulo().toLowerCase() }}.</ion-label></ion-item>
+  }
+
+  <ion-item>
+    <ion-select [label]="'Tipo de ' + clase()" label-placement="stacked" interface="popover" placeholder="Elegí"
+      [value]="tipo()" (ionChange)="tipo.set(valorDe($event))">
+      @for (t of tipos(); track t.id) {
+        <ion-select-option [value]="t.id">{{ t.nombre }}</ion-select-option>
+      }
+    </ion-select>
+  </ion-item>
+  <ion-item>
+    <ion-input label="Cantidad (ml)" label-placement="stacked" inputmode="decimal" placeholder="Ej.: 250"
+      [value]="ml()" (ionInput)="ml.set(valorDe($event))"></ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-input label="Detalle (opcional)" label-placement="stacked" placeholder="Sin datos del paciente"
+      [value]="detalle()" (ionInput)="detalle.set(valorDe($event))"></ion-input>
+  </ion-item>
+  @if (error(); as e) {
+    <p class="error" role="alert">{{ e }}</p>
+  }
+  <ion-button class="agregar" expand="block" fill="outline" (click)="agregar()">Agregar {{ clase() }}</ion-button>
+</ion-list>
