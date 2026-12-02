@@ -11,4 +11,31 @@
   <p class="nota">Los datos quedan solo mientras la app está abierta. No escribas datos que identifiquen al paciente.</p>
   <app-seccion-balance clase="ingreso"></app-seccion-balance>
   <app-seccion-balance clase="egreso"></app-seccion-balance>
+
+  @if (balance.resumen(); as r) {
+    <section class="resultado-balance" [class]="'resultado-balance ' + r.estado" aria-live="polite">
+      <h2>Resultado del turno</h2>
+      <p class="balance-total">{{ r.texto }}</p>
+      <p class="detalle-balance">
+        Ingresos {{ formatearNumero(r.totalIngresos, 1) }} ml − Egresos {{ formatearNumero(r.totalEgresos, 1) }} ml
+      </p>
+      @if (r.porTipo.length) {
+        <ul class="por-tipo">
+          @for (t of r.porTipo; track t.clase + t.tipo) {
+            <li>{{ t.clase === 'ingreso' ? 'Ingreso' : 'Egreso' }} {{ t.nombre.toLowerCase() }}: {{ formatearNumero(t.ml, 1) }} ml</li>
+          }
+        </ul>
+      }
+    </section>
+  }
+
+  @if (balance.movimientos().length) {
+    @if (confirmando()) {
+      <p class="nota">¿Borrar todos los ingresos y egresos para empezar un turno nuevo?</p>
+      <ion-button class="confirmar" expand="block" color="danger" (click)="nuevoTurno()">Sí, borrar todo</ion-button>
+      <ion-button expand="block" fill="clear" (click)="cancelar()">Cancelar</ion-button>
+    } @else {
+      <ion-button class="nuevo-turno" expand="block" fill="outline" (click)="nuevoTurno()">Empezar un turno nuevo</ion-button>
+    }
+  }
 </ion-content>
