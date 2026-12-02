@@ -10,8 +10,6 @@ Versión 1 · 01/12/2026
 
 Ambo es una app de consulta para estudiantes de enfermería y enfermeros, desarrollada por Nahuel Zagardía y Agustina Gómez como proyecto de portfolio, sin fines de lucro.
 
-Para cualquier consulta sobre esta política podés escribirnos en https://github.com/ArgusX431/AMBO/issues.
-
 ## Qué datos guarda la app
 
 Ambo no te pide nombre, email, teléfono ni ningún otro dato personal para usarla.
