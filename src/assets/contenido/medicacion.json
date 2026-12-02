@@ -1753,6 +1753,174 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "hem-grupos",
+      "modulo": "medicacion",
+      "titulo": "Grupos sanguíneos y compatibilidad",
+      "categoria": "Hemoterapia",
+      "sinonimos": [
+        "ABO",
+        "Rh",
+        "factor",
+        "compatibilidad",
+        "donante universal",
+        "receptor universal"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada servicio de hemoterapia define sus procedimientos: este resumen no los reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Grupos ABO",
+          "puntos": [
+            "Cuatro grupos: A, B, AB y 0, según los antígenos de los glóbulos rojos.",
+            "El factor Rh (D) puede ser positivo o negativo."
+          ]
+        },
+        {
+          "titulo": "Glóbulos rojos: quién puede recibir de quién",
+          "puntos": [
+            "0 recibe solo de 0.",
+            "A recibe de A y de 0.",
+            "B recibe de B y de 0.",
+            "AB recibe de AB, A, B y 0 (receptor universal).",
+            "El grupo 0 negativo es el donante universal de glóbulos rojos."
+          ]
+        },
+        {
+          "titulo": "Plasma: al revés que los glóbulos rojos",
+          "puntos": [
+            "AB es el donante universal de plasma.",
+            "0 puede recibir plasma de cualquier grupo."
+          ]
+        },
+        {
+          "titulo": "Rh",
+          "puntos": [
+            "Las personas Rh negativas deben recibir glóbulos rojos Rh negativos, sobre todo las mujeres en edad fértil."
+          ]
+        }
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo); AABB, Technical Manual (21.ª ed.); AAHITC, Estándares de Medicina Transfusional; Ley 22.990 de Sangre y Hemoderivados (Argentina).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "hem-componentes",
+      "modulo": "medicacion",
+      "titulo": "Hemocomponentes",
+      "categoria": "Hemoterapia",
+      "sinonimos": [
+        "glóbulos rojos",
+        "plaquetas",
+        "plasma fresco congelado",
+        "crioprecipitado",
+        "PFC"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada servicio de hemoterapia define sus procedimientos: este resumen no los reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Glóbulos rojos",
+          "puntos": [
+            "Para mejorar el transporte de oxígeno (anemia, hemorragia).",
+            "Se conservan refrigerados, entre 1 y 6 °C.",
+            "Una vez fuera del banco, iniciar la transfusión cuanto antes y terminarla en el tiempo que indique el protocolo."
+          ]
+        },
+        {
+          "titulo": "Plaquetas",
+          "puntos": [
+            "Para prevenir o tratar sangrados por plaquetas bajas.",
+            "Se conservan a temperatura ambiente (20 a 24 °C) y en agitación: nunca en la heladera."
+          ]
+        },
+        {
+          "titulo": "Plasma fresco congelado",
+          "puntos": [
+            "Aporta factores de coagulación.",
+            "Se conserva congelado y el banco lo descongela antes de enviarlo."
+          ]
+        },
+        {
+          "titulo": "Crioprecipitado",
+          "puntos": [
+            "Concentra fibrinógeno y algunos factores de coagulación."
+          ]
+        },
+        {
+          "titulo": "Para todos",
+          "puntos": [
+            "Equipo con filtro, vía exclusiva y sin medicamentos agregados.",
+            "Registrar el número de unidad, la hora de inicio y de fin, y los controles."
+          ]
+        }
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo); AABB, Technical Manual (21.ª ed.); AAHITC, Estándares de Medicina Transfusional; Ley 22.990 de Sangre y Hemoderivados (Argentina).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "hem-reaccion",
+      "modulo": "medicacion",
+      "titulo": "Reacción transfusional",
+      "categoria": "Hemoterapia",
+      "sinonimos": [
+        "reacción transfusional",
+        "reacción adversa a la transfusión",
+        "hemólisis"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Ante cualquier signo de reacción: detener la transfusión de inmediato, mantener la vía con solución fisiológica y avisar al médico y al servicio de hemoterapia."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Signos de alarma",
+          "puntos": [
+            "Fiebre o escalofríos.",
+            "Urticaria, picazón o enrojecimiento.",
+            "Dificultad para respirar, dolor en el pecho o en la espalda.",
+            "Hipotensión, taquicardia, orina oscura, sensación de muerte inminente."
+          ]
+        },
+        {
+          "titulo": "Qué hacer",
+          "puntos": [
+            "Detener la transfusión sin retirar la vía y mantenerla permeable con solución fisiológica (con otro equipo).",
+            "Controlar signos vitales y quedarse con el paciente.",
+            "Verificar otra vez la identificación del paciente y de la unidad.",
+            "Conservar la bolsa y el equipo y enviarlos al banco de sangre según el protocolo.",
+            "Registrar lo ocurrido y notificar (hemovigilancia)."
+          ]
+        },
+        {
+          "titulo": "Controles para detectarla a tiempo",
+          "puntos": [
+            "Signos vitales antes de empezar, a los 15 minutos y según protocolo.",
+            "Goteo lento y observación estrecha los primeros 15 minutos."
+          ]
+        }
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo); AABB, Technical Manual (21.ª ed.); AAHITC, Estándares de Medicina Transfusional; Ley 22.990 de Sangre y Hemoderivados (Argentina).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }

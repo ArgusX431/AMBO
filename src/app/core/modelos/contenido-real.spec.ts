@@ -389,3 +389,18 @@ describe('Control pretransfusional (AMBO-136)', () => {
     expect(JSON.stringify(lista)).not.toMatch(/"(nombre|dni|documento)"\s*:/i);
   });
 });
+
+describe('Hemoterapia: contenido (AMBO-137)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Hemoterapia');
+
+  it('tiene grupos y compatibilidad, hemocomponentes y reacción transfusional, con fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['hem-grupos', 'hem-componentes', 'hem-reaccion']);
+    for (const f of fichas) expect(f.fuente).toMatch(/OMS/);
+  });
+
+  it('la reacción transfusional usa el aviso crítico de detener la transfusión', () => {
+    const reaccion = fichas.find((f) => f.id === 'hem-reaccion')!;
+    expect(reaccion.avisos[0]).toMatchObject({ nivel: 'critico' });
+    expect(reaccion.avisos[0].texto).toContain('detener la transfusión');
+  });
+});
