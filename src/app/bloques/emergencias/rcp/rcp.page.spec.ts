@@ -150,6 +150,66 @@ describe('RcpPage', () => {
       expect(fixture.nativeElement.querySelector('.aviso-rcp.pedir-ayuda')).toBeNull();
     });
 
+    it('con vía aérea avanzada: compresiones continuas y ventilación cada 6 s en adulto', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.alternarMetronomo();
+      pagina.alternarViaAerea();
+      fixture.detectChanges();
+      expect(texto('.alternar-via-aerea')).toBe('Vía aérea avanzada: sí');
+      expect(texto('.texto-via-aerea')).toContain('cada 6 segundos');
+      servicio.latido.set(5);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresiones continuas');
+      servicio.latido.set(30); // nunca pausa para ventilar, aunque pasen 30 compresiones
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).not.toContain('Ventilá 2 veces');
+    });
+
+    it('con vía aérea avanzada en lactante indica cada 2 a 3 segundos', () => {
+      pagina.elegirPaciente(cambio('lactante'));
+      pagina.alternarViaAerea();
+      fixture.detectChanges();
+      expect(texto('.texto-via-aerea')).toContain('cada 2 a 3 segundos');
+    });
+
+    it('el registro anota el inicio y cada evento con su hora', () => {
+      let reloj = new Date(2026, 11, 1, 10, 0, 0).getTime();
+      pagina.ahora = () => reloj;
+      pagina.alternarMetronomo();
+      reloj += 120_000;
+      pagina.anotar('ritmo');
+      reloj += 15_000;
+      pagina.anotar('descarga');
+      fixture.detectChanges();
+      const lineas = Array.from(fixture.nativeElement.querySelectorAll('.lista-eventos li')).map((li) =>
+        (li as HTMLElement).textContent?.trim(),
+      );
+      expect(lineas).toEqual(['10:00:00 (00:00) Inicio de RCP', '10:02:00 (02:00) Control de ritmo', '10:02:15 (02:15) Descarga']);
+      expect(texto('.evento[data-tipo="descarga"]')).toContain('(1)');
+    });
+
+    it('al detener muestra el resumen y se puede copiar como texto', async () => {
+      let reloj = new Date(2026, 11, 1, 10, 0, 0).getTime();
+      pagina.ahora = () => reloj;
+      pagina.alternarMetronomo();
+      reloj += 60_000;
+      pagina.anotar('acceso');
+      reloj += 60_000;
+      pagina.alternarMetronomo();
+      fixture.detectChanges();
+      expect(texto('.texto-resumen')).toContain('Fin: 10:02:00 (duración 02:00)');
+      const escrito: string[] = [];
+      Object.defineProperty(navigator, 'clipboard', {
+        value: { writeText: async (t: string) => void escrito.push(t) },
+        configurable: true,
+      });
+      expect(await pagina.copiarResumen()).toBe(true);
+      expect(escrito[0]).toContain('Acceso vascular');
+      pagina.nuevoRegistro();
+      fixture.detectChanges();
+      expect(fixture.nativeElement.querySelector('.resumen-rcp')).toBeNull();
+    });
+
     it('cambiar entre escenarios con la misma relación no corta el ciclo', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
       pagina.alternarMetronomo(); // adulto 1: 30:2
