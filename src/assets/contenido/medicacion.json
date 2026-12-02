@@ -1409,6 +1409,211 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "av-periferico",
+      "modulo": "medicacion",
+      "titulo": "Catéter venoso periférico",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "vía periférica",
+        "abbocath",
+        "teflón",
+        "CVP",
+        "catéter corto"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Colocación",
+          "puntos": [
+            "Higiene de manos y guantes.",
+            "Antisepsia de la piel con clorhexidina alcohólica; dejar secar sin tocar.",
+            "Elegir el menor calibre posible y evitar zonas de flexión y el miembro con fístula o linfadenectomía."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Fijar con apósito estéril, de preferencia transparente, y rotular con la fecha.",
+            "Valorar el sitio en cada turno y antes de cada infusión.",
+            "Lavar la vía con solución fisiológica antes y después de cada medicación."
+          ]
+        },
+        {
+          "titulo": "Cuándo retirarlo",
+          "puntos": [
+            "Cuando ya no se necesita o ante signos de flebitis, infiltración o infección.",
+            "El cambio programado o según evaluación clínica lo define el protocolo de cada institución."
+          ]
+        },
+        {
+          "titulo": "Signos de alarma",
+          "puntos": [
+            "Dolor, enrojecimiento, calor, cordón venoso palpable (flebitis).",
+            "Edema, piel fría o pálida alrededor del sitio (infiltración o extravasación): suspender la infusión."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-cvc",
+      "modulo": "medicacion",
+      "titulo": "Catéter venoso central (CVC)",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "vía central",
+        "CVC",
+        "catéter central",
+        "yugular",
+        "subclavio"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo de infección asociada a catéter y de embolia gaseosa: manipular siempre con técnica aséptica y lúmenes cerrados."
+        },
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Mantenimiento",
+          "puntos": [
+            "Higiene de manos antes de tocar el catéter o el apósito.",
+            "Desinfectar los conectores con fricción (alcohol o clorhexidina alcohólica) antes de cada acceso y dejar secar.",
+            "Usar cada lumen según lo indicado y mantener los que no se usan cerrados y lavados."
+          ]
+        },
+        {
+          "titulo": "Curación",
+          "puntos": [
+            "Antisepsia con clorhexidina alcohólica de más de 0,5 %.",
+            "Apósito transparente: cambiarlo cada 7 días; apósito de gasa: cada 2 días. En los dos casos, antes si está húmedo, sucio o despegado."
+          ]
+        },
+        {
+          "titulo": "Valoración",
+          "puntos": [
+            "Revisar el sitio de inserción en cada turno: enrojecimiento, secreción, dolor.",
+            "Controlar la marca externa del catéter para detectar desplazamientos.",
+            "Ante fiebre sin otra causa, avisar: puede ser infección asociada al catéter."
+          ]
+        },
+        {
+          "titulo": "Retiro",
+          "puntos": [
+            "Lo indica el médico; se retira con el paciente acostado y con oclusión del sitio para evitar embolia gaseosa."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-picc",
+      "modulo": "medicacion",
+      "titulo": "PICC (catéter central de inserción periférica)",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "PICC",
+        "catéter central periférico"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Catéter central que se coloca por una vena del brazo y llega a la vena cava superior.",
+            "Se usa para tratamientos endovenosos de semanas o meses."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Mismos cuidados de curación y desinfección de conectores que un CVC.",
+            "Medir y registrar la longitud externa y la circunferencia del brazo según protocolo.",
+            "No tomar la presión arterial ni hacer punciones en ese brazo."
+          ]
+        },
+        {
+          "titulo": "Signos de alarma",
+          "puntos": [
+            "Edema o dolor en el brazo (posible trombosis), secreción o enrojecimiento en el sitio, dificultad para lavar el catéter."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-implantable",
+      "modulo": "medicacion",
+      "titulo": "Catéter implantable con reservorio (port)",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "port",
+        "reservorio",
+        "catéter implantable",
+        "portacath"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Catéter central con un reservorio debajo de la piel, generalmente en el tórax.",
+            "Se usa en tratamientos prolongados, como la quimioterapia."
+          ]
+        },
+        {
+          "titulo": "Acceso",
+          "puntos": [
+            "Se punza con una aguja especial sin bisel cortante (aguja tipo Huber), con técnica estéril.",
+            "Verificar el retorno venoso antes de usarlo."
+          ]
+        },
+        {
+          "titulo": "Mantenimiento",
+          "puntos": [
+            "El lavado y el sellado se hacen con la solución y la frecuencia que indique el protocolo.",
+            "Cuando no se usa, requiere mantenimiento periódico según protocolo."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }

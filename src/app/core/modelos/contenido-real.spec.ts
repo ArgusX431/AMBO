@@ -327,3 +327,16 @@ describe('Tubos de laboratorio (AMBO-167)', () => {
     expect(tapas.indexOf('Celeste')).toBeLessThan(tapas.indexOf('Lila'));
   });
 });
+
+describe('Accesos venosos: contenido (AMBO-133)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Accesos venosos');
+
+  it('tiene periférico, CVC, PICC e implantable, con fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['av-periferico', 'av-cvc', 'av-picc', 'av-implantable']);
+    for (const f of fichas) expect(f.fuente).toMatch(/CDC/);
+  });
+
+  it('todas aclaran que los cambios siguen el protocolo de la institución', () => {
+    for (const f of fichas) expect(f.avisos.some((a) => a.texto.includes('protocolo')), f.id).toBe(true);
+  });
+});
