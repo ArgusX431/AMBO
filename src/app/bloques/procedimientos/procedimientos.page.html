@@ -8,5 +8,27 @@
 </ion-header>
 
 <ion-content [fullscreen]="true">
+  @if (bandejas().length) {
+    <ion-list>
+      <ion-list-header><ion-label>Bandejas</ion-label></ion-list-header>
+      @for (b of bandejas(); track b.id) {
+        @if (b.disponible) {
+          <ion-item button detail [routerLink]="['/bandeja', b.id]" class="bandeja">
+            <ion-icon slot="start" name="file-tray-stacked-outline" aria-hidden="true"></ion-icon>
+            <ion-label>
+              <h2>{{ b.titulo }}</h2>
+              <p>{{ b.descripcion }}</p>
+            </ion-label>
+          </ion-item>
+        } @else {
+          <ion-item class="bandeja proximamente" [attr.aria-disabled]="true">
+            <ion-icon slot="start" name="file-tray-stacked-outline" aria-hidden="true"></ion-icon>
+            <ion-label><h2>{{ b.titulo }}</h2></ion-label>
+            <ion-badge slot="end" color="medium">Próximamente</ion-badge>
+          </ion-item>
+        }
+      }
+    </ion-list>
+  }
   <app-herramientas-modulo modulo="procedimientos"></app-herramientas-modulo>
 </ion-content>

@@ -5,6 +5,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { provideRouter } from '@angular/router';
 import { ProcedimientosPage } from './procedimientos.page';
 import tablas from '../../../assets/tablas/tablas.json';
+import bandejas from '../../../assets/bandejas/bandejas.json';
 
 describe('ProcedimientosPage', () => {
   let servidorFalso: HttpTestingController;
@@ -19,6 +20,7 @@ describe('ProcedimientosPage', () => {
   it('lista las tablas del bloque', () => {
     const fixture = TestBed.createComponent(ProcedimientosPage);
     fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
     servidorFalso.expectOne('assets/tablas/tablas.json').flush(tablas);
     servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
     fixture.detectChanges();
@@ -26,5 +28,16 @@ describe('ProcedimientosPage', () => {
     const titulos = Array.from(fixture.nativeElement.querySelectorAll('.herramienta-modulo h2')).map((h) => (h as HTMLElement).textContent);
     expect(esperadas.length).toBeGreaterThan(0);
     expect(titulos).toEqual(esperadas);
+  });
+
+  it('lista las 6 bandejas; las que todavía no están dibujadas dicen "Próximamente"', () => {
+    const fixture = TestBed.createComponent(ProcedimientosPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/tablas/tablas.json').flush(tablas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelectorAll('.bandeja').length).toBe(6);
+    expect(fixture.nativeElement.querySelectorAll('.bandeja.proximamente').length).toBe(5);
   });
 });

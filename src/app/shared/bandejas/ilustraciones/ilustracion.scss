@@ -1,0 +1,54 @@
+/* Estilos comunes de los dibujos de bandejas. */
+:host {
+  display: block;
+}
+
+.ilustracion {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: manipulation;
+}
+
+/* Zona invisible que agranda el área para tocar elementos chicos (como la aguja). */
+.zona {
+  fill: transparent;
+}
+
+.elemento {
+  cursor: pointer;
+  outline: none;
+  transition: filter 120ms;
+}
+
+.elemento.resaltado {
+  filter: drop-shadow(0 0 4px #ff9800) drop-shadow(0 0 8px #ff9800);
+}
+
+.elemento:focus-visible {
+  filter: drop-shadow(0 0 3px #1e88e5) drop-shadow(0 0 6px #1e88e5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .elemento {
+    transition: none;
+  }
+}
+
+/* Números de referencia, estilo lámina de libro. */
+.numero circle {
+  fill: #263238;
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.numero text {
+  fill: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.numero.resaltado circle {
+  fill: #e65100;
+}

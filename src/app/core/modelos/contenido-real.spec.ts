@@ -9,6 +9,8 @@ import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
 import tablas from '../../../assets/tablas/tablas.json';
+import bandejas from '../../../assets/bandejas/bandejas.json';
+import { PaqueteBandejas } from './bandeja.model';
 import { PaqueteTablas } from './tabla.model';
 import { PaqueteLegal } from './legal.model';
 import { PaqueteChecklists } from './checklist.model';
@@ -449,5 +451,27 @@ describe('Vencimientos del carro de paro (AMBO-97)', () => {
   it('la política de privacidad menciona que se guardan los vencimientos', () => {
     const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
     expect(JSON.stringify(politica)).toContain('vencimiento');
+  });
+});
+
+
+describe('Bandejas (assets/bandejas/bandejas.json)', () => {
+  const paquete = bandejas as unknown as PaqueteBandejas;
+
+  it('están las 6 bandejas del proyecto', () => {
+    expect(paquete.bandejas.map((b) => b.id)).toEqual(['nebulizacion', 'sondaje-vesical', 'sng', 'curaciones', 'extraccion', 'canalizacion']);
+  });
+
+  it('las bandejas disponibles tienen fuente y elementos completos, con ids únicos', () => {
+    for (const b of paquete.bandejas.filter((x) => x.disponible)) {
+      expect(b.fuente.trim(), b.id).not.toBe('');
+      const ids = b.elementos.map((e) => e.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      for (const e of b.elementos) {
+        expect(e.nombre.trim() && e.funcion.trim() && e.guardado.trim(), e.id).toBeTruthy();
+        expect(Array.isArray(e.otrosNombres)).toBe(true);
+        expect(e.foto === null || /^assets\/bandejas\/fotos\/.+\.(webp|jpg|png)$/.test(e.foto)).toBe(true);
+      }
+    }
   });
 });

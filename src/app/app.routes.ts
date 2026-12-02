@@ -31,5 +31,6 @@ export const routes: Routes = [
   { path: 'tabla/:id', loadComponent: () => import('./shared/vista-tabla/vista-tabla.page').then((m) => m.VistaTablaPage) },
   { path: 'escala/:id', loadComponent: () => import('./shared/vista-escala/vista-escala.page').then((m) => m.VistaEscalaPage) },
   { path: 'legal/:id', loadComponent: () => import('./shared/vista-legal/vista-legal.page').then((m) => m.VistaLegalPage) },
+  { path: 'bandeja/:id', loadComponent: () => import('./shared/vista-bandeja/vista-bandeja.page').then((m) => m.VistaBandejaPage) },
   { path: 'ficha/:paquete/:id', loadComponent: () => import('./shared/vista-ficha/vista-ficha.page').then((m) => m.VistaFichaPage) },
 ];

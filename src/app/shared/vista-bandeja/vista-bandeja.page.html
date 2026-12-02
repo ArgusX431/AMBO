@@ -1,0 +1,109 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/procedimientos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ bandeja()?.titulo ?? 'Bandeja' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (bandeja(); as b) {
+    <h1>{{ b.titulo }}</h1>
+    <p class="descripcion">{{ b.descripcion }} Tocá un elemento del dibujo o de la lista.</p>
+
+    @switch (b.id) {
+      @case ('nebulizacion') {
+        <button type="button" class="alternar-numeros" [attr.aria-pressed]="mostrarNumeros()" (click)="alternarNumeros()">
+          {{ mostrarNumeros() ? 'Ocultar números' : 'Mostrar números' }}
+        </button>
+        <app-ilustracion-nebulizacion [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-nebulizacion>
+      }
+      @default {
+        <p class="sin-dibujo">El dibujo de esta bandeja todavía no está.</p>
+      }
+    }
+
+    @if (elemento(); as e) {
+      <section class="ficha-elemento" aria-live="polite" aria-labelledby="titulo-elemento">
+        <div class="foto">
+          @if (e.foto) {
+            <img [src]="e.foto" [alt]="'Foto de ' + e.nombre" />
+          } @else {
+            <p class="foto-pendiente">Foto real pendiente</p>
+          }
+        </div>
+        <h2 id="titulo-elemento">{{ e.nombre }}</h2>
+        <dl>
+          @if (e.otrosNombres.length) {
+            <dt>También se lo llama</dt>
+            <dd class="otros-nombres">{{ e.otrosNombres.join(' · ') }}</dd>
+          }
+          <dt>Para qué sirve</dt>
+          <dd class="funcion">{{ e.funcion }}</dd>
+          @if (e.calibres) {
+            <dt>Calibres y tamaños</dt>
+            <dd>{{ e.calibres }}</dd>
+          }
+          <dt>Dónde se guarda</dt>
+          <dd>{{ e.guardado }}</dd>
+        </dl>
+      </section>
+    }
+
+    <section class="lista-elementos" aria-labelledby="titulo-lista">
+      <h2 id="titulo-lista">{{ mostrarNumeros() ? 'Referencias' : 'Elementos de la bandeja' }}</h2>
+      <ul>
+        @for (e of b.elementos; track e.id) {
+          <li>
+            <button type="button" class="elemento-lista" [class.elegido]="elegido() === e.id" [attr.aria-pressed]="elegido() === e.id"
+              (click)="elegir(e.id)">
+              @if (mostrarNumeros()) {
+                <span class="numero-lista" aria-hidden="true">{{ numeros()[e.id] }}</span>
+              }
+              {{ e.nombre }}
+            </button>
+          </li>
+        }
+      </ul>
+    </section>
+
+    @if (b.notas.length) {
+      <section class="notas">
+        <h2>Para tener en cuenta</h2>
+        <ul>
+          @for (nota of b.notas; track $index) {
+            <li>{{ nota }}</li>
+          }
+        </ul>
+      </section>
+    }
+
+    <section class="respaldo">
+      <h2>Respaldo</h2>
+      <dl>
+        <dt>Fuente</dt>
+        <dd>{{ b.fuente }}</dd>
+        <dt>Redactó</dt>
+        <dd>{{ b.autor }}</dd>
+        <dt>Revisó</dt>
+        <dd>
+          @if (b.revisor) {
+            {{ b.revisor }}
+          } @else {
+            <span class="pendiente">Pendiente de revisión</span>
+          }
+        </dd>
+        <dt>Última revisión</dt>
+        <dd>{{ formatearFecha(b.fecha) }}</dd>
+      </dl>
+    </section>
+  } @else {
+    <p class="ion-padding">No se encontró la bandeja.</p>
+  }
+</ion-content>
