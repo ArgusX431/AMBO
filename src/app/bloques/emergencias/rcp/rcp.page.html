@@ -49,6 +49,15 @@
       aria-hidden="true"
     ></div>
     @if (metronomo.funcionando()) {
+      <p class="cronometro">
+        Tiempo <strong>{{ cronometro() }}</strong>
+        @if (reanimadores() === 2) {
+          · Próximo cambio en <strong>{{ proximoCambio() }}</strong>
+        }
+      </p>
+      @for (a of avisos(); track a.id) {
+        <app-aviso [nivel]="a.nivel" [class]="'aviso-rcp ' + a.id">{{ a.texto }}</app-aviso>
+      }
       <div class="contador" [class.ventilar]="fase().fase === 'ventilaciones'" aria-live="assertive">
         @if (fase().fase === 'ventilaciones') {
           <p class="instruccion">Ventilá {{ pauta().ventilaciones }} veces</p>

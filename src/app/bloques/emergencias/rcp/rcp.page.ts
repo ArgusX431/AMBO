@@ -23,6 +23,7 @@ import {
 } from '../../../core/modelos/rcp';
 import { BPM_MAX, BPM_MIN } from '../../../core/rcp/metronomo';
 import { faseEnLatido, latidosDeVentilacion, tonoEnLatido } from '../../../core/rcp/ciclos';
+import { avisosRcp, faltaParaCambio, formatearCronometro } from '../../../core/rcp/avisos';
 import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
 
 /** Selector de escenario de RCP: paciente + cantidad de reanimadores, en dos toques como máximo. */
@@ -60,8 +61,35 @@ export class RcpPage {
   protected readonly bpmMin = BPM_MIN;
   protected readonly bpmMax = BPM_MAX;
 
+  /** Reloj en ms. Se puede reemplazar en los tests. */
+  ahora: () => number = () => Date.now();
+  private inicioMs = 0;
+  private reloj: ReturnType<typeof setInterval> | null = null;
+  /** Segundos desde que se inició el metrónomo. */
+  readonly transcurrido = signal(0);
+
+  /** Avisos del modo elegido (AMBO-90). */
+  protected readonly avisos = computed(() =>
+    this.metronomo.funcionando() ? avisosRcp(this.reanimadores(), this.transcurrido()) : [],
+  );
+  protected readonly cronometro = computed(() => formatearCronometro(this.transcurrido()));
+  protected readonly proximoCambio = computed(() => formatearCronometro(faltaParaCambio(this.transcurrido())));
+
   constructor() {
-    inject(DestroyRef).onDestroy(() => this.metronomo.detener());
+    inject(DestroyRef).onDestroy(() => {
+      this.metronomo.detener();
+      this.detenerReloj();
+    });
+  }
+
+  /** Actualiza el tiempo transcurrido. Lo llama el reloj cada medio segundo. */
+  actualizarTiempo(): void {
+    this.transcurrido.set((this.ahora() - this.inicioMs) / 1000);
+  }
+
+  private detenerReloj(): void {
+    if (this.reloj !== null) clearInterval(this.reloj);
+    this.reloj = null;
   }
 
   /**
@@ -80,8 +108,13 @@ export class RcpPage {
   alternarMetronomo(): void {
     if (this.metronomo.funcionando()) {
       this.metronomo.detener();
+      this.detenerReloj();
       return;
     }
+    this.inicioMs = this.ahora();
+    this.transcurrido.set(0);
+    this.detenerReloj();
+    this.reloj = setInterval(() => this.actualizarTiempo(), 500);
     this.latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
     this.inicioCiclo.set(0);
     this.metronomo.iniciar((indice) =>
