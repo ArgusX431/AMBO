@@ -2,7 +2,8 @@ import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
-import { provideRouter } from '@angular/router';
+import { Router, RouterLink, provideRouter } from '@angular/router';
+import { By } from '@angular/platform-browser';
 import { VistaFichaPage } from './vista-ficha.page';
 import { PaqueteContenido } from '../../core/modelos/ficha.model';
 
@@ -34,6 +35,7 @@ describe('VistaFichaPage', () => {
         sinonimos: [],
         avisos: [],
         cuerpo: [],
+        usarEnCalculos: true,
         fuente: 'Guía de prueba',
         autor: 'Agustina',
         revisor: 'Nahuel',
@@ -52,6 +54,16 @@ describe('VistaFichaPage', () => {
   });
 
   afterEach(() => servidorFalso.verify());
+
+  function abrirFixture(id: string) {
+    const fixture = TestBed.createComponent(VistaFichaPage);
+    fixture.componentRef.setInput('paquete', 'ejemplo');
+    fixture.componentRef.setInput('id', id);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/contenido/ejemplo.json').flush(paquete);
+    fixture.detectChanges();
+    return fixture;
+  }
 
   function abrir(id: string): HTMLElement {
     const fixture = TestBed.createComponent(VistaFichaPage);
@@ -120,6 +132,20 @@ describe('VistaFichaPage', () => {
 
   it('sin datos rápidos no muestra la tabla', () => {
     expect(abrir('sf').querySelector('.datos')).toBeNull();
+  });
+
+  it('una solución se puede pasar a la calculadora y al balance con nombre y volumen', () => {
+    const fixture = abrirFixture('sf');
+    const router = TestBed.inject(Router);
+    const urls = fixture.debugElement
+      .queryAll(By.directive(RouterLink))
+      .map((e) => router.serializeUrl(e.injector.get(RouterLink).urlTree!));
+    expect(urls).toContain('/calculos/gotas-min?volumen=500&solucion=Soluci%C3%B3n%20fisiol%C3%B3gica');
+    expect(urls).toContain('/calculos/balance-hidrico?tipo=parenteral&ml=500&detalle=Soluci%C3%B3n%20fisiol%C3%B3gica');
+  });
+
+  it('las fichas que no son soluciones no muestran esos botones', () => {
+    expect(abrir('clk').querySelector('.usar-solucion')).toBeNull();
   });
 
   it('avisa si la ficha no existe', () => {

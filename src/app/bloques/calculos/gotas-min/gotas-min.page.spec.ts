@@ -42,4 +42,13 @@ describe('GotasMinPage', () => {
     const boton = pantalla().querySelector('.guiar') as HTMLElement;
     expect(boton.textContent).toContain('21 gotas/min');
   });
+
+  it('llega precargada desde una ficha de solución', () => {
+    const otra = TestBed.createComponent(GotasMinPage);
+    otra.componentRef.setInput('volumen', '1000');
+    otra.componentRef.setInput('solucion', 'Ringer lactato');
+    otra.detectChanges();
+    expect(otra.componentInstance.volumen()).toBe('1000');
+    expect((otra.nativeElement as HTMLElement).querySelector('.solucion-elegida')?.textContent).toContain('Ringer lactato');
+  });
 });

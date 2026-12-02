@@ -66,6 +66,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "StatPearls (NCBI Bookshelf), Crystalloid Solutions in Intravenous Fluid Therapy — https://www.ncbi.nlm.nih.gov/books/NBK500033/; UTMB Pediatric Education, Common Crystalloid Intravenous Fluids — https://utmb.edu/Pedi_Ed/CoreV2/Fluids/Fluids6.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -138,6 +139,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "StatPearls (NCBI Bookshelf), Crystalloid Solutions in Intravenous Fluid Therapy — https://www.ncbi.nlm.nih.gov/books/NBK500033/; WikEM, Lactated Ringer's (es) — https://wikem.org/wiki/Lactated_Ringer%27s/es; AEMPS, ficha técnica KabiPac Ringer Lactato — https://cima.aemps.es/cima/dochtml/ft/63629/FT_63629.html; AEMPS, ficha técnica Viaflo Hartmann (Ringer lactada) — https://cima.aemps.es/cima/dochtml/ft/65353/FT_65353.html; MSF Medical Guidelines, Ringer lactato — https://medicalguidelines.msf.org/viewport/EssDr/spanish/lactato-de-ringer-22284923.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -202,6 +204,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Viaflo Ringer — https://cima.aemps.es/cima/dochtml/ft/65354/FT_65354.html; AEMPS, ficha técnica Viaflo Hartmann (Ringer lactada) — https://cima.aemps.es/cima/dochtml/ft/65353/FT_65353.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -276,6 +279,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "WikEM, D5W (es) — https://wikem.org/wiki/D5W/es; AEMPS, ficha técnica KabiPac Glucosado 5% en Cloruro de sodio 0,9% — https://cima.aemps.es/cima/dochtml/ft/60267/FT_60267.html; IGSS Guatemala, formulario terapéutico: dextrosa y cloruro de sodio — https://www.igssgt.org/wp-content/uploads/2026/01/14-FT-Solucion-pediatrica-736.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -343,6 +347,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica KabiPac Glucosado 5% en Cloruro de sodio 0,9% — https://cima.aemps.es/cima/dochtml/ft/60267/FT_60267.html; AEMPS, ficha técnica Glucosalino Braun 5% — https://cima.aemps.es/cima/dochtml/ft/39002/FT_39002.html; NICE CG174, Composition of commonly used crystalloids — https://nice.org.uk/guidance/cg174/resources/composition-of-commonly-used-crystalloids-table-191662813",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -414,6 +419,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "UTMB Pediatric Education, Common Crystalloid Intravenous Fluids — https://utmb.edu/Pedi_Ed/CoreV2/Fluids/Fluids6.html; WikEM, D5W (es) — https://wikem.org/wiki/D5W/es; Manual MSD, Hipernatremia neonatal — https://www.msdmanuals.com/es/professional/pediatría/trastornos-metabólicos-electrolíticos-y-tóxicos-en-recién-nacidos/hipernatremia-neonatal",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -485,6 +491,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Glucosa Baxter 10% — https://cima.aemps.es/cima/dochtml/ft/53123/FT_53123.html; IGSS Guatemala, formulario terapéutico: dextrosa hipertónica — https://www.igssgt.org/wp-content/uploads/2026/01/2-FT-Dextrosa-723.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -554,6 +561,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf; IGSS Guatemala, formulario terapéutico: dextrosa hipertónica — https://www.igssgt.org/wp-content/uploads/2026/01/2-FT-Dextrosa-723.pdf; AEMPS, ficha técnica Dextrosa Fresenius Kabi 50% — https://cima.aemps.es/cima/dochtml/ft/57864/FT_57864.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -626,6 +634,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Dextrosa Fresenius Kabi 50% — https://cima.aemps.es/cima/dochtml/ft/57864/FT_57864.html; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -705,6 +714,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "MSF Medical Guidelines, Cloruro de sodio al 3% — https://medicalguidelines.msf.org/es/node/1685; Hospital de Clínicas (UBA), Boletín de Farmacia: Sodio — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinsodio2016.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 2 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte2.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -845,6 +855,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Albiomin 20% — https://cima.aemps.es/cima/dochtml/ft/71446/FT_71446.html; DIGEMID Perú, ficha técnica Albúmina Humana 20% — https://www.digemid.minsa.gob.pe/Archivos/FichasTecnicas/Biologicos/FT_PB_BE00488_V02.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -914,6 +925,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Gelaspan — https://cima.aemps.es/cima/dochtml/ft/76222/FT_76222.html; AEMPS, ficha técnica Geloplasma — https://cima.aemps.es/cima/dochtml/ft/68045/FT_68045.html; DIGEMID Perú, ficha técnica Haemaccel — https://www.digemid.minsa.gob.pe/Archivos/FichasTecnicas/Biologicos/FT_PB_BE01236_V01.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,

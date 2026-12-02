@@ -210,3 +210,16 @@ describe('Fichas de soluciones (AMBO-59)', () => {
     expect(clk.avisos[0].nivel).toBe('critico');
   });
 });
+
+describe('Soluciones para calculadora y balance (AMBO-64)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas;
+
+  it('los cristaloides se pueden pasar a la calculadora y al balance', () => {
+    for (const f of fichas.filter((x) => x.categoria === 'Cristaloides')) expect(f.usarEnCalculos, f.id).toBe(true);
+  });
+
+  it('los almidones (retirados) y los electrolitos concentrados no', () => {
+    expect(fichas.find((f) => f.id === 'col-almidones')?.usarEnCalculos).toBeUndefined();
+    for (const f of fichas.filter((x) => x.categoria === 'Electrolitos concentrados')) expect(f.usarEnCalculos).toBeUndefined();
+  });
+});

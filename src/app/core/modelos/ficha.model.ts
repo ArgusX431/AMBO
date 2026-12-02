@@ -35,6 +35,8 @@ export interface Ficha {
   /** Datos rápidos que se muestran en una tabla arriba del cuerpo (composición, presentación...). Opcional. */
   datos?: DatoFicha[];
   cuerpo: SeccionFicha[];
+  /** Si es una solución que se puede pasar a la calculadora de goteo y al balance (AMBO-64). */
+  usarEnCalculos?: boolean;
   fuente: string;
   autor: string;
   /** null mientras la ficha no fue validada por la otra persona. */

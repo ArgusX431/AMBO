@@ -8,6 +8,9 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
+  @if (solucion(); as s) {
+    <p class="solucion-elegida">Solución: <strong>{{ s }}</strong></p>
+  }
   <ion-list>
     <div class="campo">
       <ion-item>

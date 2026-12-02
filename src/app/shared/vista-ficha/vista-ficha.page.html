@@ -55,6 +55,26 @@
       </ul>
     }
 
+    @if (f.usarEnCalculos) {
+      <section class="usar-solucion" aria-labelledby="titulo-usar">
+        <h2 id="titulo-usar">Usar esta solución</h2>
+        <p class="nota-usar" id="titulo-volumen">Volumen del frasco (ml)</p>
+        <ion-segment aria-labelledby="titulo-volumen" [value]="volumenElegido()" (ionChange)="elegirVolumen($event)">
+          @for (v of volumenes; track v) {
+            <ion-segment-button [value]="v"><ion-label>{{ v }}</ion-label></ion-segment-button>
+          }
+        </ion-segment>
+        <ion-button class="a-calculadora" expand="block" fill="outline" routerLink="/calculos/gotas-min"
+          [queryParams]="{ volumen: volumenElegido(), solucion: f.titulo }">
+          Calcular el goteo
+        </ion-button>
+        <ion-button class="a-balance" expand="block" fill="outline" routerLink="/calculos/balance-hidrico"
+          [queryParams]="{ tipo: 'parenteral', ml: volumenElegido(), detalle: f.titulo }">
+          Agregar al balance
+        </ion-button>
+      </section>
+    }
+
     <section class="respaldo">
       <h2>Respaldo</h2>
       <dl>
