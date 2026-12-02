@@ -14,3 +14,15 @@ describe('balance: ingresos', () => {
     expect(validarMovimiento('ingreso', 'inventado', '250')).toEqual({ error: 'Elegí el tipo.' });
   });
 });
+
+describe('balance: egresos', () => {
+  it('tiene los tipos de egreso diuresis, drenajes, vómitos y otros', () => {
+    expect(TIPOS.egreso.map((t) => t.id)).toEqual(['diuresis', 'drenajes', 'vomitos', 'otros']);
+    expect(nombreTipo('egreso', 'vomitos')).toBe('Vómitos');
+  });
+
+  it('un tipo de ingreso no vale como egreso', () => {
+    expect(validarMovimiento('egreso', 'oral', '100')).toEqual({ error: 'Elegí el tipo.' });
+    expect(validarMovimiento('egreso', 'diuresis', '100')).toEqual({ ml: 100 });
+  });
+});

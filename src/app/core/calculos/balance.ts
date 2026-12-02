@@ -13,7 +13,12 @@ export const TIPOS: Record<ClaseMovimiento, readonly TipoMovimiento[]> = {
     { id: 'parenteral', nombre: 'Parenteral' },
     { id: 'otros', nombre: 'Otros' },
   ],
-  egreso: [],
+  egreso: [
+    { id: 'diuresis', nombre: 'Diuresis' },
+    { id: 'drenajes', nombre: 'Drenajes' },
+    { id: 'vomitos', nombre: 'Vómitos' },
+    { id: 'otros', nombre: 'Otros' },
+  ],
 };
 
 /** Un ingreso o egreso del turno. */
