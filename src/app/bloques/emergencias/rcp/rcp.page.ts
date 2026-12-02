@@ -22,6 +22,7 @@ import {
   pautaRcp,
 } from '../../../core/modelos/rcp';
 import { BPM_MAX, BPM_MIN } from '../../../core/rcp/metronomo';
+import { faseEnLatido, latidosDeVentilacion, tonoEnLatido } from '../../../core/rcp/ciclos';
 import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
 
 /** Selector de escenario de RCP: paciente + cantidad de reanimadores, en dos toques como máximo. */
@@ -63,9 +64,24 @@ export class RcpPage {
     inject(DestroyRef).onDestroy(() => this.metronomo.detener());
   }
 
+  /** Contador de ciclos (AMBO-88): por ahora, solo adulto (30:2 con 1 o 2 reanimadores). */
+  protected readonly conContador = computed(() => this.paciente() === 'adulto');
+  protected readonly compresionesPorCiclo = computed(() => this.pauta().compresiones);
+  /** Se fija al iniciar, para que cambiar el ritmo no mueva el ciclo. */
+  private latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
+  protected readonly fase = computed(() =>
+    faseEnLatido(this.metronomo.latido(), this.compresionesPorCiclo(), this.latidosVentilacion),
+  );
+
   alternarMetronomo(): void {
-    if (this.metronomo.funcionando()) this.metronomo.detener();
-    else this.metronomo.iniciar();
+    if (this.metronomo.funcionando()) {
+      this.metronomo.detener();
+      return;
+    }
+    this.latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
+    this.metronomo.iniciar((indice) =>
+      this.conContador() ? tonoEnLatido(indice, this.compresionesPorCiclo(), this.latidosVentilacion) : 'normal',
+    );
   }
 
   cambiarRitmo(evento: Event): void {
