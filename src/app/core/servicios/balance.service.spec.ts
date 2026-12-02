@@ -27,4 +27,15 @@ describe('BalanceService', () => {
     balance.reiniciar();
     expect(balance.movimientos()).toEqual([]);
   });
+
+  it('agrega y borra egresos sin mezclarlos con los ingresos', () => {
+    const balance = TestBed.inject(BalanceService);
+    balance.agregar('ingreso', 'oral', '200');
+    balance.agregar('egreso', 'diuresis', '400');
+    balance.agregar('egreso', 'drenajes', '50');
+    expect(balance.egresos().map((m) => m.tipo)).toEqual(['diuresis', 'drenajes']);
+    expect(balance.ingresos().length).toBe(1);
+    balance.borrar(balance.egresos()[1].id);
+    expect(balance.egresos().map((m) => m.tipo)).toEqual(['diuresis']);
+  });
 });
