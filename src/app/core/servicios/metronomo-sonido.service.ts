@@ -28,6 +28,13 @@ export class MetronomoSonidoService {
   private programador: ReturnType<typeof setInterval> | null = null;
   private pendientes: ReturnType<typeof setTimeout>[] = [];
   private tonoPara: (indice: number) => TonoLatido = () => 'normal';
+  private limitar: (bpm: number) => number = limitarBpm;
+
+  /** Cambia el rango permitido (por defecto, 100 a 120 de RCP). */
+  usarLimites(limitar: (bpm: number) => number): void {
+    this.limitar = limitar;
+    this.bpm.set(limitar(this.bpm()));
+  }
 
   get conSonido(): boolean {
     return this.contexto !== null;
@@ -39,7 +46,7 @@ export class MetronomoSonidoService {
     if (tonoPara) this.tonoPara = tonoPara;
     this.contexto = this.crearContexto();
     void this.contexto?.resume?.();
-    this.metronomo = new Metronomo(this.bpm());
+    this.metronomo = new Metronomo(this.bpm(), this.limitar);
     this.metronomo.iniciar(this.ahora() + 0.05);
     this.latido.set(-1);
     this.funcionando.set(true);
@@ -60,7 +67,7 @@ export class MetronomoSonidoService {
   }
 
   cambiarBpm(bpm: number): void {
-    const limitado = limitarBpm(bpm);
+    const limitado = this.limitar(bpm);
     this.bpm.set(limitado);
     if (this.funcionando()) this.metronomo.cambiarBpm(limitado);
   }

@@ -1,5 +1,13 @@
 import { describe, it, expect } from 'vitest';
-import { MedicionGoteo, calcularGoteoMedido, compararGoteo } from './contador-goteo';
+import {
+  MedicionGoteo,
+  calcularGoteoMedido,
+  compararGoteo,
+  leerGoteoGuia,
+  limitarGoteoGuia,
+  segundosEntreGotas,
+} from './contador-goteo';
+import { Metronomo } from '../rcp/metronomo';
 
 describe('calcularGoteoMedido', () => {
   it('10 toques en 30 s son 20 gotas/min', () => {
@@ -60,5 +68,32 @@ describe('compararGoteo', () => {
   it('sin objetivo o sin medición no compara', () => {
     expect(compararGoteo(20, 0)).toBeNull();
     expect(compararGoteo(0, 21)).toBeNull();
+  });
+});
+
+describe('guía de goteo', () => {
+  it('21 gotas/min: una gota cada 2,86 s', () => {
+    expect(segundosEntreGotas(21)).toBeCloseTo(2.857, 3);
+  });
+
+  it('lee las gotas/min, redondea a gotas enteras y avisa el máximo', () => {
+    expect(leerGoteoGuia('21')).toEqual({ gotas: 21, redondeado: false });
+    expect(leerGoteoGuia('20,8')).toEqual({ gotas: 21, redondeado: true });
+    expect(leerGoteoGuia('0,3')).toEqual({ gotas: 1, redondeado: true });
+    expect(leerGoteoGuia('300')).toEqual({ error: 'El máximo para la guía es 250 gotas/min.' });
+    expect(leerGoteoGuia('0')).toHaveProperty('error');
+  });
+
+  it('el ritmo de 21 gotas/min es estable durante 10 minutos', () => {
+    const metronomo = new Metronomo(21, limitarGoteoGuia);
+    metronomo.iniciar(0);
+    const tiempos: number[] = [];
+    for (let ahora = 0; ahora <= 600; ahora += 0.025) {
+      tiempos.push(...metronomo.programarHasta(ahora + 0.1).map((l) => l.tiempo));
+    }
+    for (let i = 1; i < tiempos.length; i++) {
+      expect(Math.abs(tiempos[i] - tiempos[i - 1] - 60 / 21)).toBeLessThan(1e-9);
+    }
+    expect(tiempos[210]).toBeCloseTo(600, 9); // gota 210 exactamente a los 10 minutos
   });
 });

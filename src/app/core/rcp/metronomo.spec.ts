@@ -49,3 +49,12 @@ describe('Metronomo', () => {
     expect(metronomo.bpm).toBe(120);
   });
 });
+
+describe('Metronomo con otro rango', () => {
+  it('acepta un límite propio (por ejemplo, para la guía de goteo)', () => {
+    const metronomo = new Metronomo(21, (n) => Math.max(1, Math.min(250, Math.round(n))));
+    expect(metronomo.bpm).toBe(21);
+    metronomo.cambiarBpm(400);
+    expect(metronomo.bpm).toBe(250);
+  });
+});

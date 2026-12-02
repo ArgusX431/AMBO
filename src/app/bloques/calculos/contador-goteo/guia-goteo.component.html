@@ -1,0 +1,43 @@
+<ion-list>
+  <ion-item class="campo">
+    <ion-input id="campo-guia" label="Goteo indicado (gotas/min)" label-placement="stacked" inputmode="decimal"
+      placeholder="Ej.: 21" [value]="gotas()" (ionInput)="cambiarGotas($event)"></ion-input>
+  </ion-item>
+  @if (error(); as e) {
+    <p class="error" role="alert">{{ e }}</p>
+  } @else if (gotasValidas(); as g) {
+    <p class="intervalo">
+      1 gota cada <strong>{{ intervalo() }} s</strong>
+      @if (g.redondeado) {
+        (redondeado a {{ g.gotas }} gotas/min)
+      }
+    </p>
+  }
+  <ion-item>
+    <ion-toggle [checked]="conSonido()" (ionChange)="alternarSonido($event)">Sonido</ion-toggle>
+  </ion-item>
+  <ion-item>
+    <ion-toggle [checked]="conVibracion()" (ionChange)="alternarVibracion($event)">Vibración</ion-toggle>
+  </ion-item>
+</ion-list>
+
+@if (metronomo.funcionando()) {
+  <div
+    class="zona-toque guia"
+    [class.pulso-a]="metronomo.latido() % 2 === 0"
+    [class.pulso-b]="metronomo.latido() % 2 !== 0"
+    aria-hidden="true"
+  >
+    <span class="toques">{{ metronomo.bpm() }}</span>
+    <span class="etiqueta">gotas/min</span>
+  </div>
+  <p class="nota guia-ayuda">Mirá la cámara de goteo y mové la ruedita hasta que cada gota caiga con el pulso.</p>
+}
+
+<ion-button class="alternar-guia" expand="block" size="large" [color]="metronomo.funcionando() ? 'danger' : 'primary'"
+  [disabled]="!metronomo.funcionando() && !gotasValidas()" (click)="alternar()">
+  {{ metronomo.funcionando() ? 'Detener la guía' : 'Iniciar la guía' }}
+</ion-button>
+@if (metronomo.funcionando() && conSonido() && !metronomo.conSonido) {
+  <p class="nota">Este dispositivo no permite el sonido: seguí el pulso de la pantalla.</p>
+}

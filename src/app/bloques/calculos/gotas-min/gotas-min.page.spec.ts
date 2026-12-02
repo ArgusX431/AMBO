@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { GotasMinPage } from './gotas-min.page';
 
 describe('GotasMinPage', () => {
@@ -8,6 +9,7 @@ describe('GotasMinPage', () => {
   const pantalla = () => fixture.nativeElement as HTMLElement;
 
   beforeEach(() => {
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
     fixture = TestBed.createComponent(GotasMinPage);
     pagina = fixture.componentInstance;
     fixture.detectChanges();
@@ -31,5 +33,13 @@ describe('GotasMinPage', () => {
     pagina.factor.set('10');
     fixture.detectChanges();
     expect(pantalla().querySelector('.resultado')?.textContent).toContain('10,4');
+  });
+
+  it('ofrece abrir la guía de goteo con el valor redondeado', () => {
+    pagina.volumen.set('500');
+    pagina.horas.set('8');
+    fixture.detectChanges();
+    const boton = pantalla().querySelector('.guiar') as HTMLElement;
+    expect(boton.textContent).toContain('21 gotas/min');
   });
 });

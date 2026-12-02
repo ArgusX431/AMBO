@@ -1,5 +1,5 @@
 import { Calculo } from '../modelos/calculo.model';
-import { formatearNumero, redondear } from '../utilidades/numeros';
+import { formatearNumero, leerPositivo, redondear } from '../utilidades/numeros';
 
 /** Ventanas de medición que se pueden elegir, en segundos. */
 export const VENTANAS_MEDICION = [15, 30, 60] as const;
@@ -111,4 +111,28 @@ export function compararGoteo(medido: number, objetivo: number): Comparacion | n
         ? `Va más rápido que lo indicado: ${detalle}.`
         : `Va más lento que lo indicado: ${detalle}.`;
   return { medido, objetivo, diferencia, porcentaje, estado, texto };
+}
+
+/** Rango de la guía de goteo, en gotas/min. */
+export const GOTEO_GUIA_MIN = 1;
+export const GOTEO_GUIA_MAX = 250;
+
+/** Lee las gotas/min para la guía: enteras (se redondea) y entre 1 y 250. */
+export function leerGoteoGuia(texto: string): { gotas: number; redondeado: boolean } | { error: string } {
+  const lectura = leerPositivo(texto, 'el goteo');
+  if ('error' in lectura) return lectura;
+  if (lectura.valor > GOTEO_GUIA_MAX) return { error: `El máximo para la guía es ${GOTEO_GUIA_MAX} gotas/min.` };
+  const gotas = Math.max(GOTEO_GUIA_MIN, redondear(lectura.valor));
+  return { gotas, redondeado: gotas !== lectura.valor };
+}
+
+/** Para el metrónomo: deja el ritmo entre 1 y 250, en gotas enteras. */
+export function limitarGoteoGuia(gotas: number): number {
+  if (!Number.isFinite(gotas)) return GOTEO_GUIA_MIN;
+  return Math.min(GOTEO_GUIA_MAX, Math.max(GOTEO_GUIA_MIN, Math.round(gotas)));
+}
+
+/** Segundos entre gota y gota. Ej.: 21 gotas/min → 2,86 s. */
+export function segundosEntreGotas(gotasPorMinuto: number): number {
+  return 60 / gotasPorMinuto;
 }

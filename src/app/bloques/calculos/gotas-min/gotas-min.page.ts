@@ -1,6 +1,8 @@
 import { Component, computed, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import {
   IonBackButton,
+  IonButton,
   IonButtons,
   IonContent,
   IonHeader,
@@ -8,6 +10,7 @@ import {
   IonItem,
   IonLabel,
   IonList,
+  IonRouterLink,
   IonSegment,
   IonSegmentButton,
   IonTitle,
@@ -26,7 +29,7 @@ type Campo = 'volumen' | 'horas' | 'factor';
   styleUrls: ['../calculadora.scss'],
   imports: [
     IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonList, IonItem, IonInput,
-    IonSegment, IonSegmentButton, IonLabel, FormulaPasosComponent,
+    IonSegment, IonSegmentButton, IonLabel, FormulaPasosComponent, IonButton, RouterLink, IonRouterLink,
   ],
 })
 export class GotasMinPage {
