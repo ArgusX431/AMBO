@@ -8,13 +8,14 @@ import {
   IonItem,
   IonLabel,
   IonList,
+  IonListHeader,
   IonMenuButton,
   IonRouterLink,
   IonTitle,
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { checkboxOutline, heartOutline } from 'ionicons/icons';
+import { checkboxOutline, gitBranchOutline, heartOutline } from 'ionicons/icons';
 
 /** Bloque 8: herramientas de emergencia. */
 @Component({
@@ -31,13 +32,21 @@ import { checkboxOutline, heartOutline } from 'ionicons/icons';
     IonTitle,
     IonContent,
     IonList,
+    IonListHeader,
     IonItem,
     IonIcon,
     IonLabel,
   ],
 })
 export class EmergenciasPage {
+  /** Fichas de assets/contenido/emergencias.json (AMBO-94). */
+  protected readonly algoritmos = [
+    { id: 'algoritmo-svb-adulto', titulo: 'Soporte vital básico: adulto' },
+    { id: 'algoritmo-svb-pediatrico', titulo: 'Soporte vital básico: niño y lactante' },
+    { id: 'algoritmo-reanimacion-neonatal', titulo: 'Reanimación neonatal: pasos iniciales' },
+  ];
+
   constructor() {
-    addIcons({ heartOutline, checkboxOutline });
+    addIcons({ heartOutline, checkboxOutline, gitBranchOutline });
   }
 }
