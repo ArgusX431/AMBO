@@ -84,9 +84,9 @@ describe('VistaFichaPage', () => {
   });
 
   it('muestra los avisos destacados', () => {
-    const aviso = abrir('clk').querySelector('.aviso-critico');
-    expect(aviso?.textContent).toContain('Crítico');
-    expect(aviso?.textContent).toContain('Nunca en bolo.');
+    const avisos = Array.from(abrir('clk').querySelectorAll('.aviso-critico')).map((a) => a.textContent ?? '');
+    expect(avisos.every((t) => t.includes('Crítico'))).toBe(true);
+    expect(avisos.some((t) => t.includes('Nunca en bolo.'))).toBe(true);
   });
 
   it('muestra el respaldo y marca las fichas sin revisar', () => {
