@@ -126,6 +126,7 @@
           ]
         }
       ],
+      "conVencimientos": true,
       "notas": [
         "Este listado es genérico. Usá siempre el listado aprobado por tu institución.",
         "Después de cada uso: reponer, controlar y volver a precintar."

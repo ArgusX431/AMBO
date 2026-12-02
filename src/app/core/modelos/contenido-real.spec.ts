@@ -183,3 +183,15 @@ describe('Documentos legales (assets/legal/legal.json)', () => {
     });
   }
 });
+
+describe('Vencimientos del carro de paro (AMBO-97)', () => {
+  it('el carro de paro tiene la sección de vencimientos', () => {
+    const carro = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'carro-de-paro')!;
+    expect(carro.conVencimientos).toBe(true);
+  });
+
+  it('la política de privacidad menciona que se guardan los vencimientos', () => {
+    const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
+    expect(JSON.stringify(politica)).toContain('vencimiento');
+  });
+});

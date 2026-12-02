@@ -49,4 +49,8 @@ describe('VistaChecklistPage', () => {
   it('avisa si la lista no existe', () => {
     expect(abrir('no-existe').textContent).toContain('No se encontró la lista.');
   });
+
+  it('las listas sin vencimientos no muestran esa sección', () => {
+    expect(abrir('prueba').querySelector('app-vencimientos')).toBeNull();
+  });
 });

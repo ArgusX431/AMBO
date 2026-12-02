@@ -1,0 +1,33 @@
+<ion-list class="vencimientos">
+  <ion-list-header>
+    <ion-label>Vencimientos</ion-label>
+  </ion-list-header>
+  @if (alertas() > 0) {
+    <p class="resumen-alertas" role="status">{{ alertas() }} {{ alertas() === 1 ? 'elemento vencido o por vencer' : 'elementos vencidos o por vencer' }}</p>
+  }
+  @for (v of items(); track v.id) {
+    <ion-item [class]="'vencimiento ' + v.estado">
+      <ion-label>
+        <h3>{{ v.nombre }}</h3>
+        <p>{{ v.fechaTexto }} · <span class="detalle">{{ detalle(v.estado, v.dias) }}</span></p>
+      </ion-label>
+      <ion-button slot="end" fill="clear" color="danger" [attr.aria-label]="'Borrar ' + v.nombre" (click)="borrar(v.id)">
+        <ion-icon slot="icon-only" name="trash-outline" aria-hidden="true"></ion-icon>
+      </ion-button>
+    </ion-item>
+  } @empty {
+    <ion-item lines="none"><ion-label class="vacio">Cargá lo que vence (medicación, insumos) para que la app te avise.</ion-label></ion-item>
+  }
+  <ion-item>
+    <ion-input label="Qué vence" label-placement="stacked" placeholder="Ej.: Adrenalina ampollas" [value]="nombre()"
+      (ionInput)="nombre.set(valorDe($event))"></ion-input>
+  </ion-item>
+  <ion-item>
+    <ion-input type="date" label="Fecha de vencimiento" label-placement="stacked" [value]="fecha()"
+      (ionInput)="fecha.set(valorDe($event))" (ionChange)="fecha.set(valorDe($event))"></ion-input>
+  </ion-item>
+  @if (error(); as e) {
+    <p class="error" role="alert">{{ e }}</p>
+  }
+  <ion-button class="agregar-vencimiento" expand="block" fill="outline" (click)="agregar()">Agregar vencimiento</ion-button>
+</ion-list>
