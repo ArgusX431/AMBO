@@ -1,0 +1,21 @@
+<section class="formula-pasos" aria-live="polite">
+  <p class="resultado">
+    <span class="valor">{{ resultado().texto }}</span> <span class="unidad">{{ resultado().unidad }}</span>
+  </p>
+  @if (resultado().redondeado; as r) {
+    <p class="redondeado">Redondeado: <strong>{{ r.texto }} {{ resultado().unidad }}</strong></p>
+  }
+  @for (aviso of resultado().avisos ?? []; track $index) {
+    <p class="aviso-resultado">{{ aviso }}</p>
+  }
+
+  <h2>Fórmula</h2>
+  <p class="formula">{{ resultado().formula }}</p>
+
+  <h2>Paso a paso</h2>
+  <ol class="pasos">
+    @for (paso of resultado().pasos; track $index) {
+      <li>{{ paso }}</li>
+    }
+  </ol>
+</section>
