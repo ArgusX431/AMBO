@@ -162,8 +162,15 @@ describe('Listas de control reales (assets/checklists/checklists.json)', () => {
 describe('Documentos legales (assets/legal/legal.json)', () => {
   const paquete = legal as unknown as PaqueteLegal;
 
-  it('tiene la política de privacidad', () => {
-    expect(paquete.documentos.map((d) => d.id)).toContain('privacidad');
+  it('tiene la política de privacidad y los términos de uso', () => {
+    expect(paquete.documentos.map((d) => d.id)).toEqual(expect.arrayContaining(['privacidad', 'terminos']));
+  });
+
+  it('los términos aclaran que la app no reemplaza la indicación médica ni la historia clínica', () => {
+    const terminos = paquete.documentos.find((d) => d.id === 'terminos')!;
+    const texto = [terminos.resumen, ...terminos.secciones.flatMap((s) => s.parrafos)].join(' ');
+    expect(texto).toMatch(/no reemplaza la indicación médica/i);
+    expect(texto).toContain('historia clínica');
   });
 
   for (const doc of paquete.documentos) {

@@ -61,6 +61,78 @@
           ]
         }
       ]
+    },
+    {
+      "id": "terminos",
+      "titulo": "Términos de uso y aviso legal",
+      "version": 1,
+      "fecha": "2026-12-01",
+      "resumen": "Ambo es una herramienta de apoyo para estudiar y consultar. No reemplaza la indicación médica, el criterio profesional, los protocolos de tu institución ni la historia clínica.",
+      "secciones": [
+        {
+          "titulo": "Qué es Ambo",
+          "parrafos": [
+            "Ambo es una app de consulta rápida y estudio para estudiantes de enfermería y enfermeros. Es un proyecto de portfolio de Nahuel Zagardía y Agustina Gómez, sin fines de lucro.",
+            "Al usar la app aceptás estos términos. Si no estás de acuerdo, no la uses."
+          ]
+        },
+        {
+          "titulo": "Es una herramienta de apoyo",
+          "parrafos": [
+            "El contenido de Ambo es informativo y educativo. No reemplaza la indicación médica, el criterio profesional, los protocolos y normas de tu institución ni la historia clínica del paciente.",
+            "Ante cualquier diferencia, siempre manda la indicación médica y el protocolo de tu servicio.",
+            "Ambo no sugiere dosis ni diagnósticos."
+          ]
+        },
+        {
+          "titulo": "El contenido puede tener errores",
+          "parrafos": [
+            "Cada ficha indica su fuente, quién la redactó, quién la revisó y la fecha. Las que dicen \"Pendiente de revisión\" son borradores.",
+            "Aunque revisamos el contenido, puede tener errores u omisiones y quedar desactualizado. Verificá la información con las fuentes oficiales antes de usarla con un paciente.",
+            "Si encontrás un error, avisanos con el botón \"Reportar un error\" de cada ficha."
+          ]
+        },
+        {
+          "titulo": "Calculadoras",
+          "parrafos": [
+            "Las calculadoras hacen la cuenta con los datos que escribís. El resultado depende de que esos datos sean correctos.",
+            "Antes de preparar o administrar un medicamento, hacé el doble chequeo con otra persona y verificá la indicación, la presentación y el resultado.",
+            "La decisión y la responsabilidad sobre la atención del paciente son siempre del profesional."
+          ]
+        },
+        {
+          "titulo": "Datos de pacientes",
+          "parrafos": [
+            "Ambo no es un registro clínico. No cargues en la app datos que permitan identificar a un paciente."
+          ]
+        },
+        {
+          "titulo": "Responsabilidad",
+          "parrafos": [
+            "Ambo se ofrece \"tal como está\", sin garantías de que el contenido sea completo, exacto o esté actualizado, ni de que la app funcione sin interrupciones.",
+            "En la medida que lo permita la ley, los autores no se hacen responsables por daños derivados del uso de la app o de su contenido."
+          ]
+        },
+        {
+          "titulo": "Contenido de terceros",
+          "parrafos": [
+            "Algunos recursos (escalas, pictogramas, clasificaciones) pertenecen a terceros y se usan según sus licencias. El detalle está en el archivo LICENCIAS.md del repositorio."
+          ]
+        },
+        {
+          "titulo": "Privacidad",
+          "parrafos": [
+            "Cómo se tratan los datos está explicado en la Política de privacidad, disponible en la misma sección de la app."
+          ]
+        },
+        {
+          "titulo": "Cambios y ley aplicable",
+          "parrafos": [
+            "Podemos actualizar estos términos. Cada versión indica su número y fecha; si el cambio es importante, te vamos a pedir que los aceptes de nuevo.",
+            "Estos términos se rigen por las leyes de la República Argentina."
+          ]
+        }
+      ]
     }
   ]
 }
