@@ -11,7 +11,8 @@ describe('VistaTablaPage', () => {
     tablas: [
       {
         id: 'prueba', titulo: 'Tabla de prueba', modulo: 'medicacion', descripcion: 'Descripción',
-        columnas: [{ id: 'a', titulo: 'A' }], filas: [{ celdas: { a: 'Fila 1' } }],
+        columnas: [{ id: 'a', titulo: 'A' }], filas: [{ id: 'f1', celdas: { a: 'Fila 1' }, color: { nombre: 'rojo', hex: '#D32F2F' } }],
+        colorPersonalizable: true,
         avisos: [{ nivel: 'precaucion', texto: 'Aviso de prueba' }], notas: ['Nota'], fuente: 'Fuente de prueba',
         autor: 'Test', revisor: null, fecha: '2026-12-01', version: 1,
       },
@@ -19,6 +20,7 @@ describe('VistaTablaPage', () => {
   };
 
   beforeEach(() => {
+    localStorage.clear();
     TestBed.configureTestingModule({
       imports: [VistaTablaPage],
       providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])],
@@ -27,6 +29,15 @@ describe('VistaTablaPage', () => {
   });
 
   afterEach(() => servidorFalso.verify());
+
+  function abrirFixture(id: string) {
+    const fixture = TestBed.createComponent(VistaTablaPage);
+    fixture.componentRef.setInput('id', id);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/tablas/tablas.json').flush(paquete);
+    fixture.detectChanges();
+    return fixture;
+  }
 
   function abrir(id: string): HTMLElement {
     const fixture = TestBed.createComponent(VistaTablaPage);
@@ -47,5 +58,21 @@ describe('VistaTablaPage', () => {
 
   it('avisa si la tabla no existe', () => {
     expect(abrir('nada').textContent).toContain('No se encontró la tabla.');
+  });
+
+  it('se pueden cambiar los colores, queda marcado y se puede volver al original', () => {
+    const fixture = abrirFixture('prueba');
+    const pantalla = fixture.nativeElement as HTMLElement;
+    (pantalla.querySelector('.alternar-edicion') as HTMLElement).click();
+    fixture.detectChanges();
+    (pantalla.querySelector('.opcion-color[aria-label="celeste"]') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.nombre-color')?.textContent).toContain('celeste');
+    expect(pantalla.querySelector('.nota-personalizada')).toBeTruthy();
+    expect(JSON.parse(localStorage.getItem('ambo.colores-tablas')!)).toEqual({ prueba: { f1: { nombre: 'celeste', hex: '#4FC3F7' } } });
+    (pantalla.querySelector('.restablecer-todo') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.nombre-color')?.textContent).toContain('rojo');
+    expect(pantalla.querySelector('.nota-personalizada')).toBeNull();
   });
 });
