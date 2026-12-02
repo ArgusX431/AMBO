@@ -40,6 +40,37 @@
     <p class="frecuencia">{{ pauta().frecuencia }}</p>
   </section>
 
+  <section class="metronomo" aria-labelledby="titulo-metronomo">
+    <h2 class="pregunta" id="titulo-metronomo">Metrónomo de compresiones</h2>
+    <div
+      class="latido"
+      [class.encendido]="metronomo.funcionando() && metronomo.latido() % 2 === 0"
+      [class.apagado]="!metronomo.funcionando() || metronomo.latido() % 2 !== 0"
+      aria-hidden="true"
+    ></div>
+    <ion-button class="alternar-metronomo" expand="block" size="large"
+      [color]="metronomo.funcionando() ? 'danger' : 'primary'" (click)="alternarMetronomo()">
+      {{ metronomo.funcionando() ? 'Detener' : 'Iniciar metrónomo' }}
+    </ion-button>
+    <ion-range
+      class="ritmo"
+      aria-label="Ritmo de compresiones por minuto"
+      [min]="bpmMin"
+      [max]="bpmMax"
+      [step]="1"
+      [pin]="true"
+      [value]="metronomo.bpm()"
+      (ionChange)="cambiarRitmo($event)"
+    >
+      <span slot="start">{{ bpmMin }}</span>
+      <span slot="end">{{ bpmMax }}</span>
+    </ion-range>
+    <p class="bpm">{{ metronomo.bpm() }} por minuto</p>
+    @if (metronomo.funcionando() && !metronomo.conSonido) {
+      <p class="sin-sonido">Este dispositivo no permite el sonido: seguí la señal de la pantalla.</p>
+    }
+  </section>
+
   <app-aviso nivel="precaucion">
     Contenido pendiente de revisión. Seguí siempre el protocolo de tu institución.
   </app-aviso>

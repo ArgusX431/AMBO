@@ -1,6 +1,7 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { RcpPage } from './rcp.page';
+import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
 
 describe('RcpPage', () => {
   let fixture: ComponentFixture<RcpPage>;
@@ -40,5 +41,28 @@ describe('RcpPage', () => {
 
   it('avisa que el contenido está pendiente de revisión', () => {
     expect(texto('app-aviso')).toContain('pendiente de revisión');
+  });
+
+  describe('metrónomo', () => {
+    afterEach(() => TestBed.inject(MetronomoSonidoService).detener());
+
+    it('arranca en 110 por minuto y se inicia y detiene con el mismo botón', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      expect(texto('.bpm')).toBe('110 por minuto');
+      pagina.alternarMetronomo();
+      fixture.detectChanges();
+      expect(servicio.funcionando()).toBe(true);
+      expect(texto('.alternar-metronomo')).toBe('Detener');
+      pagina.alternarMetronomo();
+      fixture.detectChanges();
+      expect(servicio.funcionando()).toBe(false);
+    });
+
+    it('el ritmo se ajusta con el control deslizante', () => {
+      pagina.cambiarRitmo(new CustomEvent('ionChange', { detail: { value: 118 } }));
+      fixture.detectChanges();
+      expect(texto('.bpm')).toBe('118 por minuto');
+      pagina.cambiarRitmo(new CustomEvent('ionChange', { detail: { value: 110 } }));
+    });
   });
 });

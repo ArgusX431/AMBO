@@ -33,3 +33,44 @@
   font-size: 0.9em;
   color: var(--ion-color-medium);
 }
+
+.metronomo {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.latido {
+  width: 72px;
+  height: 72px;
+  margin: 8px auto 16px;
+  border-radius: 50%;
+  transition: transform 60ms, background-color 60ms;
+}
+
+.latido.encendido {
+  transform: scale(1.15);
+  background: var(--ion-color-danger);
+}
+
+.latido.apagado {
+  background: var(--ion-color-step-150, #d7d8da);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .latido {
+    transition: none;
+  }
+
+  .latido.encendido {
+    transform: none;
+  }
+}
+
+.bpm {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.sin-sonido {
+  color: var(--ambo-texto-precaucion);
+}
