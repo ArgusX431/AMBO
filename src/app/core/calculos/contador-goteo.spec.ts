@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { MedicionGoteo, calcularGoteoMedido } from './contador-goteo';
+import { MedicionGoteo, calcularGoteoMedido, compararGoteo } from './contador-goteo';
 
 describe('calcularGoteoMedido', () => {
   it('10 toques en 30 s son 20 gotas/min', () => {
@@ -42,5 +42,23 @@ describe('MedicionGoteo', () => {
     medicion.tocar(1_000);
     medicion.iniciar(50_000);
     expect(medicion.estado(51_000).toques).toBe(0);
+  });
+});
+
+describe('compararGoteo', () => {
+  it('muestra la diferencia con el objetivo', () => {
+    expect(compararGoteo(24, 21)).toMatchObject({ diferencia: 3, porcentaje: 14, estado: 'rapido' });
+    expect(compararGoteo(24, 21)?.texto).toBe('Va más rápido que lo indicado: +3 gotas/min (+14 %).');
+    expect(compararGoteo(18, 21)).toMatchObject({ diferencia: -3, estado: 'lento' });
+    expect(compararGoteo(18, 21)?.texto).toBe('Va más lento que lo indicado: -3 gotas/min (-14 %).');
+  });
+
+  it('coincide si la diferencia redondeada es cero', () => {
+    expect(compararGoteo(20.8, 21)?.estado).toBe('coincide');
+  });
+
+  it('sin objetivo o sin medición no compara', () => {
+    expect(compararGoteo(20, 0)).toBeNull();
+    expect(compararGoteo(0, 21)).toBeNull();
   });
 });

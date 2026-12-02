@@ -8,6 +8,11 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
+  <ion-item class="campo">
+    <ion-input id="campo-objetivo" label="Goteo indicado (gotas/min, opcional)" label-placement="stacked"
+      inputmode="decimal" placeholder="Ej.: 21" [value]="objetivo()" (ionInput)="objetivo.set(valorDe($event))"></ion-input>
+  </ion-item>
+
   <p class="nota" id="titulo-ventana">Tiempo de medición</p>
   <ion-segment aria-labelledby="titulo-ventana" [value]="'' + ventana()" [disabled]="estado().midiendo"
     (ionChange)="elegirVentana($event)">
@@ -39,6 +44,9 @@
   @if (estado().terminada) {
     @if (calculo(); as c) {
       @if (c.ok) {
+        @if (comparacion(); as comp) {
+          <p class="comparacion" [class]="'comparacion ' + comp.estado" role="status">{{ comp.texto }}</p>
+        }
         <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
       } @else {
         <p class="completar">No se contó ninguna gota. Volvé a medir.</p>
