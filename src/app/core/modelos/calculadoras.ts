@@ -18,5 +18,5 @@ export const CALCULADORAS: readonly Calculadora[] = [
   { id: 'conversion', titulo: 'Conversión de unidades', descripcion: 'g, mg, mcg, l, ml, horas y minutos.', icono: 'swap-horizontal-outline', tarjeta: 'AMBO-49', ruta: '/calculos/conversion' },
   { id: 'ml-administrar', titulo: 'ml a administrar', descripcion: 'Cuántos ml cargar según la orden médica y la presentación.', icono: 'medical-outline', tarjeta: 'AMBO-50', ruta: '/calculos/ml-administrar' },
   { id: 'contador-goteo', titulo: 'Contador de goteo', descripcion: 'Tocá la pantalla con cada gota y compará con el goteo indicado.', icono: 'hand-left-outline', tarjeta: 'AMBO-51', ruta: '/calculos/contador-goteo' },
-  { id: 'balance-hidrico', titulo: 'Balance hídrico', descripcion: 'Ingresos y egresos del turno, con el resultado.', icono: 'bar-chart-outline', tarjeta: 'AMBO-53', ruta: null },
+  { id: 'balance-hidrico', titulo: 'Balance hídrico', descripcion: 'Ingresos y egresos del turno, con el resultado.', icono: 'bar-chart-outline', tarjeta: 'AMBO-53', ruta: '/calculos/balance-hidrico' },
 ];

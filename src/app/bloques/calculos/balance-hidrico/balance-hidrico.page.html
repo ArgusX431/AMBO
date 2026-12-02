@@ -1,0 +1,13 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/calculos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Balance hídrico</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <p class="nota">Los datos quedan solo mientras la app está abierta. No escribas datos que identifiquen al paciente.</p>
+  <app-seccion-balance clase="ingreso"></app-seccion-balance>
+</ion-content>
