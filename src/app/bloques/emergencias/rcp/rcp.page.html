@@ -154,6 +154,17 @@
     </section>
   }
 
+  @if (resumen()) {
+    <section class="resumen-rcp" aria-labelledby="titulo-resumen">
+      <h2 class="pregunta" id="titulo-resumen">Resumen para el registro</h2>
+      <pre class="texto-resumen">{{ resumen() }}</pre>
+      <ion-button class="copiar" expand="block" (click)="copiarResumen()">
+        {{ copiado() ? 'Copiado' : 'Copiar como texto' }}
+      </ion-button>
+      <ion-button class="nuevo-registro" expand="block" fill="clear" (click)="nuevoRegistro()">Borrar y empezar de nuevo</ion-button>
+    </section>
+  }
+
   <app-aviso nivel="precaucion">
     Contenido pendiente de revisión. Seguí siempre el protocolo de tu institución.
   </app-aviso>

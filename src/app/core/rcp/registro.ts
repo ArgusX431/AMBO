@@ -73,3 +73,21 @@ export class RegistroRcp {
 export function describirEvento(evento: EventoRcp): string {
   return `${formatearHora(evento.hora)} (${formatearCronometro(evento.transcurrido)}) ${TIPOS_EVENTO[evento.tipo]}`;
 }
+
+/** Resumen en texto para pasar al registro oficial. Sin datos del paciente. */
+export function resumenRcp(escenario: string, eventos: readonly EventoRcp[]): string {
+  if (eventos.length === 0) return '';
+  const inicio = eventos[0];
+  const fin = [...eventos].reverse().find((e) => e.tipo === 'fin');
+  const lineas = ['RCP: resumen de eventos', `Escenario: ${escenario}`, `Inicio: ${formatearHora(inicio.hora)}`];
+  if (fin) lineas.push(`Fin: ${formatearHora(fin.hora)} (duración ${formatearCronometro(fin.transcurrido)})`);
+  const contar = (tipo: TipoEvento) => eventos.filter((e) => e.tipo === tipo).length;
+  lineas.push(
+    `Controles de ritmo: ${contar('ritmo')} · Descargas: ${contar('descarga')} · Medicación: ${contar('medicacion')}`,
+    '',
+    ...eventos.map(describirEvento),
+    '',
+    'Generado con Ambo. Verificá los horarios antes de pasarlos al registro oficial.',
+  );
+  return lineas.join('\n');
+}

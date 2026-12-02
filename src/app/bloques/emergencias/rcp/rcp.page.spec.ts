@@ -188,6 +188,28 @@ describe('RcpPage', () => {
       expect(texto('.evento[data-tipo="descarga"]')).toContain('(1)');
     });
 
+    it('al detener muestra el resumen y se puede copiar como texto', async () => {
+      let reloj = new Date(2026, 11, 1, 10, 0, 0).getTime();
+      pagina.ahora = () => reloj;
+      pagina.alternarMetronomo();
+      reloj += 60_000;
+      pagina.anotar('acceso');
+      reloj += 60_000;
+      pagina.alternarMetronomo();
+      fixture.detectChanges();
+      expect(texto('.texto-resumen')).toContain('Fin: 10:02:00 (duración 02:00)');
+      const escrito: string[] = [];
+      Object.defineProperty(navigator, 'clipboard', {
+        value: { writeText: async (t: string) => void escrito.push(t) },
+        configurable: true,
+      });
+      expect(await pagina.copiarResumen()).toBe(true);
+      expect(escrito[0]).toContain('Acceso vascular');
+      pagina.nuevoRegistro();
+      fixture.detectChanges();
+      expect(fixture.nativeElement.querySelector('.resumen-rcp')).toBeNull();
+    });
+
     it('cambiar entre escenarios con la misma relación no corta el ciclo', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
       pagina.alternarMetronomo(); // adulto 1: 30:2
