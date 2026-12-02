@@ -7,7 +7,7 @@ const TABLA: Tabla = {
   id: 'prueba', titulo: 'Tabla de prueba', modulo: 'medicacion', descripcion: '',
   columnas: [{ id: 'calibre', titulo: 'Calibre' }, { id: 'uso', titulo: 'Uso' }, { id: 'nota', titulo: 'Nota' }],
   filas: [
-    { celdas: { calibre: '18 G', uso: 'Transfusión' }, color: { nombre: 'verde', hex: '#2e8b57' } },
+    { id: 'g18', celdas: { calibre: '18 G', uso: 'Transfusión' }, color: { nombre: 'verde', hex: '#2e8b57' } },
     { celdas: { calibre: '22 G', uso: 'Venas frágiles', nota: 'Pediatría' } },
   ],
   avisos: [], notas: [], fuente: 'Prueba', autor: 'Test', revisor: null, fecha: '2026-12-01', version: 1,
@@ -40,5 +40,27 @@ describe('TablaComponent', () => {
     const filas = mostrar().querySelectorAll('.fila');
     expect(filas[0].querySelectorAll('dt').length).toBe(1);
     expect(filas[1].querySelectorAll('dt').length).toBe(2);
+  });
+
+  it('usa el color elegido por el usuario en lugar del original', () => {
+    const fixture = TestBed.createComponent(TablaComponent);
+    fixture.componentRef.setInput('tabla', TABLA);
+    fixture.componentRef.setInput('colores', { g18: { nombre: 'rosa', hex: '#F06292' } });
+    fixture.detectChanges();
+    const fila = fixture.nativeElement.querySelector('.fila') as HTMLElement;
+    expect(fila.querySelector('.nombre-color')?.textContent).toContain('rosa');
+    expect(fila.querySelector('.marca-personalizado')?.textContent).toContain('tu hospital');
+  });
+
+  it('en modo edición muestra la paleta solo en las filas con id y avisa el color elegido', () => {
+    const fixture = TestBed.createComponent(TablaComponent);
+    fixture.componentRef.setInput('tabla', TABLA);
+    fixture.componentRef.setInput('editando', true);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelectorAll('.paleta').length).toBe(1);
+    const elegidos: string[] = [];
+    fixture.componentInstance.cambiarColor.subscribe((c) => elegidos.push(`${c.fila}:${c.color.nombre}`));
+    (fixture.nativeElement.querySelector('.opcion-color[aria-label="lila"]') as HTMLElement).click();
+    expect(elegidos).toEqual(['g18:lila']);
   });
 });

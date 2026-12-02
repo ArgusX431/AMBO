@@ -2,13 +2,16 @@
   @for (fila of tabla().filas; track $index) {
     <li class="fila">
       <div class="encabezado">
-        @if (fila.color; as c) {
+        @if (colorDe(fila); as c) {
           <span class="muestra" [style.background-color]="c.hex" aria-hidden="true"></span>
         }
         <h3>
           {{ fila.celdas[principal().id] }}
-          @if (fila.color; as c) {
+          @if (colorDe(fila); as c) {
             <span class="nombre-color">· {{ c.nombre }}</span>
+          }
+          @if (personalizado(fila)) {
+            <span class="marca-personalizado">(tu hospital)</span>
           }
         </h3>
       </div>
@@ -20,6 +23,20 @@
           }
         }
       </dl>
+      @if (editando() && fila.id) {
+        <div class="paleta" role="group" [attr.aria-label]="'Color para ' + fila.celdas[principal().id]">
+          @for (p of paleta; track p.nombre) {
+            <button type="button" class="opcion-color" [style.background-color]="p.hex"
+              [class.elegido]="colorDe(fila)?.hex?.toLowerCase() === p.hex.toLowerCase()"
+              [attr.aria-pressed]="colorDe(fila)?.hex?.toLowerCase() === p.hex.toLowerCase()"
+              [attr.aria-label]="p.nombre" [attr.title]="p.nombre"
+              (click)="cambiarColor.emit({ fila: fila.id, color: p })"></button>
+          }
+          @if (personalizado(fila)) {
+            <button type="button" class="restablecer-fila" (click)="restablecer.emit(fila.id)">Volver al original</button>
+          }
+        </div>
+      }
     </li>
   }
 </ul>

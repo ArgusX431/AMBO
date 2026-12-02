@@ -6,6 +6,8 @@ export interface ColumnaTabla {
 }
 
 export interface FilaTabla {
+  /** Identificador estable de la fila. Hace falta para personalizar su color. */
+  id?: string;
   /** Texto de cada columna, por id de columna. La primera columna es el título de la fila. */
   celdas: Record<string, string>;
   /** Color que identifica la fila (calibre de catéter, tapa de tubo...). Opcional. */
@@ -20,6 +22,8 @@ export interface Tabla {
   descripcion: string;
   columnas: ColumnaTabla[];
   filas: FilaTabla[];
+  /** Si el usuario puede cambiar el color de cada fila (ej.: tubos según su hospital). */
+  colorPersonalizable?: boolean;
   avisos: AvisoFicha[];
   notas: string[];
   fuente: string;
