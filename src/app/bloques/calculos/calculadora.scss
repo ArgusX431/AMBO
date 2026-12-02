@@ -19,3 +19,14 @@
   font-size: 0.9em;
   color: var(--ion-color-medium);
 }
+
+.invertir {
+  display: block;
+  margin: 8px auto 0;
+  padding: 8px 16px;
+  border: 1px solid var(--ion-color-primary);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ion-color-primary);
+  font-size: 1rem;
+}
