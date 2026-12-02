@@ -150,6 +150,28 @@ describe('RcpPage', () => {
       expect(fixture.nativeElement.querySelector('.aviso-rcp.pedir-ayuda')).toBeNull();
     });
 
+    it('con vía aérea avanzada: compresiones continuas y ventilación cada 6 s en adulto', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.alternarMetronomo();
+      pagina.alternarViaAerea();
+      fixture.detectChanges();
+      expect(texto('.alternar-via-aerea')).toBe('Vía aérea avanzada: sí');
+      expect(texto('.texto-via-aerea')).toContain('cada 6 segundos');
+      servicio.latido.set(5);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresiones continuas');
+      servicio.latido.set(30); // nunca pausa para ventilar, aunque pasen 30 compresiones
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).not.toContain('Ventilá 2 veces');
+    });
+
+    it('con vía aérea avanzada en lactante indica cada 2 a 3 segundos', () => {
+      pagina.elegirPaciente(cambio('lactante'));
+      pagina.alternarViaAerea();
+      fixture.detectChanges();
+      expect(texto('.texto-via-aerea')).toContain('cada 2 a 3 segundos');
+    });
+
     it('cambiar entre escenarios con la misma relación no corta el ciclo', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
       pagina.alternarMetronomo(); // adulto 1: 30:2
