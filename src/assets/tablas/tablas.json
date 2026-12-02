@@ -1,0 +1,98 @@
+{
+  "tablas": [
+    {
+      "id": "calibres-cateteres",
+      "titulo": "Catéteres periféricos: calibres por color",
+      "modulo": "medicacion",
+      "descripcion": "Código de colores de los catéteres venosos periféricos y sus usos habituales.",
+      "columnas": [
+        {
+          "id": "calibre",
+          "titulo": "Calibre"
+        },
+        {
+          "id": "uso",
+          "titulo": "Usos habituales"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "calibre": "14 G",
+            "uso": "Reposición rápida de grandes volúmenes (trauma, hemorragia)."
+          },
+          "color": {
+            "nombre": "naranja",
+            "hex": "#F28C28"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "16 G",
+            "uso": "Reposición rápida de volumen, cirugía mayor, transfusión rápida."
+          },
+          "color": {
+            "nombre": "gris",
+            "hex": "#9E9E9E"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "18 G",
+            "uso": "Transfusiones, cirugía, administración rápida de líquidos."
+          },
+          "color": {
+            "nombre": "verde",
+            "hex": "#2E8B57"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "20 G",
+            "uso": "Uso general en adultos: soluciones, medicación, transfusión."
+          },
+          "color": {
+            "nombre": "rosa",
+            "hex": "#F48FB1"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "22 G",
+            "uso": "Venas finas o frágiles: adultos mayores, pediatría, tratamientos de corta duración."
+          },
+          "color": {
+            "nombre": "azul",
+            "hex": "#1E88E5"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "24 G",
+            "uso": "Neonatos, lactantes y venas muy frágiles."
+          },
+          "color": {
+            "nombre": "amarillo",
+            "hex": "#FDD835"
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "El color sigue un código internacional, pero verificá siempre el calibre impreso en el envase."
+        }
+      ],
+      "notas": [
+        "Elegí el menor calibre que permita la terapia indicada: daña menos la vena.",
+        "El flujo máximo figura en el envase: varía según el fabricante y el largo del catéter.",
+        "Existe también el 26 G (violeta), de uso neonatal."
+      ],
+      "fuente": "ISO 10555-5 (código de colores de catéteres intravasculares periféricos); Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024); RCN, Standards for Infusion Therapy.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    }
+  ]
+}

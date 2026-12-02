@@ -7,6 +7,8 @@ import medicacion from '../../../assets/contenido/medicacion.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
+import tablas from '../../../assets/tablas/tablas.json';
+import { PaqueteTablas } from './tabla.model';
 import { PaqueteLegal } from './legal.model';
 import { PaqueteChecklists } from './checklist.model';
 import { PaqueteEscalas } from './escala.model';
@@ -250,5 +252,45 @@ describe('Alto riesgo y LASA: contenido (AMBO-122)', () => {
     const todas = (medicacion as unknown as PaqueteContenido).fichas;
     expect(filtrarFichas(todas, 'LASA').map((f) => f.id)).toContain('seg-lasa');
     expect(filtrarFichas(todas, 'alta alerta').map((f) => f.id)).toContain('seg-alto-riesgo');
+  });
+});
+
+describe('Tablas reales (assets/tablas/tablas.json)', () => {
+  const paquete = tablas as unknown as PaqueteTablas;
+
+  it('no tiene ids repetidos', () => {
+    const ids = paquete.tablas.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  for (const tabla of paquete.tablas) {
+    describe(tabla.id, () => {
+      it('tiene fuente, autor, módulo válido y avisos con nivel válido', () => {
+        expect(tabla.fuente.trim()).not.toBe('');
+        expect(tabla.autor.trim()).not.toBe('');
+        expect(MODULOS_VALIDOS).toContain(tabla.modulo);
+        for (const a of tabla.avisos) expect(NIVELES_VALIDOS).toContain(a.nivel);
+      });
+
+      it('cada fila completa la primera columna y usa solo columnas que existen', () => {
+        const ids = tabla.columnas.map((c) => c.id);
+        for (const fila of tabla.filas) {
+          expect(fila.celdas[ids[0]]?.trim()).toBeTruthy();
+          for (const clave of Object.keys(fila.celdas)) expect(ids).toContain(clave);
+          if (fila.color) expect(fila.color.hex).toMatch(/^#[0-9a-f]{6}$/i);
+        }
+      });
+
+      it('no tiene dosis de medicamentos', () => {
+        expect(JSON.stringify(tabla.filas)).not.toMatch(/\d+\s*(mg\/kg|UI\/kg|mcg\/kg)\b/i);
+      });
+    });
+  }
+
+  it('AMBO-132: calibres de 14 G (naranja) a 24 G (amarillo)', () => {
+    const calibres = paquete.tablas.find((t) => t.id === 'calibres-cateteres')!;
+    expect(calibres.filas.map((f) => `${f.celdas['calibre']} ${f.color?.nombre}`)).toEqual([
+      '14 G naranja', '16 G gris', '18 G verde', '20 G rosa', '22 G azul', '24 G amarillo',
+    ]);
   });
 });

@@ -1,0 +1,25 @@
+<ul class="filas" [attr.aria-label]="tabla().titulo">
+  @for (fila of tabla().filas; track $index) {
+    <li class="fila">
+      <div class="encabezado">
+        @if (fila.color; as c) {
+          <span class="muestra" [style.background-color]="c.hex" aria-hidden="true"></span>
+        }
+        <h3>
+          {{ fila.celdas[principal().id] }}
+          @if (fila.color; as c) {
+            <span class="nombre-color">· {{ c.nombre }}</span>
+          }
+        </h3>
+      </div>
+      <dl>
+        @for (col of resto(); track col.id) {
+          @if (fila.celdas[col.id]) {
+            <dt>{{ col.titulo }}</dt>
+            <dd>{{ fila.celdas[col.id] }}</dd>
+          }
+        }
+      </dl>
+    </li>
+  }
+</ul>
