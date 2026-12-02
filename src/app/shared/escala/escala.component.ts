@@ -27,8 +27,16 @@ export class EscalaComponent {
 
   protected readonly respuestas = signal<RespuestasEscala>({});
   protected readonly resultado = computed(() => calcularPuntaje(this.escala(), this.respuestas()));
+  /** Subtotales de los ítems que tienen abreviatura y ya están respondidos, ej. "O4 V5 M6". */
+  protected readonly subtotales = computed(() => {
+    const respuestas = this.respuestas();
+    return this.escala()
+      .items.filter((item) => item.abreviatura && respuestas[item.id] !== undefined)
+      .map((item) => `${item.abreviatura}${item.opciones[respuestas[item.id]].puntos}`)
+      .join(' ');
+  });
 
-  protected elegir(itemId: string, evento: Event): void {
+  elegir(itemId: string, evento: Event): void {
     const valor = (evento as CustomEvent<{ value?: unknown }>).detail.value;
     if (typeof valor === 'number') {
       this.respuestas.set({ ...this.respuestas(), [itemId]: valor });

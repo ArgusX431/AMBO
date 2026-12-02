@@ -136,6 +136,134 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "glasgow",
+      "titulo": "Escala de coma de Glasgow",
+      "sinonimos": [
+        "Glasgow",
+        "GCS",
+        "escala de coma",
+        "conciencia"
+      ],
+      "modulo": "valoracion",
+      "descripcion": "Nivel de conciencia según la apertura ocular, la respuesta verbal y la respuesta motora. Total de 3 a 15.",
+      "items": [
+        {
+          "id": "ocular",
+          "titulo": "Apertura ocular",
+          "abreviatura": "O",
+          "opciones": [
+            {
+              "texto": "No abre los ojos",
+              "puntos": 1
+            },
+            {
+              "texto": "Al estímulo de presión",
+              "puntos": 2
+            },
+            {
+              "texto": "Al sonido (a la voz)",
+              "puntos": 3
+            },
+            {
+              "texto": "Espontánea",
+              "puntos": 4
+            }
+          ]
+        },
+        {
+          "id": "verbal",
+          "titulo": "Respuesta verbal",
+          "abreviatura": "V",
+          "opciones": [
+            {
+              "texto": "Ninguna",
+              "puntos": 1
+            },
+            {
+              "texto": "Sonidos",
+              "puntos": 2
+            },
+            {
+              "texto": "Palabras sueltas",
+              "puntos": 3
+            },
+            {
+              "texto": "Confusa",
+              "puntos": 4
+            },
+            {
+              "texto": "Orientada",
+              "puntos": 5
+            }
+          ]
+        },
+        {
+          "id": "motora",
+          "titulo": "Respuesta motora",
+          "abreviatura": "M",
+          "ayuda": "Se registra la mejor respuesta.",
+          "opciones": [
+            {
+              "texto": "Ninguna",
+              "puntos": 1
+            },
+            {
+              "texto": "Extensión",
+              "puntos": 2
+            },
+            {
+              "texto": "Flexión anormal",
+              "puntos": 3
+            },
+            {
+              "texto": "Flexión normal (retira)",
+              "puntos": 4
+            },
+            {
+              "texto": "Localiza el estímulo",
+              "puntos": 5
+            },
+            {
+              "texto": "Obedece órdenes",
+              "puntos": 6
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "desde": 3,
+          "hasta": 8,
+          "texto": "Grave (3 a 8).",
+          "nivel": "critico"
+        },
+        {
+          "desde": 9,
+          "hasta": 12,
+          "texto": "Moderado (9 a 12).",
+          "nivel": "precaucion"
+        },
+        {
+          "desde": 13,
+          "hasta": 15,
+          "texto": "Leve (13 a 15).",
+          "nivel": "info"
+        }
+      ],
+      "notas": [
+        "Informá siempre los tres componentes además del total (por ejemplo, O3 V4 M6 = 13): el total solo esconde información.",
+        "Si un componente no se puede evaluar (por ejemplo, paciente intubado u ojos cerrados por edema), registrarlo como \"no evaluable\" en lugar de puntuarlo. Esta calculadora pide los tres componentes.",
+        "La clasificación leve, moderado y grave se usa sobre todo en el traumatismo encefalocraneano.",
+        "Lo más útil es la evolución: compará con los registros anteriores."
+      ],
+      "fuente": "Glasgow Coma Scale, www.glasgowcomascale.org (estructura y recomendaciones de registro); Teasdale G, Jennett B. Assessment of coma and impaired consciousness. Lancet 1974.",
+      "licencia": "Uso libre en la atención clínica y la investigación, sin licencia. © Universidad de Glasgow (GCS); reconocimiento a Sir Graham Teasdale. Ver LICENCIAS.md.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
     }
   ]
 }

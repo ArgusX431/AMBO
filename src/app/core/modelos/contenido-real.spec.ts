@@ -183,3 +183,20 @@ describe('Documentos legales (assets/legal/legal.json)', () => {
     });
   }
 });
+
+describe('Glasgow (AMBO-68)', () => {
+  const glasgow = (escalas as unknown as PaqueteEscalas).escalas.find((e) => e.id === 'glasgow')!;
+
+  it('O4, V5 y M6 suman 15; el rango es 3 a 15', () => {
+    const resultado = calcularPuntaje(glasgow, { ocular: 3, verbal: 4, motora: 5 });
+    expect(resultado.total).toBe(15);
+    expect([resultado.minimo, resultado.maximo]).toEqual([3, 15]);
+    expect(resultado.interpretacion?.texto).toContain('Leve');
+  });
+
+  it('tiene la licencia con el reconocimiento que piden los titulares', () => {
+    expect(glasgow.licencia).toContain('Universidad de Glasgow');
+    expect(glasgow.licencia).toContain('Teasdale');
+    expect(glasgow.items.map((i) => i.abreviatura)).toEqual(['O', 'V', 'M']);
+  });
+});

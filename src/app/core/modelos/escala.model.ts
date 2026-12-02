@@ -10,6 +10,8 @@ export interface OpcionEscala {
 export interface ItemEscala {
   id: string;
   titulo: string;
+  /** Letra para mostrar el subtotal, ej. "O" en Glasgow (O4 V5 M6). Opcional. */
+  abreviatura?: string;
   ayuda?: string;
   opciones: OpcionEscala[];
 }

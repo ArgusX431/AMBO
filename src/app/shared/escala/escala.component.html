@@ -24,6 +24,9 @@
   <p class="total">
     Puntaje: <strong>{{ resultado().total }}</strong> de {{ resultado().maximo }}
   </p>
+  @if (subtotales()) {
+    <p class="subtotales">{{ subtotales() }}</p>
+  }
   @if (!resultado().completa) {
     <p class="faltan">Respondidos {{ resultado().respondidos }} de {{ escala().items.length }} ítems.</p>
   }
