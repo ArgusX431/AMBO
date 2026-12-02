@@ -34,6 +34,18 @@
       <app-aviso [nivel]="aviso.nivel">{{ aviso.texto }}</app-aviso>
     }
 
+    @if (f.datos?.length) {
+      <section class="datos" aria-labelledby="titulo-datos">
+        <h2 id="titulo-datos">Datos rápidos</h2>
+        <dl>
+          @for (d of f.datos; track d.etiqueta) {
+            <dt>{{ d.etiqueta }}</dt>
+            <dd>{{ d.valor }}</dd>
+          }
+        </dl>
+      </section>
+    }
+
     @for (seccion of f.cuerpo; track $index) {
       <h2>{{ seccion.titulo }}</h2>
       <ul>

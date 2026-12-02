@@ -14,6 +14,7 @@ la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde 
 | `modulo` | texto | Uno de los 14 bloques: `calculos`, `medicacion`, `valoracion`, etc. |
 | `titulo` | texto | Nombre que se muestra en la lista |
 | `categoria` | texto (opcional) | Grupo dentro del módulo; la lista agrupa por este campo, en el orden en que aparecen. Ej.: `Cristaloides` |
+| `datos` | lista (opcional) | Datos rápidos en tabla arriba del cuerpo: `{ "etiqueta": "Osmolaridad", "valor": "Aprox. 308 mOsm/L" }` |
 | `sinonimos` | lista de textos | Otras formas de buscarla. Ej.: `["SF", "suero fisiológico"]` |
 | `avisos` | lista | Advertencias destacadas. `nivel`: `critico`, `precaucion` o `info` |
 | `cuerpo` | lista de secciones | Cada sección tiene `titulo` y `puntos` (lista de textos) |

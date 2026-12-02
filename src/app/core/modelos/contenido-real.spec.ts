@@ -35,6 +35,9 @@ function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
     if (!NIVELES_VALIDOS.includes(aviso.nivel)) p.push(`${quien}: nivel de aviso inválido "${aviso.nivel}"`);
     if (!aviso.texto?.trim()) p.push(`${quien}: aviso sin texto`);
   }
+  for (const dato of ficha.datos ?? []) {
+    if (!dato.etiqueta?.trim() || !dato.valor?.trim()) p.push(`${quien}: un dato rápido está incompleto`);
+  }
   if (!Array.isArray(ficha.cuerpo) || ficha.cuerpo.length === 0) p.push(`${quien}: el cuerpo está vacío`);
   for (const seccion of ficha.cuerpo ?? []) {
     if (!seccion.titulo?.trim()) p.push(`${quien}: una sección no tiene título`);
@@ -182,4 +185,28 @@ describe('Documentos legales (assets/legal/legal.json)', () => {
       expect(doc.secciones.every((s) => s.titulo.trim() !== '' && s.parrafos.length > 0)).toBe(true);
     });
   }
+});
+
+describe('Fichas de soluciones (AMBO-59)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas;
+  const vigentes = fichas.filter((f) => f.id !== 'col-almidones');
+
+  it('todas las soluciones vigentes piden verificar con el rótulo del producto', () => {
+    for (const f of vigentes) expect(f.avisos.some((a) => a.texto.includes('rótulo')), f.id).toBe(true);
+  });
+
+  it('las soluciones vigentes tienen datos rápidos', () => {
+    for (const f of vigentes) expect(f.datos?.length ?? 0, f.id).toBeGreaterThan(0);
+  });
+
+  it('los cristaloides indican composición por litro, osmolaridad y tonicidad', () => {
+    for (const f of fichas.filter((x) => x.categoria === 'Cristaloides')) {
+      expect(f.datos!.map((d) => d.etiqueta), f.id).toEqual(['Composición por litro', 'Osmolaridad', 'Tonicidad']);
+    }
+  });
+
+  it('el ClK usa el aviso de seguridad destacado (crítico) en primer lugar', () => {
+    const clk = fichas.find((f) => f.id === 'elec-clk')!;
+    expect(clk.avisos[0].nivel).toBe('critico');
+  });
 });

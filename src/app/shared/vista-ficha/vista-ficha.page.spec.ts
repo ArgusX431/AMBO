@@ -19,6 +19,7 @@ describe('VistaFichaPage', () => {
         titulo: 'Cloruro de potasio',
         sinonimos: ['KCl'],
         avisos: [{ nivel: 'critico', texto: 'Nunca en bolo.' }],
+        datos: [{ etiqueta: 'Presentación', valor: 'Ampollas de 5 mL' }],
         cuerpo: [{ titulo: 'Cuidados de enfermería', puntos: ['Verificar la dilución.'] }],
         fuente: 'Guía de prueba',
         autor: 'Agustina',
@@ -111,6 +112,14 @@ describe('VistaFichaPage', () => {
     fixture.detectChanges();
     expect(estrella().getAttribute('aria-label')).toBe('Quitar de favoritos');
     expect(localStorage.getItem('ambo.favoritos')).toContain('ejemplo/clk');
+  });
+
+  it('muestra la tabla de datos rápidos solo si la ficha tiene datos', () => {
+    expect(abrir('clk').querySelector('.datos')?.textContent).toContain('Ampollas de 5 mL');
+  });
+
+  it('sin datos rápidos no muestra la tabla', () => {
+    expect(abrir('sf').querySelector('.datos')).toBeNull();
   });
 
   it('avisa si la ficha no existe', () => {

@@ -14,7 +14,26 @@
         "suero fisiológico",
         "solución salina normal"
       ],
-      "avisos": [],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 154 y cloro 154 mEq"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 308 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica"
+        }
+      ],
       "cuerpo": [
         {
           "titulo": "Qué es",
@@ -68,6 +87,24 @@
         {
           "nivel": "precaucion",
           "texto": "Contiene calcio: no pasar junto con ceftriaxona por la misma vía. En recién nacidos, no usar con ceftriaxona ni siquiera por vías separadas."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 130, potasio 4, calcio 3, cloro 109 y lactato 28 mEq (aprox.)"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 273 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica (balanceada)"
         }
       ],
       "cuerpo": [
@@ -116,7 +153,26 @@
         "Ringer común",
         "Ringer normal"
       ],
-      "avisos": [],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 147, potasio 4, calcio 4,5 y cloro 155 mEq (aprox.)"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 309 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica"
+        }
+      ],
       "cuerpo": [
         {
           "titulo": "Qué es",
@@ -168,6 +224,24 @@
         {
           "nivel": "precaucion",
           "texto": "En el envase es casi isotónica, pero en el cuerpo la glucosa se consume y queda agua libre: riesgo de hiponatremia. No sirve para reponer volumen."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "50 g de glucosa, sin electrolitos"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 252–278 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica en el envase; hipotónica en el cuerpo"
         }
       ],
       "cuerpo": [
@@ -225,6 +299,20 @@
           "texto": "El nombre \"dextrosalina\" se usa para mezclas distintas: verificar siempre en el rótulo la concentración de dextrosa y de cloruro de sodio."
         }
       ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 154 y cloro 154 mEq, con 50 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 586 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica en el envase"
+        }
+      ],
       "cuerpo": [
         {
           "titulo": "Qué es",
@@ -276,6 +364,24 @@
         {
           "nivel": "precaucion",
           "texto": "Es hipotónica: riesgo de hiponatremia y edema cerebral. Controlar el sodio según indicación."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 77 y cloro 77 mEq"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 154 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipotónica"
         }
       ],
       "cuerpo": [
@@ -328,6 +434,24 @@
         {
           "nivel": "precaucion",
           "texto": "Es hipertónica: vigilar el sitio de punción periférica por flebitis."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "100 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 555 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -381,6 +505,24 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo (glucosa al 20 % o más). Preferir vía central: por vía periférica hay riesgo de flebitis y trombosis."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "250 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Más de 1.000 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -433,6 +575,24 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo y muy irritante: la extravasación puede dañar el tejido. Preferir vía central."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "500 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 2.775 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -487,6 +647,24 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo. Subir el sodio demasiado rápido puede causar desmielinización osmótica: respetar el ritmo indicado y los controles de sodio."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio y cloro aprox. 513 mEq"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 1.027 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -548,6 +726,24 @@
         {
           "nivel": "precaucion",
           "texto": "La extravasación puede causar isquemia y necrosis. Por vía periférica se usa diluido (1/6 M)."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentaciones",
+          "valor": "1 M (8,4 %): 1 mEq de bicarbonato y 1 mEq de sodio por mL"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "1 M: aprox. 2.000 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -602,6 +798,20 @@
         {
           "nivel": "info",
           "texto": "Es un hemoderivado: registrar el nombre comercial y el número de lote en la historia clínica."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentaciones",
+          "valor": "Al 4–5 % (iso-oncótica) y al 20–25 % (hiperoncótica)"
+        },
+        {
+          "etiqueta": "Tipo",
+          "valor": "Coloide natural (hemoderivado)"
         }
       ],
       "cuerpo": [
@@ -657,6 +867,20 @@
         {
           "nivel": "precaucion",
           "texto": "Pueden causar reacciones alérgicas graves (anafilaxia). Ante cualquier signo, detener la infusión y avisar."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Tipo",
+          "valor": "Coloide sintético"
+        },
+        {
+          "etiqueta": "Presentaciones",
+          "valor": "Gelatina succinilada y poligelina (esta última contiene calcio)"
         }
       ],
       "cuerpo": [
@@ -756,6 +980,20 @@
         {
           "nivel": "critico",
           "texto": "Nunca en bolo ni por vía IV directa: puede causar un paro cardíaco. Siempre diluido y con bomba de infusión."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 5 mL con 3 mEq de potasio por mL (ClK 3 M)"
+        },
+        {
+          "etiqueta": "Uso",
+          "valor": "Solo diluido y con bomba"
         }
       ],
       "cuerpo": [
@@ -818,6 +1056,20 @@
         {
           "nivel": "precaucion",
           "texto": "Muy irritante: la extravasación puede causar necrosis. No administrar por vía IM ni SC."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas al 10 %, de 5 o 10 mL"
+        },
+        {
+          "etiqueta": "Calcio",
+          "valor": "Aprox. 0,46–0,48 mEq por mL"
         }
       ],
       "cuerpo": [
@@ -872,6 +1124,20 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo. Por vía EV, siempre diluido y con bomba. Tener a mano gluconato de calcio, que es el antídoto."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas al 25 %"
+        },
+        {
+          "etiqueta": "Magnesio",
+          "valor": "2 mEq por mL"
         }
       ],
       "cuerpo": [
@@ -928,6 +1194,20 @@
         {
           "nivel": "critico",
           "texto": "Nunca sin diluir. Es un aditivo para preparar soluciones: no se administra directo."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas al 20 %, de 10 o 20 mL"
+        },
+        {
+          "etiqueta": "Sodio",
+          "valor": "3,4 mEq por mL"
         }
       ],
       "cuerpo": [
