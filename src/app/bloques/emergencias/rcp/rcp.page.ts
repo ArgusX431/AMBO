@@ -33,6 +33,7 @@ import {
   esLatidoDeVentilacion,
   ventilacionesHasta,
 } from '../../../core/rcp/via-aerea';
+import { EVENTOS_MANUALES, RegistroRcp, TIPOS_EVENTO, TipoEvento, describirEvento } from '../../../core/rcp/registro';
 import { MetronomoSonidoService, TonoLatido } from '../../../core/servicios/metronomo-sonido.service';
 
 /**
@@ -137,8 +138,32 @@ export class RcpPage {
     return esLatidoDeVentilacion(latido, bpm, intervalo) || esLatidoDeVentilacion(latido - 1, bpm, intervalo);
   });
 
+  /** Registro de eventos (AMBO-92). Solo en memoria. */
+  private readonly registro = new RegistroRcp();
+  private readonly versionRegistro = signal(0);
+  protected readonly eventos = computed(() => {
+    this.versionRegistro();
+    return this.registro.eventos.map((e) => ({ ...e, texto: describirEvento(e) }));
+  });
+  protected readonly botonesEvento = EVENTOS_MANUALES.map((tipo) => ({ tipo, nombre: TIPOS_EVENTO[tipo] }));
+
+  anotar(tipo: TipoEvento): void {
+    if (this.registro.anotar(tipo, this.ahora())) this.versionRegistro.update((v) => v + 1);
+  }
+
+  deshacerEvento(): void {
+    this.registro.deshacer();
+    this.versionRegistro.update((v) => v + 1);
+  }
+
+  protected cantidad(tipo: TipoEvento): number {
+    this.versionRegistro();
+    return this.registro.cantidad(tipo);
+  }
+
   alternarViaAerea(): void {
     this.viaAerea.set(!this.viaAerea());
+    if (this.viaAerea() && this.metronomo.funcionando()) this.anotar('via-aerea');
     const siguiente = this.metronomo.latido() + 1;
     this.inicioViaAerea.set(siguiente);
     this.inicioCiclo.set(siguiente);
@@ -157,9 +182,12 @@ export class RcpPage {
     if (this.metronomo.funcionando()) {
       this.metronomo.detener();
       this.detenerReloj();
+      this.anotar('fin');
       return;
     }
     this.inicioMs = this.ahora();
+    this.registro.iniciar(this.inicioMs);
+    this.versionRegistro.update((v) => v + 1);
     this.transcurrido.set(0);
     this.detenerReloj();
     this.reloj = setInterval(() => this.actualizarTiempo(), 500);

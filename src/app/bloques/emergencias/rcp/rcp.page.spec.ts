@@ -172,6 +172,22 @@ describe('RcpPage', () => {
       expect(texto('.texto-via-aerea')).toContain('cada 2 a 3 segundos');
     });
 
+    it('el registro anota el inicio y cada evento con su hora', () => {
+      let reloj = new Date(2026, 11, 1, 10, 0, 0).getTime();
+      pagina.ahora = () => reloj;
+      pagina.alternarMetronomo();
+      reloj += 120_000;
+      pagina.anotar('ritmo');
+      reloj += 15_000;
+      pagina.anotar('descarga');
+      fixture.detectChanges();
+      const lineas = Array.from(fixture.nativeElement.querySelectorAll('.lista-eventos li')).map((li) =>
+        (li as HTMLElement).textContent?.trim(),
+      );
+      expect(lineas).toEqual(['10:00:00 (00:00) Inicio de RCP', '10:02:00 (02:00) Control de ritmo', '10:02:15 (02:15) Descarga']);
+      expect(texto('.evento[data-tipo="descarga"]')).toContain('(1)');
+    });
+
     it('cambiar entre escenarios con la misma relación no corta el ciclo', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
       pagina.alternarMetronomo(); // adulto 1: 30:2

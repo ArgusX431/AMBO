@@ -129,6 +129,31 @@
     }
   </section>
 
+  @if (metronomo.funcionando()) {
+    <section class="registro" aria-labelledby="titulo-registro">
+      <h2 class="pregunta" id="titulo-registro">Registro de eventos</h2>
+      <div class="botones-evento">
+        @for (b of botonesEvento; track b.tipo) {
+          <ion-button class="evento" [attr.data-tipo]="b.tipo" fill="outline" size="small" (click)="anotar(b.tipo)">
+            {{ b.nombre }}
+            @if (cantidad(b.tipo) > 0) {
+              <span class="cuenta">&nbsp;({{ cantidad(b.tipo) }})</span>
+            }
+          </ion-button>
+        }
+      </div>
+      <ol class="lista-eventos" aria-live="polite">
+        @for (e of eventos(); track $index) {
+          <li>{{ e.texto }}</li>
+        }
+      </ol>
+      @if (eventos().length > 1) {
+        <ion-button class="deshacer" fill="clear" size="small" (click)="deshacerEvento()">Deshacer el último</ion-button>
+      }
+      <p class="nota-registro">Solo se anota el tipo de evento y la hora. No se guarda ningún dato del paciente.</p>
+    </section>
+  }
+
   <app-aviso nivel="precaucion">
     Contenido pendiente de revisión. Seguí siempre el protocolo de tu institución.
   </app-aviso>
