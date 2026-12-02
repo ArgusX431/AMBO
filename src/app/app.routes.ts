@@ -5,6 +5,7 @@ export const routes: Routes = [
   { path: 'calculos', loadComponent: () => import('./bloques/calculos/calculos.page').then((m) => m.CalculosPage) },
   { path: 'calculos/ml-h', loadComponent: () => import('./bloques/calculos/ml-h/ml-h.page').then((m) => m.MlHPage) },
   { path: 'calculos/gotas-min', loadComponent: () => import('./bloques/calculos/gotas-min/gotas-min.page').then((m) => m.GotasMinPage) },
+  { path: 'calculos/microgotas-min', loadComponent: () => import('./bloques/calculos/microgotas-min/microgotas-min.page').then((m) => m.MicrogotasMinPage) },
   { path: 'medicacion', loadComponent: () => import('./bloques/medicacion/medicacion.page').then((m) => m.MedicacionPage) },
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },

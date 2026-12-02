@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { calcularGotasMin, calcularMlHora } from './goteo';
+import { calcularGotasMin, calcularMicrogotasMin, calcularMlHora } from './goteo';
 
 describe('calcularMlHora', () => {
   it('1000 ml en 8 h son 125 ml/h, con la fórmula', () => {
@@ -51,5 +51,22 @@ describe('calcularGotasMin', () => {
   it('no acepta un factor vacío o en cero', () => {
     expect(calcularGotasMin('500', '8', '').ok).toBe(false);
     expect(calcularGotasMin('500', '8', '0').ok).toBe(false);
+  });
+});
+
+describe('calcularMicrogotasMin', () => {
+  it('500 ml en 8 h con 60 microgotas/ml: 62,5 y redondeado 63', () => {
+    const calculo = calcularMicrogotasMin('500', '8');
+    expect(calculo.ok).toBe(true);
+    if (!calculo.ok) return;
+    expect(calculo.resultado.texto).toBe('62,5');
+    expect(calculo.resultado.redondeado?.valor).toBe(63);
+    expect(calculo.resultado.unidad).toBe('microgotas/min');
+  });
+
+  it('con microgotero, las microgotas/min dan igual que los ml/h', () => {
+    const micro = calcularMicrogotasMin('750', '6');
+    const mlh = calcularMlHora('750', '6');
+    expect(micro.ok && mlh.ok && micro.resultado.valor === mlh.resultado.valor).toBe(true);
   });
 });
