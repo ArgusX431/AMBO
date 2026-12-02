@@ -18,6 +18,7 @@ describe('VistaFichaPage', () => {
         id: 'clk',
         modulo: 'medicacion',
         titulo: 'Cloruro de potasio',
+        altoRiesgo: true,
         sinonimos: ['KCl'],
         avisos: [{ nivel: 'critico', texto: 'Nunca en bolo.' }],
         datos: [{ etiqueta: 'Presentación', valor: 'Ampollas de 5 mL' }],
@@ -142,6 +143,16 @@ describe('VistaFichaPage', () => {
       .map((e) => router.serializeUrl(e.injector.get(RouterLink).urlTree!));
     expect(urls).toContain('/calculos/gotas-min?volumen=500&solucion=Soluci%C3%B3n%20fisiol%C3%B3gica');
     expect(urls).toContain('/calculos/balance-hidrico?tipo=parenteral&ml=500&detalle=Soluci%C3%B3n%20fisiol%C3%B3gica');
+  });
+
+  it('un medicamento de alto riesgo muestra primero el aviso destacado de doble chequeo', () => {
+    const avisos = abrir('clk').querySelectorAll('app-aviso');
+    expect(avisos[0].classList).toContain('aviso-alto-riesgo');
+    expect(avisos[0].textContent).toContain('doble chequeo');
+  });
+
+  it('las fichas comunes no muestran el aviso de alto riesgo', () => {
+    expect(abrir('sf').querySelector('.aviso-alto-riesgo')).toBeNull();
   });
 
   it('las fichas que no son soluciones no muestran esos botones', () => {

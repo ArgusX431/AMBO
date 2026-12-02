@@ -30,6 +30,9 @@
       <p class="sinonimos">También: {{ f.sinonimos.join(' · ') }}</p>
     }
 
+    @if (f.altoRiesgo) {
+      <app-aviso class="aviso-alto-riesgo" [nivel]="avisoAltoRiesgo.nivel">{{ avisoAltoRiesgo.texto }}</app-aviso>
+    }
     @for (aviso of f.avisos; track $index) {
       <app-aviso [nivel]="aviso.nivel">{{ aviso.texto }}</app-aviso>
     }

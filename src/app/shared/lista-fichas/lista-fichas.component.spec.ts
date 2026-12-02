@@ -16,7 +16,7 @@ describe('ListaFichasComponent', () => {
     fichas: [
       { id: 'sf', modulo: 'medicacion', titulo: 'Solución fisiológica', sinonimos: ['SF'], avisos: [],
         cuerpo: [], fuente: 'Prueba', autor: 'Test', revisor: null, fecha: '2026-11-30', version: 1 },
-      { id: 'clk', modulo: 'medicacion', titulo: 'Cloruro de potasio', sinonimos: ['KCl'], avisos: [],
+      { id: 'clk', modulo: 'medicacion', titulo: 'Cloruro de potasio', sinonimos: ['KCl'], avisos: [], altoRiesgo: true,
         cuerpo: [], fuente: 'Prueba', autor: 'Test', revisor: null, fecha: '2026-11-30', version: 1 },
     ],
   };
@@ -43,6 +43,13 @@ describe('ListaFichasComponent', () => {
   it('muestra todas las fichas del paquete que recibe', () => {
     const fixture = crear();
     expect(fixture.nativeElement.querySelectorAll('ion-item').length).toBe(2);
+  });
+
+  it('marca con una etiqueta los medicamentos de alto riesgo', () => {
+    const fixture = crear();
+    const etiquetas = fixture.nativeElement.querySelectorAll('.etiqueta-alto-riesgo');
+    expect(etiquetas.length).toBe(1);
+    expect(etiquetas[0].closest('ion-item').textContent).toContain('Cloruro de potasio');
   });
 
   it('al buscar muestra solo las que coinciden', () => {

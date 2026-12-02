@@ -503,6 +503,7 @@
       "modulo": "medicacion",
       "titulo": "Dextrosa 25 %",
       "categoria": "Soluciones hipertónicas",
+      "altoRiesgo": true,
       "sinonimos": [
         "Dx 25 %",
         "D25",
@@ -573,6 +574,7 @@
       "modulo": "medicacion",
       "titulo": "Dextrosa 50 %",
       "categoria": "Soluciones hipertónicas",
+      "altoRiesgo": true,
       "sinonimos": [
         "Dx 50 %",
         "D50",
@@ -646,6 +648,7 @@
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 3 % (salina hipertónica)",
       "categoria": "Soluciones hipertónicas",
+      "altoRiesgo": true,
       "sinonimos": [
         "NaCl 3 %",
         "ClNa 3 %",
@@ -982,6 +985,7 @@
       "modulo": "medicacion",
       "titulo": "Cloruro de potasio concentrado",
       "categoria": "Electrolitos concentrados",
+      "altoRiesgo": true,
       "sinonimos": [
         "ClK",
         "KCl",
@@ -1127,6 +1131,7 @@
       "modulo": "medicacion",
       "titulo": "Sulfato de magnesio",
       "categoria": "Electrolitos concentrados",
+      "altoRiesgo": true,
       "sinonimos": [
         "MgSO4",
         "sulfato de Mg",
@@ -1196,6 +1201,7 @@
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 20 % (ampollas)",
       "categoria": "Electrolitos concentrados",
+      "altoRiesgo": true,
       "sinonimos": [
         "ClNa 20 %",
         "NaCl 20 %",

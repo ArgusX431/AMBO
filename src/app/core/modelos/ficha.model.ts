@@ -35,6 +35,8 @@ export interface Ficha {
   /** Datos rápidos que se muestran en una tabla arriba del cuerpo (composición, presentación...). Opcional. */
   datos?: DatoFicha[];
   cuerpo: SeccionFicha[];
+  /** Medicamento de alto riesgo (AMBO-121): muestra la etiqueta y el aviso de doble chequeo. */
+  altoRiesgo?: boolean;
   /** Si es una solución que se puede pasar a la calculadora de goteo y al balance (AMBO-64). */
   usarEnCalculos?: boolean;
   fuente: string;

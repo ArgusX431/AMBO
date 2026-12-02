@@ -223,3 +223,17 @@ describe('Soluciones para calculadora y balance (AMBO-64)', () => {
     for (const f of fichas.filter((x) => x.categoria === 'Electrolitos concentrados')) expect(f.usarEnCalculos).toBeUndefined();
   });
 });
+
+describe('Alto riesgo (AMBO-121)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas;
+
+  it('los electrolitos concentrados, la glucosa al 25 y 50 % y el NaCl 3 % están marcados como alto riesgo', () => {
+    for (const id of ['elec-clk', 'elec-nacl-20', 'elec-sulfato-magnesio', 'sol-dx-25', 'sol-dx-50', 'sol-nacl-3']) {
+      expect(fichas.find((f) => f.id === id)?.altoRiesgo, id).toBe(true);
+    }
+  });
+
+  it('la solución fisiológica no es de alto riesgo', () => {
+    expect(fichas.find((f) => f.id === 'sol-sf-09')?.altoRiesgo).toBeUndefined();
+  });
+});
