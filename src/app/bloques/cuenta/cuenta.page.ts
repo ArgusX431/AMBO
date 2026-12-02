@@ -1,16 +1,45 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonMenuButton } from '@ionic/angular';
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import {
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonIcon,
+  IonItem,
+  IonLabel,
+  IonList,
+  IonListHeader,
+  IonMenuButton,
+  IonRouterLink,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { addIcons } from 'ionicons';
+import { documentTextOutline, shieldCheckmarkOutline } from 'ionicons/icons';
 
+/** Documento legal que se lista en esta pantalla. */
+interface EnlaceLegal {
+  id: string;
+  titulo: string;
+  icono: string;
+}
+
+/** Bloque 14: cuenta y privacidad. Por ahora, los documentos legales. */
 @Component({
   selector: 'app-cuenta',
   templateUrl: './cuenta.page.html',
   styleUrls: ['./cuenta.page.scss'],
-  imports: [IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
+  imports: [
+    RouterLink, IonRouterLink, IonHeader, IonToolbar, IonButtons, IonMenuButton, IonTitle, IonContent,
+    IonList, IonListHeader, IonItem, IonIcon, IonLabel,
+  ],
 })
-export class CuentaPage implements OnInit {
-  constructor() {}
+export class CuentaPage {
+  protected readonly documentos: EnlaceLegal[] = [
+    { id: 'privacidad', titulo: 'Política de privacidad', icono: 'shield-checkmark-outline' },
+  ];
 
-  ngOnInit() {}
+  constructor() {
+    addIcons({ shieldCheckmarkOutline, documentTextOutline });
+  }
 }

@@ -1,0 +1,30 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuenta" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ documento()?.titulo ?? 'Documento' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (documento(); as d) {
+    <h1>{{ d.titulo }}</h1>
+    <p class="version">Versión {{ d.version }} · {{ formatearFecha(d.fecha) }}</p>
+    <p class="resumen"><strong>En resumen:</strong> {{ d.resumen }}</p>
+    @for (seccion of d.secciones; track seccion.titulo) {
+      <section class="seccion">
+        <h2>{{ seccion.titulo }}</h2>
+        @for (parrafo of seccion.parrafos; track $index) {
+          <p>{{ parrafo }}</p>
+        }
+      </section>
+    }
+  } @else {
+    <p class="ion-padding">No se encontró el documento.</p>
+  }
+</ion-content>

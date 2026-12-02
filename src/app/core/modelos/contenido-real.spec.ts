@@ -6,6 +6,8 @@ import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
+import legal from '../../../assets/legal/legal.json';
+import { PaqueteLegal } from './legal.model';
 import { PaqueteChecklists } from './checklist.model';
 import { PaqueteEscalas } from './escala.model';
 import { calcularPuntaje } from '../utilidades/puntaje-escala';
@@ -155,4 +157,22 @@ describe('Listas de control reales (assets/checklists/checklists.json)', () => {
     expect(textos).not.toMatch(/\d+\s*(mg|mcg|ml|UI)\b/i);
     expect(textos).toContain('listado del servicio');
   });
+});
+
+describe('Documentos legales (assets/legal/legal.json)', () => {
+  const paquete = legal as unknown as PaqueteLegal;
+
+  it('tiene la política de privacidad', () => {
+    expect(paquete.documentos.map((d) => d.id)).toContain('privacidad');
+  });
+
+  for (const doc of paquete.documentos) {
+    it(`${doc.id}: tiene versión, fecha válida, resumen y secciones con texto`, () => {
+      expect(doc.version).toBeGreaterThanOrEqual(1);
+      expect(doc.fecha).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(doc.resumen.trim()).not.toBe('');
+      expect(doc.secciones.length).toBeGreaterThan(0);
+      expect(doc.secciones.every((s) => s.titulo.trim() !== '' && s.parrafos.length > 0)).toBe(true);
+    });
+  }
 });

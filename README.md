@@ -82,6 +82,7 @@ docs/           documentación del contenido y de accesibilidad
 - [Cómo trabajamos](CONTRIBUTING.md)
 - [Licencias de contenido externo](LICENCIAS.md)
 - [Modelo de contenido de las fichas](docs/modelo-de-contenido.md)
+- [Política de privacidad](docs/legal/privacidad.md)
 
 ## Contenido clínico
 
