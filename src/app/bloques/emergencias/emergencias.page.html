@@ -23,5 +23,12 @@
         <p>Lista para tildar al inicio del turno</p>
       </ion-label>
     </ion-item>
+    <ion-list-header><ion-label>Algoritmos resumidos</ion-label></ion-list-header>
+    @for (a of algoritmos; track a.id) {
+      <ion-item button detail [routerLink]="['/ficha', 'emergencias', a.id]" class="algoritmo">
+        <ion-icon name="git-branch-outline" slot="start" aria-hidden="true"></ion-icon>
+        <ion-label>{{ a.titulo }}</ion-label>
+      </ion-item>
+    }
   </ion-list>
 </ion-content>
