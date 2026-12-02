@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { calcularMlHora } from './goteo';
+import { calcularGotasMin, calcularMlHora } from './goteo';
 
 describe('calcularMlHora', () => {
   it('1000 ml en 8 h son 125 ml/h, con la fórmula', () => {
@@ -29,5 +29,27 @@ describe('calcularMlHora', () => {
     expect(calculo.ok).toBe(false);
     if (calculo.ok) return;
     expect(Object.keys(calculo.errores)).toEqual(['horas']);
+  });
+});
+
+describe('calcularGotasMin', () => {
+  it('500 ml en 8 h con 20 gotas/ml: 20,8 y redondeado 21 gotas/min', () => {
+    const calculo = calcularGotasMin('500', '8', '20');
+    expect(calculo.ok).toBe(true);
+    if (!calculo.ok) return;
+    expect(calculo.resultado.texto).toBe('20,8');
+    expect(calculo.resultado.redondeado?.valor).toBe(21);
+    expect(calculo.resultado.unidad).toBe('gotas/min');
+  });
+
+  it('el factor de goteo se puede cambiar', () => {
+    const calculo = calcularGotasMin('500', '8', '15');
+    expect(calculo.ok && calculo.resultado.texto).toBe('15,6');
+    expect(calculo.ok && calculo.resultado.redondeado?.valor).toBe(16);
+  });
+
+  it('no acepta un factor vacío o en cero', () => {
+    expect(calcularGotasMin('500', '8', '').ok).toBe(false);
+    expect(calcularGotasMin('500', '8', '0').ok).toBe(false);
   });
 });

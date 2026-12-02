@@ -1,0 +1,48 @@
+import { Component, computed, signal } from '@angular/core';
+import {
+  IonBackButton,
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonInput,
+  IonItem,
+  IonLabel,
+  IonList,
+  IonSegment,
+  IonSegmentButton,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { calcularGotasMin } from '../../../core/calculos/goteo';
+import { valorDe } from '../../../core/utilidades/campos';
+import { FormulaPasosComponent } from '../../../shared/formula-pasos/formula-pasos.component';
+
+type Campo = 'volumen' | 'horas' | 'factor';
+
+/** Calculadora de gotas/min con macrogotero (AMBO-47). */
+@Component({
+  selector: 'app-gotas-min',
+  templateUrl: './gotas-min.page.html',
+  styleUrls: ['../calculadora.scss'],
+  imports: [
+    IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonList, IonItem, IonInput,
+    IonSegment, IonSegmentButton, IonLabel, FormulaPasosComponent,
+  ],
+})
+export class GotasMinPage {
+  readonly volumen = signal('');
+  readonly horas = signal('');
+  /** Macrogotero habitual: 20 gotas/ml. */
+  readonly factor = signal('20');
+
+  protected readonly factoresHabituales = ['10', '15', '20'];
+  protected readonly calculo = computed(() => calcularGotasMin(this.volumen(), this.horas(), this.factor()));
+  protected readonly algoEscrito = computed(() => this.volumen() !== '' || this.horas() !== '');
+  protected readonly valorDe = valorDe;
+
+  protected error(campo: Campo): string | null {
+    const calculo = this.calculo();
+    if (calculo.ok || this[campo]() === '') return null;
+    return calculo.errores[campo] ?? null;
+  }
+}

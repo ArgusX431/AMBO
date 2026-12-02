@@ -1,0 +1,55 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/calculos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Gotas por minuto</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-list>
+    <div class="campo">
+      <ion-item>
+        <ion-input id="campo-volumen" label="Volumen a pasar (ml)" label-placement="stacked" inputmode="decimal"
+          placeholder="Ej.: 500" [value]="volumen()" (ionInput)="volumen.set(valorDe($event))"></ion-input>
+      </ion-item>
+      @if (error('volumen'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+    <div class="campo">
+      <ion-item>
+        <ion-input id="campo-horas" label="Tiempo (horas)" label-placement="stacked" inputmode="decimal"
+          placeholder="Ej.: 8" [value]="horas()" (ionInput)="horas.set(valorDe($event))"></ion-input>
+      </ion-item>
+      @if (error('horas'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+    <div class="campo">
+      <p class="nota" id="titulo-factor">Factor de goteo del equipo (gotas/ml)</p>
+      <ion-segment aria-labelledby="titulo-factor" [value]="factor()" (ionChange)="factor.set(valorDe($event))">
+        @for (f of factoresHabituales; track f) {
+          <ion-segment-button [value]="f"><ion-label>{{ f }}</ion-label></ion-segment-button>
+        }
+      </ion-segment>
+      <ion-item>
+        <ion-input id="campo-factor" label="Otro factor" label-placement="stacked" inputmode="decimal"
+          [value]="factor()" (ionInput)="factor.set(valorDe($event))"></ion-input>
+      </ion-item>
+      @if (error('factor'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+  </ion-list>
+
+  @if (calculo(); as c) {
+    @if (c.ok) {
+      <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
+    } @else if (!algoEscrito()) {
+      <p class="completar">Completá el volumen y el tiempo para ver el resultado.</p>
+    }
+  }
+  <p class="nota">El factor está impreso en el envase del equipo de venoclisis.</p>
+</ion-content>
