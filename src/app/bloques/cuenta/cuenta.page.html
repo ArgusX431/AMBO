@@ -7,6 +7,14 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-list-header><ion-label>Documentos</ion-label></ion-list-header>
+    @for (d of documentos; track d.id) {
+      <ion-item button detail [routerLink]="['/legal', d.id]" class="documento">
+        <ion-icon slot="start" [name]="d.icono" aria-hidden="true"></ion-icon>
+        <ion-label>{{ d.titulo }}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
 </ion-content>

@@ -26,5 +26,6 @@ export const routes: Routes = [
   { path: 'buscar', loadComponent: () => import('./shared/busqueda-global/busqueda-global.page').then((m) => m.BusquedaGlobalPage) },
   { path: 'checklist/:id', loadComponent: () => import('./shared/vista-checklist/vista-checklist.page').then((m) => m.VistaChecklistPage) },
   { path: 'escala/:id', loadComponent: () => import('./shared/vista-escala/vista-escala.page').then((m) => m.VistaEscalaPage) },
+  { path: 'legal/:id', loadComponent: () => import('./shared/vista-legal/vista-legal.page').then((m) => m.VistaLegalPage) },
   { path: 'ficha/:paquete/:id', loadComponent: () => import('./shared/vista-ficha/vista-ficha.page').then((m) => m.VistaFichaPage) },
 ];
