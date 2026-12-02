@@ -12,6 +12,7 @@ export const routes: Routes = [
   { path: 'calculos/balance-hidrico', loadComponent: () => import('./bloques/calculos/balance-hidrico/balance-hidrico.page').then((m) => m.BalanceHidricoPage) },
   { path: 'medicacion', loadComponent: () => import('./bloques/medicacion/medicacion.page').then((m) => m.MedicacionPage) },
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
+  { path: 'valoracion/frecuencias', loadComponent: () => import('./bloques/valoracion/frecuencias/frecuencias.page').then((m) => m.FrecuenciasPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },
   { path: 'laboratorio', loadComponent: () => import('./bloques/laboratorio/laboratorio.page').then((m) => m.LaboratorioPage) },
   { path: 'patologias', loadComponent: () => import('./bloques/patologias/patologias.page').then((m) => m.PatologiasPage) },
@@ -27,7 +28,9 @@ export const routes: Routes = [
   { path: 'favoritos', loadComponent: () => import('./shared/favoritos/favoritos.page').then((m) => m.FavoritosPage) },
   { path: 'buscar', loadComponent: () => import('./shared/busqueda-global/busqueda-global.page').then((m) => m.BusquedaGlobalPage) },
   { path: 'checklist/:id', loadComponent: () => import('./shared/vista-checklist/vista-checklist.page').then((m) => m.VistaChecklistPage) },
+  { path: 'tabla/:id', loadComponent: () => import('./shared/vista-tabla/vista-tabla.page').then((m) => m.VistaTablaPage) },
   { path: 'escala/:id', loadComponent: () => import('./shared/vista-escala/vista-escala.page').then((m) => m.VistaEscalaPage) },
   { path: 'legal/:id', loadComponent: () => import('./shared/vista-legal/vista-legal.page').then((m) => m.VistaLegalPage) },
+  { path: 'bandeja/:id', loadComponent: () => import('./shared/vista-bandeja/vista-bandeja.page').then((m) => m.VistaBandejaPage) },
   { path: 'ficha/:paquete/:id', loadComponent: () => import('./shared/vista-ficha/vista-ficha.page').then((m) => m.VistaFichaPage) },
 ];

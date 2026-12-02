@@ -1,4 +1,5 @@
 import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import {
   IonBackButton,
   IonButton,
@@ -6,6 +7,10 @@ import {
   IonContent,
   IonHeader,
   IonIcon,
+  IonLabel,
+  IonRouterLink,
+  IonSegment,
+  IonSegmentButton,
   IonSpinner,
   IonTitle,
   IonToolbar,
@@ -19,6 +24,7 @@ import { FavoritosService } from '../../core/servicios/favoritos.service';
 import { armarEnlaceReporte } from '../../core/utilidades/enlace-reporte';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
 import { AvisoComponent } from '../aviso/aviso.component';
+import { AVISO_ALTO_RIESGO } from '../../core/modelos/alto-riesgo';
 
 /** Muestra una ficha completa: avisos, contenido y respaldo. Ruta: /ficha/:paquete/:id */
 @Component({
@@ -36,9 +42,25 @@ import { AvisoComponent } from '../aviso/aviso.component';
     IonSpinner,
     IonButton,
     IonIcon,
+    IonSegment,
+    IonSegmentButton,
+    IonLabel,
+    RouterLink,
+    IonRouterLink,
   ],
 })
 export class VistaFichaPage implements OnInit {
+  protected readonly avisoAltoRiesgo = AVISO_ALTO_RIESGO;
+
+  /** Volúmenes de frasco para pasar la solución a la calculadora o al balance (AMBO-64). */
+  protected readonly volumenes = ['100', '250', '500', '1000'];
+  readonly volumenElegido = signal('500');
+
+  elegirVolumen(evento: Event): void {
+    const valor = String((evento as CustomEvent<{ value?: unknown }>).detail?.value ?? '');
+    if (this.volumenes.includes(valor)) this.volumenElegido.set(valor);
+  }
+
   private readonly contenido = inject(ContenidoService);
   private readonly favoritos = inject(FavoritosService);
 

@@ -1,0 +1,59 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="volverA()" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ tabla()?.titulo ?? 'Tabla' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding">
+      <ion-spinner></ion-spinner>
+    </div>
+  } @else if (tabla(); as t) {
+    <h1>{{ t.titulo }}</h1>
+    <p class="descripcion">{{ t.descripcion }}</p>
+    @for (aviso of t.avisos; track $index) {
+      <app-aviso [nivel]="aviso.nivel">{{ aviso.texto }}</app-aviso>
+    }
+
+    <app-tabla [tabla]="t"></app-tabla>
+
+    @if (t.notas.length) {
+      <section class="notas">
+        <h2>Para tener en cuenta</h2>
+        <ul>
+          @for (nota of t.notas; track $index) {
+            <li>{{ nota }}</li>
+          }
+        </ul>
+      </section>
+    }
+
+    <section class="respaldo">
+      <h2>Respaldo</h2>
+      <dl>
+        <dt>Fuente</dt>
+        <dd>{{ t.fuente }}</dd>
+        <dt>Redactó</dt>
+        <dd>{{ t.autor }}</dd>
+        <dt>Revisó</dt>
+        <dd>
+          @if (t.revisor) {
+            {{ t.revisor }}
+          } @else {
+            <span class="pendiente">Pendiente de revisión</span>
+          }
+        </dd>
+        <dt>Última revisión</dt>
+        <dd>{{ formatearFecha(t.fecha) }}</dd>
+        <dt>Versión</dt>
+        <dd>{{ t.version }}</dd>
+      </dl>
+    </section>
+  } @else {
+    <p class="ion-padding">No se encontró la tabla.</p>
+  }
+</ion-content>

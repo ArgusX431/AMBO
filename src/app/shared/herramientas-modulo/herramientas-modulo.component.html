@@ -1,0 +1,14 @@
+@if (herramientas().length) {
+  <ion-list class="herramientas-modulo">
+    <ion-list-header><ion-label>Tablas y listas</ion-label></ion-list-header>
+    @for (h of herramientas(); track h.ruta.join('/')) {
+      <ion-item button detail [routerLink]="h.ruta" class="herramienta-modulo">
+        <ion-icon slot="start" [name]="h.icono" aria-hidden="true"></ion-icon>
+        <ion-label>
+          <h2>{{ h.titulo }}</h2>
+          <p>{{ h.descripcion }}</p>
+        </ion-label>
+      </ion-item>
+    }
+  </ion-list>
+}

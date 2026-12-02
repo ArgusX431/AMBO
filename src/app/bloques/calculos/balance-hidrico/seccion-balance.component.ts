@@ -1,4 +1,4 @@
-import { Component, computed, inject, input, signal } from '@angular/core';
+import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
 import {
   IonButton,
   IonIcon,
@@ -25,10 +25,12 @@ import { formatearNumero } from '../../../core/utilidades/numeros';
   styleUrls: ['../calculadora.scss'],
   imports: [IonList, IonListHeader, IonItem, IonLabel, IonNote, IonSelect, IonSelectOption, IonInput, IonButton, IonIcon],
 })
-export class SeccionBalanceComponent {
+export class SeccionBalanceComponent implements OnInit {
   private readonly balance = inject(BalanceService);
 
   readonly clase = input.required<ClaseMovimiento>();
+  /** Datos para precargar el formulario (desde una ficha de solución). */
+  readonly precarga = input<{ tipo?: string; ml?: string; detalle?: string } | null>(null);
 
   protected readonly tipos = computed(() => TIPOS[this.clase()]);
   protected readonly titulo = computed(() => (this.clase() === 'ingreso' ? 'Ingresos' : 'Egresos'));
@@ -48,6 +50,14 @@ export class SeccionBalanceComponent {
 
   constructor() {
     addIcons({ trashOutline });
+  }
+
+  ngOnInit(): void {
+    const datos = this.precarga();
+    if (!datos) return;
+    if (datos.tipo && this.tipos().some((t) => t.id === datos.tipo)) this.tipo.set(datos.tipo);
+    if (datos.ml) this.ml.set(datos.ml);
+    if (datos.detalle) this.detalle.set(datos.detalle);
   }
 
   agregar(): void {

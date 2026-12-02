@@ -1,4 +1,4 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, OnInit, computed, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import {
   IonBackButton,
@@ -32,7 +32,11 @@ type Campo = 'volumen' | 'horas' | 'factor';
     IonSegment, IonSegmentButton, IonLabel, FormulaPasosComponent, IonButton, RouterLink, IonRouterLink,
   ],
 })
-export class GotasMinPage {
+export class GotasMinPage implements OnInit {
+  /** Desde una ficha de solución (?volumen=500&solucion=...). */
+  readonly volumenInicial = input<string | undefined>(undefined, { alias: 'volumen' });
+  readonly solucion = input<string | undefined>(undefined);
+
   readonly volumen = signal('');
   readonly horas = signal('');
   /** Macrogotero habitual: 20 gotas/ml. */
@@ -47,5 +51,10 @@ export class GotasMinPage {
     const calculo = this.calculo();
     if (calculo.ok || this[campo]() === '') return null;
     return calculo.errores[campo] ?? null;
+  }
+
+  ngOnInit(): void {
+    const volumen = this.volumenInicial();
+    if (volumen) this.volumen.set(volumen);
   }
 }

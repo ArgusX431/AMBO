@@ -15,6 +15,15 @@
   } @else {
     <ion-list>
       <ion-list-header>
+        <ion-label>Herramientas</ion-label>
+      </ion-list-header>
+      <ion-item button detail routerLink="/valoracion/frecuencias" class="herramienta" id="item-frecuencias">
+        <ion-label>
+          <h2>Contador de frecuencia respiratoria y cardíaca</h2>
+          <p>Tocá con cada respiración o latido durante 15, 30 o 60 segundos</p>
+        </ion-label>
+      </ion-item>
+      <ion-list-header>
         <ion-label>Escalas</ion-label>
       </ion-list-header>
       @for (e of escalas(); track e.id) {

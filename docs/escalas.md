@@ -15,7 +15,7 @@ El molde en TypeScript está en `src/app/core/modelos/escala.model.ts`, y la cue
 | `sinonimos` | Otras formas de buscarla |
 | `modulo` | Bloque donde aparece (por ahora, `valoracion`) |
 | `descripcion` | Una o dos líneas: qué evalúa y cómo se puntúa |
-| `items` | Lista de ítems. Cada uno tiene `id`, `titulo`, `ayuda` (opcional) y `opciones` |
+| `items` | Lista de ítems. Cada uno tiene `id`, `titulo`, `ayuda` (opcional), `abreviatura` (opcional, para mostrar subtotales como "O4 V5 M6") y `opciones` |
 | `items[].opciones` | Lista de `{ "texto": "...", "puntos": 2 }`. Se elige una sola por ítem |
 | `interpretacion` | Rangos `{ "desde": 0, "hasta": 3, "texto": "...", "nivel": "critico" }`. Incluyen los extremos y tienen que cubrir todos los puntajes posibles sin huecos ni superposiciones |
 | `notas` | Aclaraciones de uso que se muestran debajo del resultado |
