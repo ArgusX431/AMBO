@@ -5,24 +5,34 @@ import {
   IonButtons,
   IonContent,
   IonHeader,
+  IonInput,
+  IonItem,
   IonLabel,
   IonSegment,
   IonSegmentButton,
   IonTitle,
   IonToolbar,
 } from '@ionic/angular';
-import { MedicionGoteo, VENTANAS_MEDICION, VentanaMedicion, calcularGoteoMedido } from '../../../core/calculos/contador-goteo';
+import {
+  MedicionGoteo,
+  VENTANAS_MEDICION,
+  VentanaMedicion,
+  calcularGoteoMedido,
+  compararGoteo,
+} from '../../../core/calculos/contador-goteo';
+import { leerNumero } from '../../../core/utilidades/numeros';
+import { VibracionService } from '../../../core/servicios/vibracion.service';
 import { valorDe } from '../../../core/utilidades/campos';
 import { FormulaPasosComponent } from '../../../shared/formula-pasos/formula-pasos.component';
 
-/** Contador de goteo con toques (AMBO-51). */
+/** Contador de goteo con toques (AMBO-51) y comparación con el goteo indicado (AMBO-52). */
 @Component({
   selector: 'app-contador-goteo',
   templateUrl: './contador-goteo.page.html',
   styleUrls: ['../calculadora.scss', './contador-goteo.page.scss'],
   imports: [
     IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSegment, IonSegmentButton, IonLabel,
-    IonButton, FormulaPasosComponent,
+    IonButton, IonItem, IonInput, FormulaPasosComponent,
   ],
 })
 export class ContadorGoteoPage {
@@ -46,6 +56,16 @@ export class ContadorGoteoPage {
     return e.terminada ? calcularGoteoMedido(e.toques, e.transcurrido) : null;
   });
 
+  /** Goteo indicado, en gotas/min (opcional). */
+  readonly objetivo = signal('');
+  protected readonly comparacion = computed(() => {
+    const calculo = this.calculo();
+    const objetivo = leerNumero(this.objetivo());
+    return calculo?.ok && objetivo !== null ? compararGoteo(calculo.resultado.valor, objetivo) : null;
+  });
+  protected readonly valorDe = valorDe;
+
+  private readonly vibracion = inject(VibracionService);
   private temporizador: ReturnType<typeof setInterval> | null = null;
 
   constructor() {
@@ -84,8 +104,10 @@ export class ContadorGoteoPage {
     this.refrescar();
   }
 
-  /** Para que AMBO-52 agregue la vibración. */
-  protected alContar(): void {}
+  /** Cada toque vibra (si el teléfono lo permite). */
+  protected alContar(): void {
+    this.vibracion.vibrar(30);
+  }
 
   refrescar(): void {
     this.instante.update((n) => n + 1);

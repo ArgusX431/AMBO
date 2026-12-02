@@ -1,6 +1,7 @@
-import { describe, it, expect, beforeEach } from 'vitest';
+import { describe, it, expect, beforeEach, vi } from 'vitest';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { ContadorGoteoPage } from './contador-goteo.page';
+import { VibracionService } from '../../../core/servicios/vibracion.service';
 
 describe('ContadorGoteoPage', () => {
   let fixture: ComponentFixture<ContadorGoteoPage>;
@@ -39,6 +40,31 @@ describe('ContadorGoteoPage', () => {
     fixture.detectChanges();
     expect(pantalla().querySelector('.toques')?.textContent).toBe('1');
     expect(zona().className).not.toBe(claseAntes);
+    pagina.reiniciar();
+  });
+
+  it('con el goteo indicado muestra la diferencia', () => {
+    pagina.objetivo.set('15');
+    pagina.iniciar();
+    for (let i = 0; i < 10; i++) {
+      reloj += 2_500;
+      pagina.tocar();
+    }
+    reloj = 30_000;
+    pagina.refrescar();
+    fixture.detectChanges();
+    expect(pantalla().querySelector('.comparacion')?.textContent).toBe('Va más rápido que lo indicado: +5 gotas/min (+33 %).');
+    pagina.reiniciar();
+  });
+
+  it('cada toque vibra', () => {
+    const vibrar = vi.spyOn(TestBed.inject(VibracionService), 'vibrar').mockReturnValue(true);
+    pagina.iniciar();
+    reloj += 500;
+    pagina.tocar();
+    reloj += 500;
+    pagina.tocar();
+    expect(vibrar).toHaveBeenCalledTimes(2);
     pagina.reiniciar();
   });
 });

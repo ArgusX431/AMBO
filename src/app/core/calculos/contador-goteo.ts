@@ -80,3 +80,34 @@ export class MedicionGoteo {
     return { midiendo: !terminada, terminada, toques: this.toques, transcurrido, restante: this.ventana - transcurrido };
   }
 }
+
+export interface Comparacion {
+  medido: number;
+  objetivo: number;
+  /** medido − objetivo, en gotas/min. */
+  diferencia: number;
+  /** Diferencia respecto del objetivo, en %. */
+  porcentaje: number;
+  estado: 'coincide' | 'rapido' | 'lento';
+  texto: string;
+}
+
+/**
+ * Compara el goteo medido con el indicado. Se considera que coincide si la diferencia,
+ * redondeada a gotas enteras, es 0.
+ */
+export function compararGoteo(medido: number, objetivo: number): Comparacion | null {
+  if (!(medido > 0) || !(objetivo > 0)) return null;
+  const diferencia = redondear(medido - objetivo, 1);
+  const porcentaje = redondear(((medido - objetivo) / objetivo) * 100);
+  const estado = redondear(diferencia) === 0 ? 'coincide' : diferencia > 0 ? 'rapido' : 'lento';
+  const signo = diferencia > 0 ? '+' : '';
+  const detalle = `${signo}${formatearNumero(diferencia, 1)} gotas/min (${signo}${porcentaje} %)`;
+  const texto =
+    estado === 'coincide'
+      ? 'Coincide con el goteo indicado.'
+      : estado === 'rapido'
+        ? `Va más rápido que lo indicado: ${detalle}.`
+        : `Va más lento que lo indicado: ${detalle}.`;
+  return { medido, objetivo, diferencia, porcentaje, estado, texto };
+}
