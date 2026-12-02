@@ -79,10 +79,12 @@ describe('Bordes', () => {
     expect(resultado(calcularMlHora('100000', '1')).texto).toBe('100000');
   });
 
-  it('el redondeado de gotas nunca da cero si hay goteo', () => {
+  it('si el goteo redondeado da cero, avisa en lugar de mostrar 0 sin explicación', () => {
     const r = resultado(calcularGotasMin('10', '24', '20'));
-    expect(r.valor).toBeGreaterThan(0);
     expect(r.texto).toBe('0,1');
+    expect(r.redondeado?.valor).toBe(0);
+    expect(r.avisos?.[0]).toContain('menos de una gota');
+    expect(resultado(calcularGotasMin('500', '8', '20')).avisos).toBeUndefined();
   });
 
   it('el resultado es el mismo cuando se reemplaza la fórmula a mano', () => {

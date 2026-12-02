@@ -67,6 +67,10 @@ function calcularGoteo(volumen: string, horas: string, factor: string, unidad: s
         `${formatearNumero(v * f)} ÷ ${formatearNumero(minutos)} min = ${texto} ${unidad}`,
         `Redondeado: ${formatearNumero(entero, 0)} ${unidad}`,
       ],
+      avisos:
+        entero === 0
+          ? ['Da menos de una gota por minuto: revisá los datos. Para volúmenes tan chicos conviene una bomba de infusión.']
+          : undefined,
     },
   };
 }
