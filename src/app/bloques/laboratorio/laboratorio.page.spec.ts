@@ -1,17 +1,30 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter } from '@angular/router';
 import { LaboratorioPage } from './laboratorio.page';
+import tablas from '../../../assets/tablas/tablas.json';
 
 describe('LaboratorioPage', () => {
-  let component: LaboratorioPage;
-  let fixture: ComponentFixture<LaboratorioPage>;
+  let servidorFalso: HttpTestingController;
 
   beforeEach(() => {
-    fixture = TestBed.createComponent(LaboratorioPage);
-    component = fixture.componentInstance;
-    fixture.detectChanges();
+    TestBed.configureTestingModule({ providers: [provideHttpClient(), provideHttpClientTesting(), provideRouter([])] });
+    servidorFalso = TestBed.inject(HttpTestingController);
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  afterEach(() => servidorFalso.verify());
+
+  it('lista las tablas del bloque', () => {
+    const fixture = TestBed.createComponent(LaboratorioPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/tablas/tablas.json').flush(tablas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
+    fixture.detectChanges();
+    const esperadas = tablas.tablas.filter((t) => t.modulo === 'laboratorio').map((t) => t.titulo);
+    const titulos = Array.from(fixture.nativeElement.querySelectorAll('.herramienta-modulo h2')).map((h) => (h as HTMLElement).textContent);
+    expect(esperadas.length).toBeGreaterThan(0);
+    expect(titulos).toEqual(esperadas);
   });
 });

@@ -8,6 +8,10 @@ import emergencias from '../../../assets/contenido/emergencias.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
+import tablas from '../../../assets/tablas/tablas.json';
+import bandejas from '../../../assets/bandejas/bandejas.json';
+import { PaqueteBandejas } from './bandeja.model';
+import { PaqueteTablas } from './tabla.model';
 import { PaqueteLegal } from './legal.model';
 import { PaqueteChecklists } from './checklist.model';
 import { PaqueteEscalas } from './escala.model';
@@ -36,6 +40,9 @@ function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
   for (const aviso of ficha.avisos ?? []) {
     if (!NIVELES_VALIDOS.includes(aviso.nivel)) p.push(`${quien}: nivel de aviso inválido "${aviso.nivel}"`);
     if (!aviso.texto?.trim()) p.push(`${quien}: aviso sin texto`);
+  }
+  for (const dato of ficha.datos ?? []) {
+    if (!dato.etiqueta?.trim() || !dato.valor?.trim()) p.push(`${quien}: un dato rápido está incompleto`);
   }
   if (!Array.isArray(ficha.cuerpo) || ficha.cuerpo.length === 0) p.push(`${quien}: el cuerpo está vacío`);
   for (const seccion of ficha.cuerpo ?? []) {
@@ -81,9 +88,9 @@ describe('Contenido real (assets/contenido)', () => {
     expect(filtrarFichas(fichas, 'Dx 5 %').map((f) => f.id)).toContain('sol-dx-5');
   });
 
-  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos', () => {
+  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos (y van primero)', () => {
     const categorias = new Set(PAQUETES['medicacion'].fichas.map((f) => f.categoria));
-    expect([...categorias]).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
+    expect([...categorias].slice(0, 4)).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
   });
 
   it('el ClK concentrado tiene el aviso crítico de "nunca en bolo"', () => {
@@ -184,6 +191,244 @@ describe('Documentos legales (assets/legal/legal.json)', () => {
       expect(doc.secciones.every((s) => s.titulo.trim() !== '' && s.parrafos.length > 0)).toBe(true);
     });
   }
+});
+
+describe('Fichas de soluciones (AMBO-59)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas;
+  const CATEGORIAS_SOLUCIONES = ['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados'];
+  const vigentes = fichas.filter((f) => CATEGORIAS_SOLUCIONES.includes(f.categoria ?? '') && f.id !== 'col-almidones');
+
+  it('todas las soluciones vigentes piden verificar con el rótulo del producto', () => {
+    for (const f of vigentes) expect(f.avisos.some((a) => a.texto.includes('rótulo')), f.id).toBe(true);
+  });
+
+  it('las soluciones vigentes tienen datos rápidos', () => {
+    for (const f of vigentes) expect(f.datos?.length ?? 0, f.id).toBeGreaterThan(0);
+  });
+
+  it('los cristaloides indican composición por litro, osmolaridad y tonicidad', () => {
+    for (const f of fichas.filter((x) => x.categoria === 'Cristaloides')) {
+      expect(f.datos!.map((d) => d.etiqueta), f.id).toEqual(['Composición por litro', 'Osmolaridad', 'Tonicidad']);
+    }
+  });
+
+  it('el ClK usa el aviso de seguridad destacado (crítico) en primer lugar', () => {
+    const clk = fichas.find((f) => f.id === 'elec-clk')!;
+    expect(clk.avisos[0].nivel).toBe('critico');
+  });
+});
+
+describe('Soluciones para calculadora y balance (AMBO-64)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas;
+
+  it('los cristaloides se pueden pasar a la calculadora y al balance', () => {
+    for (const f of fichas.filter((x) => x.categoria === 'Cristaloides')) expect(f.usarEnCalculos, f.id).toBe(true);
+  });
+
+  it('los almidones (retirados) y los electrolitos concentrados no', () => {
+    expect(fichas.find((f) => f.id === 'col-almidones')?.usarEnCalculos).toBeUndefined();
+    for (const f of fichas.filter((x) => x.categoria === 'Electrolitos concentrados')) expect(f.usarEnCalculos).toBeUndefined();
+  });
+});
+
+describe('Alto riesgo (AMBO-121)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas;
+
+  it('los electrolitos concentrados, la glucosa al 25 y 50 % y el NaCl 3 % están marcados como alto riesgo', () => {
+    for (const id of ['elec-clk', 'elec-nacl-20', 'elec-sulfato-magnesio', 'sol-dx-25', 'sol-dx-50', 'sol-nacl-3']) {
+      expect(fichas.find((f) => f.id === id)?.altoRiesgo, id).toBe(true);
+    }
+  });
+
+  it('la solución fisiológica no es de alto riesgo', () => {
+    expect(fichas.find((f) => f.id === 'sol-sf-09')?.altoRiesgo).toBeUndefined();
+  });
+});
+
+describe('Alto riesgo y LASA: contenido (AMBO-122)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Alto riesgo y LASA');
+
+  it('tiene alto riesgo, LASA y doble chequeo, con sus fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['seg-alto-riesgo', 'seg-lasa', 'seg-doble-chequeo']);
+    for (const f of fichas) expect(f.fuente).toMatch(/ISMP/);
+  });
+
+  it('se encuentran buscando por sigla', () => {
+    const todas = (medicacion as unknown as PaqueteContenido).fichas;
+    expect(filtrarFichas(todas, 'LASA').map((f) => f.id)).toContain('seg-lasa');
+    expect(filtrarFichas(todas, 'alta alerta').map((f) => f.id)).toContain('seg-alto-riesgo');
+  });
+});
+
+describe('Tablas reales (assets/tablas/tablas.json)', () => {
+  const paquete = tablas as unknown as PaqueteTablas;
+
+  it('no tiene ids repetidos', () => {
+    const ids = paquete.tablas.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  for (const tabla of paquete.tablas) {
+    describe(tabla.id, () => {
+      it('tiene fuente, autor, módulo válido y avisos con nivel válido', () => {
+        expect(tabla.fuente.trim()).not.toBe('');
+        expect(tabla.autor.trim()).not.toBe('');
+        expect(MODULOS_VALIDOS).toContain(tabla.modulo);
+        for (const a of tabla.avisos) expect(NIVELES_VALIDOS).toContain(a.nivel);
+      });
+
+      it('cada fila completa la primera columna y usa solo columnas que existen', () => {
+        const ids = tabla.columnas.map((c) => c.id);
+        for (const fila of tabla.filas) {
+          expect(fila.celdas[ids[0]]?.trim()).toBeTruthy();
+          for (const clave of Object.keys(fila.celdas)) expect(ids).toContain(clave);
+          if (fila.color) expect(fila.color.hex).toMatch(/^#[0-9a-f]{6}$/i);
+        }
+      });
+
+      it('no tiene dosis de medicamentos', () => {
+        expect(JSON.stringify(tabla.filas)).not.toMatch(/\d+\s*(mg\/kg|UI\/kg|mcg\/kg)\b/i);
+      });
+    });
+  }
+
+  it('AMBO-132: calibres de 14 G (naranja) a 24 G (amarillo)', () => {
+    const calibres = paquete.tablas.find((t) => t.id === 'calibres-cateteres')!;
+    expect(calibres.filas.map((f) => `${f.celdas['calibre']} ${f.color?.nombre}`)).toEqual([
+      '14 G naranja', '16 G gris', '18 G verde', '20 G rosa', '22 G azul', '24 G amarillo',
+    ]);
+  });
+});
+
+describe('Oxigenoterapia (AMBO-154)', () => {
+  const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'oxigenoterapia-dispositivos')!;
+
+  it('tiene los dispositivos con flujo y FiO2', () => {
+    expect(tabla.filas.length).toBeGreaterThanOrEqual(5);
+    for (const f of tabla.filas) {
+      expect(f.celdas['flujo']).toBeTruthy();
+      expect(f.celdas['fio2']).toBeTruthy();
+    }
+  });
+
+  it('muestra el aviso del fabricante sobre los colores Venturi', () => {
+    expect(tabla.avisos.some((a) => a.texto.includes('Venturi') && a.texto.includes('fabricante'))).toBe(true);
+  });
+});
+
+describe('Tubos de laboratorio (AMBO-167)', () => {
+  const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'tubos-laboratorio')!;
+
+  it('cada tubo tiene color, aditivo y estudios', () => {
+    for (const f of tabla.filas) {
+      expect(f.color?.hex, f.celdas['tapa']).toBeTruthy();
+      expect(f.celdas['aditivo']).toBeTruthy();
+      expect(f.celdas['estudios']).toBeTruthy();
+    }
+  });
+
+  it('el citrato (celeste) va antes que el EDTA (lila) en el orden de extracción', () => {
+    const tapas = tabla.filas.map((f) => f.celdas['tapa']);
+    expect(tapas.indexOf('Celeste')).toBeLessThan(tapas.indexOf('Lila'));
+  });
+});
+
+describe('Accesos venosos: contenido (AMBO-133)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Accesos venosos');
+
+  it('tiene periférico, CVC, PICC e implantable, con fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['av-periferico', 'av-cvc', 'av-picc', 'av-implantable']);
+    for (const f of fichas) expect(f.fuente).toMatch(/CDC/);
+  });
+
+  it('todas aclaran que los cambios siguen el protocolo de la institución', () => {
+    for (const f of fichas) expect(f.avisos.some((a) => a.texto.includes('protocolo')), f.id).toBe(true);
+  });
+});
+
+describe('Insulinas: tabla (AMBO-124)', () => {
+  const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'insulinas-tipos')!;
+
+  it('cada tipo tiene inicio, pico y duración', () => {
+    for (const f of tabla.filas) {
+      expect(f.celdas['inicio'], f.celdas['tipo']).toBeTruthy();
+      expect(f.celdas['pico']).toBeTruthy();
+      expect(f.celdas['duracion']).toBeTruthy();
+    }
+  });
+
+  it('pide verificar con el prospecto y recuerda que es de alto riesgo', () => {
+    expect(tabla.avisos.some((a) => a.texto.includes('prospecto'))).toBe(true);
+    expect(tabla.avisos.some((a) => a.nivel === 'critico' && a.texto.includes('alto riesgo'))).toBe(true);
+  });
+});
+
+describe('Insulinas: contenido (AMBO-126)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Insulinas');
+
+  it('tiene técnica, conservación e hipoglucemia, con fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['ins-tecnica', 'ins-conservacion', 'ins-hipoglucemia']);
+    for (const f of fichas) expect(f.fuente).toMatch(/ADA/);
+  });
+
+  it('la técnica y la conservación se marcan como alto riesgo (todas las insulinas lo son)', () => {
+    expect(fichas.filter((f) => f.altoRiesgo).map((f) => f.id)).toEqual(['ins-tecnica', 'ins-conservacion']);
+  });
+
+  it('no indica dosis de insulina ni de glucosa', () => {
+    expect(JSON.stringify(fichas)).not.toMatch(/\d+\s*(UI|unidades|g de glucosa|ml de dextrosa)\b/i);
+  });
+});
+
+describe('Control pretransfusional (AMBO-136)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'pretransfusional')!;
+
+  it('está en el bloque de medicación y tiene identificación y doble chequeo', () => {
+    expect(lista.modulo).toBe('medicacion');
+    const ids = lista.secciones.flatMap((s) => s.items.map((i) => i.id));
+    expect(ids).toEqual(expect.arrayContaining(['pulsera', 'preguntar', 'coincidencia', 'doble-chequeo']));
+  });
+
+  it('no pide escribir datos del paciente: solo pasos para tildar', () => {
+    for (const s of lista.secciones) for (const i of s.items) expect(Object.keys(i).sort()).toEqual(expect.arrayContaining(['id', 'texto']));
+    expect(JSON.stringify(lista)).not.toMatch(/"(nombre|dni|documento)"\s*:/i);
+  });
+});
+
+describe('Hemoterapia: contenido (AMBO-137)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Hemoterapia');
+
+  it('tiene grupos y compatibilidad, hemocomponentes y reacción transfusional, con fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['hem-grupos', 'hem-componentes', 'hem-reaccion']);
+    for (const f of fichas) expect(f.fuente).toMatch(/OMS/);
+  });
+
+  it('la reacción transfusional usa el aviso crítico de detener la transfusión', () => {
+    const reaccion = fichas.find((f) => f.id === 'hem-reaccion')!;
+    expect(reaccion.avisos[0]).toMatchObject({ nivel: 'critico' });
+    expect(reaccion.avisos[0].texto).toContain('detener la transfusión');
+  });
+});
+
+describe('Bandejas (assets/bandejas/bandejas.json)', () => {
+  const paquete = bandejas as unknown as PaqueteBandejas;
+
+  it('están las 6 bandejas del proyecto', () => {
+    expect(paquete.bandejas.map((b) => b.id)).toEqual(['nebulizacion', 'sondaje-vesical', 'sng', 'curaciones', 'extraccion', 'canalizacion']);
+  });
+
+  it('las bandejas disponibles tienen fuente y elementos completos, con ids únicos', () => {
+    for (const b of paquete.bandejas.filter((x) => x.disponible)) {
+      expect(b.fuente.trim(), b.id).not.toBe('');
+      const ids = b.elementos.map((e) => e.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      for (const e of b.elementos) {
+        expect(e.nombre.trim() && e.funcion.trim() && e.guardado.trim(), e.id).toBeTruthy();
+        expect(Array.isArray(e.otrosNombres)).toBe(true);
+        expect(e.foto === null || /^assets\/bandejas\/fotos\/.+\.(webp|jpg|png)$/.test(e.foto)).toBe(true);
+      }
+    }
+  });
 });
 
 describe('Algoritmos de RCP (emergencias.json)', () => {

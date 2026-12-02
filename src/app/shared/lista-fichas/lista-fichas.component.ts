@@ -18,6 +18,7 @@ import { filtrarFichas } from '../../core/utilidades/filtrar-fichas';
 @Component({
   selector: 'app-lista-fichas',
   templateUrl: './lista-fichas.component.html',
+  styleUrls: ['./lista-fichas.component.scss'],
   imports: [RouterLink, IonRouterLink, IonSearchbar, IonList, IonItem, IonItemDivider, IonLabel, IonSpinner, IonText],
 })
 export class ListaFichasComponent implements OnInit {

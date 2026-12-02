@@ -42,4 +42,14 @@ describe('SeccionBalanceComponent', () => {
     fixture.detectChanges();
     expect(pantalla().querySelectorAll('.movimiento').length).toBe(0);
   });
+
+  it('se precarga desde una ficha de solución, sin agregarlo solo', () => {
+    const otra = TestBed.createComponent(SeccionBalanceComponent);
+    otra.componentRef.setInput('clase', 'ingreso');
+    otra.componentRef.setInput('precarga', { tipo: 'parenteral', ml: '500', detalle: 'Solución fisiológica 0,9 %' });
+    otra.detectChanges();
+    const s = otra.componentInstance;
+    expect([s.tipo(), s.ml(), s.detalle()]).toEqual(['parenteral', '500', 'Solución fisiológica 0,9 %']);
+    expect(TestBed.inject(BalanceService).movimientos().length).toBe(0);
+  });
 });

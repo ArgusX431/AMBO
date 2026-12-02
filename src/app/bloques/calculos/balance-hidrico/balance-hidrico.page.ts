@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, computed, inject, input, signal } from '@angular/core';
 import { IonBackButton, IonButton, IonButtons, IonContent, IonHeader, IonTitle, IonToolbar } from '@ionic/angular';
 import { BalanceService } from '../../../core/servicios/balance.service';
 import { formatearNumero } from '../../../core/utilidades/numeros';
@@ -13,6 +13,14 @@ import { SeccionBalanceComponent } from './seccion-balance.component';
 })
 export class BalanceHidricoPage {
   protected readonly balance = inject(BalanceService);
+
+  /** Desde una ficha de solución (?tipo=parenteral&ml=500&detalle=...): precarga un ingreso. */
+  readonly tipo = input<string | undefined>(undefined);
+  readonly ml = input<string | undefined>(undefined);
+  readonly detalle = input<string | undefined>(undefined);
+  protected readonly precargaIngreso = computed(() =>
+    this.ml() || this.detalle() ? { tipo: this.tipo(), ml: this.ml(), detalle: this.detalle() } : null,
+  );
   protected readonly formatearNumero = formatearNumero;
   /** Pide confirmación antes de borrar todo el turno. */
   protected readonly confirmando = signal(false);

@@ -11,6 +11,12 @@ export interface SeccionFicha {
   puntos: string[];
 }
 
+/** Un dato corto de la tabla de datos rápidos. Ej.: { etiqueta: 'Osmolaridad', valor: 'Aprox. 308 mOsm/L' }. */
+export interface DatoFicha {
+  etiqueta: string;
+  valor: string;
+}
+
 /** Advertencia que se muestra destacada arriba de la ficha. */
 export interface AvisoFicha {
   nivel: 'critico' | 'precaucion' | 'info';
@@ -26,7 +32,13 @@ export interface Ficha {
   categoria?: string;
   sinonimos: string[];
   avisos: AvisoFicha[];
+  /** Datos rápidos que se muestran en una tabla arriba del cuerpo (composición, presentación...). Opcional. */
+  datos?: DatoFicha[];
   cuerpo: SeccionFicha[];
+  /** Medicamento de alto riesgo (AMBO-121): muestra la etiqueta y el aviso de doble chequeo. */
+  altoRiesgo?: boolean;
+  /** Si es una solución que se puede pasar a la calculadora de goteo y al balance (AMBO-64). */
+  usarEnCalculos?: boolean;
   fuente: string;
   autor: string;
   /** null mientras la ficha no fue validada por la otra persona. */

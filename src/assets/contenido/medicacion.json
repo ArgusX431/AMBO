@@ -14,7 +14,26 @@
         "suero fisiológico",
         "solución salina normal"
       ],
-      "avisos": [],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 154 y cloro 154 mEq"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 308 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica"
+        }
+      ],
       "cuerpo": [
         {
           "titulo": "Qué es",
@@ -47,6 +66,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "StatPearls (NCBI Bookshelf), Crystalloid Solutions in Intravenous Fluid Therapy — https://www.ncbi.nlm.nih.gov/books/NBK500033/; UTMB Pediatric Education, Common Crystalloid Intravenous Fluids — https://utmb.edu/Pedi_Ed/CoreV2/Fluids/Fluids6.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -68,6 +88,24 @@
         {
           "nivel": "precaucion",
           "texto": "Contiene calcio: no pasar junto con ceftriaxona por la misma vía. En recién nacidos, no usar con ceftriaxona ni siquiera por vías separadas."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 130, potasio 4, calcio 3, cloro 109 y lactato 28 mEq (aprox.)"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 273 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica (balanceada)"
         }
       ],
       "cuerpo": [
@@ -101,6 +139,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "StatPearls (NCBI Bookshelf), Crystalloid Solutions in Intravenous Fluid Therapy — https://www.ncbi.nlm.nih.gov/books/NBK500033/; WikEM, Lactated Ringer's (es) — https://wikem.org/wiki/Lactated_Ringer%27s/es; AEMPS, ficha técnica KabiPac Ringer Lactato — https://cima.aemps.es/cima/dochtml/ft/63629/FT_63629.html; AEMPS, ficha técnica Viaflo Hartmann (Ringer lactada) — https://cima.aemps.es/cima/dochtml/ft/65353/FT_65353.html; MSF Medical Guidelines, Ringer lactato — https://medicalguidelines.msf.org/viewport/EssDr/spanish/lactato-de-ringer-22284923.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -116,7 +155,26 @@
         "Ringer común",
         "Ringer normal"
       ],
-      "avisos": [],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 147, potasio 4, calcio 4,5 y cloro 155 mEq (aprox.)"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 309 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica"
+        }
+      ],
       "cuerpo": [
         {
           "titulo": "Qué es",
@@ -146,6 +204,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Viaflo Ringer — https://cima.aemps.es/cima/dochtml/ft/65354/FT_65354.html; AEMPS, ficha técnica Viaflo Hartmann (Ringer lactada) — https://cima.aemps.es/cima/dochtml/ft/65353/FT_65353.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -168,6 +227,24 @@
         {
           "nivel": "precaucion",
           "texto": "En el envase es casi isotónica, pero en el cuerpo la glucosa se consume y queda agua libre: riesgo de hiponatremia. No sirve para reponer volumen."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "50 g de glucosa, sin electrolitos"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 252–278 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Isotónica en el envase; hipotónica en el cuerpo"
         }
       ],
       "cuerpo": [
@@ -202,6 +279,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "WikEM, D5W (es) — https://wikem.org/wiki/D5W/es; AEMPS, ficha técnica KabiPac Glucosado 5% en Cloruro de sodio 0,9% — https://cima.aemps.es/cima/dochtml/ft/60267/FT_60267.html; IGSS Guatemala, formulario terapéutico: dextrosa y cloruro de sodio — https://www.igssgt.org/wp-content/uploads/2026/01/14-FT-Solucion-pediatrica-736.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -223,6 +301,20 @@
         {
           "nivel": "info",
           "texto": "El nombre \"dextrosalina\" se usa para mezclas distintas: verificar siempre en el rótulo la concentración de dextrosa y de cloruro de sodio."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 154 y cloro 154 mEq, con 50 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 586 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica en el envase"
         }
       ],
       "cuerpo": [
@@ -255,6 +347,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica KabiPac Glucosado 5% en Cloruro de sodio 0,9% — https://cima.aemps.es/cima/dochtml/ft/60267/FT_60267.html; AEMPS, ficha técnica Glucosalino Braun 5% — https://cima.aemps.es/cima/dochtml/ft/39002/FT_39002.html; NICE CG174, Composition of commonly used crystalloids — https://nice.org.uk/guidance/cg174/resources/composition-of-commonly-used-crystalloids-table-191662813",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -276,6 +369,24 @@
         {
           "nivel": "precaucion",
           "texto": "Es hipotónica: riesgo de hiponatremia y edema cerebral. Controlar el sodio según indicación."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio 77 y cloro 77 mEq"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 154 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipotónica"
         }
       ],
       "cuerpo": [
@@ -308,6 +419,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "UTMB Pediatric Education, Common Crystalloid Intravenous Fluids — https://utmb.edu/Pedi_Ed/CoreV2/Fluids/Fluids6.html; WikEM, D5W (es) — https://wikem.org/wiki/D5W/es; Manual MSD, Hipernatremia neonatal — https://www.msdmanuals.com/es/professional/pediatría/trastornos-metabólicos-electrolíticos-y-tóxicos-en-recién-nacidos/hipernatremia-neonatal",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -328,6 +440,24 @@
         {
           "nivel": "precaucion",
           "texto": "Es hipertónica: vigilar el sitio de punción periférica por flebitis."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "100 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 555 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -361,6 +491,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Glucosa Baxter 10% — https://cima.aemps.es/cima/dochtml/ft/53123/FT_53123.html; IGSS Guatemala, formulario terapéutico: dextrosa hipertónica — https://www.igssgt.org/wp-content/uploads/2026/01/2-FT-Dextrosa-723.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -372,6 +503,7 @@
       "modulo": "medicacion",
       "titulo": "Dextrosa 25 %",
       "categoria": "Soluciones hipertónicas",
+      "altoRiesgo": true,
       "sinonimos": [
         "Dx 25 %",
         "D25",
@@ -381,6 +513,24 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo (glucosa al 20 % o más). Preferir vía central: por vía periférica hay riesgo de flebitis y trombosis."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "250 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Más de 1.000 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -412,6 +562,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf; IGSS Guatemala, formulario terapéutico: dextrosa hipertónica — https://www.igssgt.org/wp-content/uploads/2026/01/2-FT-Dextrosa-723.pdf; AEMPS, ficha técnica Dextrosa Fresenius Kabi 50% — https://cima.aemps.es/cima/dochtml/ft/57864/FT_57864.html",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -423,6 +574,7 @@
       "modulo": "medicacion",
       "titulo": "Dextrosa 50 %",
       "categoria": "Soluciones hipertónicas",
+      "altoRiesgo": true,
       "sinonimos": [
         "Dx 50 %",
         "D50",
@@ -433,6 +585,24 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo y muy irritante: la extravasación puede dañar el tejido. Preferir vía central."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "500 g de glucosa"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 2.775 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -466,6 +636,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Dextrosa Fresenius Kabi 50% — https://cima.aemps.es/cima/dochtml/ft/57864/FT_57864.html; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -477,6 +648,7 @@
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 3 % (salina hipertónica)",
       "categoria": "Soluciones hipertónicas",
+      "altoRiesgo": true,
       "sinonimos": [
         "NaCl 3 %",
         "ClNa 3 %",
@@ -487,6 +659,24 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo. Subir el sodio demasiado rápido puede causar desmielinización osmótica: respetar el ritmo indicado y los controles de sodio."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Composición por litro",
+          "valor": "Sodio y cloro aprox. 513 mEq"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "Aprox. 1.027 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -527,6 +717,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "MSF Medical Guidelines, Cloruro de sodio al 3% — https://medicalguidelines.msf.org/es/node/1685; Hospital de Clínicas (UBA), Boletín de Farmacia: Sodio — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinsodio2016.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 2 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte2.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -548,6 +739,24 @@
         {
           "nivel": "precaucion",
           "texto": "La extravasación puede causar isquemia y necrosis. Por vía periférica se usa diluido (1/6 M)."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentaciones",
+          "valor": "1 M (8,4 %): 1 mEq de bicarbonato y 1 mEq de sodio por mL"
+        },
+        {
+          "etiqueta": "Osmolaridad",
+          "valor": "1 M: aprox. 2.000 mOsm/L"
+        },
+        {
+          "etiqueta": "Tonicidad",
+          "valor": "Hipertónica"
         }
       ],
       "cuerpo": [
@@ -602,6 +811,20 @@
         {
           "nivel": "info",
           "texto": "Es un hemoderivado: registrar el nombre comercial y el número de lote en la historia clínica."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentaciones",
+          "valor": "Al 4–5 % (iso-oncótica) y al 20–25 % (hiperoncótica)"
+        },
+        {
+          "etiqueta": "Tipo",
+          "valor": "Coloide natural (hemoderivado)"
         }
       ],
       "cuerpo": [
@@ -635,6 +858,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Albiomin 20% — https://cima.aemps.es/cima/dochtml/ft/71446/FT_71446.html; DIGEMID Perú, ficha técnica Albúmina Humana 20% — https://www.digemid.minsa.gob.pe/Archivos/FichasTecnicas/Biologicos/FT_PB_BE00488_V02.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -657,6 +881,20 @@
         {
           "nivel": "precaucion",
           "texto": "Pueden causar reacciones alérgicas graves (anafilaxia). Ante cualquier signo, detener la infusión y avisar."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Tipo",
+          "valor": "Coloide sintético"
+        },
+        {
+          "etiqueta": "Presentaciones",
+          "valor": "Gelatina succinilada y poligelina (esta última contiene calcio)"
         }
       ],
       "cuerpo": [
@@ -690,6 +928,7 @@
           ]
         }
       ],
+      "usarEnCalculos": true,
       "fuente": "AEMPS, ficha técnica Gelaspan — https://cima.aemps.es/cima/dochtml/ft/76222/FT_76222.html; AEMPS, ficha técnica Geloplasma — https://cima.aemps.es/cima/dochtml/ft/68045/FT_68045.html; DIGEMID Perú, ficha técnica Haemaccel — https://www.digemid.minsa.gob.pe/Archivos/FichasTecnicas/Biologicos/FT_PB_BE01236_V01.pdf",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
@@ -746,6 +985,7 @@
       "modulo": "medicacion",
       "titulo": "Cloruro de potasio concentrado",
       "categoria": "Electrolitos concentrados",
+      "altoRiesgo": true,
       "sinonimos": [
         "ClK",
         "KCl",
@@ -756,6 +996,20 @@
         {
           "nivel": "critico",
           "texto": "Nunca en bolo ni por vía IV directa: puede causar un paro cardíaco. Siempre diluido y con bomba de infusión."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 5 mL con 3 mEq de potasio por mL (ClK 3 M)"
+        },
+        {
+          "etiqueta": "Uso",
+          "valor": "Solo diluido y con bomba"
         }
       ],
       "cuerpo": [
@@ -818,6 +1072,20 @@
         {
           "nivel": "precaucion",
           "texto": "Muy irritante: la extravasación puede causar necrosis. No administrar por vía IM ni SC."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas al 10 %, de 5 o 10 mL"
+        },
+        {
+          "etiqueta": "Calcio",
+          "valor": "Aprox. 0,46–0,48 mEq por mL"
         }
       ],
       "cuerpo": [
@@ -863,6 +1131,7 @@
       "modulo": "medicacion",
       "titulo": "Sulfato de magnesio",
       "categoria": "Electrolitos concentrados",
+      "altoRiesgo": true,
       "sinonimos": [
         "MgSO4",
         "sulfato de Mg",
@@ -872,6 +1141,20 @@
         {
           "nivel": "precaucion",
           "texto": "Medicamento de alto riesgo. Por vía EV, siempre diluido y con bomba. Tener a mano gluconato de calcio, que es el antídoto."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas al 25 %"
+        },
+        {
+          "etiqueta": "Magnesio",
+          "valor": "2 mEq por mL"
         }
       ],
       "cuerpo": [
@@ -918,6 +1201,7 @@
       "modulo": "medicacion",
       "titulo": "Cloruro de sodio 20 % (ampollas)",
       "categoria": "Electrolitos concentrados",
+      "altoRiesgo": true,
       "sinonimos": [
         "ClNa 20 %",
         "NaCl 20 %",
@@ -928,6 +1212,20 @@
         {
           "nivel": "critico",
           "texto": "Nunca sin diluir. Es un aditivo para preparar soluciones: no se administra directo."
+        },
+        {
+          "nivel": "info",
+          "texto": "Verificá siempre con el rótulo del producto: la composición y la concentración pueden variar según el fabricante."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas al 20 %, de 10 o 20 mL"
+        },
+        {
+          "etiqueta": "Sodio",
+          "valor": "3,4 mEq por mL"
         }
       ],
       "cuerpo": [
@@ -953,6 +1251,672 @@
         }
       ],
       "fuente": "Hospital de Clínicas (UBA), Boletín de Farmacia: Electrolitos parte 2 — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinelectrolitosparte2.pdf; Hospital Garrahan, Electrolitos 2022 — https://docencia.garrahan.gov.ar/images/Electrolitos_2022.pdf; Hospital de Clínicas (UBA), Boletín de Farmacia: Sodio — https://www.hospitaldeclinicas.uba.ar/webhospital/farmacia/boletinsodio2016.pdf; SEFH / ISMP, Lista de medicamentos de alto riesgo para hospitales (2022) — https://gruposdetrabajo.sefh.es/infografias/backend/pdfs/medicamentos_alto_riesgo.pdf",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "seg-alto-riesgo",
+      "modulo": "medicacion",
+      "titulo": "Medicamentos de alto riesgo",
+      "categoria": "Alto riesgo y LASA",
+      "sinonimos": [
+        "alto riesgo",
+        "alta alerta",
+        "high-alert",
+        "MAR"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Un error con estos medicamentos puede causar daño grave o la muerte. Hacé el doble chequeo independiente que indique el protocolo de tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué son",
+          "puntos": [
+            "Medicamentos que, usados por error, tienen un riesgo mayor de causar daño grave al paciente.",
+            "No es que se equivoquen más con ellos: es que cuando hay un error, las consecuencias son peores."
+          ]
+        },
+        {
+          "titulo": "Grupos principales (lista propia a partir de ISMP 2024)",
+          "puntos": [
+            "Insulinas, por cualquier vía.",
+            "Anticoagulantes (por ejemplo, heparina y enoxaparina) y trombolíticos.",
+            "Opioides por vía endovenosa.",
+            "Electrolitos concentrados: cloruro de potasio, cloruro de sodio mayor al 0,9 %, fosfato de potasio, sulfato de magnesio.",
+            "Glucosa al 20 % o más.",
+            "Vasoactivos e inotrópicos por vía endovenosa (por ejemplo, adrenalina, noradrenalina, dopamina, dobutamina).",
+            "Sedantes endovenosos y bloqueantes neuromusculares.",
+            "Quimioterápicos, oxitocina endovenosa y ácido tranexámico inyectable (agregado en 2024)."
+          ]
+        },
+        {
+          "titulo": "Medidas de seguridad",
+          "puntos": [
+            "Guardarlos separados, rotulados y con acceso limitado; los electrolitos concentrados, fuera del stock de las salas.",
+            "Usar concentraciones estandarizadas y bombas de infusión.",
+            "Doble chequeo independiente: otra persona verifica por su cuenta la indicación, la dosis, la dilución y la bomba.",
+            "Rotular las preparaciones con nombre, concentración, fecha y hora."
+          ]
+        }
+      ],
+      "fuente": "ISMP, List of High-Alert Medications in Acute Care Settings (2024) — https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings; OMS, Medicación sin daño (Tercer reto mundial por la seguridad del paciente).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "seg-lasa",
+      "modulo": "medicacion",
+      "titulo": "Medicamentos LASA (aspecto o nombre parecido)",
+      "categoria": "Alto riesgo y LASA",
+      "sinonimos": [
+        "LASA",
+        "look-alike sound-alike",
+        "nombres parecidos",
+        "envases parecidos",
+        "tall man"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Leé la etiqueta completa tres veces: al sacarlo, al prepararlo y antes de administrarlo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué son",
+          "puntos": [
+            "Medicamentos que se confunden porque tienen nombres que se escriben o suenan parecido, o envases parecidos.",
+            "Son una causa frecuente de errores de medicación."
+          ]
+        },
+        {
+          "titulo": "Ejemplos de pares que se confunden",
+          "puntos": [
+            "DOPamina y DOBUTamina.",
+            "hidrALAZINA e hidrOXIzina.",
+            "MORfina e HIDROmorfona.",
+            "vinBLAStina y vinCRIStina.",
+            "EFEDrina y EPINEFrina (adrenalina).",
+            "predniSONA y predniSOLONA.",
+            "Las mayúsculas marcan la parte del nombre que los diferencia (letras resaltadas)."
+          ]
+        },
+        {
+          "titulo": "Medidas de seguridad",
+          "puntos": [
+            "Guardarlos separados y no por orden alfabético cuando se parecen.",
+            "Usar etiquetas con letras resaltadas y avisos en el lugar donde se guardan.",
+            "Verificar siempre contra la indicación escrita; evitar las órdenes verbales y, si las hay, repetirlas en voz alta.",
+            "Ante cualquier duda, consultar con farmacia antes de administrar."
+          ]
+        }
+      ],
+      "fuente": "ISMP, List of Confused Drug Names y recomendaciones de letras mayúsculas resaltadas (tall man lettering) — https://www.ismp.org; OMS, Look-Alike, Sound-Alike Medication Names (Patient Safety Solutions, vol. 1, sol. 1, 2007).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "seg-doble-chequeo",
+      "modulo": "medicacion",
+      "titulo": "Doble chequeo independiente",
+      "categoria": "Alto riesgo y LASA",
+      "sinonimos": [
+        "doble control",
+        "verificación independiente",
+        "doble chequeo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada servicio define qué medicamentos lo requieren. Seguí siempre el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Una segunda persona verifica por su cuenta, sin que le digan el resultado, la preparación de un medicamento de alto riesgo."
+          ]
+        },
+        {
+          "titulo": "Qué se verifica",
+          "puntos": [
+            "Paciente correcto, medicamento correcto, dosis, concentración y dilución.",
+            "Vía, velocidad y programación de la bomba.",
+            "Fecha de vencimiento y rótulo de la preparación."
+          ]
+        },
+        {
+          "titulo": "Cómo hacerlo bien",
+          "puntos": [
+            "Cada persona hace la cuenta por separado y después se comparan los resultados.",
+            "Si no coinciden, no se administra hasta aclararlo.",
+            "Registrar quién hizo el doble chequeo."
+          ]
+        }
+      ],
+      "fuente": "ISMP, List of High-Alert Medications in Acute Care Settings (2024) — https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings; OMS, Medicación sin daño (Tercer reto mundial por la seguridad del paciente).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-periferico",
+      "modulo": "medicacion",
+      "titulo": "Catéter venoso periférico",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "vía periférica",
+        "abbocath",
+        "teflón",
+        "CVP",
+        "catéter corto"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Colocación",
+          "puntos": [
+            "Higiene de manos y guantes.",
+            "Antisepsia de la piel con clorhexidina alcohólica; dejar secar sin tocar.",
+            "Elegir el menor calibre posible y evitar zonas de flexión y el miembro con fístula o linfadenectomía."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Fijar con apósito estéril, de preferencia transparente, y rotular con la fecha.",
+            "Valorar el sitio en cada turno y antes de cada infusión.",
+            "Lavar la vía con solución fisiológica antes y después de cada medicación."
+          ]
+        },
+        {
+          "titulo": "Cuándo retirarlo",
+          "puntos": [
+            "Cuando ya no se necesita o ante signos de flebitis, infiltración o infección.",
+            "El cambio programado o según evaluación clínica lo define el protocolo de cada institución."
+          ]
+        },
+        {
+          "titulo": "Signos de alarma",
+          "puntos": [
+            "Dolor, enrojecimiento, calor, cordón venoso palpable (flebitis).",
+            "Edema, piel fría o pálida alrededor del sitio (infiltración o extravasación): suspender la infusión."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-cvc",
+      "modulo": "medicacion",
+      "titulo": "Catéter venoso central (CVC)",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "vía central",
+        "CVC",
+        "catéter central",
+        "yugular",
+        "subclavio"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo de infección asociada a catéter y de embolia gaseosa: manipular siempre con técnica aséptica y lúmenes cerrados."
+        },
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Mantenimiento",
+          "puntos": [
+            "Higiene de manos antes de tocar el catéter o el apósito.",
+            "Desinfectar los conectores con fricción (alcohol o clorhexidina alcohólica) antes de cada acceso y dejar secar.",
+            "Usar cada lumen según lo indicado y mantener los que no se usan cerrados y lavados."
+          ]
+        },
+        {
+          "titulo": "Curación",
+          "puntos": [
+            "Antisepsia con clorhexidina alcohólica de más de 0,5 %.",
+            "Apósito transparente: cambiarlo cada 7 días; apósito de gasa: cada 2 días. En los dos casos, antes si está húmedo, sucio o despegado."
+          ]
+        },
+        {
+          "titulo": "Valoración",
+          "puntos": [
+            "Revisar el sitio de inserción en cada turno: enrojecimiento, secreción, dolor.",
+            "Controlar la marca externa del catéter para detectar desplazamientos.",
+            "Ante fiebre sin otra causa, avisar: puede ser infección asociada al catéter."
+          ]
+        },
+        {
+          "titulo": "Retiro",
+          "puntos": [
+            "Lo indica el médico; se retira con el paciente acostado y con oclusión del sitio para evitar embolia gaseosa."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-picc",
+      "modulo": "medicacion",
+      "titulo": "PICC (catéter central de inserción periférica)",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "PICC",
+        "catéter central periférico"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Catéter central que se coloca por una vena del brazo y llega a la vena cava superior.",
+            "Se usa para tratamientos endovenosos de semanas o meses."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Mismos cuidados de curación y desinfección de conectores que un CVC.",
+            "Medir y registrar la longitud externa y la circunferencia del brazo según protocolo.",
+            "No tomar la presión arterial ni hacer punciones en ese brazo."
+          ]
+        },
+        {
+          "titulo": "Signos de alarma",
+          "puntos": [
+            "Edema o dolor en el brazo (posible trombosis), secreción o enrojecimiento en el sitio, dificultad para lavar el catéter."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "av-implantable",
+      "modulo": "medicacion",
+      "titulo": "Catéter implantable con reservorio (port)",
+      "categoria": "Accesos venosos",
+      "sinonimos": [
+        "port",
+        "reservorio",
+        "catéter implantable",
+        "portacath"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los tiempos de cambio y las técnicas dependen del protocolo de tu institución: este resumen no lo reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Catéter central con un reservorio debajo de la piel, generalmente en el tórax.",
+            "Se usa en tratamientos prolongados, como la quimioterapia."
+          ]
+        },
+        {
+          "titulo": "Acceso",
+          "puntos": [
+            "Se punza con una aguja especial sin bisel cortante (aguja tipo Huber), con técnica estéril.",
+            "Verificar el retorno venoso antes de usarlo."
+          ]
+        },
+        {
+          "titulo": "Mantenimiento",
+          "puntos": [
+            "El lavado y el sellado se hacen con la solución y la frecuencia que indique el protocolo.",
+            "Cuando no se usa, requiere mantenimiento periódico según protocolo."
+          ]
+        }
+      ],
+      "fuente": "CDC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualización 2017) — https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/; Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "ins-tecnica",
+      "modulo": "medicacion",
+      "titulo": "Insulinas: técnica de aplicación",
+      "categoria": "Insulinas",
+      "altoRiesgo": true,
+      "sinonimos": [
+        "insulina subcutánea",
+        "aplicación de insulina",
+        "lapicera",
+        "zonas de aplicación",
+        "rotación"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Antes de aplicar",
+          "puntos": [
+            "Verificar tipo de insulina, dosis indicada, fecha de apertura y vencimiento.",
+            "Las insulinas turbias (NPH y premezclas) se rotan suavemente entre las manos; no agitar.",
+            "Con jeringa: usar siempre jeringa de insulina de la misma concentración que el frasco."
+          ]
+        },
+        {
+          "titulo": "Zonas",
+          "puntos": [
+            "Abdomen (lejos del ombligo), cara externa de muslos, parte posterior de brazos y glúteos.",
+            "La absorción es más rápida en el abdomen y más lenta en muslos y glúteos."
+          ]
+        },
+        {
+          "titulo": "Rotación",
+          "puntos": [
+            "Rotar dentro de cada zona y dejar al menos un dedo de distancia entre aplicaciones.",
+            "No aplicar sobre lipodistrofias (bultos o zonas endurecidas): la absorción es irregular."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Agujas cortas (4 a 6 mm) a 90° en la mayoría de los adultos; en personas muy delgadas puede hacer falta un pliegue.",
+            "Con lapicera, mantener la aguja 10 segundos antes de retirarla.",
+            "Usar una aguja nueva en cada aplicación y descartarla en el descartador."
+          ]
+        }
+      ],
+      "fuente": "ADA, Standards of Care in Diabetes (2025), secciones 6 y 9 — https://diabetesjournals.org/care; FIT Forum for Injection Technique, recomendaciones de técnica de inyección; prospectos aprobados (ANMAT).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "ins-conservacion",
+      "modulo": "medicacion",
+      "titulo": "Insulinas: conservación",
+      "categoria": "Insulinas",
+      "altoRiesgo": true,
+      "sinonimos": [
+        "guardar insulina",
+        "heladera",
+        "cadena de frío"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Sin abrir",
+          "puntos": [
+            "En la heladera, entre 2 y 8 °C, lejos del congelador.",
+            "Nunca congelar: si se congeló, se descarta."
+          ]
+        },
+        {
+          "titulo": "En uso",
+          "puntos": [
+            "A temperatura ambiente (no más de 25 a 30 °C, según el prospecto), lejos del sol y del calor.",
+            "Rotular con la fecha de apertura: la mayoría dura 28 días abierta, pero algunas más; verificar en el prospecto."
+          ]
+        },
+        {
+          "titulo": "Cuándo descartar",
+          "puntos": [
+            "Si cambió de aspecto (grumos, cristales, color) o venció el tiempo desde la apertura."
+          ]
+        }
+      ],
+      "fuente": "ADA, Standards of Care in Diabetes (2025), secciones 6 y 9 — https://diabetesjournals.org/care; FIT Forum for Injection Technique, recomendaciones de técnica de inyección; prospectos aprobados (ANMAT).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "ins-hipoglucemia",
+      "modulo": "medicacion",
+      "titulo": "Hipoglucemia: reconocer y actuar",
+      "categoria": "Insulinas",
+      "sinonimos": [
+        "hipoglucemia",
+        "glucemia baja",
+        "bajón de azúcar"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Con hipoglucemia y alteración de la conciencia, no dar nada por boca: avisar de inmediato y seguir el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Glucemia menor de 70 mg/dL, con o sin síntomas."
+          ]
+        },
+        {
+          "titulo": "Síntomas",
+          "puntos": [
+            "Sudoración, temblor, palpitaciones, hambre, ansiedad.",
+            "Confusión, conducta extraña, somnolencia, convulsiones o pérdida de conciencia en los casos graves.",
+            "Los adultos mayores y quienes toman betabloqueantes pueden tener pocos síntomas."
+          ]
+        },
+        {
+          "titulo": "Qué hacer",
+          "puntos": [
+            "Confirmar con glucemia capilar, sin demorar el tratamiento si hay síntomas graves.",
+            "Si está consciente y puede tragar: hidratos de carbono de absorción rápida y control de glucemia según el protocolo.",
+            "Si no puede tragar: avisar al médico; el tratamiento es endovenoso o con glucagón, según indicación.",
+            "Registrar el episodio y buscar la causa (comida salteada, dosis, ejercicio)."
+          ]
+        }
+      ],
+      "fuente": "ADA, Standards of Care in Diabetes (2025), secciones 6 y 9 — https://diabetesjournals.org/care; FIT Forum for Injection Technique, recomendaciones de técnica de inyección; prospectos aprobados (ANMAT).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "hem-grupos",
+      "modulo": "medicacion",
+      "titulo": "Grupos sanguíneos y compatibilidad",
+      "categoria": "Hemoterapia",
+      "sinonimos": [
+        "ABO",
+        "Rh",
+        "factor",
+        "compatibilidad",
+        "donante universal",
+        "receptor universal"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada servicio de hemoterapia define sus procedimientos: este resumen no los reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Grupos ABO",
+          "puntos": [
+            "Cuatro grupos: A, B, AB y 0, según los antígenos de los glóbulos rojos.",
+            "El factor Rh (D) puede ser positivo o negativo."
+          ]
+        },
+        {
+          "titulo": "Glóbulos rojos: quién puede recibir de quién",
+          "puntos": [
+            "0 recibe solo de 0.",
+            "A recibe de A y de 0.",
+            "B recibe de B y de 0.",
+            "AB recibe de AB, A, B y 0 (receptor universal).",
+            "El grupo 0 negativo es el donante universal de glóbulos rojos."
+          ]
+        },
+        {
+          "titulo": "Plasma: al revés que los glóbulos rojos",
+          "puntos": [
+            "AB es el donante universal de plasma.",
+            "0 puede recibir plasma de cualquier grupo."
+          ]
+        },
+        {
+          "titulo": "Rh",
+          "puntos": [
+            "Las personas Rh negativas deben recibir glóbulos rojos Rh negativos, sobre todo las mujeres en edad fértil."
+          ]
+        }
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo); AABB, Technical Manual (21.ª ed.); AAHITC, Estándares de Medicina Transfusional; Ley 22.990 de Sangre y Hemoderivados (Argentina).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "hem-componentes",
+      "modulo": "medicacion",
+      "titulo": "Hemocomponentes",
+      "categoria": "Hemoterapia",
+      "sinonimos": [
+        "glóbulos rojos",
+        "plaquetas",
+        "plasma fresco congelado",
+        "crioprecipitado",
+        "PFC"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada servicio de hemoterapia define sus procedimientos: este resumen no los reemplaza."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Glóbulos rojos",
+          "puntos": [
+            "Para mejorar el transporte de oxígeno (anemia, hemorragia).",
+            "Se conservan refrigerados, entre 1 y 6 °C.",
+            "Una vez fuera del banco, iniciar la transfusión cuanto antes y terminarla en el tiempo que indique el protocolo."
+          ]
+        },
+        {
+          "titulo": "Plaquetas",
+          "puntos": [
+            "Para prevenir o tratar sangrados por plaquetas bajas.",
+            "Se conservan a temperatura ambiente (20 a 24 °C) y en agitación: nunca en la heladera."
+          ]
+        },
+        {
+          "titulo": "Plasma fresco congelado",
+          "puntos": [
+            "Aporta factores de coagulación.",
+            "Se conserva congelado y el banco lo descongela antes de enviarlo."
+          ]
+        },
+        {
+          "titulo": "Crioprecipitado",
+          "puntos": [
+            "Concentra fibrinógeno y algunos factores de coagulación."
+          ]
+        },
+        {
+          "titulo": "Para todos",
+          "puntos": [
+            "Equipo con filtro, vía exclusiva y sin medicamentos agregados.",
+            "Registrar el número de unidad, la hora de inicio y de fin, y los controles."
+          ]
+        }
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo); AABB, Technical Manual (21.ª ed.); AAHITC, Estándares de Medicina Transfusional; Ley 22.990 de Sangre y Hemoderivados (Argentina).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "hem-reaccion",
+      "modulo": "medicacion",
+      "titulo": "Reacción transfusional",
+      "categoria": "Hemoterapia",
+      "sinonimos": [
+        "reacción transfusional",
+        "reacción adversa a la transfusión",
+        "hemólisis"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Ante cualquier signo de reacción: detener la transfusión de inmediato, mantener la vía con solución fisiológica y avisar al médico y al servicio de hemoterapia."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Signos de alarma",
+          "puntos": [
+            "Fiebre o escalofríos.",
+            "Urticaria, picazón o enrojecimiento.",
+            "Dificultad para respirar, dolor en el pecho o en la espalda.",
+            "Hipotensión, taquicardia, orina oscura, sensación de muerte inminente."
+          ]
+        },
+        {
+          "titulo": "Qué hacer",
+          "puntos": [
+            "Detener la transfusión sin retirar la vía y mantenerla permeable con solución fisiológica (con otro equipo).",
+            "Controlar signos vitales y quedarse con el paciente.",
+            "Verificar otra vez la identificación del paciente y de la unidad.",
+            "Conservar la bolsa y el equipo y enviarlos al banco de sangre según el protocolo.",
+            "Registrar lo ocurrido y notificar (hemovigilancia)."
+          ]
+        },
+        {
+          "titulo": "Controles para detectarla a tiempo",
+          "puntos": [
+            "Signos vitales antes de empezar, a los 15 minutos y según protocolo.",
+            "Goteo lento y observación estrecha los primeros 15 minutos."
+          ]
+        }
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo); AABB, Technical Manual (21.ª ed.); AAHITC, Estándares de Medicina Transfusional; Ley 22.990 de Sangre y Hemoderivados (Argentina).",
       "autor": "Borrador con IA a partir de fuentes web (revisar)",
       "revisor": null,
       "fecha": "2026-12-01",

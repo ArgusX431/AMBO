@@ -33,3 +33,30 @@
   font-weight: 600;
   color: var(--ambo-texto-precaucion);
 }
+
+.datos dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 12px;
+  margin: 0;
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--ion-color-step-50, #f2f2f2);
+}
+
+.datos dt {
+  font-weight: 600;
+}
+
+.datos dd {
+  margin: 0;
+}
+
+.usar-solucion {
+  margin-top: 24px;
+}
+
+.nota-usar {
+  margin-bottom: 4px;
+  color: var(--ion-color-medium);
+}

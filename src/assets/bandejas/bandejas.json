@@ -1,0 +1,210 @@
+{
+  "bandejas": [
+    {
+      "id": "nebulizacion",
+      "titulo": "Bandeja de nebulización",
+      "disponible": true,
+      "descripcion": "Lo necesario para administrar una nebulización con máscara.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "nebulizador",
+          "nombre": "Nebulizador (cazoleta)",
+          "otrosNombres": [
+            "cazoleta",
+            "copita",
+            "micronebulizador",
+            "reservorio"
+          ],
+          "funcion": "Recipiente donde se coloca la medicación diluida; el flujo de gas la transforma en una niebla fina.",
+          "calibres": "Uno por paciente, según el servicio.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "mascara",
+          "nombre": "Máscara para nebulizar",
+          "otrosNombres": [
+            "máscara de nebulización",
+            "mascarilla"
+          ],
+          "funcion": "Se adapta al nebulizador y lleva la niebla a la nariz y la boca.",
+          "calibres": "Adulto y pediátrica.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "tubuladura",
+          "nombre": "Tubuladura",
+          "otrosNombres": [
+            "tubo de oxígeno",
+            "prolongador",
+            "manguera"
+          ],
+          "funcion": "Une el flujímetro con el nebulizador.",
+          "calibres": "",
+          "guardado": "Viene con el nebulizador o por separado, en el depósito de insumos.",
+          "foto": null
+        },
+        {
+          "id": "flujimetro",
+          "nombre": "Flujímetro con toma de oxígeno o aire",
+          "otrosNombres": [
+            "caudalímetro",
+            "flujímetro",
+            "manómetro"
+          ],
+          "funcion": "Regula el flujo de gas que hace funcionar el nebulizador (habitualmente entre 6 y 8 L/min, según el equipo).",
+          "calibres": "Verde: oxígeno. Para aire comprimido, la toma suele ser de otro color.",
+          "guardado": "En la pared, junto a la cama.",
+          "foto": null
+        },
+        {
+          "id": "solucion",
+          "nombre": "Solución fisiológica",
+          "otrosNombres": [
+            "SF",
+            "suero fisiológico",
+            "ampolla de SF"
+          ],
+          "funcion": "Se usa para diluir la medicación indicada.",
+          "calibres": "Ampollas o sachets de distintos volúmenes.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa",
+          "otrosNombres": [
+            "jeringa descartable"
+          ],
+          "funcion": "Para medir y cargar la medicación y la solución.",
+          "calibres": "5 o 10 mL, según el volumen a cargar.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "aguja",
+          "nombre": "Aguja de carga",
+          "otrosNombres": [
+            "aguja rosa",
+            "aguja 18"
+          ],
+          "funcion": "Para cargar desde ampollas o frascos. Se descarta en el descartador después de usarla.",
+          "calibres": "18 G (rosa).",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la preparación y la administración.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas",
+          "otrosNombres": [
+            "gasas descartables",
+            "apósitos de gasa"
+          ],
+          "funcion": "Para secar la cara del paciente y limpiar restos después de la nebulización.",
+          "calibres": "",
+          "guardado": "Depósito de insumos o carro de curaciones.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "La medicación y su dosis las define la indicación médica."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); BTS, Guideline for oxygen use in healthcare and emergency settings (2017), sección de nebulizadores.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
+    },
+    {
+      "id": "sondaje-vesical",
+      "titulo": "Bandeja de sondaje vesical",
+      "disponible": false,
+      "descripcion": "Próximamente.",
+      "elementos": [],
+      "notas": [],
+      "fuente": "",
+      "autor": "",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
+    },
+    {
+      "id": "sng",
+      "titulo": "Bandeja de sonda nasogástrica",
+      "disponible": false,
+      "descripcion": "Próximamente.",
+      "elementos": [],
+      "notas": [],
+      "fuente": "",
+      "autor": "",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
+    },
+    {
+      "id": "curaciones",
+      "titulo": "Bandeja de curaciones",
+      "disponible": false,
+      "descripcion": "Próximamente.",
+      "elementos": [],
+      "notas": [],
+      "fuente": "",
+      "autor": "",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
+    },
+    {
+      "id": "extraccion",
+      "titulo": "Bandeja de extracción sanguínea",
+      "disponible": false,
+      "descripcion": "Próximamente.",
+      "elementos": [],
+      "notas": [],
+      "fuente": "",
+      "autor": "",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
+    },
+    {
+      "id": "canalizacion",
+      "titulo": "Bandeja de canalización periférica",
+      "disponible": false,
+      "descripcion": "Próximamente.",
+      "elementos": [],
+      "notas": [],
+      "fuente": "",
+      "autor": "",
+      "revisor": null,
+      "fecha": "2026-12-02",
+      "version": 1
+    }
+  ]
+}
