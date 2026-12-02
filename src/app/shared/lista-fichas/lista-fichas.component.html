@@ -24,7 +24,12 @@
       @for (ficha of grupo.fichas; track ficha.id) {
         <ion-item button detail [routerLink]="['/ficha', paquete(), ficha.id]">
           <ion-label>
-            <h2>{{ ficha.titulo }}</h2>
+            <h2>
+              {{ ficha.titulo }}
+              @if (ficha.altoRiesgo) {
+                <span class="etiqueta-alto-riesgo">Alto riesgo</span>
+              }
+            </h2>
             @if (ficha.sinonimos.length) {
               <p>{{ ficha.sinonimos.join(' · ') }}</p>
             }

@@ -1,0 +1,424 @@
+{
+  "tablas": [
+    {
+      "id": "calibres-cateteres",
+      "titulo": "Catéteres periféricos: calibres por color",
+      "modulo": "medicacion",
+      "descripcion": "Código de colores de los catéteres venosos periféricos y sus usos habituales.",
+      "columnas": [
+        {
+          "id": "calibre",
+          "titulo": "Calibre"
+        },
+        {
+          "id": "uso",
+          "titulo": "Usos habituales"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "calibre": "14 G",
+            "uso": "Reposición rápida de grandes volúmenes (trauma, hemorragia)."
+          },
+          "color": {
+            "nombre": "naranja",
+            "hex": "#F28C28"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "16 G",
+            "uso": "Reposición rápida de volumen, cirugía mayor, transfusión rápida."
+          },
+          "color": {
+            "nombre": "gris",
+            "hex": "#9E9E9E"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "18 G",
+            "uso": "Transfusiones, cirugía, administración rápida de líquidos."
+          },
+          "color": {
+            "nombre": "verde",
+            "hex": "#2E8B57"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "20 G",
+            "uso": "Uso general en adultos: soluciones, medicación, transfusión."
+          },
+          "color": {
+            "nombre": "rosa",
+            "hex": "#F48FB1"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "22 G",
+            "uso": "Venas finas o frágiles: adultos mayores, pediatría, tratamientos de corta duración."
+          },
+          "color": {
+            "nombre": "azul",
+            "hex": "#1E88E5"
+          }
+        },
+        {
+          "celdas": {
+            "calibre": "24 G",
+            "uso": "Neonatos, lactantes y venas muy frágiles."
+          },
+          "color": {
+            "nombre": "amarillo",
+            "hex": "#FDD835"
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "El color sigue un código internacional, pero verificá siempre el calibre impreso en el envase."
+        }
+      ],
+      "notas": [
+        "Elegí el menor calibre que permita la terapia indicada: daña menos la vena.",
+        "El flujo máximo figura en el envase: varía según el fabricante y el largo del catéter.",
+        "Existe también el 26 G (violeta), de uso neonatal."
+      ],
+      "fuente": "ISO 10555-5 (código de colores de catéteres intravasculares periféricos); Infusion Nurses Society, Infusion Therapy Standards of Practice (9.ª ed., 2024); RCN, Standards for Infusion Therapy.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "oxigenoterapia-dispositivos",
+      "titulo": "Oxigenoterapia: dispositivos",
+      "modulo": "procedimientos",
+      "descripcion": "Dispositivos de oxígeno con su flujo habitual y la FiO2 aproximada.",
+      "columnas": [
+        {
+          "id": "dispositivo",
+          "titulo": "Dispositivo"
+        },
+        {
+          "id": "flujo",
+          "titulo": "Flujo"
+        },
+        {
+          "id": "fio2",
+          "titulo": "FiO2 aprox."
+        },
+        {
+          "id": "notas",
+          "titulo": "Para tener en cuenta"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "dispositivo": "Cánula nasal",
+            "flujo": "1 a 6 L/min",
+            "fio2": "24 a 44 % (sube aprox. 4 % por litro)",
+            "notas": "Bajo flujo; la FiO2 real depende de cómo respira el paciente. Por encima de 4 L/min conviene humidificar."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Máscara simple",
+            "flujo": "5 a 10 L/min",
+            "fio2": "35 a 55 %",
+            "notas": "No usar con menos de 5 L/min: se reinhala dióxido de carbono."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Máscara con reservorio",
+            "flujo": "10 a 15 L/min",
+            "fio2": "60 a 90 %",
+            "notas": "La bolsa tiene que quedar inflada durante la inspiración."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Máscara Venturi",
+            "flujo": "El que indica cada válvula",
+            "fio2": "24 a 60 %, fija según la válvula",
+            "notas": "Da una FiO2 más precisa: se elige la válvula y se pone el flujo que figura en ella."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Cánula nasal de alto flujo",
+            "flujo": "Hasta 60 L/min",
+            "fio2": "21 a 100 %, regulable",
+            "notas": "Requiere equipo y humidificación calentada. Se usa según protocolo."
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Los colores de las válvulas Venturi y el flujo de cada una cambian según el fabricante: usá siempre lo que figura impreso en la válvula."
+        }
+      ],
+      "notas": [
+        "El oxígeno es un medicamento: se administra según indicación y con un objetivo de saturación.",
+        "Los valores de FiO2 son aproximados."
+      ],
+      "fuente": "BTS Guideline for oxygen use in healthcare and emergency settings (2017); StatPearls, Oxygen Delivery Systems (NCBI Bookshelf).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "tubos-laboratorio",
+      "titulo": "Tubos de laboratorio por color",
+      "modulo": "laboratorio",
+      "descripcion": "Color de tapa, aditivo y estudios habituales de cada tubo, en el orden de extracción.",
+      "columnas": [
+        {
+          "id": "tapa",
+          "titulo": "Tapa"
+        },
+        {
+          "id": "aditivo",
+          "titulo": "Aditivo"
+        },
+        {
+          "id": "estudios",
+          "titulo": "Estudios habituales"
+        },
+        {
+          "id": "orden",
+          "titulo": "Orden de extracción"
+        },
+        {
+          "id": "nota",
+          "titulo": "Ojo"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "tapa": "Celeste",
+            "aditivo": "Citrato de sodio 3,2 %",
+            "estudios": "Coagulación: tiempo de protrombina, KPTT, fibrinógeno.",
+            "orden": "1.º (después de los hemocultivos)",
+            "nota": "Llenar hasta la marca: la proporción sangre/citrato tiene que ser exacta."
+          },
+          "color": {
+            "nombre": "celeste",
+            "hex": "#4FC3F7"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Rojo",
+            "aditivo": "Sin aditivo o con activador de coágulo",
+            "estudios": "Suero: química, serología, hormonas, drogas.",
+            "orden": "2.º"
+          },
+          "color": {
+            "nombre": "rojo",
+            "hex": "#D32F2F"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Amarillo o dorado",
+            "aditivo": "Activador de coágulo y gel separador",
+            "estudios": "Suero: química, serología, hormonas.",
+            "orden": "2.º",
+            "nota": "Esperar que coagule antes de centrifugar."
+          },
+          "color": {
+            "nombre": "amarillo",
+            "hex": "#F9A825"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Verde",
+            "aditivo": "Heparina (de litio o de sodio)",
+            "estudios": "Plasma: química de urgencia, amonio.",
+            "orden": "3.º"
+          },
+          "color": {
+            "nombre": "verde",
+            "hex": "#2E7D32"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Lila",
+            "aditivo": "EDTA",
+            "estudios": "Hemograma, hemoglobina glicosilada, grupo y factor.",
+            "orden": "4.º",
+            "nota": "Invertir suavemente varias veces; no agitar."
+          },
+          "color": {
+            "nombre": "lila",
+            "hex": "#9575CD"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Gris",
+            "aditivo": "Fluoruro de sodio y oxalato",
+            "estudios": "Glucemia y lactato.",
+            "orden": "5.º"
+          },
+          "color": {
+            "nombre": "gris",
+            "hex": "#9E9E9E"
+          }
+        },
+        {
+          "celdas": {
+            "tapa": "Negro",
+            "aditivo": "Citrato de sodio 3,8 %",
+            "estudios": "Eritrosedimentación (VSG).",
+            "orden": "Según el laboratorio"
+          },
+          "color": {
+            "nombre": "negro",
+            "hex": "#212121"
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Los colores y aditivos pueden cambiar según el fabricante y cada laboratorio pide sus tubos: seguí siempre las indicaciones de tu laboratorio."
+        }
+      ],
+      "notas": [
+        "El orden evita que el aditivo de un tubo contamine el siguiente.",
+        "Rotulá cada tubo junto al paciente, después de la extracción."
+      ],
+      "fuente": "CLSI GP41, Collection of Diagnostic Venous Blood Specimens (7.ª ed., 2017); OMS, WHO guidelines on drawing blood: best practices in phlebotomy (2010).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "insulinas-tipos",
+      "titulo": "Insulinas: tipos",
+      "modulo": "medicacion",
+      "descripcion": "Inicio, pico y duración aproximados de cada tipo de insulina (vía subcutánea).",
+      "columnas": [
+        {
+          "id": "tipo",
+          "titulo": "Tipo"
+        },
+        {
+          "id": "ejemplos",
+          "titulo": "Ejemplos"
+        },
+        {
+          "id": "inicio",
+          "titulo": "Inicio"
+        },
+        {
+          "id": "pico",
+          "titulo": "Pico"
+        },
+        {
+          "id": "duracion",
+          "titulo": "Duración"
+        },
+        {
+          "id": "aspecto",
+          "titulo": "Aspecto"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "tipo": "Ultrarrápida",
+            "ejemplos": "Lispro, aspártica, glulisina",
+            "inicio": "10 a 20 minutos",
+            "pico": "1 a 2 horas",
+            "duracion": "3 a 5 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Rápida (regular, corriente)",
+            "ejemplos": "Insulina humana regular",
+            "inicio": "30 minutos",
+            "pico": "2 a 4 horas",
+            "duracion": "6 a 8 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Intermedia (NPH)",
+            "ejemplos": "Insulina humana NPH",
+            "inicio": "1 a 2 horas",
+            "pico": "4 a 12 horas",
+            "duracion": "12 a 18 horas",
+            "aspecto": "Turbia: rotar suavemente antes de cargar"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Prolongada",
+            "ejemplos": "Glargina, detemir",
+            "inicio": "1 a 2 horas",
+            "pico": "Sin pico marcado",
+            "duracion": "Hasta 24 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Ultraprolongada",
+            "ejemplos": "Degludec, glargina 300 U/mL",
+            "inicio": "1 a 2 horas",
+            "pico": "Sin pico",
+            "duracion": "Más de 24 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Premezclas",
+            "ejemplos": "NPH con regular, o análogos bifásicos",
+            "inicio": "Según la insulina rápida que contiene",
+            "pico": "Dos picos",
+            "duracion": "Hasta 24 horas",
+            "aspecto": "Turbia: rotar suavemente antes de cargar"
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Todas las insulinas son medicamentos de alto riesgo: doble chequeo de tipo, dosis indicada y jeringa o lapicera."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Los tiempos son aproximados y cambian según la marca, la dosis y la zona de aplicación: verificá siempre el prospecto de la insulina que vas a usar."
+        }
+      ],
+      "notas": [
+        "Solo la insulina regular (transparente) se usa por vía endovenosa, y siempre según indicación.",
+        "No confundir insulinas con nombres o envases parecidos (LASA)."
+      ],
+      "fuente": "Prospectos aprobados de cada insulina (Vademécum Nacional de Medicamentos, ANMAT); StatPearls, Insulin (NCBI Bookshelf); ISMP, List of High-Alert Medications (2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+
+.etiqueta-alto-riesgo {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--ion-color-danger);
+  color: var(--ion-color-danger-contrast);
+  font-size: 0.7em;
+  font-weight: 700;
+  vertical-align: middle;
+}
