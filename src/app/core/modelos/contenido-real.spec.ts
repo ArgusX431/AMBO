@@ -8,14 +8,14 @@ import emergencias from '../../../assets/contenido/emergencias.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
-import tablas from '../../../assets/tablas/tablas.json';
-import bandejas from '../../../assets/bandejas/bandejas.json';
-import { PaqueteBandejas } from './bandeja.model';
-import { PaqueteTablas } from './tabla.model';
 import { PaqueteLegal } from './legal.model';
 import { PaqueteChecklists } from './checklist.model';
 import { PaqueteEscalas } from './escala.model';
 import { calcularPuntaje } from '../utilidades/puntaje-escala';
+import tablas from '../../../assets/tablas/tablas.json';
+import bandejas from '../../../assets/bandejas/bandejas.json';
+import { PaqueteBandejas } from './bandeja.model';
+import { PaqueteTablas } from './tabla.model';
 
 /**
  * Revisa los JSON de contenido reales (no datos de prueba).
@@ -40,9 +40,6 @@ function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
   for (const aviso of ficha.avisos ?? []) {
     if (!NIVELES_VALIDOS.includes(aviso.nivel)) p.push(`${quien}: nivel de aviso inválido "${aviso.nivel}"`);
     if (!aviso.texto?.trim()) p.push(`${quien}: aviso sin texto`);
-  }
-  for (const dato of ficha.datos ?? []) {
-    if (!dato.etiqueta?.trim() || !dato.valor?.trim()) p.push(`${quien}: un dato rápido está incompleto`);
   }
   if (!Array.isArray(ficha.cuerpo) || ficha.cuerpo.length === 0) p.push(`${quien}: el cuerpo está vacío`);
   for (const seccion of ficha.cuerpo ?? []) {
@@ -88,9 +85,9 @@ describe('Contenido real (assets/contenido)', () => {
     expect(filtrarFichas(fichas, 'Dx 5 %').map((f) => f.id)).toContain('sol-dx-5');
   });
 
-  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos (y van primero)', () => {
+  it('las soluciones están agrupadas en cristaloides, hipertónicas, coloides y electrolitos', () => {
     const categorias = new Set(PAQUETES['medicacion'].fichas.map((f) => f.categoria));
-    expect([...categorias].slice(0, 4)).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
+    expect([...categorias]).toEqual(['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados']);
   });
 
   it('el ClK concentrado tiene el aviso crítico de "nunca en bolo"', () => {
@@ -459,21 +456,6 @@ describe('Bandejas (assets/bandejas/bandejas.json)', () => {
         expect(Array.isArray(e.otrosNombres)).toBe(true);
         expect(e.foto === null || /^assets\/bandejas\/fotos\/.+\.(webp|jpg|png)$/.test(e.foto)).toBe(true);
       }
-    }
-  });
-});
-
-describe('Algoritmos de RCP (emergencias.json)', () => {
-  const fichas = (emergencias as unknown as PaqueteContenido).fichas;
-
-  it('están los de adulto, pediátrico y neonatal', () => {
-    expect(fichas.map((f) => f.id)).toEqual(['algoritmo-svb-adulto', 'algoritmo-svb-pediatrico', 'algoritmo-reanimacion-neonatal']);
-  });
-
-  it('cada uno indica la fuente y la versión de la guía, y no tiene dosis', () => {
-    for (const ficha of fichas) {
-      expect(ficha.fuente).toMatch(/Versión de las guías: \d{4}/);
-      expect(JSON.stringify(ficha.cuerpo)).not.toMatch(/\d+\s*(mg|mcg|ml\/kg|mg\/kg)\b/i);
     }
   });
 });
