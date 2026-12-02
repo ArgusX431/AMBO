@@ -1,0 +1,83 @@
+.empezar {
+  margin-top: 24px;
+}
+
+.zona-toque {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: min(70vw, 280px);
+  aspect-ratio: 1;
+  margin: 24px auto 8px;
+  border: none;
+  border-radius: 50%;
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+  touch-action: manipulation;
+  user-select: none;
+}
+
+/* Respuesta visual en cada toque: se alternan dos animaciones iguales para que se repita. */
+.pulso-a {
+  animation: pulso-a 180ms ease-out;
+}
+
+.pulso-b {
+  animation: pulso-b 180ms ease-out;
+}
+
+@keyframes pulso-a {
+  50% {
+    transform: scale(0.92);
+    filter: brightness(1.3);
+  }
+}
+
+@keyframes pulso-b {
+  50% {
+    transform: scale(0.92);
+    filter: brightness(1.3);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulso-a,
+  .pulso-b {
+    animation: none;
+  }
+}
+
+.toques {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.etiqueta {
+  font-size: 1.1rem;
+}
+
+.restante {
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.comparacion {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.comparacion.coincide {
+  background: rgba(var(--ion-color-success-rgb), 0.15);
+  color: var(--ambo-texto-exito);
+}
+
+.comparacion.rapido,
+.comparacion.lento {
+  background: rgba(var(--ion-color-warning-rgb), 0.18);
+  color: var(--ambo-texto-precaucion);
+}

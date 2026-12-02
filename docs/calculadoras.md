@@ -26,6 +26,14 @@ Cada calculadora tiene tres partes:
 | Microgotas/min | igual, con factor 60 | 500 ml en 8 h = 62,5 → 63 |
 | Conversión | según la equivalencia (1 g = 1000 mg, 1 mg = 1000 mcg, 1 l = 1000 ml, 1 h = 60 min) | 1 g = 1000 mg |
 | ml a administrar | dosis indicada ÷ cantidad de la presentación × volumen | 500 mg con 1 g en 10 ml = 5 ml |
+| Contador de goteo | gotas contadas × 60 ÷ segundos medidos | 10 gotas en 30 s = 20 gotas/min |
+| Balance hídrico | total de ingresos − total de egresos | 2000 ml − 1500 ml = +500 ml |
+
+**Contador de goteo:** se elige el tiempo de medición (15, 30 o 60 s), se toca "Empezar" y después la pantalla con
+cada gota. Cada toque da respuesta visual y vibra si el teléfono lo permite. Si se carga el goteo indicado, muestra la diferencia.
+
+**Balance hídrico:** los ingresos (oral, parenteral, otros) y egresos (diuresis, drenajes, vómitos, otros) quedan
+**solo mientras la app está abierta**: no se guardan en el teléfono.
 
 **ml a administrar** no sugiere dosis: la dosis la escribe el usuario a partir de la orden médica.
 Siempre muestra el aviso de doble chequeo. Avisa si el resultado supera una unidad de la presentación.
@@ -33,6 +41,7 @@ Siempre muestra el aviso de doble chequeo. Avisa si el resultado supera una unid
 ## Tests
 
 - Cada función tiene su `*.spec.ts` al lado.
+- `criterios-goteo-balance.spec.ts` prueba la lógica de tiempo del contador y la suma del balance.
 - `criterios-calculadoras.spec.ts` junta los ejemplos de los criterios de Jira, los errores de entrada de todas
   las calculadoras y algunos bordes. Si se agrega una calculadora, se suma ahí.
 

@@ -8,6 +8,8 @@ export const routes: Routes = [
   { path: 'calculos/microgotas-min', loadComponent: () => import('./bloques/calculos/microgotas-min/microgotas-min.page').then((m) => m.MicrogotasMinPage) },
   { path: 'calculos/conversion', loadComponent: () => import('./bloques/calculos/conversion/conversion.page').then((m) => m.ConversionPage) },
   { path: 'calculos/ml-administrar', loadComponent: () => import('./bloques/calculos/ml-administrar/ml-administrar.page').then((m) => m.MlAdministrarPage) },
+  { path: 'calculos/contador-goteo', loadComponent: () => import('./bloques/calculos/contador-goteo/contador-goteo.page').then((m) => m.ContadorGoteoPage) },
+  { path: 'calculos/balance-hidrico', loadComponent: () => import('./bloques/calculos/balance-hidrico/balance-hidrico.page').then((m) => m.BalanceHidricoPage) },
   { path: 'medicacion', loadComponent: () => import('./bloques/medicacion/medicacion.page').then((m) => m.MedicacionPage) },
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },
