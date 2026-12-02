@@ -4,6 +4,7 @@ import { MODULOS } from './modulos';
 import { filtrarFichas } from '../utilidades/filtrar-fichas';
 import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
+import emergencias from '../../../assets/contenido/emergencias.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -18,6 +19,7 @@ import { calcularPuntaje } from '../utilidades/puntaje-escala';
  */
 const PAQUETES: Record<string, PaqueteContenido> = {
   medicacion: medicacion as unknown as PaqueteContenido,
+  emergencias: emergencias as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -193,5 +195,20 @@ describe('Vencimientos del carro de paro (AMBO-97)', () => {
   it('la política de privacidad menciona que se guardan los vencimientos', () => {
     const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
     expect(JSON.stringify(politica)).toContain('vencimiento');
+  });
+});
+
+describe('Algoritmos de RCP (emergencias.json)', () => {
+  const fichas = (emergencias as unknown as PaqueteContenido).fichas;
+
+  it('están los de adulto, pediátrico y neonatal', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['algoritmo-svb-adulto', 'algoritmo-svb-pediatrico', 'algoritmo-reanimacion-neonatal']);
+  });
+
+  it('cada uno indica la fuente y la versión de la guía, y no tiene dosis', () => {
+    for (const ficha of fichas) {
+      expect(ficha.fuente).toMatch(/Versión de las guías: \d{4}/);
+      expect(JSON.stringify(ficha.cuerpo)).not.toMatch(/\d+\s*(mg|mcg|ml\/kg|mg\/kg)\b/i);
+    }
   });
 });

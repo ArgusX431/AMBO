@@ -1,0 +1,207 @@
+{
+  "modulo": "emergencias",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "algoritmo-svb-adulto",
+      "modulo": "emergencias",
+      "titulo": "Soporte vital básico: adulto",
+      "categoria": "Algoritmos de RCP",
+      "sinonimos": [
+        "RCP adulto",
+        "SVB",
+        "BLS",
+        "paro cardiorrespiratorio"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Resumen para repasar, no reemplaza la capacitación en RCP ni el protocolo de tu institución. Pendiente de revisión."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "1. Seguridad y respuesta",
+          "puntos": [
+            "Verificá que la escena sea segura.",
+            "Estimulá a la persona y preguntale en voz alta si te escucha."
+          ]
+        },
+        {
+          "titulo": "2. Pedí ayuda",
+          "puntos": [
+            "Si no responde, activá el sistema de emergencias y pedí un DEA.",
+            "Si estás solo con un teléfono, poné el altavoz y seguí."
+          ]
+        },
+        {
+          "titulo": "3. Respiración y pulso",
+          "puntos": [
+            "Mirá si respira normalmente (los jadeos no cuentan) y, si sos profesional, buscá pulso a la vez.",
+            "No tardes más de 10 segundos."
+          ]
+        },
+        {
+          "titulo": "4. Compresiones",
+          "puntos": [
+            "Si no respira normalmente o no tiene pulso, empezá las compresiones.",
+            "100 a 120 por minuto, de 5 a 6 cm, dejando volver el pecho.",
+            "30 compresiones y 2 ventilaciones, con 1 o 2 reanimadores."
+          ]
+        },
+        {
+          "titulo": "5. DEA",
+          "puntos": [
+            "Colocalo apenas llegue y seguí sus instrucciones.",
+            "Después de cada descarga, retomá las compresiones enseguida."
+          ]
+        },
+        {
+          "titulo": "6. Seguí hasta que",
+          "puntos": [
+            "La persona empiece a moverse o respirar normalmente, llegue el equipo avanzado o estés agotado.",
+            "Con 2 o más reanimadores, cambien quien comprime cada 2 minutos."
+          ]
+        }
+      ],
+      "fuente": "AHA 2025, Part 7: Adult Basic Life Support (Circulation 2025;152 supl. 2, S448-S478) — https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support; ERC 2025 Adult Basic Life Support (Resuscitation 2025;215 supl. 1). Versión de las guías: 2025.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "algoritmo-svb-pediatrico",
+      "modulo": "emergencias",
+      "titulo": "Soporte vital básico: niño y lactante",
+      "categoria": "Algoritmos de RCP",
+      "sinonimos": [
+        "RCP pediátrica",
+        "RCP niño",
+        "RCP lactante",
+        "PBLS"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Resumen para repasar, no reemplaza la capacitación en RCP ni el protocolo de tu institución. Pendiente de revisión."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "1. Seguridad y respuesta",
+          "puntos": [
+            "Verificá que la escena sea segura y estimulá al niño.",
+            "En el lactante, estimulá la planta del pie."
+          ]
+        },
+        {
+          "titulo": "2. Pedí ayuda",
+          "puntos": [
+            "Si hay otra persona, que active el sistema de emergencias y traiga el DEA.",
+            "Si estás solo y no viste el colapso, hacé 2 minutos de RCP antes de dejar al niño para pedir ayuda."
+          ]
+        },
+        {
+          "titulo": "3. Respiración y pulso",
+          "puntos": [
+            "Mirá si respira normalmente y, si sos profesional, buscá pulso (braquial en el lactante, carotídeo o femoral en el niño).",
+            "No tardes más de 10 segundos."
+          ]
+        },
+        {
+          "titulo": "4. Compresiones",
+          "puntos": [
+            "100 a 120 por minuto, un tercio del tórax: alrededor de 4 cm en el lactante y 5 cm en el niño.",
+            "Lactante: dos pulgares rodeando el tórax o talón de una mano. Niño: una o dos manos.",
+            "1 reanimador: 30 compresiones y 2 ventilaciones. 2 o más: 15 y 2."
+          ]
+        },
+        {
+          "titulo": "5. DEA",
+          "puntos": [
+            "Colocalo apenas llegue, con parches pediátricos o atenuador si los hay.",
+            "Si no hay, usá el de adulto."
+          ]
+        },
+        {
+          "titulo": "6. Seguí hasta que",
+          "puntos": [
+            "El niño se mueva o respire normalmente, o llegue el equipo avanzado.",
+            "Con 2 o más reanimadores, cambien quien comprime cada 2 minutos."
+          ]
+        }
+      ],
+      "fuente": "AHA/AAP 2025, Part 6: Pediatric Basic Life Support (Circulation 2025;152 supl. 2) — https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/pediatric-basic-life-support. Versión de las guías: 2025.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "algoritmo-reanimacion-neonatal",
+      "modulo": "emergencias",
+      "titulo": "Reanimación neonatal: pasos iniciales",
+      "categoria": "Algoritmos de RCP",
+      "sinonimos": [
+        "RCP neonatal",
+        "recién nacido",
+        "reanimación en sala de partos",
+        "NRP"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Resumen para repasar, no reemplaza la capacitación en RCP ni el protocolo de tu institución. Pendiente de revisión."
+        },
+        {
+          "nivel": "info",
+          "texto": "Solo para el recién nacido en la sala de partos. Después del nacimiento, el lactante sigue el algoritmo pediátrico."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "1. Antes del parto",
+          "puntos": [
+            "Que haya una persona capacitada y equipada para ventilar en cada nacimiento.",
+            "Prepará y probá el equipo de ventilación."
+          ]
+        },
+        {
+          "titulo": "2. Al nacer",
+          "puntos": [
+            "Si nace vigoroso, se puede demorar el clampeo del cordón al menos 60 segundos y dejarlo en contacto piel a piel.",
+            "Mantené la temperatura: secado y abrigo."
+          ]
+        },
+        {
+          "titulo": "3. Pasos iniciales si lo necesita",
+          "puntos": [
+            "Calentar, secar, estimular y posicionar la vía aérea.",
+            "Aspirar solo si hay obstrucción."
+          ]
+        },
+        {
+          "titulo": "4. Ventilación",
+          "puntos": [
+            "Ventilar es la prioridad: lo que más ayuda al recién nacido es una ventilación efectiva.",
+            "Si no respira, jadea o la frecuencia cardíaca es menor de 100, empezá ventilación a presión positiva dentro del primer minuto.",
+            "Controlá que la frecuencia cardíaca suba; si no, corregí la ventilación."
+          ]
+        },
+        {
+          "titulo": "5. Compresiones",
+          "puntos": [
+            "Si la frecuencia cardíaca sigue por debajo de 60 a pesar de una ventilación adecuada, se agregan compresiones coordinadas con la ventilación.",
+            "La medicación y los accesos los decide el equipo de reanimación según su protocolo."
+          ]
+        }
+      ],
+      "fuente": "AHA/AAP 2025, Part 5: Neonatal Resuscitation (Circulation 2025;152 supl. 2, S385-S423) — https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/neonatal-resuscitation. Versión de las guías: 2025.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    }
+  ]
+}

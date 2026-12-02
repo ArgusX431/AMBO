@@ -27,7 +27,22 @@ import {
 import { BPM_MAX, BPM_MIN } from '../../../core/rcp/metronomo';
 import { faseEnLatido, latidosDeVentilacion, tonoEnLatido } from '../../../core/rcp/ciclos';
 import { avisosRcp, faltaParaCambio, formatearCronometro } from '../../../core/rcp/avisos';
-import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
+import {
+  SEGUNDOS_ENTRE_VENTILACIONES,
+  TEXTO_VIA_AEREA,
+  esLatidoDeVentilacion,
+  ventilacionesHasta,
+} from '../../../core/rcp/via-aerea';
+import {
+  EVENTOS_MANUALES,
+  RegistroRcp,
+  TIPOS_EVENTO,
+  TipoEvento,
+  describirEvento,
+  resumenRcp,
+} from '../../../core/rcp/registro';
+import { DOCUMENT } from '@angular/common';
+import { MetronomoSonidoService, TonoLatido } from '../../../core/servicios/metronomo-sonido.service';
 
 /**
  * RCP: escenario (adulto, niño o lactante + reanimadores, en dos toques como máximo), técnica de cada
@@ -114,21 +129,110 @@ export class RcpPage {
     faseEnLatido(this.metronomo.latido() - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion),
   );
 
+  /** Vía aérea avanzada (AMBO-91): compresiones continuas y ventilaciones a intervalo fijo. */
+  readonly viaAerea = signal(false);
+  protected readonly textoViaAerea = computed(() => TEXTO_VIA_AEREA[this.paciente()]);
+  private readonly intervaloVentilacion = computed(() => SEGUNDOS_ENTRE_VENTILACIONES[this.paciente()]);
+  /** Latido desde el que se cuentan las ventilaciones (se reinicia al activar el modo). */
+  private readonly inicioViaAerea = signal(0);
+  protected readonly ventilacionesAvanzadas = computed(() =>
+    ventilacionesHasta(this.metronomo.latido() - this.inicioViaAerea(), this.metronomo.bpm(), this.intervaloVentilacion()),
+  );
+  /** "Ventilá ahora" se muestra en el latido de la ventilación y el siguiente. */
+  protected readonly ventilarAhora = computed(() => {
+    const latido = this.metronomo.latido() - this.inicioViaAerea();
+    const bpm = this.metronomo.bpm();
+    const intervalo = this.intervaloVentilacion();
+    return esLatidoDeVentilacion(latido, bpm, intervalo) || esLatidoDeVentilacion(latido - 1, bpm, intervalo);
+  });
+
+  /** Registro de eventos (AMBO-92). Solo en memoria. */
+  private readonly registro = new RegistroRcp();
+  private readonly versionRegistro = signal(0);
+  protected readonly eventos = computed(() => {
+    this.versionRegistro();
+    return this.registro.eventos.map((e) => ({ ...e, texto: describirEvento(e) }));
+  });
+  protected readonly botonesEvento = EVENTOS_MANUALES.map((tipo) => ({ tipo, nombre: TIPOS_EVENTO[tipo] }));
+
+  /** Resumen final (AMBO-93): aparece al detener, si hubo una RCP registrada. */
+  protected readonly resumen = computed(() => {
+    const eventos = this.eventos();
+    return !this.metronomo.funcionando() && eventos.some((e) => e.tipo === 'fin')
+      ? resumenRcp(this.escenario(), this.registro.eventos)
+      : '';
+  });
+  protected readonly copiado = signal(false);
+  private readonly documento = inject(DOCUMENT);
+
+  /** Copia el resumen como texto. Devuelve true si se pudo. */
+  async copiarResumen(): Promise<boolean> {
+    const portapapeles = this.documento.defaultView?.navigator?.clipboard;
+    try {
+      if (!portapapeles) throw new Error('Sin portapapeles');
+      await portapapeles.writeText(this.resumen());
+      this.copiado.set(true);
+      return true;
+    } catch {
+      this.copiado.set(false);
+      return false;
+    }
+  }
+
+  nuevoRegistro(): void {
+    this.registro.limpiar();
+    this.copiado.set(false);
+    this.versionRegistro.update((v) => v + 1);
+  }
+
+  anotar(tipo: TipoEvento): void {
+    if (this.registro.anotar(tipo, this.ahora())) this.versionRegistro.update((v) => v + 1);
+  }
+
+  deshacerEvento(): void {
+    this.registro.deshacer();
+    this.versionRegistro.update((v) => v + 1);
+  }
+
+  protected cantidad(tipo: TipoEvento): number {
+    this.versionRegistro();
+    return this.registro.cantidad(tipo);
+  }
+
+  alternarViaAerea(): void {
+    this.viaAerea.set(!this.viaAerea());
+    if (this.viaAerea() && this.metronomo.funcionando()) this.anotar('via-aerea');
+    const siguiente = this.metronomo.latido() + 1;
+    this.inicioViaAerea.set(siguiente);
+    this.inicioCiclo.set(siguiente);
+  }
+
+  private tonoPara(indice: number): TonoLatido {
+    if (this.viaAerea()) {
+      return esLatidoDeVentilacion(indice - this.inicioViaAerea(), this.metronomo.bpm(), this.intervaloVentilacion())
+        ? 'aviso'
+        : 'normal';
+    }
+    return tonoEnLatido(indice - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion);
+  }
+
   alternarMetronomo(): void {
     if (this.metronomo.funcionando()) {
       this.metronomo.detener();
       this.detenerReloj();
+      this.anotar('fin');
       return;
     }
     this.inicioMs = this.ahora();
+    this.registro.iniciar(this.inicioMs);
+    this.versionRegistro.update((v) => v + 1);
     this.transcurrido.set(0);
     this.detenerReloj();
     this.reloj = setInterval(() => this.actualizarTiempo(), 500);
     this.latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
     this.inicioCiclo.set(0);
-    this.metronomo.iniciar((indice) =>
-      tonoEnLatido(indice - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion),
-    );
+    this.inicioViaAerea.set(0);
+    this.metronomo.iniciar((indice) => this.tonoPara(indice));
   }
 
   cambiarRitmo(evento: Event): void {

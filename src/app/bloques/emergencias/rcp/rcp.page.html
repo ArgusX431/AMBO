@@ -83,19 +83,33 @@
       @for (a of avisos(); track a.id) {
         <app-aviso [nivel]="a.nivel" [class]="'aviso-rcp ' + a.id">{{ a.texto }}</app-aviso>
       }
-      <div class="contador" [class.ventilar]="fase().fase === 'ventilaciones'" aria-live="assertive">
-        @if (fase().fase === 'ventilaciones') {
-          <p class="instruccion">Ventilá {{ pauta().ventilaciones }} veces</p>
-        } @else {
-          <p class="instruccion">Compresión {{ fase().compresion }} de {{ compresionesPorCiclo() }}</p>
-        }
-        <p class="ciclo">Ciclo {{ fase().ciclo }}</p>
-      </div>
+      @if (viaAerea()) {
+        <div class="contador via-aerea" [class.ventilar]="ventilarAhora()" aria-live="assertive">
+          <p class="instruccion">{{ ventilarAhora() ? 'Ventilá ahora' : 'Compresiones continuas' }}</p>
+          <p class="ciclo">Ventilaciones: {{ ventilacionesAvanzadas() }}</p>
+        </div>
+      } @else {
+        <div class="contador" [class.ventilar]="fase().fase === 'ventilaciones'" aria-live="assertive">
+          @if (fase().fase === 'ventilaciones') {
+            <p class="instruccion">Ventilá {{ pauta().ventilaciones }} veces</p>
+          } @else {
+            <p class="instruccion">Compresión {{ fase().compresion }} de {{ compresionesPorCiclo() }}</p>
+          }
+          <p class="ciclo">Ciclo {{ fase().ciclo }}</p>
+        </div>
+      }
     }
     <ion-button class="alternar-metronomo" expand="block" size="large"
       [color]="metronomo.funcionando() ? 'danger' : 'primary'" (click)="alternarMetronomo()">
       {{ metronomo.funcionando() ? 'Detener' : 'Iniciar metrónomo' }}
     </ion-button>
+    <ion-button class="alternar-via-aerea" expand="block" [fill]="viaAerea() ? 'solid' : 'outline'"
+      [color]="viaAerea() ? 'tertiary' : 'medium'" [attr.aria-pressed]="viaAerea()" (click)="alternarViaAerea()">
+      Vía aérea avanzada: {{ viaAerea() ? 'sí' : 'no' }}
+    </ion-button>
+    @if (viaAerea()) {
+      <p class="texto-via-aerea">{{ textoViaAerea() }}</p>
+    }
     <ion-range
       class="ritmo"
       aria-label="Ritmo de compresiones por minuto"
@@ -114,6 +128,42 @@
       <p class="sin-sonido">Este dispositivo no permite el sonido: seguí la señal de la pantalla.</p>
     }
   </section>
+
+  @if (metronomo.funcionando()) {
+    <section class="registro" aria-labelledby="titulo-registro">
+      <h2 class="pregunta" id="titulo-registro">Registro de eventos</h2>
+      <div class="botones-evento">
+        @for (b of botonesEvento; track b.tipo) {
+          <ion-button class="evento" [attr.data-tipo]="b.tipo" fill="outline" size="small" (click)="anotar(b.tipo)">
+            {{ b.nombre }}
+            @if (cantidad(b.tipo) > 0) {
+              <span class="cuenta">&nbsp;({{ cantidad(b.tipo) }})</span>
+            }
+          </ion-button>
+        }
+      </div>
+      <ol class="lista-eventos" aria-live="polite">
+        @for (e of eventos(); track $index) {
+          <li>{{ e.texto }}</li>
+        }
+      </ol>
+      @if (eventos().length > 1) {
+        <ion-button class="deshacer" fill="clear" size="small" (click)="deshacerEvento()">Deshacer el último</ion-button>
+      }
+      <p class="nota-registro">Solo se anota el tipo de evento y la hora. No se guarda ningún dato del paciente.</p>
+    </section>
+  }
+
+  @if (resumen()) {
+    <section class="resumen-rcp" aria-labelledby="titulo-resumen">
+      <h2 class="pregunta" id="titulo-resumen">Resumen para el registro</h2>
+      <pre class="texto-resumen">{{ resumen() }}</pre>
+      <ion-button class="copiar" expand="block" (click)="copiarResumen()">
+        {{ copiado() ? 'Copiado' : 'Copiar como texto' }}
+      </ion-button>
+      <ion-button class="nuevo-registro" expand="block" fill="clear" (click)="nuevoRegistro()">Borrar y empezar de nuevo</ion-button>
+    </section>
+  }
 
   <app-aviso nivel="precaucion">
     Contenido pendiente de revisión. Seguí siempre el protocolo de tu institución.
