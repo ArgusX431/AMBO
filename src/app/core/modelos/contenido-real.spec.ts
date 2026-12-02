@@ -191,7 +191,8 @@ describe('Documentos legales (assets/legal/legal.json)', () => {
 
 describe('Fichas de soluciones (AMBO-59)', () => {
   const fichas = (medicacion as unknown as PaqueteContenido).fichas;
-  const vigentes = fichas.filter((f) => f.id !== 'col-almidones');
+  const CATEGORIAS_SOLUCIONES = ['Cristaloides', 'Soluciones hipertónicas', 'Coloides', 'Electrolitos concentrados'];
+  const vigentes = fichas.filter((f) => CATEGORIAS_SOLUCIONES.includes(f.categoria ?? '') && f.id !== 'col-almidones');
 
   it('todas las soluciones vigentes piden verificar con el rótulo del producto', () => {
     for (const f of vigentes) expect(f.avisos.some((a) => a.texto.includes('rótulo')), f.id).toBe(true);
