@@ -103,6 +103,35 @@ describe('RcpPage', () => {
       expect(texto('.contador .instruccion')).toBe('Compresión 1 de 15');
     });
 
+    it('con 1 reanimador muestra pedir ayuda y la guía, y no el aviso de cambio', () => {
+      let reloj = 0;
+      pagina.ahora = () => reloj;
+      pagina.alternarMetronomo();
+      reloj = 121_000;
+      pagina.actualizarTiempo();
+      fixture.detectChanges();
+      const avisos = Array.from(fixture.nativeElement.querySelectorAll('.aviso-rcp')) as HTMLElement[];
+      expect(avisos.map((a) => a.classList.contains('pedir-ayuda') || a.classList.contains('guia-ventilaciones'))).toEqual([true, true]);
+      expect(fixture.nativeElement.querySelector('.aviso-rcp.cambio')).toBeNull();
+    });
+
+    it('con 2 o más avisa a los 2 minutos el control de ritmo y el cambio', () => {
+      let reloj = 0;
+      pagina.ahora = () => reloj;
+      pagina.elegirReanimadores(cambio('2'));
+      pagina.alternarMetronomo();
+      reloj = 60_000;
+      pagina.actualizarTiempo();
+      fixture.detectChanges();
+      expect(fixture.nativeElement.querySelector('.aviso-rcp')).toBeNull();
+      expect(texto('.cronometro')).toContain('Próximo cambio en 01:00');
+      reloj = 122_000;
+      pagina.actualizarTiempo();
+      fixture.detectChanges();
+      expect(texto('.aviso-rcp.cambio')).toContain('control de ritmo');
+      expect(fixture.nativeElement.querySelector('.aviso-rcp.pedir-ayuda')).toBeNull();
+    });
+
     it('cambiar entre escenarios con la misma relación no corta el ciclo', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
       pagina.alternarMetronomo(); // adulto 1: 30:2
