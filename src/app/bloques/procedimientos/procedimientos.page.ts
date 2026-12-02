@@ -1,16 +1,12 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonMenuButton } from '@ionic/angular';
+import { Component } from '@angular/core';
+import { IonButtons, IonContent, IonHeader, IonMenuButton, IonTitle, IonToolbar } from '@ionic/angular';
+import { HerramientasModuloComponent } from '../../shared/herramientas-modulo/herramientas-modulo.component';
 
+/** Bloque 4 (Procedimientos y bandejas): por ahora, sus tablas y listas de control (se arman desde los JSON). */
 @Component({
   selector: 'app-procedimientos',
   templateUrl: './procedimientos.page.html',
   styleUrls: ['./procedimientos.page.scss'],
-  imports: [IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
+  imports: [HerramientasModuloComponent, IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar],
 })
-export class ProcedimientosPage implements OnInit {
-  constructor() {}
-
-  ngOnInit() {}
-}
+export class ProcedimientosPage {}

@@ -294,3 +294,19 @@ describe('Tablas reales (assets/tablas/tablas.json)', () => {
     ]);
   });
 });
+
+describe('Oxigenoterapia (AMBO-154)', () => {
+  const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'oxigenoterapia-dispositivos')!;
+
+  it('tiene los dispositivos con flujo y FiO2', () => {
+    expect(tabla.filas.length).toBeGreaterThanOrEqual(5);
+    for (const f of tabla.filas) {
+      expect(f.celdas['flujo']).toBeTruthy();
+      expect(f.celdas['fio2']).toBeTruthy();
+    }
+  });
+
+  it('muestra el aviso del fabricante sobre los colores Venturi', () => {
+    expect(tabla.avisos.some((a) => a.texto.includes('Venturi') && a.texto.includes('fabricante'))).toBe(true);
+  });
+});

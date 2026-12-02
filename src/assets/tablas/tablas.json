@@ -93,6 +93,87 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "oxigenoterapia-dispositivos",
+      "titulo": "Oxigenoterapia: dispositivos",
+      "modulo": "procedimientos",
+      "descripcion": "Dispositivos de oxígeno con su flujo habitual y la FiO2 aproximada.",
+      "columnas": [
+        {
+          "id": "dispositivo",
+          "titulo": "Dispositivo"
+        },
+        {
+          "id": "flujo",
+          "titulo": "Flujo"
+        },
+        {
+          "id": "fio2",
+          "titulo": "FiO2 aprox."
+        },
+        {
+          "id": "notas",
+          "titulo": "Para tener en cuenta"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "dispositivo": "Cánula nasal",
+            "flujo": "1 a 6 L/min",
+            "fio2": "24 a 44 % (sube aprox. 4 % por litro)",
+            "notas": "Bajo flujo; la FiO2 real depende de cómo respira el paciente. Por encima de 4 L/min conviene humidificar."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Máscara simple",
+            "flujo": "5 a 10 L/min",
+            "fio2": "35 a 55 %",
+            "notas": "No usar con menos de 5 L/min: se reinhala dióxido de carbono."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Máscara con reservorio",
+            "flujo": "10 a 15 L/min",
+            "fio2": "60 a 90 %",
+            "notas": "La bolsa tiene que quedar inflada durante la inspiración."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Máscara Venturi",
+            "flujo": "El que indica cada válvula",
+            "fio2": "24 a 60 %, fija según la válvula",
+            "notas": "Da una FiO2 más precisa: se elige la válvula y se pone el flujo que figura en ella."
+          }
+        },
+        {
+          "celdas": {
+            "dispositivo": "Cánula nasal de alto flujo",
+            "flujo": "Hasta 60 L/min",
+            "fio2": "21 a 100 %, regulable",
+            "notas": "Requiere equipo y humidificación calentada. Se usa según protocolo."
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Los colores de las válvulas Venturi y el flujo de cada una cambian según el fabricante: usá siempre lo que figura impreso en la válvula."
+        }
+      ],
+      "notas": [
+        "El oxígeno es un medicamento: se administra según indicación y con un objetivo de saturación.",
+        "Los valores de FiO2 son aproximados."
+      ],
+      "fuente": "BTS Guideline for oxygen use in healthcare and emergency settings (2017); StatPearls, Oxygen Delivery Systems (NCBI Bookshelf).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }
