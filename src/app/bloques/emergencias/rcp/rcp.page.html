@@ -20,7 +20,8 @@
     (ionChange)="elegirPaciente($event)"
   >
     <ion-segment-button value="adulto"><ion-label>Adulto</ion-label></ion-segment-button>
-    <ion-segment-button value="pediatrico"><ion-label>Pediátrico</ion-label></ion-segment-button>
+    <ion-segment-button value="nino"><ion-label>Niño</ion-label></ion-segment-button>
+    <ion-segment-button value="lactante"><ion-label>Lactante</ion-label></ion-segment-button>
   </ion-segment>
 
   <h2 class="pregunta" id="titulo-reanimadores">Reanimadores</h2>
@@ -38,6 +39,30 @@
     <p class="relacion">{{ pauta().relacion }}</p>
     <p class="detalle">{{ pauta().compresiones }} compresiones y {{ pauta().ventilaciones }} ventilaciones</p>
     <p class="frecuencia">{{ pauta().frecuencia }}</p>
+  </section>
+
+  <section class="tecnica" aria-labelledby="titulo-tecnica">
+    <h2 class="pregunta" id="titulo-tecnica">Técnica: {{ escenario() }}</h2>
+    <p class="edad">{{ tecnica().edad }}</p>
+    <dl>
+      <dt>Profundidad</dt>
+      <dd class="profundidad">{{ tecnica().profundidad }}</dd>
+      <dt>Manos</dt>
+      <dd>
+        <ul class="manos">
+          @for (m of tecnica().manos; track $index) {
+            <li>{{ m }}</li>
+          }
+        </ul>
+      </dd>
+      <dt>DEA</dt>
+      <dd class="dea">{{ tecnica().dea }}</dd>
+    </dl>
+    <ul class="comunes">
+      @for (c of comunes; track $index) {
+        <li>{{ c }}</li>
+      }
+    </ul>
   </section>
 
   <section class="metronomo" aria-labelledby="titulo-metronomo">

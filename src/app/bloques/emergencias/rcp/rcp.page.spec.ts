@@ -20,11 +20,11 @@ describe('RcpPage', () => {
     expect(texto('.relacion')).toBe('30:2');
   });
 
-  it('pediátrico con dos reanimadores muestra 15:2 y deja visible el escenario elegido', () => {
-    pagina.elegirPaciente(cambio('pediatrico'));
+  it('niño con dos reanimadores muestra 15:2 y deja visible el escenario elegido', () => {
+    pagina.elegirPaciente(cambio('nino'));
     pagina.elegirReanimadores(cambio('2'));
     fixture.detectChanges();
-    expect(texto('.escenario')).toBe('Pediátrico · 2 o más reanimadores · 15:2');
+    expect(texto('.escenario')).toBe('Niño · 2 o más reanimadores · 15:2');
     expect(texto('.relacion')).toBe('15:2');
   });
 
@@ -32,8 +32,26 @@ describe('RcpPage', () => {
     expect(fixture.nativeElement.querySelector('ion-header .escenario')).toBeTruthy();
   });
 
+  it('al elegir adulto, niño o lactante cambia la técnica que se muestra', () => {
+    expect(texto('.tecnica .profundidad')).toBe('Al menos 5 cm y no más de 6 cm.');
+    pagina.elegirPaciente(cambio('nino'));
+    fixture.detectChanges();
+    expect(texto('.tecnica .profundidad')).toContain('alrededor de 5 cm');
+    pagina.elegirPaciente(cambio('lactante'));
+    fixture.detectChanges();
+    expect(texto('.tecnica .profundidad')).toContain('alrededor de 4 cm');
+    expect(texto('.tecnica .manos')).toContain('Dos pulgares');
+    expect(texto('.tecnica h2')).toContain('Lactante');
+  });
+
+  it('el escenario elegido se puede elegir en dos toques: tres pacientes y dos opciones de reanimadores', () => {
+    const botones = (id: string) => fixture.nativeElement.querySelectorAll(`#${id} ion-segment-button`).length;
+    expect(botones('selector-paciente')).toBe(3);
+    expect(botones('selector-reanimadores')).toBe(2);
+  });
+
   it('ignora valores desconocidos', () => {
-    pagina.elegirPaciente(cambio('otro'));
+    pagina.elegirPaciente(cambio('pediatrico'));
     pagina.elegirReanimadores(cambio('7'));
     fixture.detectChanges();
     expect(texto('.relacion')).toBe('30:2');
@@ -77,9 +95,9 @@ describe('RcpPage', () => {
       expect(texto('.contador .ciclo')).toBe('Ciclo 1');
     });
 
-    it('pediátrico con 2 o más: avisa las ventilaciones tras 15 compresiones', () => {
+    it('lactante con 2 o más: avisa las ventilaciones tras 15 compresiones', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
-      pagina.elegirPaciente(cambio('pediatrico'));
+      pagina.elegirPaciente(cambio('lactante'));
       pagina.elegirReanimadores(cambio('2'));
       pagina.alternarMetronomo();
       servicio.latido.set(14);
@@ -92,7 +110,7 @@ describe('RcpPage', () => {
 
     it('si se cambia el escenario con el metrónomo andando, el ciclo vuelve a la compresión 1', () => {
       const servicio = TestBed.inject(MetronomoSonidoService);
-      pagina.elegirPaciente(cambio('pediatrico')); // 1 reanimador: 30:2
+      pagina.elegirPaciente(cambio('lactante')); // 1 reanimador: 30:2
       pagina.alternarMetronomo();
       servicio.latido.set(20);
       fixture.detectChanges();

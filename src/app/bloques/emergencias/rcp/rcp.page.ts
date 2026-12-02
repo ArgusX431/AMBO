@@ -14,9 +14,12 @@ import {
 } from '@ionic/angular';
 import { AvisoComponent } from '../../../shared/aviso/aviso.component';
 import {
+  COMUNES_RCP,
   ETIQUETA_PACIENTE,
   ETIQUETA_REANIMADORES,
   FUENTE_RCP,
+  TECNICA_RCP,
+  esPacienteRcp,
   PacienteRcp,
   ReanimadoresRcp,
   pautaRcp,
@@ -26,7 +29,10 @@ import { faseEnLatido, latidosDeVentilacion, tonoEnLatido } from '../../../core/
 import { avisosRcp, faltaParaCambio, formatearCronometro } from '../../../core/rcp/avisos';
 import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
 
-/** Selector de escenario de RCP: paciente + cantidad de reanimadores, en dos toques como máximo. */
+/**
+ * RCP: escenario (adulto, niño o lactante + reanimadores, en dos toques como máximo), técnica de cada
+ * escenario, metrónomo, contador de ciclos y avisos.
+ */
 @Component({
   selector: 'app-rcp',
   templateUrl: './rcp.page.html',
@@ -55,6 +61,9 @@ export class RcpPage {
     () => `${ETIQUETA_PACIENTE[this.paciente()]} · ${ETIQUETA_REANIMADORES[this.reanimadores()]}`,
   );
   protected readonly fuente = FUENTE_RCP;
+  /** Técnica del escenario elegido (AMBO-330). */
+  protected readonly tecnica = computed(() => TECNICA_RCP[this.paciente()]);
+  protected readonly comunes = COMUNES_RCP;
 
   /** Metrónomo de compresiones (AMBO-85). */
   protected readonly metronomo = inject(MetronomoSonidoService);
@@ -129,7 +138,7 @@ export class RcpPage {
 
   elegirPaciente(evento: Event): void {
     const valor = (evento as CustomEvent).detail?.value;
-    if (valor === 'adulto' || valor === 'pediatrico') this.cambiarEscenario(() => this.paciente.set(valor));
+    if (esPacienteRcp(valor)) this.cambiarEscenario(() => this.paciente.set(valor));
   }
 
   elegirReanimadores(evento: Event): void {
