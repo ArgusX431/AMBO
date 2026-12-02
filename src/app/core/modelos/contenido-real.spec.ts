@@ -374,3 +374,18 @@ describe('Insulinas: contenido (AMBO-126)', () => {
     expect(JSON.stringify(fichas)).not.toMatch(/\d+\s*(UI|unidades|g de glucosa|ml de dextrosa)\b/i);
   });
 });
+
+describe('Control pretransfusional (AMBO-136)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'pretransfusional')!;
+
+  it('está en el bloque de medicación y tiene identificación y doble chequeo', () => {
+    expect(lista.modulo).toBe('medicacion');
+    const ids = lista.secciones.flatMap((s) => s.items.map((i) => i.id));
+    expect(ids).toEqual(expect.arrayContaining(['pulsera', 'preguntar', 'coincidencia', 'doble-chequeo']));
+  });
+
+  it('no pide escribir datos del paciente: solo pasos para tildar', () => {
+    for (const s of lista.secciones) for (const i of s.items) expect(Object.keys(i).sort()).toEqual(expect.arrayContaining(['id', 'texto']));
+    expect(JSON.stringify(lista)).not.toMatch(/"(nombre|dni|documento)"\s*:/i);
+  });
+});

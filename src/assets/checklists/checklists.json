@@ -135,6 +135,96 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "pretransfusional",
+      "titulo": "Control pretransfusional",
+      "modulo": "medicacion",
+      "descripcion": "Pasos de identificación y doble chequeo antes de transfundir. Se tilda cada paso; no se guardan datos del paciente.",
+      "secciones": [
+        {
+          "titulo": "Indicación",
+          "items": [
+            {
+              "id": "indicacion",
+              "texto": "Indicación médica escrita del hemocomponente"
+            },
+            {
+              "id": "consentimiento",
+              "texto": "Consentimiento informado firmado, según la normativa"
+            }
+          ]
+        },
+        {
+          "titulo": "Identificación en la cabecera",
+          "items": [
+            {
+              "id": "pulsera",
+              "texto": "Paciente con pulsera de identificación"
+            },
+            {
+              "id": "preguntar",
+              "texto": "Le pedí que diga su nombre completo y su fecha de nacimiento",
+              "ayuda": "Preguntar, no afirmar. Si no puede responder, usar la pulsera y otro dato verificable."
+            },
+            {
+              "id": "coincidencia",
+              "texto": "Coinciden los datos del paciente, la solicitud y el rótulo de la unidad"
+            },
+            {
+              "id": "grupo",
+              "texto": "Grupo y factor del paciente y de la unidad son compatibles"
+            }
+          ]
+        },
+        {
+          "titulo": "La unidad",
+          "items": [
+            {
+              "id": "vencimiento",
+              "texto": "Fecha de vencimiento vigente"
+            },
+            {
+              "id": "aspecto",
+              "texto": "Bolsa sin pérdidas, coágulos ni cambio de color"
+            },
+            {
+              "id": "doble-chequeo",
+              "texto": "Doble chequeo con otra persona, en la cabecera del paciente"
+            }
+          ]
+        },
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "basales",
+              "texto": "Signos vitales basales registrados"
+            },
+            {
+              "id": "via",
+              "texto": "Vía permeable, exclusiva, con equipo de transfusión con filtro"
+            },
+            {
+              "id": "sin-medicamentos",
+              "texto": "No se agregan medicamentos a la bolsa ni a la vía"
+            },
+            {
+              "id": "primeros-minutos",
+              "texto": "Goteo lento y quedarse con el paciente los primeros 15 minutos"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Ante cualquier diferencia en la identificación, no transfundir y avisar al servicio de hemoterapia.",
+        "Seguí siempre el procedimiento de tu institución y del servicio de hemoterapia."
+      ],
+      "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo) y recomendaciones de transfusión segura; AAHITC, Estándares de la Asociación Argentina de Hemoterapia, Inmunohematología y Terapia Celular; Ley 22.990 de Sangre y Hemoderivados.",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }
