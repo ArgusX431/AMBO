@@ -1,4 +1,4 @@
-import { TonoLatido } from '../servicios/metronomo-sonido.service';
+import type { TonoLatido } from '../servicios/metronomo-sonido.service';
 
 /**
  * Tiempo que se deja para las 2 ventilaciones (alrededor de 1 segundo cada una, sin pasar de 10 s
