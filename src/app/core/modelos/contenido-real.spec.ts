@@ -340,3 +340,20 @@ describe('Accesos venosos: contenido (AMBO-133)', () => {
     for (const f of fichas) expect(f.avisos.some((a) => a.texto.includes('protocolo')), f.id).toBe(true);
   });
 });
+
+describe('Insulinas: tabla (AMBO-124)', () => {
+  const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'insulinas-tipos')!;
+
+  it('cada tipo tiene inicio, pico y duración', () => {
+    for (const f of tabla.filas) {
+      expect(f.celdas['inicio'], f.celdas['tipo']).toBeTruthy();
+      expect(f.celdas['pico']).toBeTruthy();
+      expect(f.celdas['duracion']).toBeTruthy();
+    }
+  });
+
+  it('pide verificar con el prospecto y recuerda que es de alto riesgo', () => {
+    expect(tabla.avisos.some((a) => a.texto.includes('prospecto'))).toBe(true);
+    expect(tabla.avisos.some((a) => a.nivel === 'critico' && a.texto.includes('alto riesgo'))).toBe(true);
+  });
+});

@@ -306,6 +306,119 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "insulinas-tipos",
+      "titulo": "Insulinas: tipos",
+      "modulo": "medicacion",
+      "descripcion": "Inicio, pico y duración aproximados de cada tipo de insulina (vía subcutánea).",
+      "columnas": [
+        {
+          "id": "tipo",
+          "titulo": "Tipo"
+        },
+        {
+          "id": "ejemplos",
+          "titulo": "Ejemplos"
+        },
+        {
+          "id": "inicio",
+          "titulo": "Inicio"
+        },
+        {
+          "id": "pico",
+          "titulo": "Pico"
+        },
+        {
+          "id": "duracion",
+          "titulo": "Duración"
+        },
+        {
+          "id": "aspecto",
+          "titulo": "Aspecto"
+        }
+      ],
+      "filas": [
+        {
+          "celdas": {
+            "tipo": "Ultrarrápida",
+            "ejemplos": "Lispro, aspártica, glulisina",
+            "inicio": "10 a 20 minutos",
+            "pico": "1 a 2 horas",
+            "duracion": "3 a 5 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Rápida (regular, corriente)",
+            "ejemplos": "Insulina humana regular",
+            "inicio": "30 minutos",
+            "pico": "2 a 4 horas",
+            "duracion": "6 a 8 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Intermedia (NPH)",
+            "ejemplos": "Insulina humana NPH",
+            "inicio": "1 a 2 horas",
+            "pico": "4 a 12 horas",
+            "duracion": "12 a 18 horas",
+            "aspecto": "Turbia: rotar suavemente antes de cargar"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Prolongada",
+            "ejemplos": "Glargina, detemir",
+            "inicio": "1 a 2 horas",
+            "pico": "Sin pico marcado",
+            "duracion": "Hasta 24 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Ultraprolongada",
+            "ejemplos": "Degludec, glargina 300 U/mL",
+            "inicio": "1 a 2 horas",
+            "pico": "Sin pico",
+            "duracion": "Más de 24 horas",
+            "aspecto": "Transparente"
+          }
+        },
+        {
+          "celdas": {
+            "tipo": "Premezclas",
+            "ejemplos": "NPH con regular, o análogos bifásicos",
+            "inicio": "Según la insulina rápida que contiene",
+            "pico": "Dos picos",
+            "duracion": "Hasta 24 horas",
+            "aspecto": "Turbia: rotar suavemente antes de cargar"
+          }
+        }
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Todas las insulinas son medicamentos de alto riesgo: doble chequeo de tipo, dosis indicada y jeringa o lapicera."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Los tiempos son aproximados y cambian según la marca, la dosis y la zona de aplicación: verificá siempre el prospecto de la insulina que vas a usar."
+        }
+      ],
+      "notas": [
+        "Solo la insulina regular (transparente) se usa por vía endovenosa, y siempre según indicación.",
+        "No confundir insulinas con nombres o envases parecidos (LASA)."
+      ],
+      "fuente": "Prospectos aprobados de cada insulina (Vademécum Nacional de Medicamentos, ANMAT); StatPearls, Insulin (NCBI Bookshelf); ISMP, List of High-Alert Medications (2024).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }
