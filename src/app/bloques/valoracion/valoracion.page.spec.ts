@@ -30,4 +30,12 @@ describe('ValoracionPage', () => {
     const titulos = Array.from(fixture.nativeElement.querySelectorAll('.escala h2')).map((h) => (h as HTMLElement).textContent);
     expect(titulos).toEqual(['Escala A']);
   });
+
+  it('tiene el acceso al contador de frecuencias', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('#item-frecuencias')?.textContent).toContain('frecuencia respiratoria');
+  });
 });

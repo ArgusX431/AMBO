@@ -69,4 +69,27 @@ describe('EscalaComponent', () => {
     fixture.detectChanges();
     expect(fixture.componentInstance['resultado']().respondidos).toBe(0);
   });
+
+  it('muestra los subtotales de los ítems con abreviatura (ej.: O4 V5 M6)', () => {
+    const conAbreviatura: Escala = {
+      ...escala,
+      items: escala.items.map((item, i) => ({ ...item, abreviatura: i === 0 ? 'X' : 'Y' })),
+    };
+    const fixture = TestBed.createComponent(EscalaComponent);
+    fixture.componentRef.setInput('escala', conAbreviatura);
+    fixture.detectChanges();
+    fixture.componentInstance.elegir('a', elegir(1));
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.subtotales')?.textContent).toBe('X2');
+    fixture.componentInstance.elegir('b', elegir(0));
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.subtotales')?.textContent).toBe('X2 Y0');
+  });
+
+  it('sin abreviaturas no muestra subtotales', () => {
+    const fixture = crear();
+    fixture.componentInstance.elegir('a', elegir(1));
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.subtotales')).toBeNull();
+  });
 });
