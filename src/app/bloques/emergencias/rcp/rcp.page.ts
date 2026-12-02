@@ -64,13 +64,17 @@ export class RcpPage {
     inject(DestroyRef).onDestroy(() => this.metronomo.detener());
   }
 
-  /** Contador de ciclos (AMBO-88): por ahora, solo adulto (30:2 con 1 o 2 reanimadores). */
-  protected readonly conContador = computed(() => this.paciente() === 'adulto');
+  /**
+   * Contador de ciclos: adulto 30:2 (AMBO-88); pediátrico 30:2 con 1 reanimador y 15:2 con 2 o más (AMBO-89).
+   * Sigue al escenario elegido, aunque se cambie con el metrónomo andando.
+   */
   protected readonly compresionesPorCiclo = computed(() => this.pauta().compresiones);
   /** Se fija al iniciar, para que cambiar el ritmo no mueva el ciclo. */
   private latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
+  /** Latido en el que empezó a contar el ciclo actual (cambia si se cambia el escenario). */
+  private readonly inicioCiclo = signal(0);
   protected readonly fase = computed(() =>
-    faseEnLatido(this.metronomo.latido(), this.compresionesPorCiclo(), this.latidosVentilacion),
+    faseEnLatido(this.metronomo.latido() - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion),
   );
 
   alternarMetronomo(): void {
@@ -79,8 +83,9 @@ export class RcpPage {
       return;
     }
     this.latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
+    this.inicioCiclo.set(0);
     this.metronomo.iniciar((indice) =>
-      this.conContador() ? tonoEnLatido(indice, this.compresionesPorCiclo(), this.latidosVentilacion) : 'normal',
+      tonoEnLatido(indice - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion),
     );
   }
 
@@ -91,11 +96,20 @@ export class RcpPage {
 
   elegirPaciente(evento: Event): void {
     const valor = (evento as CustomEvent).detail?.value;
-    if (valor === 'adulto' || valor === 'pediatrico') this.paciente.set(valor);
+    if (valor === 'adulto' || valor === 'pediatrico') this.cambiarEscenario(() => this.paciente.set(valor));
   }
 
   elegirReanimadores(evento: Event): void {
     const valor = Number((evento as CustomEvent).detail?.value);
-    if (valor === 1 || valor === 2) this.reanimadores.set(valor);
+    if (valor === 1 || valor === 2) this.cambiarEscenario(() => this.reanimadores.set(valor));
+  }
+
+  /** Si cambia la relación con el metrónomo andando, el ciclo vuelve a empezar desde la compresión 1. */
+  private cambiarEscenario(cambio: () => void): void {
+    const antes = this.compresionesPorCiclo();
+    cambio();
+    if (this.metronomo.funcionando() && this.compresionesPorCiclo() !== antes) {
+      this.inicioCiclo.set(this.metronomo.latido() + 1);
+    }
   }
 }

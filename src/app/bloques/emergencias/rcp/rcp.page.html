@@ -48,7 +48,7 @@
       [class.apagado]="!metronomo.funcionando() || metronomo.latido() % 2 !== 0"
       aria-hidden="true"
     ></div>
-    @if (metronomo.funcionando() && conContador()) {
+    @if (metronomo.funcionando()) {
       <div class="contador" [class.ventilar]="fase().fase === 'ventilaciones'" aria-live="assertive">
         @if (fase().fase === 'ventilaciones') {
           <p class="instruccion">Ventilá {{ pauta().ventilaciones }} veces</p>

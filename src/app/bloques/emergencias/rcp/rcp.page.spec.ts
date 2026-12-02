@@ -76,5 +76,41 @@ describe('RcpPage', () => {
       expect(texto('.contador .instruccion')).toBe('Ventilá 2 veces');
       expect(texto('.contador .ciclo')).toBe('Ciclo 1');
     });
+
+    it('pediátrico con 2 o más: avisa las ventilaciones tras 15 compresiones', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.elegirPaciente(cambio('pediatrico'));
+      pagina.elegirReanimadores(cambio('2'));
+      pagina.alternarMetronomo();
+      servicio.latido.set(14);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresión 15 de 15');
+      servicio.latido.set(15);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Ventilá 2 veces');
+    });
+
+    it('si se cambia el escenario con el metrónomo andando, el ciclo vuelve a la compresión 1', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.elegirPaciente(cambio('pediatrico')); // 1 reanimador: 30:2
+      pagina.alternarMetronomo();
+      servicio.latido.set(20);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresión 21 de 30');
+      pagina.elegirReanimadores(cambio('2')); // pasa a 15:2
+      servicio.latido.set(21);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresión 1 de 15');
+    });
+
+    it('cambiar entre escenarios con la misma relación no corta el ciclo', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.alternarMetronomo(); // adulto 1: 30:2
+      servicio.latido.set(9);
+      pagina.elegirReanimadores(cambio('2')); // adulto 2: sigue 30:2
+      servicio.latido.set(10);
+      fixture.detectChanges();
+      expect(texto('.contador .instruccion')).toBe('Compresión 11 de 30');
+    });
   });
 });
