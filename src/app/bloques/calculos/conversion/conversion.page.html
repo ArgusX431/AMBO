@@ -1,0 +1,54 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/calculos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Conversión de unidades</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-segment id="selector-grupo" aria-label="Qué querés convertir" [value]="grupo()" (ionChange)="elegirGrupo($event)">
+    @for (g of grupos; track g[0]) {
+      <ion-segment-button [value]="g[0]"><ion-label>{{ g[1] }}</ion-label></ion-segment-button>
+    }
+  </ion-segment>
+
+  <ion-list>
+    <div class="campo">
+      <ion-item>
+        <ion-input id="campo-valor" label="Valor" label-placement="stacked" inputmode="decimal" placeholder="Ej.: 1"
+          [value]="valor()" (ionInput)="valor.set(valorDe($event))"></ion-input>
+      </ion-item>
+      @if (error('valor'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+    <ion-item>
+      <ion-select id="campo-desde" label="De" interface="popover" [value]="desde()" (ionChange)="desde.set(valorDe($event))">
+        @for (u of unidades(); track u.id) {
+          <ion-select-option [value]="u.id">{{ u.nombre }}</ion-select-option>
+        }
+      </ion-select>
+    </ion-item>
+    <ion-item>
+      <ion-select id="campo-hacia" label="A" interface="popover" [value]="hacia()" (ionChange)="hacia.set(valorDe($event))">
+        @for (u of unidades(); track u.id) {
+          <ion-select-option [value]="u.id">{{ u.nombre }}</ion-select-option>
+        }
+      </ion-select>
+    </ion-item>
+    @if (error('unidad'); as e) {
+      <p class="error" role="alert">{{ e }}</p>
+    }
+  </ion-list>
+  <button type="button" class="invertir" (click)="invertir()">⇅ Invertir</button>
+
+  @if (calculo(); as c) {
+    @if (c.ok) {
+      <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
+    } @else if (valor() === '') {
+      <p class="completar">Escribí un valor para convertir.</p>
+    }
+  }
+</ion-content>
