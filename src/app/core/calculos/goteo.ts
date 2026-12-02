@@ -75,3 +75,8 @@ function calcularGoteo(volumen: string, horas: string, factor: string, unidad: s
 export function calcularGotasMin(volumen: string, horas: string, factor: string): Calculo {
   return calcularGoteo(volumen, horas, factor, 'gotas/min', 'gotas/ml');
 }
+
+/** Microgotero (60 microgotas/ml). Ej.: 500 ml en 8 h = 62,5 → 63 microgotas/min. */
+export function calcularMicrogotasMin(volumen: string, horas: string): Calculo {
+  return calcularGoteo(volumen, horas, '60', 'microgotas/min', 'microgotas/ml');
+}
