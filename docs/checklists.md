@@ -18,6 +18,7 @@ abre en `/checklist/<id>`.
 | `modulo` | Bloque al que vuelve el botón **Volver** |
 | `secciones` | Lista de `{ "titulo": "...", "items": [...] }` |
 | `secciones[].items` | `{ "id": "...", "texto": "...", "ayuda": "opcional" }`. Los `id` no se repiten dentro de la lista |
+| `conVencimientos` | `true` (opcional): agrega la sección de vencimientos, que resalta lo vencido y lo que vence en 30 días |
 | `notas` | Aclaraciones de uso |
 | `fuente` | Bibliografía. **Obligatoria** |
 | `autor`, `revisor`, `fecha`, `version` | Igual que en las fichas (ver `modelo-de-contenido.md`) |

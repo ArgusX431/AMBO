@@ -12,13 +12,14 @@ import { Checklist } from '../../core/modelos/checklist.model';
 import { ChecklistsService } from '../../core/servicios/checklists.service';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
 import { ChecklistComponent } from '../checklist/checklist.component';
+import { VencimientosComponent } from '../vencimientos/vencimientos.component';
 
 /** Pantalla de una lista de control. Ruta: /checklist/:id */
 @Component({
   selector: 'app-vista-checklist',
   templateUrl: './vista-checklist.page.html',
   styleUrls: ['./vista-checklist.page.scss'],
-  imports: [ChecklistComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+  imports: [ChecklistComponent, VencimientosComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
 })
 export class VistaChecklistPage implements OnInit {
   private readonly checklists = inject(ChecklistsService);
