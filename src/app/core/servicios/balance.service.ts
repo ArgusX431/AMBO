@@ -1,5 +1,5 @@
 import { Injectable, computed, signal } from '@angular/core';
-import { ClaseMovimiento, Movimiento, validarMovimiento } from '../calculos/balance';
+import { ClaseMovimiento, Movimiento, calcularBalance, validarMovimiento } from '../calculos/balance';
 
 /**
  * Ingresos y egresos del turno. Se guardan solo mientras la app está abierta
@@ -12,6 +12,7 @@ export class BalanceService {
 
   readonly ingresos = computed(() => this.movimientos().filter((m) => m.clase === 'ingreso'));
   readonly egresos = computed(() => this.movimientos().filter((m) => m.clase === 'egreso'));
+  readonly resumen = computed(() => calcularBalance(this.movimientos()));
 
   /** Agrega un movimiento. Devuelve null si salió bien o el mensaje de error. */
   agregar(clase: ClaseMovimiento, tipo: string, ml: string, detalle = ''): string | null {
