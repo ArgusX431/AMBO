@@ -33,3 +33,78 @@
   font-size: 0.9em;
   color: var(--ion-color-medium);
 }
+
+.metronomo {
+  margin: 24px 0;
+  text-align: center;
+}
+
+.latido {
+  width: 72px;
+  height: 72px;
+  margin: 8px auto 16px;
+  border-radius: 50%;
+  transition: transform 60ms, background-color 60ms;
+}
+
+.latido.encendido {
+  transform: scale(1.15);
+  background: var(--ion-color-danger);
+}
+
+.latido.apagado {
+  background: var(--ion-color-step-150, #d7d8da);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .latido {
+    transition: none;
+  }
+
+  .latido.encendido {
+    transform: none;
+  }
+}
+
+.bpm {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.sin-sonido {
+  color: var(--ambo-texto-precaucion);
+}
+
+.contador {
+  margin-bottom: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--ion-color-step-50, #f2f2f2);
+
+  p {
+    margin: 0;
+  }
+}
+
+.contador.ventilar {
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+
+.instruccion {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.ciclo {
+  color: inherit;
+  opacity: 0.8;
+}
+
+.cronometro {
+  font-size: 1.1rem;
+}
+
+.aviso-rcp {
+  text-align: left;
+}

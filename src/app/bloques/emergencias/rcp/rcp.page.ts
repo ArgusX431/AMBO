@@ -1,10 +1,12 @@
-import { Component, computed, signal } from '@angular/core';
+import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import {
   IonBackButton,
+  IonButton,
   IonButtons,
   IonContent,
   IonHeader,
   IonLabel,
+  IonRange,
   IonSegment,
   IonSegmentButton,
   IonTitle,
@@ -19,6 +21,10 @@ import {
   ReanimadoresRcp,
   pautaRcp,
 } from '../../../core/modelos/rcp';
+import { BPM_MAX, BPM_MIN } from '../../../core/rcp/metronomo';
+import { faseEnLatido, latidosDeVentilacion, tonoEnLatido } from '../../../core/rcp/ciclos';
+import { avisosRcp, faltaParaCambio, formatearCronometro } from '../../../core/rcp/avisos';
+import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
 
 /** Selector de escenario de RCP: paciente + cantidad de reanimadores, en dos toques como máximo. */
 @Component({
@@ -35,6 +41,8 @@ import {
     IonSegment,
     IonSegmentButton,
     IonLabel,
+    IonButton,
+    IonRange,
     AvisoComponent,
   ],
 })
@@ -48,13 +56,93 @@ export class RcpPage {
   );
   protected readonly fuente = FUENTE_RCP;
 
+  /** Metrónomo de compresiones (AMBO-85). */
+  protected readonly metronomo = inject(MetronomoSonidoService);
+  protected readonly bpmMin = BPM_MIN;
+  protected readonly bpmMax = BPM_MAX;
+
+  /** Reloj en ms. Se puede reemplazar en los tests. */
+  ahora: () => number = () => Date.now();
+  private inicioMs = 0;
+  private reloj: ReturnType<typeof setInterval> | null = null;
+  /** Segundos desde que se inició el metrónomo. */
+  readonly transcurrido = signal(0);
+
+  /** Avisos del modo elegido (AMBO-90). */
+  protected readonly avisos = computed(() =>
+    this.metronomo.funcionando() ? avisosRcp(this.reanimadores(), this.transcurrido()) : [],
+  );
+  protected readonly cronometro = computed(() => formatearCronometro(this.transcurrido()));
+  protected readonly proximoCambio = computed(() => formatearCronometro(faltaParaCambio(this.transcurrido())));
+
+  constructor() {
+    inject(DestroyRef).onDestroy(() => {
+      this.metronomo.detener();
+      this.detenerReloj();
+    });
+  }
+
+  /** Actualiza el tiempo transcurrido. Lo llama el reloj cada medio segundo. */
+  actualizarTiempo(): void {
+    this.transcurrido.set((this.ahora() - this.inicioMs) / 1000);
+  }
+
+  private detenerReloj(): void {
+    if (this.reloj !== null) clearInterval(this.reloj);
+    this.reloj = null;
+  }
+
+  /**
+   * Contador de ciclos: adulto 30:2 (AMBO-88); pediátrico 30:2 con 1 reanimador y 15:2 con 2 o más (AMBO-89).
+   * Sigue al escenario elegido, aunque se cambie con el metrónomo andando.
+   */
+  protected readonly compresionesPorCiclo = computed(() => this.pauta().compresiones);
+  /** Se fija al iniciar, para que cambiar el ritmo no mueva el ciclo. */
+  private latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
+  /** Latido en el que empezó a contar el ciclo actual (cambia si se cambia el escenario). */
+  private readonly inicioCiclo = signal(0);
+  protected readonly fase = computed(() =>
+    faseEnLatido(this.metronomo.latido() - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion),
+  );
+
+  alternarMetronomo(): void {
+    if (this.metronomo.funcionando()) {
+      this.metronomo.detener();
+      this.detenerReloj();
+      return;
+    }
+    this.inicioMs = this.ahora();
+    this.transcurrido.set(0);
+    this.detenerReloj();
+    this.reloj = setInterval(() => this.actualizarTiempo(), 500);
+    this.latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
+    this.inicioCiclo.set(0);
+    this.metronomo.iniciar((indice) =>
+      tonoEnLatido(indice - this.inicioCiclo(), this.compresionesPorCiclo(), this.latidosVentilacion),
+    );
+  }
+
+  cambiarRitmo(evento: Event): void {
+    const valor = Number((evento as CustomEvent<{ value?: unknown }>).detail?.value);
+    if (Number.isFinite(valor)) this.metronomo.cambiarBpm(valor);
+  }
+
   elegirPaciente(evento: Event): void {
     const valor = (evento as CustomEvent).detail?.value;
-    if (valor === 'adulto' || valor === 'pediatrico') this.paciente.set(valor);
+    if (valor === 'adulto' || valor === 'pediatrico') this.cambiarEscenario(() => this.paciente.set(valor));
   }
 
   elegirReanimadores(evento: Event): void {
     const valor = Number((evento as CustomEvent).detail?.value);
-    if (valor === 1 || valor === 2) this.reanimadores.set(valor);
+    if (valor === 1 || valor === 2) this.cambiarEscenario(() => this.reanimadores.set(valor));
+  }
+
+  /** Si cambia la relación con el metrónomo andando, el ciclo vuelve a empezar desde la compresión 1. */
+  private cambiarEscenario(cambio: () => void): void {
+    const antes = this.compresionesPorCiclo();
+    cambio();
+    if (this.metronomo.funcionando() && this.compresionesPorCiclo() !== antes) {
+      this.inicioCiclo.set(this.metronomo.latido() + 1);
+    }
   }
 }
