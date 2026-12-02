@@ -59,5 +59,3 @@ Cómo se tratan los datos está explicado en la Política de privacidad, disponi
 Podemos actualizar estos términos. Cada versión indica su número y fecha; si el cambio es importante, te vamos a pedir que los aceptes de nuevo.
 
 Estos términos se rigen por las leyes de la República Argentina.
-
-Consultas: https://github.com/ArgusX431/AMBO/issues.
