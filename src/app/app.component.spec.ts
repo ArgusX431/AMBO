@@ -94,4 +94,26 @@ describe('AppComponent', () => {
     expect(iconos.length).toBeGreaterThan(0);
     expect(iconos.every((i) => i.getAttribute('aria-hidden') === 'true')).toBe(true);
   });
+
+  it('la primera vez muestra el aviso de uso y deja la app inerte hasta aceptarlo', () => {
+    localStorage.clear();
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const pantalla = fixture.nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-aviso-inicial')).toBeTruthy();
+    expect(pantalla.querySelector('ion-app')?.hasAttribute('inert')).toBe(true);
+
+    (pantalla.querySelector('app-aviso-inicial .aceptar') as HTMLButtonElement).click();
+    fixture.detectChanges();
+    expect(pantalla.querySelector('app-aviso-inicial')).toBeNull();
+    expect(pantalla.querySelector('ion-app')?.hasAttribute('inert')).toBe(false);
+  });
+
+  it('si ya se aceptó, no lo vuelve a mostrar', () => {
+    localStorage.setItem('ambo.aviso-aceptado', '1');
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('app-aviso-inicial')).toBeNull();
+    localStorage.clear();
+  });
 });

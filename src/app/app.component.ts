@@ -15,6 +15,8 @@ import {
 import { MODULOS } from './core/modelos/modulos';
 import { Tema, TemaService } from './core/servicios/tema.service';
 import { LetraService, TamanoLetra } from './core/servicios/letra.service';
+import { AvisoInicialService } from './core/servicios/aviso-inicial.service';
+import { AvisoInicialComponent } from './shared/aviso-inicial/aviso-inicial.component';
 
 @Component({
   selector: 'app-root',
@@ -23,7 +25,7 @@ import { LetraService, TamanoLetra } from './core/servicios/letra.service';
   imports: [
     RouterLink, RouterLinkActive, IonApp, IonSplitPane, IonMenu, IonContent, IonList,
     IonListHeader, IonNote, IonMenuToggle, IonItem, IonIcon, IonLabel, IonRouterLink, IonRouterOutlet,
-    IonSegment, IonSegmentButton, IonText,
+    IonSegment, IonSegmentButton, IonText, AvisoInicialComponent,
   ],
 })
 export class AppComponent {
@@ -31,6 +33,8 @@ export class AppComponent {
   protected readonly temas = inject(TemaService);
   /** Aplica el tamaño de letra guardado. */
   protected readonly letra = inject(LetraService);
+  /** Aviso de primer uso: hasta que se acepta, tapa la app. */
+  protected readonly aviso = inject(AvisoInicialService);
 
   protected readonly appPages = MODULOS.map((m) => ({ title: m.titulo, url: `/${m.id}`, icon: m.icono }));
 
