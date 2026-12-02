@@ -1,0 +1,49 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/calculos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Contador de goteo</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <p class="nota" id="titulo-ventana">Tiempo de medición</p>
+  <ion-segment aria-labelledby="titulo-ventana" [value]="'' + ventana()" [disabled]="estado().midiendo"
+    (ionChange)="elegirVentana($event)">
+    @for (v of ventanas; track v) {
+      <ion-segment-button [value]="'' + v"><ion-label>{{ v }} s</ion-label></ion-segment-button>
+    }
+  </ion-segment>
+
+  @if (!estado().midiendo && !estado().terminada) {
+    <ion-button class="empezar" expand="block" size="large" (click)="iniciar()">Empezar a medir</ion-button>
+    <p class="nota">Tocá "Empezar" cuando caiga una gota y después tocá el círculo con cada gota siguiente.</p>
+  }
+
+  @if (estado().midiendo) {
+    <button
+      type="button"
+      class="zona-toque"
+      [class.pulso-a]="pulso()"
+      [class.pulso-b]="!pulso()"
+      aria-label="Tocá con cada gota"
+      (click)="tocar()"
+    >
+      <span class="toques" aria-live="polite">{{ estado().toques }}</span>
+      <span class="etiqueta">gotas</span>
+    </button>
+    <p class="restante">Quedan {{ estado().restante.toFixed(0) }} s</p>
+  }
+
+  @if (estado().terminada) {
+    @if (calculo(); as c) {
+      @if (c.ok) {
+        <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
+      } @else {
+        <p class="completar">No se contó ninguna gota. Volvé a medir.</p>
+      }
+    }
+    <ion-button class="reiniciar" expand="block" fill="outline" (click)="reiniciar()">Medir de nuevo</ion-button>
+  }
+</ion-content>
