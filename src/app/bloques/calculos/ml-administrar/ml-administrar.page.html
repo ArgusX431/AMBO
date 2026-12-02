@@ -1,0 +1,71 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/calculos" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>ml a administrar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-aviso nivel="critico">
+    Doble chequeo: verificá la indicación, la presentación y el resultado con otra persona antes de administrar.
+  </app-aviso>
+
+  <ion-list>
+    <ion-list-header><ion-label>Indicación médica</ion-label></ion-list-header>
+    <div class="campo">
+      <ion-item>
+        <ion-input id="campo-dosis" label="Dosis indicada" label-placement="stacked" inputmode="decimal"
+          placeholder="Copiala de la orden médica" [value]="dosis()" (ionInput)="dosis.set(valorDe($event))"></ion-input>
+        <ion-select slot="end" aria-label="Unidad de la dosis indicada" interface="popover" [value]="unidadDosis()"
+          (ionChange)="elegirUnidad('dosis', $event)">
+          @for (u of unidades; track u) {
+            <ion-select-option [value]="u">{{ u }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      @if (error('dosis'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+
+    <ion-list-header><ion-label>Presentación (lo que dice el envase)</ion-label></ion-list-header>
+    <div class="campo">
+      <ion-item>
+        <ion-input id="campo-cantidad" label="Contiene" label-placement="stacked" inputmode="decimal"
+          placeholder="Ej.: 1" [value]="cantidad()" (ionInput)="cantidad.set(valorDe($event))"></ion-input>
+        <ion-select slot="end" aria-label="Unidad de la presentación" interface="popover" [value]="unidadCantidad()"
+          (ionChange)="elegirUnidad('cantidad', $event)">
+          @for (u of unidades; track u) {
+            <ion-select-option [value]="u">{{ u }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      @if (error('cantidad'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+    <div class="campo">
+      <ion-item>
+        <ion-input id="campo-volumen" label="En (ml)" label-placement="stacked" inputmode="decimal"
+          placeholder="Ej.: 10" [value]="volumen()" (ionInput)="volumen.set(valorDe($event))"></ion-input>
+      </ion-item>
+      @if (error('volumen'); as e) {
+        <p class="error" role="alert">{{ e }}</p>
+      }
+    </div>
+    @if (error('unidad'); as e) {
+      <p class="error" role="alert">{{ e }}</p>
+    }
+  </ion-list>
+
+  @if (calculo(); as c) {
+    @if (c.ok) {
+      <app-formula-pasos [resultado]="c.resultado"></app-formula-pasos>
+    } @else if (!algoEscrito()) {
+      <p class="completar">Completá la indicación y la presentación para ver cuántos ml cargar.</p>
+    }
+  }
+  <p class="nota">Ambo no sugiere dosis: solo hace la cuenta con la indicación que escribís.</p>
+</ion-content>
