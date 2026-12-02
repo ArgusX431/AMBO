@@ -1614,6 +1614,145 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "ins-tecnica",
+      "modulo": "medicacion",
+      "titulo": "Insulinas: técnica de aplicación",
+      "categoria": "Insulinas",
+      "altoRiesgo": true,
+      "sinonimos": [
+        "insulina subcutánea",
+        "aplicación de insulina",
+        "lapicera",
+        "zonas de aplicación",
+        "rotación"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Antes de aplicar",
+          "puntos": [
+            "Verificar tipo de insulina, dosis indicada, fecha de apertura y vencimiento.",
+            "Las insulinas turbias (NPH y premezclas) se rotan suavemente entre las manos; no agitar.",
+            "Con jeringa: usar siempre jeringa de insulina de la misma concentración que el frasco."
+          ]
+        },
+        {
+          "titulo": "Zonas",
+          "puntos": [
+            "Abdomen (lejos del ombligo), cara externa de muslos, parte posterior de brazos y glúteos.",
+            "La absorción es más rápida en el abdomen y más lenta en muslos y glúteos."
+          ]
+        },
+        {
+          "titulo": "Rotación",
+          "puntos": [
+            "Rotar dentro de cada zona y dejar al menos un dedo de distancia entre aplicaciones.",
+            "No aplicar sobre lipodistrofias (bultos o zonas endurecidas): la absorción es irregular."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Agujas cortas (4 a 6 mm) a 90° en la mayoría de los adultos; en personas muy delgadas puede hacer falta un pliegue.",
+            "Con lapicera, mantener la aguja 10 segundos antes de retirarla.",
+            "Usar una aguja nueva en cada aplicación y descartarla en el descartador."
+          ]
+        }
+      ],
+      "fuente": "ADA, Standards of Care in Diabetes (2025), secciones 6 y 9 — https://diabetesjournals.org/care; FIT Forum for Injection Technique, recomendaciones de técnica de inyección; prospectos aprobados (ANMAT).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "ins-conservacion",
+      "modulo": "medicacion",
+      "titulo": "Insulinas: conservación",
+      "categoria": "Insulinas",
+      "altoRiesgo": true,
+      "sinonimos": [
+        "guardar insulina",
+        "heladera",
+        "cadena de frío"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Sin abrir",
+          "puntos": [
+            "En la heladera, entre 2 y 8 °C, lejos del congelador.",
+            "Nunca congelar: si se congeló, se descarta."
+          ]
+        },
+        {
+          "titulo": "En uso",
+          "puntos": [
+            "A temperatura ambiente (no más de 25 a 30 °C, según el prospecto), lejos del sol y del calor.",
+            "Rotular con la fecha de apertura: la mayoría dura 28 días abierta, pero algunas más; verificar en el prospecto."
+          ]
+        },
+        {
+          "titulo": "Cuándo descartar",
+          "puntos": [
+            "Si cambió de aspecto (grumos, cristales, color) o venció el tiempo desde la apertura."
+          ]
+        }
+      ],
+      "fuente": "ADA, Standards of Care in Diabetes (2025), secciones 6 y 9 — https://diabetesjournals.org/care; FIT Forum for Injection Technique, recomendaciones de técnica de inyección; prospectos aprobados (ANMAT).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "ins-hipoglucemia",
+      "modulo": "medicacion",
+      "titulo": "Hipoglucemia: reconocer y actuar",
+      "categoria": "Insulinas",
+      "sinonimos": [
+        "hipoglucemia",
+        "glucemia baja",
+        "bajón de azúcar"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Con hipoglucemia y alteración de la conciencia, no dar nada por boca: avisar de inmediato y seguir el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Glucemia menor de 70 mg/dL, con o sin síntomas."
+          ]
+        },
+        {
+          "titulo": "Síntomas",
+          "puntos": [
+            "Sudoración, temblor, palpitaciones, hambre, ansiedad.",
+            "Confusión, conducta extraña, somnolencia, convulsiones o pérdida de conciencia en los casos graves.",
+            "Los adultos mayores y quienes toman betabloqueantes pueden tener pocos síntomas."
+          ]
+        },
+        {
+          "titulo": "Qué hacer",
+          "puntos": [
+            "Confirmar con glucemia capilar, sin demorar el tratamiento si hay síntomas graves.",
+            "Si está consciente y puede tragar: hidratos de carbono de absorción rápida y control de glucemia según el protocolo.",
+            "Si no puede tragar: avisar al médico; el tratamiento es endovenoso o con glucagón, según indicación.",
+            "Registrar el episodio y buscar la causa (comida salteada, dosis, ejercicio)."
+          ]
+        }
+      ],
+      "fuente": "ADA, Standards of Care in Diabetes (2025), secciones 6 y 9 — https://diabetesjournals.org/care; FIT Forum for Injection Technique, recomendaciones de técnica de inyección; prospectos aprobados (ANMAT).",
+      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "revisor": null,
+      "fecha": "2026-12-01",
+      "version": 1
     }
   ]
 }

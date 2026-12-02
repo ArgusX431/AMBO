@@ -357,3 +357,20 @@ describe('Insulinas: tabla (AMBO-124)', () => {
     expect(tabla.avisos.some((a) => a.nivel === 'critico' && a.texto.includes('alto riesgo'))).toBe(true);
   });
 });
+
+describe('Insulinas: contenido (AMBO-126)', () => {
+  const fichas = (medicacion as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Insulinas');
+
+  it('tiene técnica, conservación e hipoglucemia, con fuentes', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['ins-tecnica', 'ins-conservacion', 'ins-hipoglucemia']);
+    for (const f of fichas) expect(f.fuente).toMatch(/ADA/);
+  });
+
+  it('la técnica y la conservación se marcan como alto riesgo (todas las insulinas lo son)', () => {
+    expect(fichas.filter((f) => f.altoRiesgo).map((f) => f.id)).toEqual(['ins-tecnica', 'ins-conservacion']);
+  });
+
+  it('no indica dosis de insulina ni de glucosa', () => {
+    expect(JSON.stringify(fichas)).not.toMatch(/\d+\s*(UI|unidades|g de glucosa|ml de dextrosa)\b/i);
+  });
+});
