@@ -7,6 +7,14 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-list-header><ion-label>Heridas</ion-label></ion-list-header>
+    <ion-item button detail routerLink="/cuidados/estadios-lpp" class="herramienta" id="item-estadios-lpp">
+      <ion-label>
+        <h2>Estadios de las lesiones por presión</h2>
+        <p>Con un dibujo de cada estadio</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>

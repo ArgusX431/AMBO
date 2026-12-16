@@ -18,6 +18,8 @@ import tablas from '../../../assets/tablas/tablas.json';
 import bandejas from '../../../assets/bandejas/bandejas.json';
 import { PaqueteBandejas } from './bandeja.model';
 import { PaqueteTablas } from './tabla.model';
+import estadiosLpp from '../../../assets/heridas/estadios-lpp.json';
+import { PaqueteEstadiosLpp } from './estadio-lpp.model';
 
 /**
  * Revisa los JSON de contenido reales (no datos de prueba).
@@ -543,7 +545,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, estadiosLpp, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -639,5 +641,24 @@ describe('Valoración por sistemas: contenido (AMBO-141)', () => {
       expect(ficha.fuente).toMatch(/https?:\/\//);
       expect(ficha.revisor).toBeNull();
     }
+  });
+});
+
+describe('Estadios de lesiones por presión (AMBO-162)', () => {
+  const d = estadiosLpp as unknown as PaqueteEstadiosLpp;
+
+  it('trae los seis estadios, sin repetir, cada uno con aspecto y cuidados', () => {
+    expect(d.estadios.map((e) => e.id)).toEqual(['estadio-1', 'estadio-2', 'estadio-3', 'estadio-4', 'no-estadificable', 'tejidos-profundos']);
+    for (const e of d.estadios) {
+      expect(e.aspecto.length).toBeGreaterThan(0);
+      expect(e.cuidados.length).toBeGreaterThan(0);
+      expect(e.dibujo).toBe(e.id);
+    }
+  });
+
+  it('cita la fuente, el autor es el equipo y queda sin revisar', () => {
+    expect(d.fuente).toContain('Pressure Injury Staging');
+    expect(d.autor).toBe('Equipo Ambo');
+    expect(d.revisor).toBeNull();
   });
 });
