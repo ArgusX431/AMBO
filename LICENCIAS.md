@@ -51,7 +51,7 @@ Solo se cargan en `escalas.json` las que están en ✅.
 |---|---|---|---|
 | APGAR | Método de puntaje de uso libre (Virginia Apgar, 1952). Referencia actual: AAP/ACOG, *The Apgar Score*, Pediatrics 2015 (PMID 26416932) | ✅ | **Cargada.** Textos propios, citando AAP/ACOG y StatPearls |
 | Glasgow (GCS) | glasgowcomascale.org/permissions: uso libre en la atención clínica y la investigación, sin licencia. Piden reconocer el © de la Universidad de Glasgow y a Sir Graham Teasdale | ✅ | **Cargada** (AMBO-68) con el reconocimiento en el campo `licencia` y la estructura oficial |
-| EVA (escala visual analógica) | Método genérico, sin titular | ✅ | Se puede cargar con texto propio |
+| EVA (escala visual analógica) | Método genérico, sin titular | ✅ | **Cargada** (AMBO-70) con textos propios, citando Hawker y col. 2011 |
 | Braden | Con derechos de autor. El uso requiere licencia del titular actual (Health Sense Ai) | ⚠️ | Pedir licencia. No se carga hasta tenerla |
 | Morse (riesgo de caídas) | Con derechos de autor. Se permite el uso con permiso y cita de la autora | ⚠️ | Pedir permiso por escrito. No se carga hasta tenerlo |
 | RASS | Publicada por la American Thoracic Society, con derechos de autor (© ATS) | ⚠️ | Consultar a la ATS las condiciones para uso en una app |

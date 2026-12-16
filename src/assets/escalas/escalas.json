@@ -264,6 +264,111 @@
       "revisor": null,
       "fecha": "2026-12-02",
       "version": 1
+    },
+    {
+      "id": "eva-dolor",
+      "titulo": "Escala visual analógica del dolor (EVA)",
+      "sinonimos": [
+        "EVA",
+        "dolor",
+        "escala del dolor",
+        "escala numérica",
+        "ENA",
+        "valoración del dolor"
+      ],
+      "modulo": "valoracion",
+      "descripcion": "La persona indica cuánto le duele en una línea del 0 (sin dolor) al 10 (el peor dolor imaginable). Se elige un solo número.",
+      "items": [
+        {
+          "id": "intensidad",
+          "titulo": "Intensidad del dolor",
+          "ayuda": "Que lo marque la persona: es su dolor, no lo que se ve desde afuera.",
+          "opciones": [
+            {
+              "texto": "0 · Sin dolor",
+              "puntos": 0
+            },
+            {
+              "texto": "1 · Dolor muy leve",
+              "puntos": 1
+            },
+            {
+              "texto": "2 · Dolor leve",
+              "puntos": 2
+            },
+            {
+              "texto": "3 · Dolor leve, molesto",
+              "puntos": 3
+            },
+            {
+              "texto": "4 · Dolor moderado",
+              "puntos": 4
+            },
+            {
+              "texto": "5 · Dolor moderado",
+              "puntos": 5
+            },
+            {
+              "texto": "6 · Dolor moderado, cuesta ignorarlo",
+              "puntos": 6
+            },
+            {
+              "texto": "7 · Dolor intenso",
+              "puntos": 7
+            },
+            {
+              "texto": "8 · Dolor intenso, limita la actividad",
+              "puntos": 8
+            },
+            {
+              "texto": "9 · Dolor muy intenso",
+              "puntos": 9
+            },
+            {
+              "texto": "10 · El peor dolor imaginable",
+              "puntos": 10
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "desde": 0,
+          "hasta": 0,
+          "texto": "Sin dolor (0).",
+          "nivel": "info"
+        },
+        {
+          "desde": 1,
+          "hasta": 3,
+          "texto": "Dolor leve (1 a 3).",
+          "nivel": "info"
+        },
+        {
+          "desde": 4,
+          "hasta": 6,
+          "texto": "Dolor moderado (4 a 6).",
+          "nivel": "precaucion"
+        },
+        {
+          "desde": 7,
+          "hasta": 10,
+          "texto": "Dolor intenso (7 a 10).",
+          "nivel": "critico"
+        }
+      ],
+      "notas": [
+        "Los cortes entre leve, moderado e intenso cambian un poco según la guía: seguí el protocolo de tu institución.",
+        "Volvé a valorar después de cada intervención para el dolor y registrá el número y la hora.",
+        "Sirve para personas que pueden comunicarse. En quienes no pueden (sedación, deterioro cognitivo, lactantes) se usan escalas conductuales.",
+        "Un cambio de 2 puntos o más suele ser un cambio que la persona nota."
+      ],
+      "fuente": "Hawker GA y col. Measures of adult pain: VAS, NRS, MPQ, SF-MPQ, CPGS, SF-36 BPS and ICOAP. Arthritis Care Res 2011;63(S11):S240-52 — https://pubmed.ncbi.nlm.nih.gov/22588748/; Ministerio de Salud de la Nación, Guía de cuidados paliativos para el primer nivel de atención (valoración del dolor).",
+      "licencia": "Método genérico, sin titular (ver LICENCIAS.md). Textos redactados por el equipo.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }
