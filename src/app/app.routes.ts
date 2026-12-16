@@ -11,6 +11,7 @@ export const routes: Routes = [
   { path: 'calculos/contador-goteo', loadComponent: () => import('./bloques/calculos/contador-goteo/contador-goteo.page').then((m) => m.ContadorGoteoPage) },
   { path: 'calculos/balance-hidrico', loadComponent: () => import('./bloques/calculos/balance-hidrico/balance-hidrico.page').then((m) => m.BalanceHidricoPage) },
   { path: 'medicacion', loadComponent: () => import('./bloques/medicacion/medicacion.page').then((m) => m.MedicacionPage) },
+  { path: 'medicacion/vademecum', loadComponent: () => import('./bloques/medicacion/vademecum/vademecum.page').then((m) => m.VademecumPage) },
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
   { path: 'valoracion/frecuencias', loadComponent: () => import('./bloques/valoracion/frecuencias/frecuencias.page').then((m) => m.FrecuenciasPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },

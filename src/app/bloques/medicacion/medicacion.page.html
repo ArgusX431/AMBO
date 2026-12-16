@@ -8,6 +8,14 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
+  <ion-list>
+    <ion-item button detail routerLink="/medicacion/vademecum" class="ir-vademecum">
+      <ion-label>
+        <h2>Vademécum</h2>
+        <p>Fármacos de uso hospitalario: presentación, vías, reconstitución y dilución.</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
   <app-herramientas-modulo modulo="medicacion"></app-herramientas-modulo>
   <app-lista-fichas paquete="medicacion"></app-lista-fichas>
 </ion-content>

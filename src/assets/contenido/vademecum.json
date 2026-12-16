@@ -1,0 +1,110 @@
+{
+  "modulo": "medicacion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "vad-ceftriaxona",
+      "modulo": "medicacion",
+      "titulo": "Ceftriaxona",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de tercera generación",
+        "C3G",
+        "ceftriaxone"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "No mezclar ni pasar junto con soluciones que tengan calcio (Ringer lactato, nutrición parenteral, gluconato de calcio)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 3.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "40 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí, hasta 1 g por sitio de inyección"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones bacterianas que requieren un antibiótico de amplio espectro por vía parenteral (por ejemplo, neumonía, meningitis, infecciones urinarias o abdominales complicadas), según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluido en SF o dextrosa 5 %, en 15 a 30 minutos.",
+            "IV directa (bolo): lenta, en 3 a 4 minutos, sin pasar los 40 mg/ml.",
+            "IM: reconstituir con 3,6 ml de agua destilada o de lidocaína al 1 % (disminuye el dolor). Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "En recién nacidos con ictericia se prefiere otra cefalosporina: la ceftriaxona compite con la bilirrubina por la unión a la albúmina.",
+            "En insuficiencia hepática con insuficiencia renal, consultar: la guía sugiere otra opción."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Lavar la vía antes y después si se pasan otras soluciones, en especial las que tienen calcio.",
+            "Observar el sitio de infusión y signos de reacción alérgica durante la primera administración."
+          ]
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    }
+  ]
+}

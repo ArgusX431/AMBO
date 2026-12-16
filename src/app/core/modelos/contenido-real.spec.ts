@@ -5,6 +5,7 @@ import { filtrarFichas } from '../utilidades/filtrar-fichas';
 import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
 import emergencias from '../../../assets/contenido/emergencias.json';
+import vademecum from '../../../assets/contenido/vademecum.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -24,6 +25,7 @@ import { PaqueteTablas } from './tabla.model';
 const PAQUETES: Record<string, PaqueteContenido> = {
   medicacion: medicacion as unknown as PaqueteContenido,
   emergencias: emergencias as unknown as PaqueteContenido,
+  vademecum: vademecum as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -491,3 +493,26 @@ describe('Colores personalizados (AMBO-332)', () => {
     expect(JSON.stringify(politica)).toContain('colores que personalices');
   });
 });
+
+describe('Vademécum (AMBO-112)', () => {
+  const fichas = (vademecum as unknown as PaqueteContenido).fichas;
+  const DATOS_OBLIGATORIOS = ['Familia', 'Presentación', 'Vías'];
+  const DOSIS = /mg\s*\/\s*kg|dosis (adulto|pediátrica|máxima|usual)|c\/\s*\d+\s*h|cada \d+\s*h(s|oras)?\b/i;
+
+  it('cada ficha tiene familia, presentación y vías, y cita la guía del Hospital Posadas', () => {
+    for (const f of fichas) {
+      const etiquetas = (f.datos ?? []).map((d) => d.etiqueta);
+      for (const e of DATOS_OBLIGATORIOS) expect(etiquetas, `${f.id}: falta ${e}`).toContain(e);
+      expect(f.fuente, f.id).toContain('Posadas');
+      expect(f.modulo).toBe('medicacion');
+    }
+  });
+
+  it('ninguna ficha tiene dosis y todas avisan verificar con la institución', () => {
+    for (const f of fichas) {
+      expect(JSON.stringify(f), f.id).not.toMatch(DOSIS);
+      expect(f.avisos.some((a) => a.texto.startsWith('Sin dosis')), f.id).toBe(true);
+    }
+  });
+});
+

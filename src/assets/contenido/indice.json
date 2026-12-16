@@ -1,6 +1,7 @@
 {
   "paquetes": [
     "medicacion",
-    "emergencias"
+    "emergencias",
+    "vademecum"
   ]
 }
