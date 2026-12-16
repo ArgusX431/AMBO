@@ -111,6 +111,889 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "vad-ampicilina",
+      "modulo": "medicacion",
+      "titulo": "Ampicilina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminopenicilina",
+        "penicilina"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "info",
+          "texto": "Reconstituida dura 1 hora a temperatura ambiente: prepararla en el momento."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, aminopenicilina"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg y de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "500 mg: 5 ml de agua destilada; 1 g: 10 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "1 h a temperatura ambiente; 4 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF (en dextrosa 5 % es menos estable)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "8 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "30 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes sensibles, según indicación (por ejemplo, en pediatría y neonatología)."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF, en 15 a 30 minutos.",
+            "IV directa (bolo): en más de 5 minutos, sin pasar los 100 mg/ml.",
+            "IM: el frasco de 500 mg se reconstituye con 1,8 ml de agua destilada y el de 1 g con 3,5 ml."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "No administrar al mismo tiempo que un aminoglucósido (gentamicina, amikacina) por la misma vía.",
+            "Reconstituida dura muy poco: prepararla justo antes de usarla."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ampicilina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ampicilina-sulbactam",
+      "modulo": "medicacion",
+      "titulo": "Ampicilina + sulbactam",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "ampicilina sulbactam",
+        "aminopenicilina con inhibidor de betalactamasas"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, aminopenicilina con inhibidor de betalactamasas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g de ampicilina + 500 mg de sulbactam (1,5 g en total)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "IV: 10 ml de agua destilada; IM: 3,2 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "1 h a temperatura ambiente; 4 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "8 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml (de ampicilina)"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "30 mg/ml (de ampicilina)"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes productores de betalactamasas sensibles, según indicación (por ejemplo, infecciones de piel, abdominales o respiratorias)."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF, en 30 a 60 minutos.",
+            "IV directa (bolo): en 10 a 15 minutos, sin pasar los 100 mg/ml.",
+            "IM: reconstituir con 3,2 ml (mitad agua destilada y mitad lidocaína al 1 %). Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "No administrar al mismo tiempo que un aminoglucósido por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ampicilina + sulbactam en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-amoxicilina",
+      "modulo": "medicacion",
+      "titulo": "Amoxicilina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminopenicilina",
+        "amoxi"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, aminopenicilina"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Suspensión oral de 250 mg/5 ml y 500 mg/5 ml (polvo para preparar); comprimidos"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "Polvo con agua, según el frasco"
+        },
+        {
+          "etiqueta": "Estabilidad de la suspensión",
+          "valor": "7 días a temperatura ambiente; 14 días en heladera"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimento"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones respiratorias, de oído y otras por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "Se puede dar con comida o mezclada con jugo o leche para que se tolere mejor.",
+            "Agitar bien la suspensión antes de cada toma.",
+            "Los comprimidos se pueden triturar y pasar por sonda nasogástrica."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos más comunes",
+          "puntos": [
+            "Diarrea y molestias digestivas."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Anotar en el frasco la fecha en que se preparó la suspensión.",
+            "Usar la jeringa o el vasito medidor, nunca una cuchara de cocina."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar amoxicilina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VII (suspensiones orales de antimicrobianos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-cefazolina",
+      "modulo": "medicacion",
+      "titulo": "Cefazolina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de primera generación",
+        "C1G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 1.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "5 a 10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "20 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Profilaxis antibiótica en cirugía (es de elección).",
+            "Infecciones por estafilococo sensible a meticilina, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "IV directa (bolo): en 3 a 5 minutos, sin pasar los 100 a 130 mg/ml.",
+            "IM: reconstituir con 3 ml de agua destilada o de lidocaína al 1 %. Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "En la profilaxis quirúrgica, respetar el momento indicado antes de la incisión.",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar cefazolina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-cefalotina",
+      "modulo": "medicacion",
+      "titulo": "Cefalotina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de primera generación",
+        "C1G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 1.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "12 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "20 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí: reconstituir con 4 ml de agua destilada o SF"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Profilaxis quirúrgica e infecciones por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "IV directa (bolo): en 3 a 5 minutos, sin pasar los 100 mg/ml."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "La solución puede precipitar en la heladera: a temperatura ambiente se vuelve a disolver. Si no se disuelve, descartarla."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar cefalotina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ceftazidima",
+      "modulo": "medicacion",
+      "titulo": "Ceftazidima",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de tercera generación",
+        "C3G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 3.ª generación con acción contra Pseudomonas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "40 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí: reconstituir con 3,6 ml de agua destilada o de lidocaína al 1 %"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes Gram negativos, incluida Pseudomonas, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 15 a 30 minutos.",
+            "IV directa (bolo): en 3 a 5 minutos, sin pasar los 180 mg/ml.",
+            "Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ceftazidima en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-cefepime",
+      "modulo": "medicacion",
+      "titulo": "Cefepime",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de cuarta generación",
+        "C4G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo de toxicidad neurológica, mayor en la insuficiencia renal: vigilar confusión, mioclonías o convulsiones."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 4.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g y de 2 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones de amplio espectro (Gram positivos y Gram negativos, incluida Pseudomonas), por ejemplo infecciones intrahospitalarias o fiebre en pacientes neutropénicos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "Se describieron efectos neurológicos graves (confusión, mioclonías, convulsiones), con más riesgo en la insuficiencia renal: avisar cualquier cambio neurológico."
+          ]
+        },
+        {
+          "titulo": "Reconstitución y dilución",
+          "puntos": [
+            "La guía no trae su tabla de dilución: seguir el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar el estado neurológico en cada turno, sobre todo si hay insuficiencia renal.",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar cefepime en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-piperacilina-tazobactam",
+      "modulo": "medicacion",
+      "titulo": "Piperacilina + tazobactam",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "pipe-tazo",
+        "piperacilina tazobactam"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, ureidopenicilina con inhibidor de betalactamasas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 4 g de piperacilina + 500 mg de tazobactam"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "20 ml de agua destilada o SF"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "Menos de 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "200 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves de amplio espectro, incluida Pseudomonas, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "La guía no recomienda la IV directa: si hace falta, lenta, en 3 a 5 minutos.",
+            "La guía tampoco recomienda la infusión continua ni la vía IM."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar piperacilina + tazobactam en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-imipenem",
+      "modulo": "medicacion",
+      "titulo": "Imipenem",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "imipenem cilastatina",
+        "carbapenem"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo de convulsiones. La suspensión IM nunca va por vía IV."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico carbapenem (asociado a cilastatina)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV (la presentación IM es otra: es una suspensión que nunca va por vía IV)"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml del mismo frasco de SF (o dextrosa 5 %) en el que se va a diluir"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "8 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF (en dextrosa 5 % es menos estable)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "4 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "7 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 100 ml)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves por gérmenes multirresistentes, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: en 30 a 60 minutos. Para infusión prolongada, diluir a 2,5 mg/ml.",
+            "Diluido dura solo 4 horas a temperatura ambiente: prepararlo cerca de la hora de pasarlo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "Puede producir convulsiones; la guía no lo recomienda en infecciones del sistema nervioso central.",
+            "El ganciclovir aumenta el riesgo de convulsiones."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar signos neurológicos (temblores, convulsiones).",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar imipenem en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }
