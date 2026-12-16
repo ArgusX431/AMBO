@@ -20,4 +20,11 @@ describe('CuidadosPage', () => {
     const item = fixture.nativeElement.querySelector('#item-estadios-lpp') as HTMLElement;
     expect(item.textContent).toContain('lesiones por presión');
   });
+
+  it('tiene el acceso a la valoración de heridas (AMBO-163)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    const item = fixture.nativeElement.querySelector('#item-valoracion-heridas') as HTMLElement;
+    expect(item.textContent).toContain('Valoración de una herida');
+  });
 });

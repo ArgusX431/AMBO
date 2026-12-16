@@ -455,6 +455,178 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "valoracion-heridas",
+      "titulo": "Valoración de una herida",
+      "modulo": "cuidados",
+      "descripcion": "Qué mirar en cada curación, en orden. Se tilda lo que ya se valoró; no se guardan datos del paciente.",
+      "secciones": [
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "h-identificar",
+              "texto": "Identificar al paciente y explicarle la curación"
+            },
+            {
+              "id": "h-dolor-previo",
+              "texto": "Preguntar por dolor y, si hace falta, analgesia antes de empezar"
+            },
+            {
+              "id": "h-tecnica",
+              "texto": "Higiene de manos, guantes y técnica según el protocolo"
+            },
+            {
+              "id": "h-retirar",
+              "texto": "Retirar el apósito anterior y mirar qué absorbió"
+            }
+          ]
+        },
+        {
+          "titulo": "Localización y tamaño",
+          "items": [
+            {
+              "id": "h-lugar",
+              "texto": "Dónde está y de qué tipo es (por presión, quirúrgica, venosa, traumática…)"
+            },
+            {
+              "id": "h-medidas",
+              "texto": "Largo y ancho, siempre con el mismo método",
+              "ayuda": "Largo de cabeza a pies y ancho perpendicular, o con la regla o la foto que use tu servicio."
+            },
+            {
+              "id": "h-profundidad",
+              "texto": "Profundidad, túneles y cavidades"
+            },
+            {
+              "id": "h-estadio",
+              "texto": "Si es por presión: el estadio",
+              "ayuda": "Mirá la pantalla de estadios de este mismo bloque."
+            }
+          ]
+        },
+        {
+          "titulo": "Lecho",
+          "items": [
+            {
+              "id": "h-tejido",
+              "texto": "Qué tejido hay y cuánto: granulación (rojo), epitelización (rosado), esfacelo (amarillo), necrosis (negro)"
+            },
+            {
+              "id": "h-sangrado",
+              "texto": "Si sangra fácil al tocarlo"
+            },
+            {
+              "id": "h-cuerpo-extrano",
+              "texto": "Restos, suturas o cuerpos extraños"
+            }
+          ]
+        },
+        {
+          "titulo": "Exudado",
+          "items": [
+            {
+              "id": "h-cantidad",
+              "texto": "Cantidad: nada, poco, moderado o mucho (cuánto mojó el apósito)"
+            },
+            {
+              "id": "h-tipo",
+              "texto": "Tipo y color: seroso, sanguinolento, seropurulento o purulento"
+            },
+            {
+              "id": "h-olor",
+              "texto": "Olor, después de limpiar la herida"
+            }
+          ]
+        },
+        {
+          "titulo": "Bordes",
+          "items": [
+            {
+              "id": "h-bordes-forma",
+              "texto": "Bordes regulares o irregulares, adheridos o despegados"
+            },
+            {
+              "id": "h-bordes-aspecto",
+              "texto": "Bordes engrosados, enrollados o macerados"
+            },
+            {
+              "id": "h-avance",
+              "texto": "Si la piel avanza desde los bordes"
+            }
+          ]
+        },
+        {
+          "titulo": "Piel perilesional",
+          "items": [
+            {
+              "id": "h-peri-color",
+              "texto": "Color: enrojecimiento y cuánto se extiende"
+            },
+            {
+              "id": "h-peri-humedad",
+              "texto": "Maceración (blanca y blanda) o sequedad"
+            },
+            {
+              "id": "h-peri-lesiones",
+              "texto": "Eccema, irritación por adhesivos o lesiones nuevas"
+            },
+            {
+              "id": "h-peri-edema",
+              "texto": "Edema o induración alrededor"
+            }
+          ]
+        },
+        {
+          "titulo": "Signos de infección",
+          "items": [
+            {
+              "id": "h-inf-locales",
+              "texto": "Calor, enrojecimiento que se extiende, edema y dolor que aumenta"
+            },
+            {
+              "id": "h-inf-exudado",
+              "texto": "Más exudado, pus o mal olor"
+            },
+            {
+              "id": "h-inf-lecho",
+              "texto": "Lecho friable, granulación que sangra o se vuelve oscura, cicatrización que se frena"
+            },
+            {
+              "id": "h-inf-general",
+              "texto": "Fiebre, escalofríos o malestar general",
+              "ayuda": "Si aparecen, avisá enseguida al médico."
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "h-curacion",
+              "texto": "Curación y apósito según la indicación y el protocolo"
+            },
+            {
+              "id": "h-registro",
+              "texto": "Registrar todo lo valorado, con fecha, y comparar con la curación anterior"
+            },
+            {
+              "id": "h-avisar",
+              "texto": "Avisar si la herida empeora o hay signos de infección"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Valorar siempre de la misma forma permite ver si la herida mejora o empeora.",
+        "La curación, los apósitos y la frecuencia los indica el protocolo del servicio o el equipo de heridas."
+      ],
+      "fuente": "Schultz G. S. y col., Wound bed preparation: a systematic approach to wound management (esquema TIME), Wound Repair and Regeneration, 2003; World Union of Wound Healing Societies (WUWHS), Principios de las mejores prácticas: la infección de las heridas en la práctica clínica, 2008; EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP)",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }

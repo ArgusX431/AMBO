@@ -662,3 +662,25 @@ describe('Estadios de lesiones por presión (AMBO-162)', () => {
     expect(d.revisor).toBeNull();
   });
 });
+
+describe('Heridas: checklist de valoración (AMBO-163)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'valoracion-heridas')!;
+
+  it('está en Cuidados generales', () => {
+    expect(lista).toBeDefined();
+    expect(lista.modulo).toBe('cuidados');
+  });
+
+  it('cubre lo que pide la tarjeta: tamaño, lecho, exudado, bordes, piel perilesional e infección', () => {
+    const titulos = lista.secciones.map((s) => s.titulo);
+    for (const parte of ['Localización y tamaño', 'Lecho', 'Exudado', 'Bordes', 'Piel perilesional', 'Signos de infección']) {
+      expect(titulos).toContain(parte);
+    }
+  });
+
+  it('no guarda datos del paciente y queda sin revisar', () => {
+    expect(lista.descripcion).toContain('no se guardan datos del paciente');
+    expect(lista.autor).toBe('Equipo Ambo');
+    expect(lista.revisor).toBeNull();
+  });
+});
