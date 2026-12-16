@@ -318,6 +318,11 @@ describe('Tablas reales (assets/tablas/tablas.json)', () => {
         for (const a of tabla.avisos) expect(NIVELES_VALIDOS).toContain(a.nivel);
       });
 
+      it('si se puede personalizar el color, todas las filas tienen id y color', () => {
+        if (!tabla.colorPersonalizable) return;
+        for (const fila of tabla.filas) expect(fila.id && fila.color, JSON.stringify(fila.celdas)).toBeTruthy();
+      });
+
       it('cada fila completa la primera columna y usa solo columnas que existen', () => {
         const ids = tabla.columnas.map((c) => c.id);
         for (const fila of tabla.filas) {
@@ -362,15 +367,23 @@ describe('Tubos de laboratorio (AMBO-167)', () => {
 
   it('cada tubo tiene color, aditivo y estudios', () => {
     for (const f of tabla.filas) {
-      expect(f.color?.hex, f.celdas['tapa']).toBeTruthy();
+      expect(f.color?.hex, f.id).toBeTruthy();
       expect(f.celdas['aditivo']).toBeTruthy();
       expect(f.celdas['estudios']).toBeTruthy();
     }
   });
 
   it('el citrato (celeste) va antes que el EDTA (lila) en el orden de extracción', () => {
-    const tapas = tabla.filas.map((f) => f.celdas['tapa']);
-    expect(tapas.indexOf('Celeste')).toBeLessThan(tapas.indexOf('Lila'));
+    const tapas = tabla.filas.map((f) => f.color?.nombre);
+    expect(tapas.indexOf('celeste')).toBeLessThan(tapas.indexOf('lila'));
+  });
+
+  it('AMBO-332: los colores se pueden personalizar y cada tubo tiene un id único', () => {
+    expect(tabla.colorPersonalizable).toBe(true);
+    const ids = tabla.filas.map((f) => f.id);
+    expect(ids.every((id) => !!id)).toBe(true);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(tabla.columnas[0].id).toBe('aditivo');
   });
 });
 
@@ -469,5 +482,12 @@ describe('Bandejas (assets/bandejas/bandejas.json)', () => {
         expect(e.foto === null || /^assets\/bandejas\/fotos\/.+\.(webp|jpg|png)$/.test(e.foto)).toBe(true);
       }
     }
+  });
+});
+
+describe('Colores personalizados (AMBO-332)', () => {
+  it('la política de privacidad menciona que se guardan los colores personalizados', () => {
+    const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
+    expect(JSON.stringify(politica)).toContain('colores que personalices');
   });
 });

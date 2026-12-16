@@ -19,7 +19,22 @@
       <app-aviso [nivel]="aviso.nivel">{{ aviso.texto }}</app-aviso>
     }
 
-    <app-tabla [tabla]="t"></app-tabla>
+    @if (t.colorPersonalizable) {
+      <div class="personalizar">
+        @if (personalizada()) {
+          <p class="nota-personalizada">Estás viendo los colores de tu hospital.</p>
+        }
+        <button type="button" class="alternar-edicion" [attr.aria-pressed]="editando()" (click)="alternarEdicion()">
+          {{ editando() ? 'Listo' : 'Cambiar colores según mi hospital' }}
+        </button>
+        @if (editando() && personalizada()) {
+          <button type="button" class="restablecer-todo" (click)="restablecer()">Volver a los colores originales</button>
+        }
+      </div>
+    }
+
+    <app-tabla [tabla]="t" [colores]="colores()" [editando]="editando()" (cambiarColor)="cambiarColor($event)"
+      (restablecer)="restablecer($event)"></app-tabla>
 
     @if (t.notas.length) {
       <section class="notas">

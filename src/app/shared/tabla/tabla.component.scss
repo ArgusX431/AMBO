@@ -50,3 +50,36 @@ dt {
 dd {
   margin: 0;
 }
+
+.marca-personalizado {
+  font-size: 0.8em;
+  font-weight: 400;
+  color: var(--ion-color-medium);
+}
+
+.paleta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.opcion-color {
+  width: 34px;
+  height: 34px;
+  border: 2px solid var(--ion-text-color, #000);
+  border-radius: 50%;
+}
+
+.opcion-color.elegido {
+  outline: 3px solid var(--ion-color-primary);
+  outline-offset: 2px;
+}
+
+.restablecer-fila {
+  padding: 6px 10px;
+  border: 1px solid var(--ion-color-medium);
+  border-radius: 16px;
+  background: transparent;
+  color: var(--ion-text-color);
+}

@@ -15,6 +15,7 @@ en su bloque (sección "Tablas y listas") y en `/tabla/<id>`.
 | `id`, `titulo`, `descripcion`, `modulo` | Igual que en las escalas |
 | `columnas` | `[{ "id": "calibre", "titulo": "Calibre" }, ...]`. La primera es el título de cada fila |
 | `filas` | `[{ "celdas": { "calibre": "18 G", "uso": "..." }, "color": { "nombre": "verde", "hex": "#2E8B57" } }]`. El color es opcional |
+| `colorPersonalizable` | `true` (opcional): el usuario puede cambiar el color de cada fila según su hospital (se guarda en el teléfono). Cada fila necesita `id` |
 | `avisos` | Como en las fichas: `{ "nivel": "info", "texto": "..." }` |
 | `notas`, `fuente`, `autor`, `revisor`, `fecha`, `version` | Como en las fichas |
 

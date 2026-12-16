@@ -1,0 +1,25 @@
+@use '../vista-escala/vista-escala.page.scss';
+
+.personalizar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.nota-personalizada {
+  flex-basis: 100%;
+  margin: 0;
+  font-weight: 600;
+}
+
+.alternar-edicion,
+.restablecer-todo {
+  padding: 8px 14px;
+  border: 1px solid var(--ion-color-primary);
+  border-radius: 18px;
+  background: transparent;
+  color: var(--ion-color-primary);
+  font-size: 0.95rem;
+}

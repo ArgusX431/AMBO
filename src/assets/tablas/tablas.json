@@ -179,12 +179,8 @@
       "id": "tubos-laboratorio",
       "titulo": "Tubos de laboratorio por color",
       "modulo": "laboratorio",
-      "descripcion": "Color de tapa, aditivo y estudios habituales de cada tubo, en el orden de extracción.",
+      "descripcion": "Aditivo, color de tapa y estudios habituales de cada tubo, en el orden de extracción. Podés cambiar los colores para que coincidan con los de tu hospital.",
       "columnas": [
-        {
-          "id": "tapa",
-          "titulo": "Tapa"
-        },
         {
           "id": "aditivo",
           "titulo": "Aditivo"
@@ -204,8 +200,8 @@
       ],
       "filas": [
         {
+          "id": "citrato-32",
           "celdas": {
-            "tapa": "Celeste",
             "aditivo": "Citrato de sodio 3,2 %",
             "estudios": "Coagulación: tiempo de protrombina, KPTT, fibrinógeno.",
             "orden": "1.º (después de los hemocultivos)",
@@ -217,8 +213,8 @@
           }
         },
         {
+          "id": "sin-aditivo",
           "celdas": {
-            "tapa": "Rojo",
             "aditivo": "Sin aditivo o con activador de coágulo",
             "estudios": "Suero: química, serología, hormonas, drogas.",
             "orden": "2.º"
@@ -229,8 +225,8 @@
           }
         },
         {
+          "id": "gel-separador",
           "celdas": {
-            "tapa": "Amarillo o dorado",
             "aditivo": "Activador de coágulo y gel separador",
             "estudios": "Suero: química, serología, hormonas.",
             "orden": "2.º",
@@ -242,8 +238,8 @@
           }
         },
         {
+          "id": "heparina",
           "celdas": {
-            "tapa": "Verde",
             "aditivo": "Heparina (de litio o de sodio)",
             "estudios": "Plasma: química de urgencia, amonio.",
             "orden": "3.º"
@@ -254,8 +250,8 @@
           }
         },
         {
+          "id": "edta",
           "celdas": {
-            "tapa": "Lila",
             "aditivo": "EDTA",
             "estudios": "Hemograma, hemoglobina glicosilada, grupo y factor.",
             "orden": "4.º",
@@ -267,8 +263,8 @@
           }
         },
         {
+          "id": "fluoruro",
           "celdas": {
-            "tapa": "Gris",
             "aditivo": "Fluoruro de sodio y oxalato",
             "estudios": "Glucemia y lactato.",
             "orden": "5.º"
@@ -279,8 +275,8 @@
           }
         },
         {
+          "id": "citrato-38",
           "celdas": {
-            "tapa": "Negro",
             "aditivo": "Citrato de sodio 3,8 %",
             "estudios": "Eritrosedimentación (VSG).",
             "orden": "Según el laboratorio"
@@ -291,6 +287,7 @@
           }
         }
       ],
+      "colorPersonalizable": true,
       "avisos": [
         {
           "nivel": "precaucion",

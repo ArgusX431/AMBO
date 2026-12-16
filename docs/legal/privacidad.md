@@ -1,6 +1,6 @@
 # Política de privacidad
 
-Versión 2 · 02/12/2026
+Versión 3 · 02/12/2026
 
 > Copia del texto que muestra la app (`src/assets/legal/legal.json`). Si se cambia uno, se cambia el otro y se sube la versión.
 
@@ -14,7 +14,7 @@ Ambo es una app de consulta para estudiantes de enfermería y enfermeros, desarr
 
 Ambo no te pide nombre, email, teléfono ni ningún otro dato personal para usarla.
 
-Para funcionar, guarda en tu teléfono: el tema de pantalla y el tamaño de letra que elegiste, las fichas que marcaste como favoritas, el avance de las listas de control (por ejemplo, el carro de paro), las fechas de vencimiento que cargues en el carro de paro y si aceptaste el aviso de uso.
+Para funcionar, guarda en tu teléfono: el tema de pantalla y el tamaño de letra que elegiste, las fichas que marcaste como favoritas, el avance de las listas de control (por ejemplo, el carro de paro), las fechas de vencimiento que cargues en el carro de paro, los colores que personalices en las tablas (por ejemplo, los tubos de laboratorio) y si aceptaste el aviso de uso.
 
 Esos datos no salen de tu teléfono: no se envían a ningún servidor ni los vemos nosotros.
 
