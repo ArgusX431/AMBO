@@ -3605,6 +3605,741 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "vad-acenocumarol",
+      "modulo": "medicacion",
+      "titulo": "Acenocumarol",
+      "categoria": "Anticoagulación",
+      "sinonimos": [
+        "anticoagulante oral",
+        "Sintrom",
+        "antagonista de la vitamina K"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: controlá el RIN y vigilá sangrados."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticoagulante oral (antagonista de la vitamina K)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 4 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Siempre a la misma hora; dieta estable, sin cambios bruscos en alimentos con vitamina K"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Prevención y tratamiento de trombosis y embolias (por ejemplo, en fibrilación auricular o válvulas cardíacas), según indicación."
+          ]
+        },
+        {
+          "titulo": "Interacciones con alimentos",
+          "puntos": [
+            "Los alimentos ricos en vitamina K disminuyen su efecto: hígado, cebolla, palta, coliflor, espárragos, espinaca y lechuga. No hace falta prohibirlos, pero sí mantener la dieta estable.",
+            "Evitar suplementos con vitaminas A, D y E.",
+            "Los preparados de ajo aumentan su efecto."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Indicaciones ambiguas o confusión entre esquemas.",
+            "Falta de control del RIN.",
+            "Interacciones con otros medicamentos que no se detectan."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar el último RIN antes de administrarlo.",
+            "Vigilar sangrados (encías, orina, materia fecal, hematomas).",
+            "Revisar que no reciba otro anticoagulante al mismo tiempo sin indicación.",
+            "Antes de una cirugía se suspende según un protocolo de pase a heparina: confirmar la indicación."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar acenocumarol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-omeprazol",
+      "modulo": "medicacion",
+      "titulo": "Omeprazol",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "inhibidor de la bomba de protones",
+        "IBP"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Inhibidor de la bomba de protones"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Cápsulas y comprimidos de 20 mg; suspensión de 2 mg/ml (con bicarbonato); frasco ampolla de 40 mg con ampolla de diluyente"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "IV: con la ampolla de diluyente que trae el frasco"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas (1 hora antes o 2 horas después de comer)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Úlcera, reflujo y protección gástrica, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "Las cápsulas se pueden abrir, pero los gránulos no se mastican ni se trituran: se pueden dar con puré de manzana, yogur o jugo de naranja.",
+            "Por sonda: si los gránulos no pasan y no hay suspensión, se pueden triturar y dispersar en bicarbonato de sodio 1 M para uso inmediato, según la guía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Darlo antes del desayuno si es una vez al día.",
+            "Lavar la sonda antes y después."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar omeprazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-metoclopramida",
+      "modulo": "medicacion",
+      "titulo": "Metoclopramida",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "antiemético",
+        "procinético",
+        "Reliveran"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiemético y procinético"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 10 mg; gotas de 5 mg/ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Náuseas y vómitos, y para mejorar el vaciamiento gástrico, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Movimientos involuntarios (sobre todo en niños y jóvenes), somnolencia e inquietud."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "IV: administrar lento."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Avisar si aparecen movimientos anormales de cara, cuello o lengua."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar metoclopramida en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ondansetron",
+      "modulo": "medicacion",
+      "titulo": "Ondansetrón",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "antiemético"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiemético (antagonista de la serotonina)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 4 y 8 mg; ampollas de 8 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Náuseas y vómitos por quimioterapia, posoperatorios y otros, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Dolor de cabeza y constipación.",
+            "Alteraciones del ritmo cardíaco (prolongación del QT)."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar las deposiciones."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ondansetrón en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-butilescopolamina",
+      "modulo": "medicacion",
+      "titulo": "Butilescopolamina (hioscina)",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "hioscina",
+        "Buscapina",
+        "antiespasmódico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiespasmódico anticolinérgico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 20 mg; comprimidos de 10 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor cólico abdominal, biliar o urinario, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Boca seca, taquicardia, retención urinaria y visión borrosa."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Precaución en glaucoma, retención urinaria y taquicardia."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar frecuencia cardíaca y diuresis."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar butilescopolamina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dexametasona",
+      "modulo": "medicacion",
+      "titulo": "Dexametasona",
+      "categoria": "Corticoides y respiratorio",
+      "sinonimos": [
+        "corticoide"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Corticoide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 0,5, 4 y 8 mg; ampollas de 8 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral, IM e IV"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida se tolera mejor; reducir la sal"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Edema cerebral, procesos inflamatorios y alérgicos, náuseas por quimioterapia y otros, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Aumento de la glucemia, retención de líquidos, hipertensión e irritación gástrica.",
+            "Mayor riesgo de infecciones."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia, sobre todo en personas con diabetes.",
+            "No suspender de golpe después de un tratamiento prolongado.",
+            "Aconsejar poca sal y alimentos con potasio y calcio, como indica la guía para los corticoides."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dexametasona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-hidrocortisona",
+      "modulo": "medicacion",
+      "titulo": "Hidrocortisona",
+      "categoria": "Corticoides y respiratorio",
+      "sinonimos": [
+        "cortisol",
+        "corticoide"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Corticoide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 100 y 500 mg; comprimidos de 10 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida o leche se tolera mejor; reducir la sal"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Insuficiencia suprarrenal, shock que no responde, anafilaxia, crisis asmática y otros, según indicación."
+          ]
+        },
+        {
+          "titulo": "Interacciones con alimentos",
+          "puntos": [
+            "Los corticoides retienen sodio y agua: reducir la sal.",
+            "Aconsejar alimentos con potasio (frutas y verduras frescas) y calcio (lácteos descremados)."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Aumento de la glucemia, retención de líquidos, hipertensión e irritación gástrica."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia y la presión arterial.",
+            "No suspender de golpe después de un tratamiento prolongado."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar hidrocortisona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-salbutamol",
+      "modulo": "medicacion",
+      "titulo": "Salbutamol",
+      "categoria": "Corticoides y respiratorio",
+      "sinonimos": [
+        "albuterol",
+        "broncodilatador",
+        "Ventolin"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Broncodilatador (agonista beta-2 de acción corta)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Aerosol de 100 mcg por disparo (200 disparos); solución para nebulizar al 0,5 % (5 mg/ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Inhalatoria y nebulización"
+        },
+        {
+          "etiqueta": "Equivalencia",
+          "valor": "Solución para nebulizar: 1 ml = 20 gotas"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Broncoespasmo (asma, EPOC, bronquiolitis), según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Taquicardia, temblor y nerviosismo.",
+            "Baja de potasio con nebulizaciones repetidas."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "Aerosol: con aerocámara, una inhalación por vez, esperando entre disparos.",
+            "Nebulización: diluir en SF según indicación (ver la bandeja de nebulización)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar frecuencia cardíaca, frecuencia respiratoria y saturación antes y después.",
+            "Enseñar la técnica con aerocámara."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar salbutamol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-naloxona",
+      "modulo": "medicacion",
+      "titulo": "Naloxona",
+      "categoria": "Antídotos",
+      "sinonimos": [
+        "antídoto de opioides",
+        "Narcan"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antídoto: antagonista de los opioides"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 0,4 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IM e IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Revertir la depresión respiratoria o la sedación por opioides (morfina, fentanilo, tramadol y otros), según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Su efecto dura menos que el de muchos opioides: la depresión respiratoria puede volver.",
+            "En personas que usan opioides de forma crónica puede producir abstinencia brusca y dolor."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Tenerla disponible siempre que se usen opioides.",
+            "Seguir controlando la respiración y la sedación después de administrarla."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar naloxona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-flumazenil",
+      "modulo": "medicacion",
+      "titulo": "Flumazenil",
+      "categoria": "Antídotos",
+      "sinonimos": [
+        "flumazenilo",
+        "antídoto de benzodiacepinas"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antídoto: antagonista de las benzodiacepinas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 0,5 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Revertir la sedación por benzodiacepinas (por ejemplo, midazolam), según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Su efecto dura menos que el de muchas benzodiacepinas: la sedación puede volver.",
+            "Puede desencadenar convulsiones, sobre todo en quienes toman benzodiacepinas de forma crónica o en intoxicaciones mixtas."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Tenerlo disponible cuando se usa midazolam para sedación.",
+            "Seguir controlando la respiración y la sedación después de administrarlo."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar flumazenil en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }

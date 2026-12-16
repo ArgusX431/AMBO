@@ -532,3 +532,11 @@ describe('Vademécum: enlace al VNM de ANMAT (AMBO-113)', () => {
   });
 });
 
+describe('Vademécum completo (AMBO-119)', () => {
+  it('tiene los 50 fármacos de la lista, sin repetir', () => {
+    const fichas = (vademecum as unknown as PaqueteContenido).fichas;
+    expect(fichas.length).toBe(50);
+    expect(new Set(fichas.map((f) => f.id)).size).toBe(50);
+  });
+});
+
