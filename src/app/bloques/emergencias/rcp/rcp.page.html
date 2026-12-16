@@ -67,12 +67,19 @@
 
   <section class="metronomo" aria-labelledby="titulo-metronomo">
     <h2 class="pregunta" id="titulo-metronomo">Metrónomo de compresiones</h2>
+    <!-- Señal grande que se ve a distancia: destella en cada latido y cambia de color para ventilar (AMBO-86). -->
     <div
-      class="latido"
-      [class.encendido]="metronomo.funcionando() && metronomo.latido() % 2 === 0"
-      [class.apagado]="!metronomo.funcionando() || metronomo.latido() % 2 !== 0"
+      class="senal"
+      [class.andando]="metronomo.funcionando()"
+      [class.pulso-a]="metronomo.funcionando() && metronomo.latido() >= 0 && metronomo.latido() % 2 === 0"
+      [class.pulso-b]="metronomo.funcionando() && metronomo.latido() % 2 === 1"
+      [class.ventilar]="metronomo.funcionando() && senal() === 'Ventilá'"
       aria-hidden="true"
-    ></div>
+    >
+      @if (metronomo.funcionando()) {
+        <span class="senal-texto">{{ senal() }}</span>
+      }
+    </div>
     @if (metronomo.funcionando()) {
       <p class="cronometro">
         Tiempo <strong>{{ cronometro() }}</strong>
@@ -103,6 +110,17 @@
       [color]="metronomo.funcionando() ? 'danger' : 'primary'" (click)="alternarMetronomo()">
       {{ metronomo.funcionando() ? 'Detener' : 'Iniciar metrónomo' }}
     </ion-button>
+    <div class="opciones-senal">
+      <ion-button class="alternar-sonido" fill="outline" size="small" [attr.aria-pressed]="sonido()" (click)="alternarSonido()">
+        Sonido: {{ sonido() ? 'sí' : 'no' }}
+      </ion-button>
+      <ion-button class="alternar-vibracion" fill="outline" size="small" [attr.aria-pressed]="vibracion()" (click)="alternarVibracion()">
+        Vibración: {{ vibracion() ? 'sí' : 'no' }}
+      </ion-button>
+    </div>
+    @if (vibracion() && !puedeVibrar) {
+      <p class="sin-vibracion">Este dispositivo no permite vibrar.</p>
+    }
     <ion-button class="alternar-via-aerea" expand="block" [fill]="viaAerea() ? 'solid' : 'outline'"
       [color]="viaAerea() ? 'tertiary' : 'medium'" [attr.aria-pressed]="viaAerea()" (click)="alternarViaAerea()">
       Vía aérea avanzada: {{ viaAerea() ? 'sí' : 'no' }}
@@ -124,7 +142,7 @@
       <span slot="end">{{ bpmMax }}</span>
     </ion-range>
     <p class="bpm">{{ metronomo.bpm() }} por minuto</p>
-    @if (metronomo.funcionando() && !metronomo.conSonido) {
+    @if (metronomo.funcionando() && (!metronomo.conSonido || !sonido())) {
       <p class="sin-sonido">Este dispositivo no permite el sonido: seguí la señal de la pantalla.</p>
     }
   </section>

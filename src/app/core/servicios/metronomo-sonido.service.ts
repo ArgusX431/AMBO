@@ -11,7 +11,7 @@ const CADA = 25; // ms entre revisiones del programador
 /**
  * Metrónomo con sonido. Programa los clics con el reloj del audio (Web Audio), que es mucho más
  * preciso que setInterval, y avisa a la pantalla en cada latido.
- * Si el navegador no tiene audio, sigue funcionando sin sonido (solo la señal en pantalla).
+ * Si el navegador no tiene audio o se apaga el sonido, sigue funcionando: señal en pantalla y vibración.
  */
 @Injectable({ providedIn: 'root' })
 export class MetronomoSonidoService {
@@ -22,6 +22,8 @@ export class MetronomoSonidoService {
   readonly bpm = signal(BPM_POR_DEFECTO);
   /** Número del último latido que sonó (empieza en 0). */
   readonly latido = signal(-1);
+  /** Con sonido apagado sigue marcando los latidos (para la señal en pantalla y la vibración). AMBO-86. */
+  readonly silencio = signal(false);
 
   private contexto: AudioContext | null = null;
   private metronomo = new Metronomo();
@@ -76,7 +78,7 @@ export class MetronomoSonidoService {
     const ahora = this.ahora();
     for (const { indice, tiempo } of this.metronomo.programarHasta(ahora + ADELANTO)) {
       const tono = this.tonoPara(indice);
-      if (tono !== 'silencio') this.sonar(tiempo, tono);
+      if (tono !== 'silencio' && !this.silencio()) this.sonar(tiempo, tono);
       const espera = Math.max(0, (tiempo - ahora) * 1000);
       const pendiente = setTimeout(() => {
         this.pendientes = this.pendientes.filter((p) => p !== pendiente);

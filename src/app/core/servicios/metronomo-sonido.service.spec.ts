@@ -46,4 +46,14 @@ describe('MetronomoSonidoService', () => {
     servicio.cambiarBpm(21);
     expect(servicio.bpm()).toBe(21);
   });
+
+  it('en silencio sigue marcando los latidos (AMBO-86)', () => {
+    vi.useFakeTimers();
+    const servicio = TestBed.inject(MetronomoSonidoService);
+    servicio.silencio.set(true);
+    servicio.iniciar();
+    vi.advanceTimersByTime(10_000);
+    expect(servicio.latido()).toBeGreaterThanOrEqual(17);
+    servicio.silencio.set(false);
+  });
 });
