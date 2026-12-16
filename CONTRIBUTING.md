@@ -38,7 +38,7 @@ Si una tarjeta necesita el código de otra que todavía no se mergeó, la rama s
 
 - Título: igual que el commit principal (`AMBO-n ...`). Destino: `develop`.
 - Se completa la plantilla (`.github/pull_request_template.md`): qué se hizo, cómo probarlo y los criterios de la tarjeta.
-- El check **Tests y build** tiene que estar en verde: `develop` está protegida y no deja mergear en rojo.
+- El check **Tests y build** corre en cada push a una rama `feature/` y en cada PR. Tiene que estar en verde: `develop` está protegida y no deja mergear en rojo.
 - **Revisión cruzada**: el PR lo revisa la otra persona antes del merge.
 - Al mergear, la tarjeta pasa a **Finalizada** y se borra la rama.
 
