@@ -14,7 +14,11 @@ describe('LaboratorioPage', () => {
     servidorFalso = TestBed.inject(HttpTestingController);
   });
 
-  afterEach(() => servidorFalso.verify());
+  afterEach(() => {
+    // Las fichas de toma de muestras (AMBO-172) piden su propio JSON; acá no importa su contenido.
+    servidorFalso.match('assets/contenido/laboratorio.json');
+    servidorFalso.verify();
+  });
 
   it('lista las tablas del bloque', () => {
     const fixture = TestBed.createComponent(LaboratorioPage);
@@ -35,5 +39,14 @@ describe('LaboratorioPage', () => {
     servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
     fixture.detectChanges();
     expect(fixture.nativeElement.querySelector('#item-orden-extraccion')?.textContent).toContain('Orden de extracción');
+  });
+
+  it('muestra las fichas de toma de muestras (AMBO-172)', () => {
+    const fixture = TestBed.createComponent(LaboratorioPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/tablas/tablas.json').flush(tablas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
+    expect(fixture.nativeElement.querySelector('app-lista-fichas')).not.toBeNull();
+    servidorFalso.expectOne('assets/contenido/laboratorio.json');
   });
 });

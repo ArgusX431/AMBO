@@ -7,6 +7,7 @@ import medicacion from '../../../assets/contenido/medicacion.json';
 import emergencias from '../../../assets/contenido/emergencias.json';
 import vademecum from '../../../assets/contenido/vademecum.json';
 import valoracion from '../../../assets/contenido/valoracion.json';
+import laboratorio from '../../../assets/contenido/laboratorio.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -30,6 +31,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   emergencias: emergencias as unknown as PaqueteContenido,
   vademecum: vademecum as unknown as PaqueteContenido,
   valoracion: valoracion as unknown as PaqueteContenido,
+  laboratorio: laboratorio as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -545,7 +547,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, estadiosLpp, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, estadiosLpp, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -682,5 +684,28 @@ describe('Heridas: checklist de valoración (AMBO-163)', () => {
     expect(lista.descripcion).toContain('no se guardan datos del paciente');
     expect(lista.autor).toBe('Equipo Ambo');
     expect(lista.revisor).toBeNull();
+  });
+});
+
+describe('Toma de muestras: contenido (AMBO-172)', () => {
+  const fichas = (laboratorio as unknown as PaqueteContenido).fichas;
+
+  it('trae las muestras que pide la tarjeta', () => {
+    const ids = fichas.map((f) => f.id);
+    for (const id of ['muestra-hemocultivos', 'muestra-urocultivo', 'muestra-glucemia-capilar']) expect(ids).toContain(id);
+    expect(new Set(fichas.map((f) => f.categoria))).toEqual(new Set(['Toma de muestras']));
+  });
+
+  it('cada ficha indica su fuente y recuerda seguir al laboratorio', () => {
+    for (const f of fichas) {
+      expect(f.fuente.trim().length).toBeGreaterThan(10);
+      expect(JSON.stringify(f.avisos)).toContain('laboratorio');
+      expect(f.revisor).toBeNull();
+    }
+  });
+
+  it('el urocultivo con sonda nunca se toma de la bolsa', () => {
+    const uro = fichas.find((f) => f.id === 'muestra-urocultivo')!;
+    expect(JSON.stringify(uro.cuerpo)).toContain('Nunca tomar la muestra de la bolsa colectora');
   });
 });
