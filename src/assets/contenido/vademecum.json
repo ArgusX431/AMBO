@@ -2026,6 +2026,823 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "vad-paracetamol",
+      "modulo": "medicacion",
+      "titulo": "Paracetamol",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "acetaminofén",
+        "acetaminofeno"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo: el jarabe (2 %) y las gotas (10 %) tienen distinta concentración."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico y antitérmico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 500 mg; jarabe al 2 %; gotas al 10 %; ampollas de 500 mg (10 mg/ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos; con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor leve a moderado y fiebre, según indicación."
+          ]
+        },
+        {
+          "titulo": "Riesgo principal",
+          "puntos": [
+            "En exceso daña el hígado (puede producir insuficiencia hepática grave). Sumar todas las fuentes: muchos productos de venta libre lo contienen."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir las gotas al 10 % con el jarabe al 2 %: tienen distinta concentración.",
+            "Indicaciones ambiguas o duplicadas (paracetamol más otro producto que también lo contiene)."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar la presentación y la concentración antes de cargar la dosis.",
+            "Controlar la temperatura y el dolor después de administrarlo y registrar la respuesta."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar paracetamol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dipirona",
+      "modulo": "medicacion",
+      "titulo": "Dipirona (metamizol)",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "metamizol",
+        "novalgina"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico y antitérmico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 1 g; suspensión al 2 % y al 4 %; jarabe al 5 %"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Fiebre y dolor, según indicación. La guía la prefiere como antitérmico en internados con la vía oral suspendida."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "La guía indica no usarla por más de 48 a 72 horas.",
+            "Puede producir neutropenia y aplasia medular: avisar fiebre, dolor de garganta o llagas en la boca.",
+            "IV: administrarla lento, porque puede bajar la presión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar presión arterial y temperatura después de administrarla."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dipirona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ketorolac",
+      "modulo": "medicacion",
+      "titulo": "Ketorolac",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "ketorolaco",
+        "AINE"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo alto de hemorragia digestiva."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiinflamatorio no esteroideo (AINE)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 30 mg; comprimidos de 10 y 20 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida o leche se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor moderado a intenso, por poco tiempo, según indicación. La guía lo restringe a obstetricia y quirófano."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Tiene alta frecuencia de hemorragia digestiva.",
+            "Precaución en insuficiencia renal, úlcera, sangrado o deshidratación."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar signos de sangrado digestivo (dolor abdominal, vómitos con sangre, materia fecal negra).",
+            "Controlar la diuresis."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ketorolac en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-diclofenac",
+      "modulo": "medicacion",
+      "titulo": "Diclofenac",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "diclofenaco",
+        "AINE"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiinflamatorio no esteroideo (AINE)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 75 mg; comprimidos de 75 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IM, IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor e inflamación, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Precaución en úlcera, sangrado, insuficiencia renal, cardíaca o hipertensión.",
+            "Preguntar por alergia a aspirina u otros AINE."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "IM: inyección profunda en el glúteo y rotando sitios.",
+            "Vigilar dolor abdominal o signos de sangrado."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar diclofenac en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-morfina",
+      "modulo": "medicacion",
+      "titulo": "Morfina",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "opioide",
+        "opiáceo"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: puede producir depresión respiratoria. Tené naloxona a mano."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico opioide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 10 mg (1 %); gotas al 2 % (preparado de farmacia)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IV y oral"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Estupefaciente: uso controlado"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor intenso (posoperatorio, oncológico, cuidados paliativos) y disnea en cuidados paliativos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Somnolencia excesiva, confusión y depresión respiratoria.",
+            "Náuseas, vómitos y constipación."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir presentaciones, concentraciones o vías (por ejemplo, de liberación inmediata y prolongada).",
+            "Errores al programar bombas de infusión o de analgesia controlada por el paciente."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar dolor, nivel de sedación y frecuencia respiratoria antes y después de cada administración.",
+            "Tener naloxona disponible.",
+            "Preguntar por alergias a opioides antes de la primera administración.",
+            "Registrar y custodiar según la normativa de estupefacientes de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar morfina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-tramadol",
+      "modulo": "medicacion",
+      "titulo": "Tramadol",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "opioide"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo. Las gotas no son iguales entre marcas: revisá cuántas gotas tiene 1 ml de la que tenés."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico opioide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 50 mg; ampollas de 50 mg/ml; gotas"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e inyectable"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Receta archivada"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos; las gotas, con un poco de líquido o azúcar"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor moderado a intenso, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Las gotas cambian mucho entre marcas: cuántas gotas tiene 1 ml no es igual en todas. Verificar la marca antes de contar gotas."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Somnolencia excesiva, confusión y depresión respiratoria.",
+            "Náuseas, vómitos y constipación."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar dolor, nivel de sedación y frecuencia respiratoria antes y después de cada administración.",
+            "Tener naloxona disponible.",
+            "Preguntar por alergias a opioides antes de la primera administración.",
+            "Registrar y custodiar según la normativa de estupefacientes de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar tramadol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-fentanilo",
+      "modulo": "medicacion",
+      "titulo": "Fentanilo",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "opioide",
+        "fentanil"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo. Se mide en microgramos (mcg): no confundir con miligramos."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico opioide potente"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 250 mcg (50 mcg/ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Estupefaciente: uso controlado"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Analgesia y sedoanalgesia en terapia intensiva y quirófano, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Somnolencia excesiva, confusión y depresión respiratoria.",
+            "Náuseas, vómitos y constipación."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir microgramos (mcg) con miligramos (mg).",
+            "Parches: no retirar el parche usado o poner varios a la vez.",
+            "Errores al programar bombas de infusión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar dolor, nivel de sedación y frecuencia respiratoria antes y después de cada administración.",
+            "Tener naloxona disponible.",
+            "Preguntar por alergias a opioides antes de la primera administración.",
+            "Registrar y custodiar según la normativa de estupefacientes de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar fentanilo en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-midazolam",
+      "modulo": "medicacion",
+      "titulo": "Midazolam",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "benzodiacepina",
+        "sedante"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo para sedación IV: monitoreo de la respiración y flumazenil disponible."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Benzodiacepina, sedante"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 15 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Psicotrópico: uso controlado"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas y sin jugo de pomelo"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Sedación para procedimientos, sedación en terapia intensiva y convulsiones, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Depresión respiratoria, hipotensión y sedación excesiva, sobre todo junto con opioides."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Monitorear saturación, frecuencia respiratoria y nivel de sedación.",
+            "Tener a mano el material de vía aérea y flumazenil.",
+            "Registrar y custodiar según la normativa de psicotrópicos de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar midazolam en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-heparina-sodica",
+      "modulo": "medicacion",
+      "titulo": "Heparina sódica",
+      "categoria": "Anticoagulación",
+      "sinonimos": [
+        "heparina no fraccionada",
+        "HNF"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: doble chequeo. Escribí \"unidades\", nunca \"U\"."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticoagulante (heparina no fraccionada)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 5.000 UI/ml (de 5 y 10 ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC e IV"
+        },
+        {
+          "etiqueta": "Equivalencia",
+          "valor": "1 mg = 100 UI"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Prevención y tratamiento de la trombosis, y para mantener permeables circuitos y vías, según indicación."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Leer la abreviatura \"U\" (unidades) como un cero: escribir siempre \"unidades\".",
+            "Confundirla con otros medicamentos que se miden en unidades, como la insulina.",
+            "Duplicar anticoagulantes (dar dos antitrombóticos sin querer).",
+            "Errores al preparar diluciones o al programar bombas."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Doble chequeo independiente antes de administrarla o de cambiar la bomba.",
+            "Controlar los estudios de coagulación en el horario indicado.",
+            "Vigilar sangrados: encías, orina, materia fecal, sitios de punción.",
+            "SC: en el abdomen, sin aspirar y sin masajear."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar heparina sódica en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-enoxaparina",
+      "modulo": "medicacion",
+      "titulo": "Enoxaparina",
+      "categoria": "Anticoagulación",
+      "sinonimos": [
+        "heparina de bajo peso molecular",
+        "HBPM"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: doble chequeo y atención a la función renal."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticoagulante (heparina de bajo peso molecular)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Jeringas prellenadas de 20, 40, 60 y 80 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Prevención y tratamiento de la trombosis venosa profunda, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "En insuficiencia renal se acumula: avisar si cambia la función renal."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Leer la abreviatura \"U\" (unidades) como un cero: escribir siempre \"unidades\".",
+            "Confundirla con otros medicamentos que se miden en unidades, como la insulina.",
+            "Duplicar anticoagulantes (dar dos antitrombóticos sin querer).",
+            "Errores al preparar diluciones o al programar bombas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "SC en el abdomen, alternando lados, sin purgar la burbuja de aire de la jeringa prellenada.",
+            "No aspirar ni masajear después de la inyección.",
+            "Vigilar sangrados y hematomas en el sitio de inyección.",
+            "Verificar que no reciba otro anticoagulante al mismo tiempo sin indicación."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar enoxaparina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }
