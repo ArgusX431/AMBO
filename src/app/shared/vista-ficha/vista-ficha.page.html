@@ -78,6 +78,18 @@
       </section>
     }
 
+    @if (f.enlaces?.length) {
+      <section class="enlaces" aria-labelledby="titulo-enlaces">
+        <h2 id="titulo-enlaces">Consulta oficial</h2>
+        <ul>
+          @for (e of f.enlaces; track e.url) {
+            <li><a class="enlace-externo" [href]="e.url" target="_blank" rel="noopener noreferrer">{{ e.texto }}</a></li>
+          }
+        </ul>
+        <p class="nota-enlace">Se abre en el navegador y necesita internet.</p>
+      </section>
+    }
+
     <section class="respaldo">
       <h2>Respaldo</h2>
       <dl>

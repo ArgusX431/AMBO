@@ -100,6 +100,12 @@
           ]
         }
       ],
+      "enlaces": [
+        {
+          "texto": "Buscar ceftriaxona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
       "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
       "autor": "Equipo Ambo",
       "revisor": null,

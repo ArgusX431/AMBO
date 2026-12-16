@@ -35,6 +35,10 @@ En `avisos`, siempre el primero:
 
 Si es de alto riesgo, `altoRiesgo: true` (muestra el aviso de doble chequeo).
 
+En `enlaces`, siempre la consulta oficial del **Vademécum Nacional de Medicamentos (ANMAT)**, la dirección que publica
+argentina.gob.ar: `http://anmatvademecum.servicios.pami.org.ar/index.html`, con el texto
+"Buscar <fármaco> en el Vademécum Nacional de Medicamentos (ANMAT)". Ahí están los prospectos aprobados de cada marca.
+
 ## Controles automáticos
 
 `contenido-real.spec.ts` revisa que cada ficha tenga familia, presentación y vías, cite la guía, tenga el aviso

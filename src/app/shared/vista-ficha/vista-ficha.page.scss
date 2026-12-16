@@ -60,3 +60,18 @@
   margin-bottom: 4px;
   color: var(--ion-color-medium);
 }
+
+.enlaces ul {
+  padding-left: 18px;
+}
+
+.enlace-externo {
+  display: inline-block;
+  padding: 8px 0;
+  font-weight: 600;
+}
+
+.nota-enlace {
+  font-size: 0.9em;
+  color: var(--ion-color-medium);
+}

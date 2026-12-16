@@ -17,6 +17,12 @@ export interface DatoFicha {
   valor: string;
 }
 
+/** Enlace a una fuente oficial que se abre en el navegador (por ejemplo, el Vademécum Nacional de ANMAT). */
+export interface EnlaceFicha {
+  texto: string;
+  url: string;
+}
+
 /** Advertencia que se muestra destacada arriba de la ficha. */
 export interface AvisoFicha {
   nivel: 'critico' | 'precaucion' | 'info';
@@ -39,6 +45,8 @@ export interface Ficha {
   altoRiesgo?: boolean;
   /** Si es una solución que se puede pasar a la calculadora de goteo y al balance (AMBO-64). */
   usarEnCalculos?: boolean;
+  /** Enlaces a consultas oficiales (AMBO-113). Opcional. */
+  enlaces?: EnlaceFicha[];
   fuente: string;
   autor: string;
   /** null mientras la ficha no fue validada por la otra persona. */

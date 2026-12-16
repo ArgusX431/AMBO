@@ -516,3 +516,19 @@ describe('Vademécum (AMBO-112)', () => {
   });
 });
 
+describe('Vademécum: enlace al VNM de ANMAT (AMBO-113)', () => {
+  const VNM = 'http://anmatvademecum.servicios.pami.org.ar/index.html';
+
+  it('cada ficha del vademécum enlaza a la consulta oficial del Vademécum Nacional', () => {
+    for (const f of (vademecum as unknown as PaqueteContenido).fichas) {
+      expect(f.enlaces?.map((e) => e.url), f.id).toContain(VNM);
+    }
+  });
+
+  it('todos los enlaces del contenido son direcciones web completas', () => {
+    for (const p of Object.values(PAQUETES)) {
+      for (const f of p.fichas) for (const e of f.enlaces ?? []) expect(e.url, f.id).toMatch(/^https?:\/\//);
+    }
+  });
+});
+
