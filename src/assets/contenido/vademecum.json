@@ -994,6 +994,1038 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "vad-meropenem",
+      "modulo": "medicacion",
+      "titulo": "Meropenem",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "carbapenem"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "info",
+          "texto": "Diluido en SF dura 2 horas a temperatura ambiente (1 hora en dextrosa 5 %)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico carbapenem"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg y de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "500 mg: 10 ml de agua destilada; 1 g: 20 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "2 h a temperatura ambiente; 12 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF (en dextrosa 5 % dura menos)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "En SF: 2 h a temperatura ambiente y 18 h en heladera. En dextrosa 5 %: 1 h y 8 h"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 50 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "50 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves por gérmenes multirresistentes, según indicación. Es el carbapenem de elección en infecciones del sistema nervioso central."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluido en SF, en 15 a 30 minutos.",
+            "IV directa (bolo): en 5 minutos, sin pasar los 50 mg/ml."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "Diluido dura muy poco a temperatura ambiente: prepararlo cerca de la hora de pasarlo."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar meropenem en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-vancomicina",
+      "modulo": "medicacion",
+      "titulo": "Vancomicina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "glucopéptido",
+        "vanco"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Nunca en bolo: pasarla en al menos 1 hora. Si se pasa rápido produce el síndrome del cuello rojo."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico glucopéptido"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg y de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "500 mg: 10 ml de agua destilada; 1 g: 20 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "5 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 120 min, nunca menos de 1 hora (volumen sugerido 100 a 250 ml para 500 mg; 250 a 500 ml para 1 g)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por cocos Gram positivos (por ejemplo, estafilococo resistente a meticilina): neumonías, endocarditis, bacteriemias, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión lenta, de al menos 1 hora.",
+            "Si aparece el síndrome del cuello rojo, se pasa en 2 horas y a la concentración más baja."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Síndrome del cuello rojo (enrojecimiento de cara, cuello y tronco, picazón, hipotensión): se relaciona con la velocidad de infusión.",
+            "Daño renal, hipotensión, baja de plaquetas y de neutrófilos."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Se controlan sus niveles en sangre para ajustar el esquema: respetar los horarios de extracción indicados."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir siempre con bomba, nunca en bolo.",
+            "Controlar diuresis y función renal según indicación.",
+            "Extraer los niveles en el horario indicado (antes de la dosis, si es valle) y registrar la hora exacta.",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar vancomicina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-gentamicina",
+      "modulo": "medicacion",
+      "titulo": "Gentamicina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminoglucósido"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico aminoglucósido"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 80 mg/2 ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h en jeringa sin diluir a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "1 a 2 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "10 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 120 min (volumen sugerido 50 a 200 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí, sin diluir"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes Gram negativos, según indicación (por ejemplo, en neonatología y pediatría)."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 120 minutos.",
+            "IV directa (bolo): en 15 minutos."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Daño renal y del oído (audición y equilibrio), como todos los aminoglucósidos.",
+            "Puede producir bloqueo neuromuscular: precaución en anestesia, miastenia gravis o hipocalcemia."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No pasarla al mismo tiempo que una penicilina por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar diuresis y función renal según indicación.",
+            "Preguntar por zumbidos, mareos o pérdida de audición.",
+            "Respetar los horarios de extracción de niveles si están indicados."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar gentamicina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-amikacina",
+      "modulo": "medicacion",
+      "titulo": "Amikacina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminoglucósido"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico aminoglucósido"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 100 mg/2 ml y de 500 mg/2 ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h en jeringa sin diluir a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "10 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml para 100 mg; 100 a 200 ml para 500 mg)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí, sin diluir"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves por gérmenes Gram negativos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "No se recomienda en bolo.",
+            "Diluida puede oscurecerse: no significa que pierda actividad."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Daño renal y del oído (audición y equilibrio).",
+            "Puede producir bloqueo neuromuscular: precaución en anestesia, miastenia gravis o hipocalcemia."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No pasarla al mismo tiempo que una penicilina por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar diuresis y función renal según indicación.",
+            "Preguntar por zumbidos, mareos o pérdida de audición.",
+            "Respetar los horarios de extracción de niveles si están indicados."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar amikacina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ciprofloxacina",
+      "modulo": "medicacion",
+      "titulo": "Ciprofloxacina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "quinolona",
+        "fluoroquinolona",
+        "cipro"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico fluoroquinolona"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Solución lista para infundir de 200 mg/100 ml (2 mg/ml); comprimidos"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "Viene lista; si hace falta, SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "1 a 2 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "2 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 min"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: mejor en ayunas y nunca con lácteos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones urinarias, abdominales y otras por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión de 60 minutos. Nunca en bolo.",
+            "Guardar protegida de la luz."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Náuseas, vómitos y dolor abdominal.",
+            "Sensibilidad al sol (fotosensibilidad).",
+            "Dolor de cabeza, mareos y convulsiones, sobre todo en personas con epilepsia o traumatismo de cráneo.",
+            "Alteraciones del ritmo cardíaco (prolongación del QT)."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "En menores de 18 años se usa solo en situaciones puntuales, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Aconsejar protección solar.",
+            "Separar la toma oral de lácteos y antiácidos.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ciprofloxacina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-clindamicina",
+      "modulo": "medicacion",
+      "titulo": "Clindamicina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "lincosamida"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Nunca en bolo ni IM (la guía advierte necrosis en el sitio de inyección)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico lincosamida"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 600 mg/4 ml; cápsulas de 300 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "48 h en jeringa, diluida o no, a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "12 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "18 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml); velocidad máxima 30 mg por minuto"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No: produce necrosis en el sitio de inyección"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones de piel, partes blandas, hueso y abdominales por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida, sin superar 30 mg por minuto.",
+            "Nunca en bolo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Puede potenciar a los bloqueantes neuromusculares.",
+            "Evitar usarla junto con eritromicina."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar diarrea: avisar si es abundante o persistente.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar clindamicina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-metronidazol",
+      "modulo": "medicacion",
+      "titulo": "Metronidazol",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "nitroimidazol"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico y antiparasitario, nitroimidazol"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Solución lista para infundir de 500 mg/100 ml; comprimidos"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "Viene lista; si hace falta (por ejemplo, en neonatología), SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Conservación",
+          "valor": "Temperatura ambiente y protegido de la luz: en la heladera precipita"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "5 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Evitar el alcohol"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes anaerobios y por parásitos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión de 30 a 60 minutos.",
+            "No guardarlo en la heladera."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Evitar bebidas alcohólicas durante el tratamiento."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Explicar al paciente que no tome alcohol.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar metronidazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-trimetoprima-sulfametoxazol",
+      "modulo": "medicacion",
+      "titulo": "Trimetoprima + sulfametoxazol",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "TMS",
+        "cotrimoxazol",
+        "Bactrim",
+        "TMP-SMX"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico, asociación de trimetoprima y una sulfonamida"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 80 mg de trimetoprima + 400 mg de sulfametoxazol en 5 ml; comprimidos; suspensión"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h en jeringa sin diluir a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "4 h a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "0,6 mg/ml (de trimetoprima)"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "1 mg/ml; con restricción de líquidos, hasta 1,6 mg/ml (dura 1 a 2 h)"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 90 min (volumen sugerido 125 a 250 ml por ampolla)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones urinarias, profilaxis y tratamiento de Pneumocystis y otras, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión de 60 a 90 minutos. No se recomienda en bolo.",
+            "Diluido dura solo 4 horas: prepararlo cerca de la hora de pasarlo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Preguntar por alergia a las sulfas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar trimetoprima + sulfametoxazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-fluconazol",
+      "modulo": "medicacion",
+      "titulo": "Fluconazol",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "antifúngico",
+        "azol"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antifúngico azólico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Solución lista para infundir de 200 mg/100 ml (2 mg/ml); cápsulas"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "Viene lista (compatible con SF)"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h a temperatura ambiente una vez abierta"
+        },
+        {
+          "etiqueta": "Concentración",
+          "valor": "2 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 120 min; máximo 200 mg por hora"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por hongos (cándida y otros), según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión, nunca en bolo.",
+            "Por vía oral se absorbe igual que por vena: si el paciente puede tomar, la vía oral rinde lo mismo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Tiene muchas interacciones con otros medicamentos: consultar la tabla de interacciones o a farmacia.",
+            "No sirve para la meningitis (no pasa al sistema nervioso central)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar fluconazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-aciclovir",
+      "modulo": "medicacion",
+      "titulo": "Aciclovir",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "antiviral"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiviral"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg; comprimidos; suspensión"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "Hasta 12 h a temperatura ambiente; no refrigerar"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 % (también Ringer lactato)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "12 h a temperatura ambiente; no refrigerar"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "7 mg/ml (10 mg/ml en casos puntuales)"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 180 min (volumen sugerido 100 a 200 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por herpes simple y varicela zóster, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión lenta. Nunca en bolo ni por vía subcutánea."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Mantener una buena hidratación durante el tratamiento, para cuidar el riñón."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar ingresos y egresos y la diuresis.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar aciclovir en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }
