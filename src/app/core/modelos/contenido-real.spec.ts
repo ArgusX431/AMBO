@@ -491,3 +491,25 @@ describe('Colores personalizados (AMBO-332)', () => {
     expect(JSON.stringify(politica)).toContain('colores que personalices');
   });
 });
+
+describe('Autor de los borradores (AMBO-334)', () => {
+  const TODOS: unknown[] = [medicacion, emergencias, escalas, checklists, tablas, bandejas];
+
+  function autores(valor: unknown, encontrados: string[] = []): string[] {
+    if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
+    else if (valor && typeof valor === 'object') {
+      for (const [clave, v] of Object.entries(valor)) {
+        if (clave === 'autor' && typeof v === 'string' && v) encontrados.push(v);
+        else autores(v, encontrados);
+      }
+    }
+    return encontrados;
+  }
+
+  it('todos los autores del contenido son "Equipo Ambo"', () => {
+    const lista = autores(TODOS);
+    expect(lista.length).toBeGreaterThan(40);
+    expect([...new Set(lista)]).toEqual(['Equipo Ambo']);
+  });
+});
+

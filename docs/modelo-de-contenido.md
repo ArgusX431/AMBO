@@ -46,5 +46,5 @@ la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde 
 ## Paquetes existentes
 | Paquete | Módulo | Estado |
 |---|---|---|
-| `medicacion.json` | Medicación y terapia EV | 18 fichas de soluciones (AMBO-60, 61 y 62). Borrador hecho con IA a partir de fuentes web: **todas pendientes de revisión** (AMBO-63). |
+| `medicacion.json` | Medicación y terapia EV | 18 fichas de soluciones (AMBO-60, 61 y 62). Borrador del Equipo Ambo: **todas pendientes de revisión** (AMBO-63). |
 | `ejemplo.json` | — | Solo como ejemplo del formato. No figura en `indice.json`. |
