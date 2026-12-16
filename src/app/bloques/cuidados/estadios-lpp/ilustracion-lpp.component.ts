@@ -42,9 +42,17 @@ const PROFUNDIDAD: Record<DibujoLpp, number> = {
           <ellipse class="lesion" cx="100" cy="58" rx="40" ry="22" fill="#6b2a5c" opacity="0.55" />
         }
         @default {
-          <path class="lesion hueco" [attr.d]="hueco()" fill="#b3313c" />
+          <!-- El hueco queda "vacío" (color de fondo) para que se vea qué capa queda expuesta en el lecho. -->
+          <path
+            class="lesion hueco"
+            [attr.d]="hueco()"
+            [attr.fill]="dibujo() === 'no-estadificable' ? '#3d2b1f' : 'var(--ion-background-color, #fff)'"
+            stroke="#9e2a35"
+            stroke-width="1.5"
+          />
           @if (dibujo() === 'no-estadificable') {
-            <path class="lesion cubierta" d="M58 20 Q100 34 142 20 L136 44 Q100 54 64 44 Z" fill="#3d2b1f" />
+            <!-- Escara (oscura) y esfacelo (amarillento) tapan el lecho: no se ve la profundidad. -->
+            <path class="lesion cubierta" d="M60 20 Q100 31 140 20 Z" fill="#d9c27a" />
           }
         }
       }
