@@ -16,6 +16,7 @@ export const routes: Routes = [
   { path: 'valoracion/frecuencias', loadComponent: () => import('./bloques/valoracion/frecuencias/frecuencias.page').then((m) => m.FrecuenciasPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },
   { path: 'laboratorio', loadComponent: () => import('./bloques/laboratorio/laboratorio.page').then((m) => m.LaboratorioPage) },
+  { path: 'laboratorio/orden-extraccion', loadComponent: () => import('./bloques/laboratorio/orden-extraccion/orden-extraccion.page').then((m) => m.OrdenExtraccionPage) },
   { path: 'patologias', loadComponent: () => import('./bloques/patologias/patologias.page').then((m) => m.PatologiasPage) },
   { path: 'cuidados', loadComponent: () => import('./bloques/cuidados/cuidados.page').then((m) => m.CuidadosPage) },
   { path: 'cuidados/estadios-lpp', loadComponent: () => import('./bloques/cuidados/estadios-lpp/estadios-lpp.page').then((m) => m.EstadiosLppPage) },

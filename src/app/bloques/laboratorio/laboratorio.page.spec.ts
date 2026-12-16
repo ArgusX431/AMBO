@@ -27,4 +27,13 @@ describe('LaboratorioPage', () => {
     expect(esperadas.length).toBeGreaterThan(0);
     expect(titulos).toEqual(esperadas);
   });
+
+  it('tiene el acceso al orden de extracción (AMBO-171)', () => {
+    const fixture = TestBed.createComponent(LaboratorioPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/tablas/tablas.json').flush(tablas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('#item-orden-extraccion')?.textContent).toContain('Orden de extracción');
+  });
 });
