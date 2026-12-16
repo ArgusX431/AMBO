@@ -114,7 +114,13 @@
   flex-wrap: wrap;
 }
 
-.sin-vibracion {
+.pantalla-encendida {
+  color: var(--ion-color-medium);
+  font-size: 0.9em;
+}
+
+.sin-vibracion,
+.pantalla-apagable {
   color: var(--ambo-texto-precaucion);
 }
 

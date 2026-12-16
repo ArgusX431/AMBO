@@ -44,6 +44,7 @@ import {
 import { DOCUMENT } from '@angular/common';
 import { MetronomoSonidoService, TonoLatido } from '../../../core/servicios/metronomo-sonido.service';
 import { VibracionService } from '../../../core/servicios/vibracion.service';
+import { PantallaEncendidaService } from '../../../core/servicios/pantalla-encendida.service';
 
 /**
  * RCP: escenario (adulto, niño o lactante + reanimadores, en dos toques como máximo), técnica de cada
@@ -100,6 +101,9 @@ export class RcpPage {
   protected readonly cronometro = computed(() => formatearCronometro(this.transcurrido()));
   protected readonly proximoCambio = computed(() => formatearCronometro(faltaParaCambio(this.transcurrido())));
 
+  /** La pantalla no se apaga mientras el metrónomo está andando (AMBO-87). */
+  protected readonly pantalla = inject(PantallaEncendidaService);
+
   /** Sonido y vibración del metrónomo (AMBO-86). La señal en pantalla está siempre. */
   readonly sonido = signal(true);
   readonly vibracion = signal(true);
@@ -122,6 +126,7 @@ export class RcpPage {
       });
     });
     inject(DestroyRef).onDestroy(() => {
+      void this.pantalla.liberar();
       this.metronomo.detener();
       this.detenerReloj();
     });
@@ -249,6 +254,7 @@ export class RcpPage {
   alternarMetronomo(): void {
     if (this.metronomo.funcionando()) {
       this.metronomo.detener();
+      void this.pantalla.liberar();
       this.detenerReloj();
       this.anotar('fin');
       return;
@@ -264,6 +270,7 @@ export class RcpPage {
     this.inicioViaAerea.set(0);
     this.metronomo.silencio.set(!this.sonido());
     this.metronomo.iniciar((indice) => this.tonoPara(indice));
+    void this.pantalla.mantener();
   }
 
   cambiarRitmo(evento: Event): void {

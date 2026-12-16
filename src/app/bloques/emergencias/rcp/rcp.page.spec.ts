@@ -3,6 +3,7 @@ import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { RcpPage } from './rcp.page';
 import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
 import { VibracionService } from '../../../core/servicios/vibracion.service';
+import { PantallaEncendidaService } from '../../../core/servicios/pantalla-encendida.service';
 
 describe('RcpPage', () => {
   let fixture: ComponentFixture<RcpPage>;
@@ -279,6 +280,33 @@ describe('RcpPage', () => {
       fixture.detectChanges();
       expect(vibrar).not.toHaveBeenCalled();
       expect(texto('.alternar-vibracion')).toBe('Vibración: no');
+    });
+  });
+
+  describe('pantalla encendida (AMBO-87)', () => {
+    afterEach(() => {
+      TestBed.inject(MetronomoSonidoService).detener();
+      vi.restoreAllMocks();
+    });
+
+    it('pide mantener la pantalla encendida al iniciar y la libera al detener', () => {
+      const pantalla = TestBed.inject(PantallaEncendidaService);
+      const mantener = vi.spyOn(pantalla, 'mantener').mockResolvedValue(true);
+      const liberar = vi.spyOn(pantalla, 'liberar').mockResolvedValue();
+      pagina.alternarMetronomo();
+      expect(mantener).toHaveBeenCalledTimes(1);
+      pagina.alternarMetronomo();
+      expect(liberar).toHaveBeenCalled();
+    });
+
+    it('avisa cuando la pantalla queda encendida', () => {
+      const pantalla = TestBed.inject(PantallaEncendidaService);
+      vi.spyOn(pantalla, 'mantener').mockResolvedValue(true);
+      pagina.alternarMetronomo();
+      pantalla.activa.set(true);
+      fixture.detectChanges();
+      expect(texto('.pantalla-encendida')).toContain('encendida');
+      pantalla.activa.set(false);
     });
   });
 });

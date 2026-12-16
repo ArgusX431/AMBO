@@ -142,6 +142,13 @@
       <span slot="end">{{ bpmMax }}</span>
     </ion-range>
     <p class="bpm">{{ metronomo.bpm() }} por minuto</p>
+    @if (metronomo.funcionando()) {
+      @if (pantalla.activa()) {
+        <p class="pantalla-encendida">La pantalla queda encendida mientras el metrónomo esté andando.</p>
+      } @else if (!pantalla.disponible) {
+        <p class="pantalla-apagable">Este dispositivo no permite dejar la pantalla encendida: tocala de vez en cuando para que no se apague.</p>
+      }
+    }
     @if (metronomo.funcionando() && (!metronomo.conSonido || !sonido())) {
       <p class="sin-sonido">Este dispositivo no permite el sonido: seguí la señal de la pantalla.</p>
     }
