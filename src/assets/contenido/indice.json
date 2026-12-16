@@ -2,6 +2,7 @@
   "paquetes": [
     "medicacion",
     "emergencias",
-    "vademecum"
+    "vademecum",
+    "valoracion"
   ]
 }

@@ -6,6 +6,7 @@ import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
 import emergencias from '../../../assets/contenido/emergencias.json';
 import vademecum from '../../../assets/contenido/vademecum.json';
+import valoracion from '../../../assets/contenido/valoracion.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -26,6 +27,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   medicacion: medicacion as unknown as PaqueteContenido,
   emergencias: emergencias as unknown as PaqueteContenido,
   vademecum: vademecum as unknown as PaqueteContenido,
+  valoracion: valoracion as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -541,7 +543,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -611,5 +613,31 @@ describe('Valoración por sistemas: checklist (AMBO-140)', () => {
     expect(lista.descripcion).toContain('no se guardan datos del paciente');
     expect(lista.revisor).toBeNull();
     expect(lista.autor).toBe('Equipo Ambo');
+  });
+});
+
+describe('Valoración por sistemas: contenido (AMBO-141)', () => {
+  const fichas = (valoracion as unknown as PaqueteContenido).fichas;
+
+  it('tiene una ficha por sistema, todas en la misma categoría', () => {
+    expect(fichas.map((f) => f.id)).toEqual([
+      'sistema-neurologico',
+      'sistema-respiratorio',
+      'sistema-cardiovascular',
+      'sistema-digestivo',
+      'sistema-genitourinario',
+      'sistema-tegumentario',
+      'sistema-osteomuscular',
+    ]);
+    expect(new Set(fichas.map((f) => f.categoria))).toEqual(new Set(['Valoración por sistemas']));
+  });
+
+  it('cada ficha explica cómo valorar, lo esperable, cuándo avisar y qué registrar, con fuente', () => {
+    for (const ficha of fichas) {
+      const titulos = ficha.cuerpo.map((s) => s.titulo);
+      expect(titulos).toEqual(expect.arrayContaining(['Cómo valorarlo', 'Lo esperable', 'Avisar si aparece', 'Qué registrar']));
+      expect(ficha.fuente).toMatch(/https?:\/\//);
+      expect(ficha.revisor).toBeNull();
+    }
   });
 });
