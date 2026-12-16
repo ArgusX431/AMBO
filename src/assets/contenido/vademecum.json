@@ -2843,6 +2843,768 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "vad-adrenalina",
+      "modulo": "medicacion",
+      "titulo": "Adrenalina (epinefrina)",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "epinefrina",
+        "catecolamina",
+        "vasopresor"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: confirmá vía, concentración y presentación antes de administrar."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Catecolamina (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 1 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IM e IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Paro cardiorrespiratorio, anafilaxia y shock, según indicación y protocolo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Taquicardia, arritmias e hipertensión.",
+            "En la anafilaxia, la vía IM (cara anterolateral del muslo) es la de elección según los protocolos habituales."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar adrenalina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-noradrenalina",
+      "modulo": "medicacion",
+      "titulo": "Noradrenalina (norepinefrina)",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "norepinefrina",
+        "vasopresor"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: bomba, vía exclusiva y monitoreo continuo."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Catecolamina vasopresora (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 4 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Equivalencia",
+          "valor": "1 mg de noradrenalina bitartrato = 0,5 mg de noradrenalina base"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Shock con hipotensión que no responde a líquidos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Verificar si la indicación está escrita como bitartrato o como base: no son lo mismo.",
+            "No suspender de golpe: la presión puede caer."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar noradrenalina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dopamina",
+      "modulo": "medicacion",
+      "titulo": "Dopamina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "inotrópico",
+        "vasopresor"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: bomba, vía exclusiva y monitoreo continuo."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Catecolamina (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 100 mg y de 200 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Hipotensión y shock, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Taquicardia y arritmias."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dopamina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dobutamina",
+      "modulo": "medicacion",
+      "titulo": "Dobutamina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "inotrópico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo (en el listado pediátrico de la guía): bomba y monitoreo continuo."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Inotrópico (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 250 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Insuficiencia cardíaca con bajo gasto y shock cardiogénico, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Taquicardia, arritmias, hipotensión o hipertensión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dobutamina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-amiodarona",
+      "modulo": "medicacion",
+      "titulo": "Amiodarona",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "antiarrítmico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: monitoreo cardíaco durante la administración IV."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiarrítmico de clase III"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 150 mg; comprimidos de 200 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con comida y siempre igual respecto de las comidas; evitar el jugo de pomelo"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Arritmias ventriculares y supraventriculares, y en el paro cardíaco con ritmo desfibrilable, según indicación y protocolo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Hipotensión y bradicardia durante la infusión.",
+            "Flebitis en venas periféricas.",
+            "Muchas interacciones con otros medicamentos."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Monitorear ritmo, frecuencia cardíaca y presión durante la administración.",
+            "Vigilar el sitio de infusión (flebitis)."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar amiodarona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-atropina",
+      "modulo": "medicacion",
+      "titulo": "Atropina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "sulfato de atropina",
+        "anticolinérgico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticolinérgico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 1 mg/ml (0,1 %)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IV e IM"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Bradicardia sintomática, premedicación anestésica e intoxicaciones por organofosforados, según indicación y protocolo."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Taquicardia, boca seca, retención urinaria, visión borrosa y confusión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Monitorear frecuencia cardíaca y ritmo.",
+            "Controlar la diuresis."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar atropina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-furosemida",
+      "modulo": "medicacion",
+      "titulo": "Furosemida",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "diurético de asa",
+        "Lasix"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Diurético de asa"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 20 mg; comprimidos de 40 mg; gotas al 2 %; suspensión de 2 mg/ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Edemas, sobrecarga de volumen, insuficiencia cardíaca e hipertensión, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Baja el potasio, el sodio y el magnesio.",
+            "Deshidratación e hipotensión.",
+            "IV rápida en dosis altas puede afectar la audición."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar diuresis, peso diario y balance hídrico.",
+            "Controlar presión arterial y los electrolitos indicados.",
+            "Programar la administración para que la diuresis no interrumpa el descanso nocturno."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar furosemida en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-nitroglicerina",
+      "modulo": "medicacion",
+      "titulo": "Nitroglicerina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "nitrato",
+        "vasodilatador"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Vasodilatador (nitrato)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 25 mg; parches de 5 y 10 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y transdérmica"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Angina, síndrome coronario agudo, edema agudo de pulmón e hipertensión, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Hipotensión y dolor de cabeza.",
+            "No usar junto con sildenafil u otros medicamentos para la disfunción eréctil."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "IV: con bomba y control frecuente de la presión arterial.",
+            "Parches: rotar el sitio y retirar el anterior antes de poner uno nuevo."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar nitroglicerina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-labetalol",
+      "modulo": "medicacion",
+      "titulo": "Labetalol",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "betabloqueante",
+        "alfa y betabloqueante"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo por vía IV: control de presión y frecuencia cardíaca."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Alfa y betabloqueante"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 20 mg; comprimidos de 200 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con comida, siempre a la misma hora respecto de las comidas"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Crisis hipertensiva e hipertensión en el embarazo (por ejemplo, preeclampsia), según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Hipotensión, bradicardia y broncoespasmo (precaución en asma)."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Con la persona acostada, controlar presión y frecuencia cardíaca durante y después de la administración IV.",
+            "Levantarla de a poco: puede marearse al ponerse de pie."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar labetalol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-digoxina",
+      "modulo": "medicacion",
+      "titulo": "Digoxina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "digital",
+        "glucósido cardíaco"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: margen terapéutico estrecho. Controlá el pulso antes de administrarla."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Glucósido cardíaco (inotrópico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 0,25 mg; ampollas de 0,25 mg (1 ml); gotas de 0,75 mg/ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas (1 hora antes o 2 horas después de comer)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Insuficiencia cardíaca y control de la frecuencia en la fibrilación auricular, según indicación."
+          ]
+        },
+        {
+          "titulo": "Riesgo principal",
+          "puntos": [
+            "Tiene un margen terapéutico estrecho: la intoxicación da náuseas, vómitos, visión amarilla o borrosa, confusión y arritmias. Se controla con niveles en sangre."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir sus ampollas con otras de aspecto parecido.",
+            "Las gotas cambian entre marcas: cuántas gotas tiene 1 ml no es igual en todas."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar el pulso apical un minuto completo antes de administrarla y avisar si está bajo.",
+            "Vigilar el potasio: si está bajo, aumenta el riesgo de intoxicación.",
+            "Respetar los horarios de extracción de niveles si están indicados."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar digoxina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }
