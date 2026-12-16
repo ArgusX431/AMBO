@@ -591,3 +591,25 @@ describe('Alto riesgo: Anexo IX de la guía del Hospital Posadas (AMBO-336)', ()
     expect(ficha.revisor).toBeNull();
   });
 });
+
+describe('Valoración por sistemas: checklist (AMBO-140)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'valoracion-por-sistemas')!;
+
+  it('está en el bloque de valoración', () => {
+    expect(lista).toBeDefined();
+    expect(lista.modulo).toBe('valoracion');
+  });
+
+  it('tiene una sección por cada sistema pedido en la tarjeta', () => {
+    const titulos = lista.secciones.map((s) => s.titulo);
+    for (const sistema of ['Neurológico', 'Respiratorio', 'Cardiovascular', 'Digestivo', 'Genitourinario', 'Tegumentario', 'Osteomuscular']) {
+      expect(titulos.some((t) => t.startsWith(sistema))).toBe(true);
+    }
+  });
+
+  it('no pide datos del paciente y queda sin revisar', () => {
+    expect(lista.descripcion).toContain('no se guardan datos del paciente');
+    expect(lista.revisor).toBeNull();
+    expect(lista.autor).toBe('Equipo Ambo');
+  });
+});

@@ -38,4 +38,14 @@ describe('ValoracionPage', () => {
     fixture.detectChanges();
     expect(fixture.nativeElement.querySelector('#item-frecuencias')?.textContent).toContain('frecuencia respiratoria');
   });
+
+  it('tiene el acceso a la valoración por sistemas', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    const item = fixture.nativeElement.querySelector('#item-valoracion-sistemas') as HTMLElement;
+    expect(item?.textContent).toContain('Valoración por sistemas');
+    expect(item?.getAttribute('routerLink') ?? item?.getAttribute('ng-reflect-router-link') ?? '').toContain('valoracion-por-sistemas');
+  });
 });

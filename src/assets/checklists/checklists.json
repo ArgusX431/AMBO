@@ -226,6 +226,235 @@
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
+    },
+    {
+      "id": "valoracion-por-sistemas",
+      "titulo": "Valoración por sistemas",
+      "modulo": "valoracion",
+      "descripcion": "Repaso ordenado del examen físico, sistema por sistema. Se tilda lo que ya se valoró; no se guardan datos del paciente.",
+      "secciones": [
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "sv-presentacion",
+              "texto": "Presentarse, identificar al paciente y explicarle qué se va a hacer"
+            },
+            {
+              "id": "sv-privacidad",
+              "texto": "Privacidad, buena luz y manos higienizadas"
+            },
+            {
+              "id": "sv-signos",
+              "texto": "Signos vitales, dolor y saturación controlados",
+              "ayuda": "El contador de frecuencias está en este mismo bloque."
+            },
+            {
+              "id": "sv-aspecto",
+              "texto": "Aspecto general: postura, facies, hidratación, estado nutricional"
+            }
+          ]
+        },
+        {
+          "titulo": "Neurológico",
+          "items": [
+            {
+              "id": "neuro-conciencia",
+              "texto": "Nivel de conciencia y orientación en tiempo, espacio y persona",
+              "ayuda": "Si está alterado, aplicá la escala de Glasgow."
+            },
+            {
+              "id": "neuro-pupilas",
+              "texto": "Pupilas: tamaño, simetría y reacción a la luz"
+            },
+            {
+              "id": "neuro-habla",
+              "texto": "Habla y comprensión"
+            },
+            {
+              "id": "neuro-motor",
+              "texto": "Fuerza y movilidad de los cuatro miembros, y sensibilidad"
+            },
+            {
+              "id": "neuro-alertas",
+              "texto": "Signos de alarma: cefalea intensa, convulsiones, desviación de la comisura, pérdida de fuerza de un lado"
+            }
+          ]
+        },
+        {
+          "titulo": "Respiratorio",
+          "items": [
+            {
+              "id": "resp-patron",
+              "texto": "Frecuencia, ritmo y profundidad de la respiración"
+            },
+            {
+              "id": "resp-trabajo",
+              "texto": "Trabajo respiratorio: tiraje, aleteo nasal, uso de músculos accesorios"
+            },
+            {
+              "id": "resp-auscultacion",
+              "texto": "Auscultación: entrada de aire y ruidos agregados en ambos campos"
+            },
+            {
+              "id": "resp-tos",
+              "texto": "Tos y secreciones: cantidad, color y aspecto"
+            },
+            {
+              "id": "resp-oxigeno",
+              "texto": "Oxigenoterapia: dispositivo, flujo indicado y estado de la piel donde apoya"
+            }
+          ]
+        },
+        {
+          "titulo": "Cardiovascular",
+          "items": [
+            {
+              "id": "cv-pulsos",
+              "texto": "Pulsos centrales y periféricos: frecuencia, ritmo, amplitud y simetría"
+            },
+            {
+              "id": "cv-relleno",
+              "texto": "Relleno capilar, color y temperatura de la piel"
+            },
+            {
+              "id": "cv-auscultacion",
+              "texto": "Auscultación cardíaca: ritmo y ruidos"
+            },
+            {
+              "id": "cv-edemas",
+              "texto": "Edemas: dónde, cuánto y si deja fóvea"
+            },
+            {
+              "id": "cv-accesos",
+              "texto": "Accesos venosos: sitio, fecha de colocación y signos de flebitis o infiltración"
+            }
+          ]
+        },
+        {
+          "titulo": "Digestivo",
+          "items": [
+            {
+              "id": "dig-boca",
+              "texto": "Boca y mucosas: hidratación, lesiones, prótesis"
+            },
+            {
+              "id": "dig-abdomen",
+              "texto": "Abdomen: forma, distensión, dolor a la palpación"
+            },
+            {
+              "id": "dig-ruidos",
+              "texto": "Ruidos hidroaéreos"
+            },
+            {
+              "id": "dig-dieta",
+              "texto": "Tolerancia a la dieta, náuseas y vómitos"
+            },
+            {
+              "id": "dig-catarsis",
+              "texto": "Deposiciones: última, frecuencia y características"
+            },
+            {
+              "id": "dig-sondas",
+              "texto": "Sondas u ostomías: posición, permeabilidad y lo que drenan"
+            }
+          ]
+        },
+        {
+          "titulo": "Genitourinario",
+          "items": [
+            {
+              "id": "gu-diuresis",
+              "texto": "Diuresis: cantidad, color, aspecto y olor"
+            },
+            {
+              "id": "gu-miccion",
+              "texto": "Molestias al orinar, urgencia o incontinencia"
+            },
+            {
+              "id": "gu-globo",
+              "texto": "Globo vesical"
+            },
+            {
+              "id": "gu-sonda",
+              "texto": "Sonda vesical: fijación, bolsa por debajo de la vejiga, circuito cerrado"
+            },
+            {
+              "id": "gu-genitales",
+              "texto": "Genitales y región perineal: higiene, lesiones, secreciones"
+            }
+          ]
+        },
+        {
+          "titulo": "Tegumentario (piel)",
+          "items": [
+            {
+              "id": "piel-color",
+              "texto": "Color, temperatura, turgencia e hidratación de la piel"
+            },
+            {
+              "id": "piel-presion",
+              "texto": "Zonas de apoyo: sacro, talones, trocánteres, codos, occipital",
+              "ayuda": "Si hay riesgo, aplicá la escala de Braden."
+            },
+            {
+              "id": "piel-heridas",
+              "texto": "Heridas, drenajes y apósitos: aspecto y fecha de curación"
+            },
+            {
+              "id": "piel-otros",
+              "texto": "Hematomas, erupciones o lesiones nuevas"
+            }
+          ]
+        },
+        {
+          "titulo": "Osteomuscular",
+          "items": [
+            {
+              "id": "om-movilidad",
+              "texto": "Movilidad y grado de dependencia para moverse"
+            },
+            {
+              "id": "om-articulaciones",
+              "texto": "Articulaciones: dolor, inflamación o limitación"
+            },
+            {
+              "id": "om-deformidades",
+              "texto": "Deformidades, inmovilizaciones, yesos o tracciones"
+            },
+            {
+              "id": "om-caidas",
+              "texto": "Riesgo de caídas: barandas, timbre al alcance, calzado"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "fin-comodidad",
+              "texto": "Dejar al paciente cómodo y seguro"
+            },
+            {
+              "id": "fin-registro",
+              "texto": "Registrar los hallazgos en la historia clínica"
+            },
+            {
+              "id": "fin-avisar",
+              "texto": "Avisar al médico o al responsable cualquier hallazgo anormal"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Es una guía de repaso: el orden y lo que se valora dependen del paciente y del servicio.",
+        "Ante un paciente inestable, primero la valoración ABCDE y pedir ayuda."
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
     }
   ]
 }
