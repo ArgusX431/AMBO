@@ -1265,7 +1265,8 @@
         "alto riesgo",
         "alta alerta",
         "high-alert",
-        "MAR"
+        "MAR",
+        "medicamentos de alerta máxima"
       ],
       "avisos": [
         {
@@ -1282,6 +1283,14 @@
           ]
         },
         {
+          "titulo": "Tres principios para prevenir errores",
+          "puntos": [
+            "Que el error sea difícil o imposible de cometer: menos presentaciones disponibles y poco o ningún stock en los botiquines de sala.",
+            "Que el error se vea antes de llegar al paciente: alertas en el rótulo, hojas preimpresas y doble chequeo independiente.",
+            "Que, si ocurre, haga el menor daño posible: protocolos de rescate y antídotos a mano."
+          ]
+        },
+        {
           "titulo": "Grupos principales (lista propia a partir de ISMP 2024)",
           "puntos": [
             "Insulinas, por cualquier vía.",
@@ -1295,20 +1304,57 @@
           ]
         },
         {
+          "titulo": "Los grupos que más errores concentran (guía del Hospital Posadas)",
+          "puntos": [
+            "Según la guía, estos grupos están involucrados en la mitad de los eventos:",
+            "Anticoagulantes orales (acenocumarol, warfarina, rivaroxabán).",
+            "Anticoagulantes por vía parenteral (heparina sódica, enoxaparina y otros).",
+            "Cloruro de potasio concentrado por vía endovenosa.",
+            "Insulinas, por vía endovenosa o subcutánea.",
+            "Medicamentos por vía epidural o intratecal.",
+            "Metotrexato por vía oral cuando no es para cáncer.",
+            "Opioides endovenosos, transdérmicos y orales (fentanilo, morfina, metadona, tramadol).",
+            "Paracetamol oral y endovenoso.",
+            "Digoxina, por su margen terapéutico estrecho."
+          ]
+        },
+        {
+          "titulo": "Errores comunes",
+          "puntos": [
+            "Escribir \"U\" por unidades: se lee como un 0 o un 4 y se administra mucho más (insulinas, heparina).",
+            "Indicar electrolitos en ampollas, viales o mL en vez de mEq (potasio, sodio, fosfato, magnesio).",
+            "Confundir ampollas de aspecto parecido (cloruro de potasio, digoxina).",
+            "Duplicar el tratamiento al cambiar una insulina o un anticoagulante por otro sin suspender el anterior.",
+            "Errores al preparar diluciones o mezclas y al programar la bomba de infusión.",
+            "Pasar el cloruro de potasio más rápido de lo que permite el protocolo.",
+            "Equivocar la vía: un medicamento endovenoso por vía intratecal o epidural, o al revés.",
+            "Parches de fentanilo: no retirar el usado o poner varios a la vez.",
+            "Metotrexato oral: dar todos los días lo que se indicó una vez por semana; confundirlo con otro fármaco por la sigla \"MTX\".",
+            "Paracetamol: confundir presentaciones con distinta concentración (gotas y jarabe) o sumar el que el paciente toma por su cuenta.",
+            "Insulinas: dar por vía endovenosa una que no lo admite, o dar insulina rápida a horario fijo sin tener en cuenta las comidas.",
+            "Fosfato de potasio: mezclarlo o pasarlo a la vez que el calcio, porque precipita.",
+            "No verificar antes alergias previas (opioides)."
+          ]
+        },
+        {
           "titulo": "Medidas de seguridad",
           "puntos": [
             "Guardarlos separados, rotulados y con acceso limitado; los electrolitos concentrados, fuera del stock de las salas.",
             "Usar concentraciones estandarizadas y bombas de infusión.",
             "Doble chequeo independiente: otra persona verifica por su cuenta la indicación, la dosis, la dilución y la bomba.",
-            "Rotular las preparaciones con nombre, concentración, fecha y hora."
+            "Rotular las preparaciones con nombre, concentración, fecha y hora.",
+            "Separar físicamente los medicamentos con nombre o uso parecido.",
+            "Programar en horarios distintos los medicamentos que van por vías distintas (por ejemplo, intratecal y endovenosa).",
+            "Tener los antídotos donde se usan estos fármacos (por ejemplo, naloxona donde se usan opioides).",
+            "Educar al paciente: que revise el envase y el rótulo, qué síntomas avisar, y cómo usar anticoagulantes orales, insulina y analgésicos opioides."
           ]
         }
       ],
-      "fuente": "ISMP, List of High-Alert Medications in Acute Care Settings (2024) — https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings; OMS, Medicación sin daño (Tercer reto mundial por la seguridad del paciente).",
+      "fuente": "ISMP, List of High-Alert Medications in Acute Care Settings (2024) — https://home.ecri.org/blogs/ismp-resources/high-alert-medications-in-acute-care-settings; OMS, Medicación sin daño (Tercer reto mundial por la seguridad del paciente).; Hospital Nacional Prof. A. Posadas, Guía Farmacoterapéutica, versión enero 2022, Anexo IX: Medicamentos de alto riesgo.",
       "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-01",
-      "version": 1
+      "fecha": "2026-12-16",
+      "version": 2
     },
     {
       "id": "seg-lasa",

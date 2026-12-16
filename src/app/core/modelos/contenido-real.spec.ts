@@ -560,3 +560,34 @@ describe('Autor de los borradores (AMBO-334)', () => {
     expect([...new Set(lista)]).toEqual(['Equipo Ambo']);
   });
 });
+
+describe('Alto riesgo: Anexo IX de la guía del Hospital Posadas (AMBO-336)', () => {
+  const ficha = (medicacion as unknown as PaqueteContenido).fichas.find((f) => f.id === 'seg-alto-riesgo') as Ficha;
+  const titulos = () => (ficha.cuerpo ?? []).map((s) => s.titulo);
+  const texto = () => JSON.stringify(ficha);
+
+  it('suma los tres principios, los grupos que más errores concentran y los errores comunes', () => {
+    expect(titulos()).toEqual(
+      expect.arrayContaining([
+        'Tres principios para prevenir errores',
+        'Los grupos que más errores concentran (guía del Hospital Posadas)',
+        'Errores comunes',
+        'Medidas de seguridad',
+      ]),
+    );
+  });
+
+  it('nombra los grupos marcados en la guía', () => {
+    for (const grupo of ['Anticoagulantes orales', 'cloruro de potasio', 'Insulinas', 'epidural o intratecal', 'Metotrexato', 'Opioides', 'Paracetamol']) {
+      expect(texto().toLowerCase()).toContain(grupo.toLowerCase());
+    }
+  });
+
+  it('cita la guía, no trae dosis y sube la versión', () => {
+    expect(ficha.fuente).toContain('Posadas');
+    expect(ficha.fuente).toContain('Anexo IX');
+    expect(texto()).not.toMatch(/mg\s*\/\s*kg|\d+\s*mEq\s*\/\s*h|\d+\s*-\s*\d+\s*g diarios|c\/\s*\d+\s*h/i);
+    expect(ficha.version).toBeGreaterThanOrEqual(2);
+    expect(ficha.revisor).toBeNull();
+  });
+});
