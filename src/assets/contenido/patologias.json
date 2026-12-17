@@ -1044,6 +1044,567 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-dengue",
+      "modulo": "patologias",
+      "titulo": "Dengue",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "dengue",
+        "arbovirus",
+        "Aedes aegypti",
+        "fiebre del dengue",
+        "dengue grave"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Ante sospecha de dengue no dar aspirina ni antiinflamatorios (como ibuprofeno o diclofenac): aumentan el riesgo de sangrado."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección por un virus que transmite el mosquito Aedes aegypti. No se contagia de persona a persona.",
+            "Puede ser leve o evolucionar a dengue grave, sobre todo cuando baja la fiebre (fase crítica)."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Fiebre de comienzo brusco, dolor de cabeza y detrás de los ojos, dolores musculares y articulares, a veces erupción.",
+            "Signos de alarma: dolor abdominal intenso, vómitos persistentes, sangrado de mucosas, somnolencia o irritabilidad, acumulación de líquido, hígado agrandado, caída de las plaquetas con hematocrito que sube."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar signos vitales, signos de alarma y la diuresis; balance hídrico.",
+            "Hidratación oral o la indicada por vía venosa; registrar la tolerancia.",
+            "Para la fiebre y el dolor, solo lo indicado (habitualmente paracetamol).",
+            "Proteger del mosquito al paciente con fiebre (mosquitero, repelente) para que no siga la transmisión.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            },
+            {
+              "texto": "Paracetamol",
+              "ruta": "/ficha/vademecum/vad-paracetamol"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquier signo de alarma, sobre todo cuando baja la fiebre.",
+            "Presión baja, extremidades frías, relleno capilar lento o diuresis escasa (posible shock).",
+            "Sangrados."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía de Práctica Clínica sobre diagnóstico y tratamiento de dengue (adaptación de la guía de OPS), 2024; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-tbc",
+      "modulo": "patologias",
+      "titulo": "Tuberculosis (TBC)",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "TBC",
+        "TB",
+        "tuberculosis",
+        "tuberculosis pulmonar",
+        "bacilo de Koch",
+        "BK"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Ante sospecha de tuberculosis pulmonar, aislamiento respiratorio (aéreo) hasta que el equipo lo indique: barbijo N95 para el personal y barbijo quirúrgico para el paciente cuando sale de la habitación."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección por Mycobacterium tuberculosis, casi siempre en los pulmones, aunque puede afectar otros órganos.",
+            "Se transmite por el aire cuando una persona con TB pulmonar tose, habla o estornuda.",
+            "Tiene cura con el tratamiento completo, que dura meses."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Tos con o sin expectoración por más de 2 semanas.",
+            "Fiebre por la tarde, sudor nocturno, pérdida de peso y de apetito, cansancio.",
+            "A veces sangre en el esputo."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Habitación individual con buena ventilación y puerta cerrada; aislamiento aéreo.",
+            "Tomar las muestras de esputo indicadas (en un lugar ventilado, enseñando a toser profundo).",
+            "Acompañar el tratamiento: que tome todas las tomas (tratamiento directamente observado si corresponde) y registrar.",
+            "Controlar efectos adversos (náuseas, ictericia, erupción, cambios en la visión) y avisarlos.",
+            "Educar al paciente y la familia; los contactos tienen que ser estudiados.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Colocación y retiro del EPP (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Sangre en el esputo en cantidad o falta de aire.",
+            "Ictericia, vómitos o erupción con el tratamiento.",
+            "Abandono o tomas salteadas."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía práctica para el diagnóstico y tratamiento de las personas con TB en el primer nivel de atención; Pautas técnicas de tuberculosis en Argentina; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-vih",
+      "modulo": "patologias",
+      "titulo": "VIH",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "VIH",
+        "HIV",
+        "sida",
+        "SIDA",
+        "virus de inmunodeficiencia humana",
+        "PVV"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "info",
+          "texto": "El diagnóstico es confidencial: solo lo conoce el equipo que lo necesita para atender. No se escribe en lugares visibles ni se comenta."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección por el virus de la inmunodeficiencia humana, que debilita las defensas.",
+            "Con tratamiento antirretroviral sostenido la persona tiene una vida larga y, si la carga viral es indetectable, no transmite el virus por vía sexual.",
+            "Se transmite por relaciones sexuales sin preservativo, sangre (agujas compartidas, accidentes cortopunzantes) y de la madre al bebé si no hay tratamiento."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Puede pasar años sin síntomas.",
+            "Sin tratamiento aparecen infecciones oportunistas: neumonías, tuberculosis, candidiasis, diarreas, pérdida de peso."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Precauciones estándar con todos los pacientes; no hace falta aislamiento por el VIH.",
+            "Asegurar que no se interrumpa el tratamiento antirretroviral durante la internación (avisar si falta).",
+            "Vigilar signos de infecciones oportunistas.",
+            "Trato sin discriminación y confidencialidad, según la ley.",
+            "Ante un accidente cortopunzante, seguir el circuito de tu institución de inmediato.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Colocación y retiro del EPP (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Fiebre, tos, diarrea o confusión nuevas.",
+            "Falta del tratamiento antirretroviral en la internación."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Dirección de Respuesta al VIH, ITS, Hepatitis Virales y Tuberculosis; Ley 27.675 de respuesta integral al VIH, hepatitis virales, otras ITS y tuberculosis; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-sifilis",
+      "modulo": "patologias",
+      "titulo": "Sífilis",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "sífilis",
+        "lúes",
+        "ITS",
+        "sífilis congénita",
+        "VDRL"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección de transmisión sexual por la bacteria Treponema pallidum. También pasa de la persona gestante al bebé (sífilis congénita).",
+            "Tiene cura con el tratamiento antibiótico indicado; la pareja también tiene que tratarse."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Primaria: una úlcera indolora (chancro) en la zona de contacto.",
+            "Secundaria: erupción en el cuerpo, incluidas palmas y plantas, ganglios, malestar.",
+            "Latente: sin síntomas, solo se detecta con análisis.",
+            "Tardía: daño en corazón, cerebro y otros órganos, años después."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Precauciones estándar; guantes ante lesiones.",
+            "En el embarazo, asegurar el control serológico y el tratamiento completo.",
+            "Acompañar el tratamiento y registrar; favorecer que la pareja consulte.",
+            "Educar sobre el uso del preservativo.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Reacción después de la primera dosis del tratamiento (fiebre, escalofríos, malestar).",
+            "Embarazada sin tratamiento completo."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Dirección de Respuesta al VIH, ITS, Hepatitis Virales y Tuberculosis; Ley 27.675 de respuesta integral al VIH, hepatitis virales, otras ITS y tuberculosis; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-chagas",
+      "modulo": "patologias",
+      "titulo": "Enfermedad de Chagas",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "Chagas",
+        "Trypanosoma cruzi",
+        "vinchuca",
+        "chagásico",
+        "miocardiopatía chagásica"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección por el parásito Trypanosoma cruzi.",
+            "Se transmite por la vinchuca, de la persona gestante al bebé, por transfusiones o trasplantes.",
+            "Muchas personas no tienen síntomas por años; una parte desarrolla daño en el corazón o el tubo digestivo."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Aguda: a menudo sin síntomas; a veces fiebre o hinchazón en el ojo o la piel donde picó la vinchuca.",
+            "Crónica: arritmias, insuficiencia cardíaca, palpitaciones, desmayos; a veces dificultad para tragar o constipación crónica."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Precauciones estándar; no se contagia por convivir.",
+            "Controlar el ritmo cardíaco y los signos de insuficiencia cardíaca.",
+            "Acompañar el tratamiento indicado y sus controles.",
+            "Recordar el estudio de los hijos y de las personas gestantes.",
+            "Trato sin discriminación: la ley protege a las personas con Chagas en el trabajo.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Insuficiencia cardíaca",
+              "ruta": "/ficha/patologias/pat-ic"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Palpitaciones, desmayo o falta de aire.",
+            "Erupción o malestar con el tratamiento."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guías para la atención al paciente infectado con Trypanosoma cruzi (enfermedad de Chagas); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-hepatitis",
+      "modulo": "patologias",
+      "titulo": "Hepatitis virales",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "hepatitis",
+        "hepatitis A",
+        "hepatitis B",
+        "hepatitis C",
+        "HAV",
+        "HBV",
+        "HCV",
+        "ictericia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Inflamación del hígado por virus.",
+            "Hepatitis A (y E): por agua o alimentos contaminados con materia fecal; suele curarse sola.",
+            "Hepatitis B y C: por sangre y relaciones sexuales; pueden volverse crónicas y llevar a cirrosis. La B tiene vacuna y la C tiene tratamiento que la cura."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Cansancio, falta de apetito, náuseas, dolor en la parte alta derecha del abdomen.",
+            "Ictericia, orina oscura y materia fecal clara.",
+            "Muchas veces sin síntomas, sobre todo la B y la C crónicas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Hepatitis A y E: precauciones de contacto si hay incontinencia o diarrea; higiene de manos estricta.",
+            "Hepatitis B y C: precauciones estándar; cuidado extremo con los cortopunzantes.",
+            "Controlar la ictericia, la conciencia y los signos de sangrado.",
+            "Revisar la vacunación contra la hepatitis B del personal y del paciente.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Colocación y retiro del EPP (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Confusión, somnolencia o sangrados (posible falla hepática).",
+            "Vómitos que no permiten hidratarse."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Dirección de Respuesta al VIH, ITS, Hepatitis Virales y Tuberculosis; Ley 27.675 de respuesta integral al VIH, hepatitis virales, otras ITS y tuberculosis; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-influenza",
+      "modulo": "patologias",
+      "titulo": "Influenza (gripe)",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "influenza",
+        "gripe",
+        "virus influenza",
+        "ETI",
+        "enfermedad tipo influenza",
+        "IRAG"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección respiratoria por el virus influenza, más frecuente en otoño e invierno.",
+            "Se contagia por gotas y por las manos.",
+            "Más riesgo de complicaciones en personas mayores, embarazadas, niños pequeños y personas con enfermedades crónicas. Hay vacuna anual."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Fiebre de comienzo brusco, tos, dolor de garganta, dolores musculares, decaimiento.",
+            "Complicaciones: neumonía, descompensación de enfermedades crónicas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Precauciones de gotas: barbijo quirúrgico a menos de un metro y habitación individual o separación entre camas.",
+            "Higiene de manos y de superficies.",
+            "Controlar signos vitales, saturación y la hidratación.",
+            "Si el equipo lo indica, el antiviral se da lo antes posible.",
+            "Promover la vacunación antigripal del personal y de los pacientes de riesgo.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Colocación y retiro del EPP (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Falta de aire, saturación que baja o dolor de pecho.",
+            "Confusión o decaimiento marcado.",
+            "Fiebre que vuelve después de mejorar."
+          ]
+        }
+      ],
+      "fuente": "Organización Panamericana de la Salud / Organización Mundial de la Salud, prevención y control de infecciones en la atención de la salud de las infecciones respiratorias agudas; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-covid",
+      "modulo": "patologias",
+      "titulo": "COVID-19",
+      "categoria": "Infectología",
+      "sinonimos": [
+        "COVID",
+        "COVID-19",
+        "SARS-CoV-2",
+        "coronavirus"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección respiratoria por el virus SARS-CoV-2.",
+            "Se contagia por gotas y aerosoles, sobre todo en lugares cerrados.",
+            "La mayoría de los casos son leves; más riesgo en personas mayores, con enfermedades crónicas o inmunosuprimidas. Hay vacunas."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Fiebre, tos, dolor de garganta, congestión, cansancio, dolores musculares, pérdida del olfato o el gusto.",
+            "Formas graves: falta de aire y saturación baja, a veces con pocos síntomas (hipoxemia silenciosa)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Precauciones de gotas y contacto; barbijo N95 en procedimientos que generan aerosoles (aspiración, nebulización, intubación).",
+            "Habitación individual o agrupar casos según el protocolo; ventilación.",
+            "Controlar saturación, frecuencia respiratoria y signos vitales con frecuencia.",
+            "Oxígeno y posición según indicación (a veces se indica boca abajo).",
+            "Vigilar los signos de trombosis y movilizar.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (Sistema Nacional de Vigilancia de la Salud, SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Colocación y retiro del EPP (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            },
+            {
+              "texto": "Oxigenoterapia (paso a paso)",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Saturación que baja o respiración rápida.",
+            "Dolor de pecho, confusión o decaimiento marcado."
+          ]
+        }
+      ],
+      "fuente": "Organización Mundial de la Salud, Clinical management of COVID-19: living guideline; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
