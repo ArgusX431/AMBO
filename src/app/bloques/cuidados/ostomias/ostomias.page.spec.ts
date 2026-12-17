@@ -22,5 +22,6 @@ describe('OstomiasPage (AMBO-157)', () => {
     servidorFalso.expectOne('assets/contenido/ostomias.json').flush(ostomias);
     fixture.detectChanges();
     expect((fixture.nativeElement as HTMLElement).textContent).toContain('Colostomía e ileostomía');
+    expect((fixture.nativeElement as HTMLElement).querySelectorAll('app-ilustracion-ostomia svg').length).toBe(3);
   });
 });
