@@ -7,6 +7,9 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <div class="ion-padding-horizontal ion-padding-top">
+    <app-aviso nivel="info">Qué es, cómo se presenta y qué cuidados de enfermería lleva cada patología. Es material de consulta: no reemplaza la indicación médica ni el protocolo de tu institución.</app-aviso>
+  </div>
+  <app-lista-fichas paquete="patologias" [categorias]="servicios"></app-lista-fichas>
 </ion-content>

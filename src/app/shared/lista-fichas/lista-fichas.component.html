@@ -5,6 +5,15 @@
   (ionInput)="buscar($event)"
 ></ion-searchbar>
 
+@if (categorias().length) {
+  <div class="filtro-categorias" role="group" aria-label="Filtrar por categoría">
+    <ion-chip class="categoria-chip" [outline]="categoriaElegida() !== null" [attr.aria-pressed]="categoriaElegida() === null" (click)="elegirCategoria(null)">Todas</ion-chip>
+    @for (c of categorias(); track c) {
+      <ion-chip class="categoria-chip" [outline]="categoriaElegida() !== c" [attr.aria-pressed]="categoriaElegida() === c" (click)="elegirCategoria(c)">{{ c }}</ion-chip>
+    }
+  </div>
+}
+
 @if (cargando()) {
   <div class="ion-text-center ion-padding">
     <ion-spinner></ion-spinner>
@@ -40,6 +49,8 @@
       <p class="ion-padding">
         @if (texto()) {
           No hay fichas que coincidan con "{{ texto() }}".
+        } @else if (categoriaElegida()) {
+          Todavía no hay fichas de {{ categoriaElegida() }}.
         } @else {
           Todavía no hay fichas en este módulo.
         }
