@@ -298,14 +298,165 @@
     {
       "id": "sng",
       "titulo": "Bandeja de sonda nasogástrica",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para colocar una sonda nasogástrica y comprobar que quedó en el estómago.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "sonda",
+          "nombre": "Sonda nasogástrica",
+          "otrosNombres": [
+            "SNG",
+            "sonda de Levin",
+            "K-9 (marca usada como nombre)",
+            "sonda de alimentación"
+          ],
+          "funcion": "Tubo que se pasa por la nariz hasta el estómago para drenar, descomprimir o alimentar. Tiene marcas para saber cuánto se introdujo.",
+          "calibres": "Se mide en French (Fr); el calibre y el material (para drenaje o para alimentación) los elige el servicio.",
+          "guardado": "Depósito de insumos descartables, por calibre.",
+          "foto": null
+        },
+        {
+          "id": "lubricante",
+          "nombre": "Lubricante hidrosoluble",
+          "otrosNombres": [
+            "gel lubricante"
+          ],
+          "funcion": "Lubrica la punta de la sonda para que pase por la nariz sin lastimar. No se usa vaselina.",
+          "calibres": "Pomo o sachet de un solo uso.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa de 60 mL de cono ancho",
+          "otrosNombres": [
+            "jeringa de alimentación",
+            "jeringa de 60",
+            "jeringa enteral"
+          ],
+          "funcion": "Para aspirar contenido del estómago y comprobar la posición, y para lavar la sonda o administrar alimento o medicación si está indicado.",
+          "calibres": "Cono ancho o conexión enteral (ENFit), que no encaja en las vías venosas.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "tiras-ph",
+          "nombre": "Tiras reactivas de pH",
+          "otrosNombres": [
+            "tiras de pH",
+            "papel de pH"
+          ],
+          "funcion": "Se moja la tira con lo aspirado: un pH ácido orienta a que la sonda está en el estómago. Si no se puede confirmar, se hace según el protocolo (por ejemplo, radiografía).",
+          "calibres": "Con escala de colores en el envase.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "vaso",
+          "nombre": "Vaso con agua y sorbete",
+          "otrosNombres": [
+            "vaso de agua"
+          ],
+          "funcion": "Si el paciente puede tragar y no hay contraindicación, tragar pequeños sorbos ayuda a que la sonda pase al esófago.",
+          "calibres": "",
+          "guardado": "Office de enfermería.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la colocación y la manipulación de secreciones.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas",
+          "otrosNombres": [
+            "gasas descartables"
+          ],
+          "funcion": "Para limpiar la nariz antes de colocar la sonda y secar después.",
+          "calibres": "",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "marcador",
+          "nombre": "Marcador",
+          "otrosNombres": [
+            "fibrón",
+            "lapicera indeleble"
+          ],
+          "funcion": "Para marcar en la sonda la longitud medida (de la punta de la nariz al lóbulo de la oreja y de ahí al apéndice xifoides) y controlar después que no se movió.",
+          "calibres": "",
+          "guardado": "Office de enfermería.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva o fijador nasal",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "fijador de sonda",
+            "bigotera"
+          ],
+          "funcion": "Sujeta la sonda a la nariz sin apretar el ala nasal, para que no se salga ni lastime.",
+          "calibres": "Cinta hipoalergénica o fijadores especiales.",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "toalla",
+          "nombre": "Toalla o empapador",
+          "otrosNombres": [
+            "empapador",
+            "zalea",
+            "toalla descartable"
+          ],
+          "funcion": "Protege el pecho y la ropa del paciente durante la colocación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o ropería.",
+          "foto": null
+        },
+        {
+          "id": "bolsa",
+          "nombre": "Bolsa colectora o tapón",
+          "otrosNombres": [
+            "bolsa de drenaje",
+            "tapón de sonda"
+          ],
+          "funcion": "Si la sonda es para drenar, se conecta a la bolsa; si no, se cierra con su tapón.",
+          "calibres": "Bolsas graduadas de distintos volúmenes.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "Antes de usar la sonda por primera vez hay que confirmar que está en el estómago, como indique el protocolo. Auscultar el aire insuflado no es un método seguro para confirmarlo.",
+        "La indicación de la sonda, el calibre y lo que se administra por ella los define el equipo médico."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); NHS Improvement, Patient Safety Alert: Nasogastric tube misplacement, continuing risk of death and severe harm (2016); Boullata JI y col., ASPEN Safe Practices for Enteral Nutrition Therapy, JPEN 2017.",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {

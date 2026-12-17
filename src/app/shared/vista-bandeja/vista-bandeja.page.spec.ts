@@ -87,4 +87,11 @@ describe('VistaBandejaPage', () => {
     expect(pantalla.querySelectorAll('.numero').length).toBe(11);
     expect(pantalla.querySelector('.alternar-numeros')).not.toBeNull();
   });
+
+  it('la bandeja de sonda nasogástrica tiene su dibujo con números (AMBO-338)', () => {
+    const pantalla = abrir('sng').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-sng')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(12);
+  });
 });
