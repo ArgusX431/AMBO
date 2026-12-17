@@ -2700,6 +2700,472 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-abdomen-agudo",
+      "modulo": "patologias",
+      "titulo": "Abdomen agudo",
+      "categoria": "Cirugía y trauma",
+      "sinonimos": [
+        "abdomen agudo",
+        "dolor abdominal agudo",
+        "apendicitis",
+        "peritonitis",
+        "oclusión intestinal",
+        "colecistitis"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y quirúrgico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dolor abdominal de comienzo reciente que puede necesitar cirugía urgente.",
+            "Causas frecuentes: apendicitis, colecistitis, oclusión intestinal, perforación, pancreatitis; en mujeres, causas ginecológicas y embarazo ectópico."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Dolor que empeora o se localiza (por ejemplo, en la fosa ilíaca derecha en la apendicitis).",
+            "Náuseas, vómitos, fiebre, falta de deposiciones y gases, distensión.",
+            "Abdomen duro \"en tabla\" y dolor al soltar la presión sugieren peritonitis."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Nada por boca hasta indicación.",
+            "Controlar signos vitales, dolor con escala y evolución del abdomen; registrar.",
+            "Acceso venoso, muestras y líquidos indicados; balance.",
+            "Sonda nasogástrica si se indica (oclusión, vómitos persistentes).",
+            "Analgesia según indicación: no retrasa el diagnóstico y alivia al paciente.",
+            "Preparación prequirúrgica según el protocolo."
+          ],
+          "irA": [
+            {
+              "texto": "Escala del dolor (EVA)",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Sonda nasogástrica (paso a paso)",
+              "ruta": "/checklist/proc-sng"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor que aumenta de golpe o abdomen en tabla.",
+            "Taquicardia, hipotensión o fiebre.",
+            "Vómitos fecaloides o con sangre."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-posoperatorio",
+      "modulo": "patologias",
+      "titulo": "Cuidados posoperatorios",
+      "categoria": "Cirugía y trauma",
+      "sinonimos": [
+        "posoperatorio",
+        "POP",
+        "postquirúrgico",
+        "recuperación anestésica",
+        "íleo",
+        "dehiscencia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y quirúrgico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "El período después de una cirugía, desde la recuperación de la anestesia hasta el alta.",
+            "Los primeros días son los de más riesgo de complicaciones: sangrado, dolor mal controlado, náuseas, retención urinaria, infecciones, trombosis, complicaciones respiratorias."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Es esperable: dolor en la zona operada, algo de náuseas, somnolencia los primeros momentos.",
+            "Señales de complicación: sangrado en el apósito o los drenajes, fiebre, falta de aire, dolor en una pierna, no orina, abdomen distendido sin gases."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar signos vitales, conciencia y saturación con la frecuencia indicada.",
+            "Valorar el dolor con escala y administrar la analgesia indicada; reevaluar.",
+            "Controlar herida, apósito y drenajes; registrar cantidad y aspecto.",
+            "Controlar la diuresis (primera micción) y el balance.",
+            "Movilización precoz, ejercicios respiratorios y de piernas, según indicación.",
+            "Reiniciar la dieta según indicación y tolerancia; controlar ruidos y gases."
+          ],
+          "irA": [
+            {
+              "texto": "Herida quirúrgica",
+              "ruta": "/ficha/heridas/her-quirurgica"
+            },
+            {
+              "texto": "Cuidados de un drenaje (paso a paso)",
+              "ruta": "/checklist/proc-drenajes"
+            },
+            {
+              "texto": "Escala del dolor (EVA)",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "TVP y TEP",
+              "ruta": "/ficha/patologias/pat-tvp-tep"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Sangrado, presión que baja o pulso que sube.",
+            "Falta de aire, dolor de pecho o dolor en una pierna.",
+            "Fiebre, herida que se abre o drena pus.",
+            "No orina en las horas esperadas."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-fx-cadera",
+      "modulo": "patologias",
+      "titulo": "Fractura de cadera",
+      "categoria": "Cirugía y trauma",
+      "sinonimos": [
+        "fractura de cadera",
+        "fractura de fémur proximal",
+        "fractura de cuello de fémur",
+        "fx cadera"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y quirúrgico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Fractura de la parte alta del fémur, muy frecuente en personas mayores después de una caída, por la osteoporosis.",
+            "Suele requerir cirugía en los primeros días. Las complicaciones de la inmovilidad son tan importantes como la fractura."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Dolor en la ingle o la cadera e imposibilidad de apoyar.",
+            "La pierna queda más corta y rotada hacia afuera."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar y tratar el dolor con escala; la analgesia indicada facilita los cuidados.",
+            "Alineación del miembro y cambios de posición según indicación; prevenir lesiones por presión (talones y sacro).",
+            "Vigilar confusión aguda (delirium), muy frecuente en mayores.",
+            "Prevenir trombosis, constipación, retención urinaria e infecciones respiratorias.",
+            "Después de la cirugía: movilización precoz indicada, control de herida y drenajes.",
+            "Investigar la causa de la caída y prevenir nuevas caídas."
+          ],
+          "irA": [
+            {
+              "texto": "Escala del dolor (EVA)",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            },
+            {
+              "texto": "TVP y TEP",
+              "ruta": "/ficha/patologias/pat-tvp-tep"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Confusión nueva o agitación.",
+            "Pie frío, pálido o sin sensibilidad.",
+            "Falta de aire o dolor en el pecho.",
+            "Lesión por presión que empieza."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-politrauma",
+      "modulo": "patologias",
+      "titulo": "Politrauma",
+      "categoria": "Cirugía y trauma",
+      "sinonimos": [
+        "politrauma",
+        "politraumatizado",
+        "trauma grave",
+        "ABCDE",
+        "shock hemorrágico"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y quirúrgico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "En el politrauma se evalúa y se trata en orden ABCDE y se repite: lo que amenaza la vida primero. Inmovilizar la columna hasta que el equipo la descarte."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Lesiones en varias partes del cuerpo por un traumatismo de alta energía (choques, caídas de altura, aplastamientos), donde al menos una puede comprometer la vida.",
+            "La causa de muerte evitable más frecuente es el sangrado."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Lesiones visibles y ocultas (tórax, abdomen, pelvis).",
+            "Signos de shock: taquicardia, piel fría y pálida, relleno capilar lento, ansiedad o confusión; la presión cae tarde.",
+            "Dificultad respiratoria, alteración de la conciencia."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "A: vía aérea con control de la columna cervical.",
+            "B: respiración y oxígeno; controlar saturación y movimientos del tórax.",
+            "C: controlar hemorragias externas con presión directa; dos accesos venosos de buen calibre, muestras y líquidos o sangre indicados.",
+            "D: conciencia (Glasgow) y pupilas.",
+            "E: exponer y revisar todo el cuerpo, y luego abrigar para evitar la hipotermia.",
+            "Reevaluar con frecuencia y registrar los horarios."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Calibres de catéteres",
+              "ruta": "/tabla/calibres-cateteres"
+            },
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquier deterioro en el ABCDE.",
+            "Taquicardia que aumenta, presión que cae o sangrado que no cede.",
+            "Baja de la conciencia o cambio en las pupilas."
+          ]
+        }
+      ],
+      "fuente": "American College of Surgeons, Advanced Trauma Life Support (ATLS), 10.ª edición (2018); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-tec",
+      "modulo": "patologias",
+      "titulo": "Traumatismo encefalocraneano (TEC)",
+      "categoria": "Cirugía y trauma",
+      "sinonimos": [
+        "TEC",
+        "traumatismo de cráneo",
+        "traumatismo encefalocraneano",
+        "golpe en la cabeza",
+        "hipertensión endocraneana"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y quirúrgico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "En el TEC, una baja en el Glasgow, una pupila que se dilata o vómitos repetidos son signos de alarma: avisar enseguida."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Lesión del cráneo y del cerebro por un golpe.",
+            "Se clasifica en leve, moderado o grave según la conciencia (escala de Glasgow).",
+            "El cerebro puede seguir dañándose después del golpe por sangrado, edema, falta de oxígeno o presión baja."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Pérdida de conocimiento, confusión, amnesia del hecho.",
+            "Dolor de cabeza, vómitos, somnolencia.",
+            "Signos de gravedad: Glasgow que baja, pupilas desiguales, debilidad de un lado, convulsiones, salida de líquido claro por nariz u oído."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar Glasgow y pupilas con la frecuencia indicada y registrar la tendencia.",
+            "Mantener oxígeno y presión arterial adecuados: la hipoxia y la hipotensión empeoran la lesión.",
+            "Cabecera elevada y cabeza alineada si no hay contraindicación; control de la columna cervical.",
+            "Controlar temperatura, glucemia y dolor.",
+            "Ambiente tranquilo; evitar maniobras que aumenten la presión (tos, esfuerzo) si se indica."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Evaluación neurológica",
+              "ruta": "/valoracion/neurologica"
+            },
+            {
+              "texto": "Regla de pupilas",
+              "ruta": "/valoracion/pupilas"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Glasgow que baja aunque sea un punto.",
+            "Pupila que se agranda o no reacciona.",
+            "Vómitos repetidos, convulsión o debilidad nueva.",
+            "Respiración irregular, bradicardia con presión alta."
+          ]
+        }
+      ],
+      "fuente": "American College of Surgeons, Advanced Trauma Life Support (ATLS), 10.ª edición (2018); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-quemados",
+      "modulo": "patologias",
+      "titulo": "Quemados (adultos)",
+      "categoria": "Cirugía y trauma",
+      "sinonimos": [
+        "quemados",
+        "gran quemado",
+        "quemaduras",
+        "regla de los nueve",
+        "superficie corporal quemada",
+        "SCQ"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y quirúrgico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Lesión de la piel y los tejidos por calor, electricidad, químicos o radiación.",
+            "La gravedad depende de la profundidad, la superficie quemada, la zona, la edad y las lesiones asociadas (inhalación de humo).",
+            "La superficie en adultos se estima con la \"regla de los nueve\" o con la palma de la mano de la persona (cerca del 1 %)."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Superficial: roja y dolorosa.",
+            "Intermedia: ampollas y lecho rosado muy doloroso.",
+            "Profunda: blanca, marrón o negra, seca y con poco dolor.",
+            "Inhalación: quemaduras en la cara, pelos de la nariz chamuscados, hollín en la boca, voz ronca, tos."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Cortar la fuente, enfriar con agua corriente a temperatura ambiente (no hielo) y retirar ropa y alhajas no adheridas.",
+            "Valorar la vía aérea primero si hubo humo o hay quemaduras en la cara o el cuello.",
+            "Accesos venosos y reposición de líquidos indicada; diuresis horaria y balance.",
+            "Tratar el dolor con escala y analgesia indicada.",
+            "Cubrir con apósitos limpios, abrigar (riesgo de hipotermia) y curar con técnica aséptica según el protocolo.",
+            "Vigilar la circulación en quemaduras que rodean un miembro."
+          ],
+          "irA": [
+            {
+              "texto": "Quemaduras en pediatría",
+              "ruta": "/ficha/patologias/pat-quemaduras-ped"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            },
+            {
+              "texto": "Escala del dolor (EVA)",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Curación de una herida (paso a paso)",
+              "ruta": "/checklist/proc-curacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Voz ronca, dificultad para respirar o saturación que baja.",
+            "Diuresis escasa.",
+            "Miembro frío, pálido o con dolor que aumenta.",
+            "Fiebre o signos de infección."
+          ]
+        }
+      ],
+      "fuente": "American College of Surgeons, Advanced Trauma Life Support (ATLS), 10.ª edición (2018); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
