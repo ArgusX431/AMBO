@@ -1605,6 +1605,449 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-bronquiolitis",
+      "modulo": "patologias",
+      "titulo": "Bronquiolitis",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "bronquiolitis",
+        "VSR",
+        "virus sincicial respiratorio",
+        "sibilancias del lactante",
+        "IRAB"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en pediatría los indica el médico según el peso y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección viral de las vías aéreas pequeñas en menores de 2 años, sobre todo en el primer o segundo episodio de sibilancias.",
+            "El virus más frecuente es el sincicial respiratorio (VSR), en otoño e invierno.",
+            "Más riesgo de formas graves en prematuros, menores de 3 meses y con cardiopatías o enfermedades pulmonares."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Empieza como un resfrío (mocos, tos, a veces fiebre) y en unos días aparece dificultad para respirar.",
+            "Respiración rápida, tiraje (se hunden las costillas), aleteo nasal, sibilancias.",
+            "Puede comer menos por el cansancio; en lactantes chicos, pausas respiratorias (apneas)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Despejar la nariz con solución fisiológica y aspiración suave antes de comer y de dormir.",
+            "Controlar frecuencia respiratoria, tiraje y saturación; oxígeno según indicación.",
+            "Posición semisentada; fraccionar la alimentación y controlar la hidratación (pañales mojados).",
+            "Precauciones de contacto y gotas; higiene de manos estricta, porque se contagia mucho.",
+            "Educar a la familia en los signos de alarma."
+          ],
+          "irA": [
+            {
+              "texto": "Aspiración de secreciones (paso a paso)",
+              "ruta": "/checklist/proc-aspiracion"
+            },
+            {
+              "texto": "Oxigenoterapia (paso a paso)",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Frecuencias normales por edad",
+              "ruta": "/valoracion/frecuencias"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Tiraje marcado, quejido, aleteo o labios azulados.",
+            "Saturación que baja o pausas respiratorias.",
+            "No puede comer o moja pocos pañales.",
+            "Decaimiento o somnolencia."
+          ]
+        }
+      ],
+      "fuente": "Sociedad Argentina de Pediatría, Recomendaciones para el manejo de las infecciones respiratorias agudas bajas en menores de 2 años, actualización 2021 (Arch Argent Pediatr 2021;119(4):S171-S197); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-suh",
+      "modulo": "patologias",
+      "titulo": "Síndrome urémico hemolítico (SUH)",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "SUH",
+        "síndrome urémico hemolítico",
+        "E. coli productor de toxina Shiga",
+        "STEC",
+        "diarrea con sangre"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en pediatría los indica el médico según el peso y el protocolo de tu institución."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Ante diarrea con sangre en un niño, no dar antidiarreicos y vigilar la orina: el SUH suele empezar días después de la diarrea."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Daño de los riñones y de la sangre, casi siempre después de una diarrea por Escherichia coli productora de toxina Shiga.",
+            "Se contagia por carne picada mal cocida, lácteos sin pasteurizar, verduras mal lavadas, agua contaminada y de persona a persona.",
+            "Argentina tiene una de las tasas más altas del mundo; afecta sobre todo a menores de 5 años."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Diarrea, muchas veces con sangre, y unos días después: palidez, decaimiento, orina escasa o ausente.",
+            "Edemas, presión alta, a veces petequias o convulsiones."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Balance hídrico estricto y control de la diuresis; peso diario.",
+            "Controlar presión arterial, conciencia y signos de sangrado.",
+            "Precauciones de contacto e higiene de manos estricta (se contagia por materia fecal).",
+            "Educar a la familia en la prevención: cocinar bien la carne, lavar frutas y verduras, lácteos pasteurizados, lavado de manos.",
+            "Es de notificación obligatoria: se informa según el circuito de tu institución (SNVS 2.0)."
+          ],
+          "irA": [
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            },
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Orina escasa o que no orina.",
+            "Palidez, decaimiento o somnolencia.",
+            "Convulsión o presión alta."
+          ]
+        }
+      ],
+      "fuente": "Sociedad Argentina de Pediatría, Comité Nacional de Nefrología, Síndrome urémico hemolítico; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-deshidratacion",
+      "modulo": "patologias",
+      "titulo": "Deshidratación en pediatría",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "deshidratación",
+        "gastroenteritis",
+        "diarrea aguda",
+        "vómitos",
+        "rehidratación",
+        "SRO",
+        "sales de rehidratación oral"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en pediatría los indica el médico según el peso y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Pérdida de agua y sales mayor a lo que entra, casi siempre por diarrea y vómitos.",
+            "Los lactantes se deshidratan rápido porque tienen más agua en el cuerpo y dependen de otros para tomar líquido."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Leve: sed, boca algo seca.",
+            "Moderada: ojos hundidos, mucosas secas, llanto sin lágrimas, poca orina, fontanela hundida en el lactante, pliegue cutáneo que vuelve lento.",
+            "Grave: decaimiento o somnolencia, piel fría y moteada, relleno capilar lento, pulso rápido y débil."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar el grado de deshidratación y pesar al niño.",
+            "Rehidratación oral con sales en tomas chicas y frecuentes, según lo indicado; si vomita, esperar y retomar de a poco.",
+            "Si se indica hidratación por vía venosa, controlar el goteo y el sitio de punción.",
+            "Balance de ingresos y egresos: contar pañales o pesarlos, registrar deposiciones y vómitos.",
+            "Sostener la lactancia materna y la alimentación habitual cuando se pueda.",
+            "Higiene de manos y precauciones de contacto."
+          ],
+          "irA": [
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            },
+            {
+              "texto": "Calculadora de goteo",
+              "ruta": "/calculos/microgotas-min"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Somnolencia, irritabilidad marcada o convulsión.",
+            "Vómitos que no permiten hidratar por boca.",
+            "No orina en muchas horas.",
+            "Diarrea con sangre."
+          ]
+        }
+      ],
+      "fuente": "Organización Mundial de la Salud, The treatment of diarrhoea: a manual for physicians and other senior health workers; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-convulsion-febril",
+      "modulo": "patologias",
+      "titulo": "Convulsión febril",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "convulsión febril",
+        "convulsiones con fiebre",
+        "crisis febril",
+        "convulsión"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en pediatría los indica el médico según el peso y el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Durante la convulsión: proteger de golpes, de costado, no poner nada en la boca, mirar la hora y pedir ayuda. Si dura más de 5 minutos o se repite, es una urgencia."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Convulsión que aparece con fiebre en niños de entre 6 meses y 5 años, sin infección del sistema nervioso.",
+            "En la mayoría es breve, generalizada y no deja secuelas, pero asusta mucho a la familia."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Pérdida de conciencia con sacudidas o rigidez de brazos y piernas, ojos desviados.",
+            "Después queda somnoliento un rato.",
+            "Compleja: dura más de 15 minutos, afecta un solo lado o se repite en 24 horas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Durante la crisis: de costado, aflojar la ropa, retirar objetos cercanos, no sujetar ni poner nada en la boca.",
+            "Registrar la hora de inicio y fin y cómo fue.",
+            "Oxígeno y aspiración si hace falta; controlar saturación y signos vitales.",
+            "Después: controlar la conciencia y la temperatura; medidas para bajar la fiebre según indicación.",
+            "Tranquilizar y educar a la familia sobre qué hacer si se repite."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Aspiración de secreciones (paso a paso)",
+              "ruta": "/checklist/proc-aspiracion"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Crisis que dura más de 5 minutos o se repite.",
+            "No recupera la conciencia como antes.",
+            "Rigidez de nuca, vómitos, manchas en la piel o fontanela abombada."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-quemaduras-ped",
+      "modulo": "patologias",
+      "titulo": "Quemaduras en pediatría",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "quemaduras",
+        "quemado",
+        "escaldadura",
+        "gran quemado",
+        "superficie corporal quemada"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en pediatría los indica el médico según el peso y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Lesión de la piel y los tejidos por calor (líquidos calientes, la más frecuente en niños), fuego, electricidad o químicos.",
+            "Se valora la profundidad y la superficie quemada; en niños, la cabeza ocupa más proporción y las piernas menos que en el adulto."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Superficial (tipo A): roja, dolorosa, sin ampollas o con pocas.",
+            "Intermedia: ampollas, lecho rosado y muy doloroso.",
+            "Profunda (tipo B): blanca, marrón o negra, seca y con poco dolor.",
+            "Zonas especiales: cara, manos, pies, genitales, articulaciones y quemaduras que rodean un miembro."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Primero: cortar la fuente, enfriar con agua corriente a temperatura ambiente unos minutos (no hielo), retirar ropa y anillos que no estén pegados.",
+            "Cubrir con apósito o tela limpia; abrigar al niño para evitar la hipotermia.",
+            "Valorar la vía aérea si fue en un lugar cerrado o hay quemaduras en la cara.",
+            "Controlar el dolor con la escala adecuada a la edad y la medicación indicada.",
+            "Hidratación indicada y control de la diuresis.",
+            "Curación con técnica aséptica según el protocolo; pensar en maltrato si la historia no coincide con la lesión."
+          ],
+          "irA": [
+            {
+              "texto": "Heridas: tipos, valoración y prevención",
+              "ruta": "/cuidados/heridas"
+            },
+            {
+              "texto": "Curación de una herida (paso a paso)",
+              "ruta": "/checklist/proc-curacion"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Voz ronca, tos, hollín en la boca o dificultad para respirar.",
+            "Quemadura extensa, profunda o en zonas especiales.",
+            "Diuresis escasa o signos de infección."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-intox-co",
+      "modulo": "patologias",
+      "titulo": "Intoxicación por monóxido de carbono (CO)",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "monóxido de carbono",
+        "CO",
+        "intoxicación por CO",
+        "brasero",
+        "calefactor",
+        "gas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en pediatría los indica el médico según el peso y el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "La saturación del oxímetro puede salir normal aunque la intoxicación sea grave: no se usa para descartarla."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Intoxicación por un gas sin olor ni color que sale de braseros, estufas, calefones o motores en lugares mal ventilados.",
+            "El CO se une a la hemoglobina y no deja que el oxígeno llegue a los tejidos.",
+            "Es más frecuente en invierno y suele afectar a toda la familia a la vez."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Dolor de cabeza, mareos, náuseas, vómitos, cansancio (puede confundirse con una gastroenteritis o una gripe).",
+            "Varias personas de la misma casa con síntomas parecidos.",
+            "En casos graves: confusión, desmayo, convulsiones, dolor de pecho, coma."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Sacar a la persona del ambiente y administrar oxígeno al 100 % con máscara con reservorio según el protocolo, lo antes posible.",
+            "Controlar conciencia, signos vitales y monitoreo cardíaco.",
+            "Tomar las muestras indicadas para medir la carboxihemoglobina.",
+            "Preguntar por otros convivientes expuestos.",
+            "Educar en la prevención: ventilación, revisión de artefactos, no usar braseros en ambientes cerrados."
+          ],
+          "irA": [
+            {
+              "texto": "Dispositivos de oxigenoterapia",
+              "ruta": "/tabla/oxigenoterapia-dispositivos"
+            },
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Alteración de la conciencia, convulsión o dolor de pecho.",
+            "Embarazada expuesta.",
+            "Síntomas que no mejoran con el oxígeno."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
