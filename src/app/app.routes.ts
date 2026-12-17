@@ -13,6 +13,7 @@ export const routes: Routes = [
   { path: 'medicacion', loadComponent: () => import('./bloques/medicacion/medicacion.page').then((m) => m.MedicacionPage) },
   { path: 'medicacion/vademecum', loadComponent: () => import('./bloques/medicacion/vademecum/vademecum.page').then((m) => m.VademecumPage) },
   { path: 'medicacion/escala-correccion', loadComponent: () => import('./bloques/medicacion/escala-correccion/escala-correccion.page').then((m) => m.EscalaCorreccionPage) },
+  { path: 'medicacion/vias', loadComponent: () => import('./bloques/medicacion/vias/vias.page').then((m) => m.ViasPage) },
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
   { path: 'valoracion/frecuencias', loadComponent: () => import('./bloques/valoracion/frecuencias/frecuencias.page').then((m) => m.FrecuenciasPage) },
   { path: 'valoracion/pupilas', loadComponent: () => import('./bloques/valoracion/pupilas/pupilas.page').then((m) => m.PupilasPage) },

@@ -1,0 +1,75 @@
+{
+  "modulo": "medicacion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "via-im",
+      "modulo": "medicacion",
+      "titulo": "Vía intramuscular (IM)",
+      "categoria": "Vías de administración",
+      "sinonimos": [
+        "IM",
+        "intramuscular",
+        "inyección intramuscular",
+        "glúteo",
+        "deltoides",
+        "vasto externo",
+        "ventroglúteo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Volúmenes orientativos para adultos: el volumen, el sitio y la técnica dependen del medicamento, de la masa muscular del paciente y del protocolo del servicio. Sin dosis: la dosis la define la indicación médica."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Sitios",
+          "puntos": [
+            "Ventroglúteo: el más recomendado en adultos por estar lejos de nervios y vasos grandes. Se ubica con la palma sobre el trocánter mayor, el índice en la espina ilíaca anterosuperior y el dedo medio abierto: se pincha en el centro del triángulo.",
+            "Deltoides: para volúmenes chicos (por ejemplo, vacunas). Unos 3 a 5 cm por debajo del acromion, en la parte más gruesa del músculo.",
+            "Vasto externo (cara anterolateral del muslo): de elección en lactantes; en adultos, en el tercio medio.",
+            "Dorsoglúteo (cuadrante superoexterno): hoy menos recomendado por el riesgo de lesionar el nervio ciático."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Ángulo de 90° con la piel.",
+            "Aguja de largo según el sitio y la contextura, para llegar al músculo.",
+            "Técnica en Z cuando el medicamento irrita o mancha la piel, o según el protocolo.",
+            "Inyectar despacio y retirar la aguja con el mismo ángulo; no masajear salvo indicación.",
+            "La aspiración previa no se recomienda de rutina en vacunas; para otros medicamentos, seguir el protocolo."
+          ]
+        },
+        {
+          "titulo": "Volúmenes máximos orientativos en adultos",
+          "puntos": [
+            "Deltoides: hasta 1 a 2 mL.",
+            "Ventroglúteo y dorsoglúteo: hasta 3 a 5 mL según la masa muscular.",
+            "Vasto externo: hasta 3 a 5 mL."
+          ]
+        },
+        {
+          "titulo": "No usar el sitio si…",
+          "puntos": [
+            "Hay infección, lesiones, edema, hematomas o cicatrices en la zona.",
+            "El paciente está anticoagulado o con plaquetas bajas, sin consultar antes.",
+            "Hay prótesis o vaciamiento ganglionar en ese miembro (deltoides)."
+          ]
+        },
+        {
+          "titulo": "Registrar",
+          "puntos": [
+            "Medicamento, sitio, lado, hora y cómo lo toleró; rotar los sitios."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier), capítulo de administración de medicamentos; OMS, WHO best practices for injections and related procedures toolkit (2010).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
+}

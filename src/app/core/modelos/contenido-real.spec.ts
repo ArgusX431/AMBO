@@ -9,6 +9,7 @@ import vademecum from '../../../assets/contenido/vademecum.json';
 import valoracion from '../../../assets/contenido/valoracion.json';
 import laboratorio from '../../../assets/contenido/laboratorio.json';
 import neurologica from '../../../assets/contenido/neurologica.json';
+import vias from '../../../assets/contenido/vias.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -34,6 +35,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   valoracion: valoracion as unknown as PaqueteContenido,
   laboratorio: laboratorio as unknown as PaqueteContenido,
   neurologica: neurologica as unknown as PaqueteContenido,
+  vias: vias as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -549,7 +551,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, estadiosLpp, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, estadiosLpp, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -839,5 +841,24 @@ describe('Evaluación neurológica: contenido (AMBO-147)', () => {
     expect(fuerza).toContain('0: no hay contracción');
     expect(fuerza).toContain('5: fuerza normal');
     expect(JSON.stringify(fichas.find((f) => f.id === 'neuro-acv'))).toContain('se lo vio bien por última vez');
+  });
+});
+
+describe('Vías de administración: módulo (AMBO-128)', () => {
+  const fichas = (vias as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del motor de fichas, en Medicación, con fuente y sin dosis', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('medicacion');
+      expect(f.categoria).toBe('Vías de administración');
+      expect(f.fuente.trim()).not.toBe('');
+      expect(JSON.stringify(f)).not.toMatch(/mg\s*\/\s*kg/i);
+    }
+  });
+
+  it('la intramuscular trae sitios, ángulo y volúmenes', () => {
+    const im = JSON.stringify(fichas.find((f) => f.id === 'via-im'));
+    for (const t of ['Ventroglúteo', '90°', 'Volúmenes']) expect(im).toContain(t);
   });
 });

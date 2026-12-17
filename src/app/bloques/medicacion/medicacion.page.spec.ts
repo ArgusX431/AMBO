@@ -32,4 +32,10 @@ describe('MedicacionPage', () => {
     const enlace = fixture.nativeElement.querySelector('.ir-escala-correccion') as HTMLElement;
     expect(enlace.textContent).toContain('Escala de corrección');
   });
+
+  it('tiene el acceso a las vías de administración (AMBO-128)', () => {
+    const fixture = TestBed.createComponent(MedicacionPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('.ir-vias') as HTMLElement).textContent).toContain('Vías de administración');
+  });
 });
