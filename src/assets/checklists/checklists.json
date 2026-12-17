@@ -627,6 +627,274 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "proc-canalizacion",
+      "titulo": "Canalización venosa periférica",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para colocar un catéter venoso periférico. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "cvp-indicacion",
+              "texto": "Confirmar la indicación y si hay algún brazo que no se pueda usar (fístula, vaciamiento axilar, lesiones)"
+            },
+            {
+              "id": "cvp-identificar",
+              "texto": "Identificar al paciente y explicarle el procedimiento"
+            },
+            {
+              "id": "cvp-manos",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "cvp-material",
+              "texto": "Preparar la bandeja y purgar el prolongador o la llave con solución fisiológica",
+              "ayuda": "Ver la bandeja de canalización."
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "cvp-vena",
+              "texto": "Colocar el torniquete y elegir la vena: preferir el antebrazo, lejos de las articulaciones"
+            },
+            {
+              "id": "cvp-guantes",
+              "texto": "Ponerse guantes"
+            },
+            {
+              "id": "cvp-antisepsia",
+              "texto": "Desinfectar la piel y dejar secar sin volver a tocar"
+            },
+            {
+              "id": "cvp-punzar",
+              "texto": "Fijar la vena traccionando la piel y punzar con el bisel hacia arriba"
+            },
+            {
+              "id": "cvp-reflujo",
+              "texto": "Al ver reflujo, avanzar un poco más, deslizar el catéter y retirar la aguja"
+            },
+            {
+              "id": "cvp-torniquete",
+              "texto": "Soltar el torniquete y comprimir por encima de la punta antes de sacar la aguja del todo"
+            },
+            {
+              "id": "cvp-descartar",
+              "texto": "Descartar la aguja enseguida en el descartador"
+            },
+            {
+              "id": "cvp-conectar",
+              "texto": "Conectar el prolongador o la llave y lavar: tiene que pasar sin dolor ni hinchazón"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "cvp-fijar",
+              "texto": "Fijar con apósito transparente sin tapar el sitio"
+            },
+            {
+              "id": "cvp-rotular",
+              "texto": "Rotular con fecha, hora y calibre"
+            },
+            {
+              "id": "cvp-registro",
+              "texto": "Registrar sitio, calibre, intentos y cómo quedó"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Si no se logra en dos intentos, pedir ayuda.",
+        "El calibre se elige según la indicación: el más fino que sirva."
+      ],
+      "fuente": "Gorski LA y col., Infusion Therapy Standards of Practice, 9.ª ed., Infusion Nurses Society (2024); CDC/HICPAC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualizada 2017).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-extraccion",
+      "titulo": "Extracción de sangre venosa",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para una extracción con sistema de vacío. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "ext-orden",
+              "texto": "Revisar qué estudios se piden y preparar los tubos en el orden de extracción",
+              "ayuda": "Ver el orden de extracción en Laboratorio."
+            },
+            {
+              "id": "ext-identificar",
+              "texto": "Identificar al paciente con dos datos y explicarle"
+            },
+            {
+              "id": "ext-ayuno",
+              "texto": "Confirmar ayuno o condiciones que pida el laboratorio"
+            },
+            {
+              "id": "ext-manos",
+              "texto": "Higiene de manos y guantes"
+            }
+          ]
+        },
+        {
+          "titulo": "Extracción",
+          "items": [
+            {
+              "id": "ext-torniquete",
+              "texto": "Colocar el torniquete (no más de un minuto) y elegir la vena"
+            },
+            {
+              "id": "ext-antisepsia",
+              "texto": "Desinfectar y dejar secar"
+            },
+            {
+              "id": "ext-punzar",
+              "texto": "Punzar con el bisel hacia arriba con la aguja montada en la camisa"
+            },
+            {
+              "id": "ext-tubos",
+              "texto": "Llenar los tubos en orden, hasta la marca, sin pasar sangre de uno a otro"
+            },
+            {
+              "id": "ext-soltar",
+              "texto": "Soltar el torniquete cuando empieza a fluir o antes de retirar la aguja"
+            },
+            {
+              "id": "ext-retirar",
+              "texto": "Retirar la aguja, descartarla sin recapuchar y comprimir el sitio"
+            },
+            {
+              "id": "ext-invertir",
+              "texto": "Invertir suavemente los tubos con aditivo"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "ext-rotular",
+              "texto": "Rotular cada tubo junto al paciente"
+            },
+            {
+              "id": "ext-curita",
+              "texto": "Cubrir el sitio cuando deja de sangrar"
+            },
+            {
+              "id": "ext-enviar",
+              "texto": "Enviar al laboratorio como corresponda y registrar"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "No extraer del brazo donde pasa una infusión."
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía (2010); CLSI GP41 (7.ª ed., 2017).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-nebulizacion",
+      "titulo": "Nebulización",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para administrar una nebulización con máscara. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "neb-indicacion",
+              "texto": "Controlar la indicación (medicamento, dilución, gas y frecuencia)"
+            },
+            {
+              "id": "neb-identificar",
+              "texto": "Identificar al paciente y explicarle"
+            },
+            {
+              "id": "neb-manos",
+              "texto": "Higiene de manos y guantes"
+            },
+            {
+              "id": "neb-cargar",
+              "texto": "Cargar la medicación y la solución en la cazoleta"
+            }
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "items": [
+            {
+              "id": "neb-posicion",
+              "texto": "Sentar al paciente o semisentarlo"
+            },
+            {
+              "id": "neb-conectar",
+              "texto": "Conectar la tubuladura al flujímetro y regular el flujo hasta ver niebla",
+              "ayuda": "El flujo habitual depende del equipo; seguí el protocolo."
+            },
+            {
+              "id": "neb-mascara",
+              "texto": "Colocar la máscara cubriendo nariz y boca"
+            },
+            {
+              "id": "neb-respirar",
+              "texto": "Indicarle que respire tranquilo por la boca hasta que se termine"
+            },
+            {
+              "id": "neb-observar",
+              "texto": "Observar la respuesta: frecuencia respiratoria, saturación, temblor o palpitaciones"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "neb-cerrar",
+              "texto": "Cerrar el flujo, retirar la máscara y secar la cara"
+            },
+            {
+              "id": "neb-boca",
+              "texto": "Si fue con corticoide inhalado, que se enjuague la boca"
+            },
+            {
+              "id": "neb-limpiar",
+              "texto": "Limpiar y guardar el equipo según el protocolo"
+            },
+            {
+              "id": "neb-registro",
+              "texto": "Registrar la medicación y la respuesta"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "La medicación y su dosis las define la indicación médica."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); BTS, Guideline for oxygen use in healthcare and emergency settings (2017), sección de nebulizadores.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }

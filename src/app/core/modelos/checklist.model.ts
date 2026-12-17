@@ -21,6 +21,8 @@ export interface Checklist {
   secciones: SeccionChecklist[];
   /** Si muestra la sección de vencimientos (AMBO-97). */
   conVencimientos?: boolean;
+  /** Procedimiento paso a paso (AMBO-149): los ítems se numeran en orden. */
+  pasoAPaso?: boolean;
   notas: string[];
   fuente: string;
   autor: string;

@@ -1,7 +1,7 @@
 <p class="avance" aria-live="polite">
-  Controlados <strong>{{ marcados().size }}</strong> de {{ total() }}
+  {{ checklist().pasoAPaso ? 'Pasos hechos' : 'Controlados' }} <strong>{{ marcados().size }}</strong> de {{ total() }}
   @if (completa()) {
-    <span class="completa">· Control completo</span>
+    <span class="completa">· {{ checklist().pasoAPaso ? 'Procedimiento completo' : 'Control completo' }}</span>
   }
 </p>
 
@@ -18,6 +18,9 @@
           [checked]="marcados().has(item.id)"
           (ionChange)="alternar(item.id)"
         >
+          @if (numeros().get(item.id); as n) {
+            <span class="paso">{{ n }}.</span>
+          }
           <span class="texto">{{ item.texto }}</span>
           @if (item.ayuda) {
             <br /><ion-note>{{ item.ayuda }}</ion-note>
@@ -28,4 +31,4 @@
   </ion-list>
 }
 
-<ion-button class="reiniciar" fill="outline" expand="block" (click)="reiniciar()">Reiniciar control</ion-button>
+<ion-button class="reiniciar" fill="outline" expand="block" (click)="reiniciar()">{{ checklist().pasoAPaso ? 'Empezar de nuevo' : 'Reiniciar control' }}</ion-button>

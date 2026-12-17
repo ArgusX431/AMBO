@@ -709,3 +709,17 @@ describe('Toma de muestras: contenido (AMBO-172)', () => {
     expect(JSON.stringify(uro.cuerpo)).toContain('Nunca tomar la muestra de la bolsa colectora');
   });
 });
+
+describe('Procedimientos paso a paso (AMBO-149)', () => {
+  const procedimientos = (checklists as unknown as PaqueteChecklists).checklists.filter((l) => l.modulo === 'procedimientos');
+
+  it('hay procedimientos paso a paso en el bloque, con fuente y sin datos del paciente', () => {
+    expect(procedimientos.map((p) => p.id)).toEqual(expect.arrayContaining(['proc-canalizacion', 'proc-extraccion', 'proc-nebulizacion']));
+    for (const p of procedimientos) {
+      expect(p.pasoAPaso).toBe(true);
+      expect(p.fuente.trim()).not.toBe('');
+      expect(p.descripcion).toContain('no se guardan datos del paciente');
+      expect(p.revisor).toBeNull();
+    }
+  });
+});
