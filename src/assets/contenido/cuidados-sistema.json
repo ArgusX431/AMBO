@@ -1,5 +1,727 @@
 {
   "modulo": "cuidados",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "cs-oxigenoterapia",
+      "modulo": "cuidados",
+      "titulo": "Paciente con oxigenoterapia",
+      "categoria": "Respiratorio",
+      "sinonimos": [
+        "oxígeno",
+        "oxigenoterapia",
+        "cánula nasal",
+        "máscara",
+        "saturación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "El oxígeno es un medicamento: se da con el dispositivo, el flujo y el objetivo de saturación indicados. Cerca del oxígeno no se fuma ni hay llamas."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Controles",
+          "puntos": [
+            "Saturación, frecuencia respiratoria, trabajo respiratorio, color de piel y mucosas, y conciencia, con la frecuencia indicada.",
+            "Comprobar que el flujo y el dispositivo sean los indicados y que no haya pérdidas ni tubuladuras dobladas."
+          ]
+        },
+        {
+          "titulo": "Confort y piel",
+          "puntos": [
+            "Humidificar si se indica (flujos altos o uso prolongado).",
+            "Revisar orejas, nariz y mejillas donde apoyan la cánula o la máscara; almohadillar si hace falta.",
+            "Higiene y humectación de boca y labios."
+          ]
+        },
+        {
+          "titulo": "Educación",
+          "puntos": [
+            "Explicar para qué es, que no se lo retire y cómo moverse sin desconectarlo."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Saturación por debajo del objetivo indicado o que baja.",
+            "Respiración que se hace más rápida o trabajosa.",
+            "Somnolencia o confusión nuevas (en EPOC, posible retención de dióxido de carbono)."
+          ],
+          "irA": [
+            {
+              "texto": "Oxigenoterapia (paso a paso)",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Dispositivos de oxigenoterapia",
+              "ruta": "/tabla/oxigenoterapia-dispositivos"
+            },
+            {
+              "texto": "EPOC",
+              "ruta": "/ficha/patologias/pat-epoc"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-via-aerea",
+      "modulo": "cuidados",
+      "titulo": "Permeabilidad de la vía aérea y secreciones",
+      "categoria": "Respiratorio",
+      "sinonimos": [
+        "secreciones",
+        "tos",
+        "fisioterapia respiratoria",
+        "ejercicios respiratorios",
+        "vía aérea"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué buscar",
+          "puntos": [
+            "Tos que no logra expulsar las secreciones, ruidos al respirar, roncus a la auscultación.",
+            "Cambios en la cantidad, color u olor de las secreciones."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Posición semisentada o sentada; cambios de posición frecuentes.",
+            "Hidratación adecuada si no hay restricción, para que las secreciones sean más fluidas.",
+            "Enseñar respiraciones profundas y tos efectiva (inspirar hondo, sostener y toser con fuerza); en posoperatorios, sostener la herida con una almohada.",
+            "Movilización y deambulación precoz según indicación.",
+            "Aspirar solo cuando hace falta y con la técnica correcta."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Saturación que baja o dificultad respiratoria.",
+            "Secreciones purulentas, con sangre o fiebre."
+          ],
+          "irA": [
+            {
+              "texto": "Aspiración de secreciones (paso a paso)",
+              "ruta": "/checklist/proc-aspiracion"
+            },
+            {
+              "texto": "Valoración respiratoria",
+              "ruta": "/ficha/valoracion/sistema-respiratorio"
+            },
+            {
+              "texto": "Neumonía",
+              "ruta": "/ficha/patologias/pat-neumonia"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-hemodinamia",
+      "modulo": "cuidados",
+      "titulo": "Control hemodinámico",
+      "categoria": "Cardiovascular",
+      "sinonimos": [
+        "signos vitales",
+        "presión arterial",
+        "pulso",
+        "perfusión",
+        "relleno capilar",
+        "monitoreo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Controles",
+          "puntos": [
+            "Presión arterial, frecuencia y ritmo cardíaco, temperatura y saturación con la frecuencia indicada; registrar la tendencia, no solo el valor.",
+            "Perfusión: color y temperatura de la piel, relleno capilar, pulsos periféricos.",
+            "Diuresis como reflejo de la perfusión de los riñones."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Tomar la presión con la técnica y el manguito adecuados.",
+            "Comparar con los valores anteriores y con los parámetros que fijó el equipo.",
+            "Levantar al paciente de a poco (sentarlo y esperar) si tiene riesgo de hipotensión ortostática."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Valores fuera de los parámetros indicados o cambios bruscos.",
+            "Piel fría y moteada, relleno capilar lento, confusión.",
+            "Dolor de pecho, palpitaciones o desmayo.",
+            "Diuresis que cae."
+          ],
+          "irA": [
+            {
+              "texto": "Valoración cardiovascular",
+              "ruta": "/ficha/valoracion/sistema-cardiovascular"
+            },
+            {
+              "texto": "Frecuencias normales por edad",
+              "ruta": "/valoracion/frecuencias"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-edemas",
+      "modulo": "cuidados",
+      "titulo": "Paciente con edemas",
+      "categoria": "Cardiovascular",
+      "sinonimos": [
+        "edema",
+        "edemas",
+        "hinchazón",
+        "retención de líquidos",
+        "fóvea"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Valorar",
+          "puntos": [
+            "Dónde está (piernas, sacro en el paciente acostado, generalizado), si deja fóvea al presionar y si es de un lado o de los dos.",
+            "Peso diario en las mismas condiciones y balance hídrico."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Elevar los miembros si no hay contraindicación.",
+            "Cuidar la piel edematosa: es frágil y se lesiona fácil; hidratar y evitar roces.",
+            "Cambios de posición frecuentes para prevenir lesiones por presión.",
+            "Restricción de líquidos y sal si está indicada."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Edema de un solo lado, con dolor o calor (posible trombosis).",
+            "Aumento rápido de peso o falta de aire.",
+            "Piel que se lesiona o supura."
+          ],
+          "irA": [
+            {
+              "texto": "Insuficiencia cardíaca",
+              "ruta": "/ficha/patologias/pat-ic"
+            },
+            {
+              "texto": "TVP y TEP",
+              "ruta": "/ficha/patologias/pat-tvp-tep"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-conciencia",
+      "modulo": "cuidados",
+      "titulo": "Paciente con alteración de la conciencia",
+      "categoria": "Neurológico",
+      "sinonimos": [
+        "alteración de la conciencia",
+        "paciente inconsciente",
+        "somnolencia",
+        "coma",
+        "estupor"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Controles",
+          "puntos": [
+            "Nivel de conciencia con la escala indicada, pupilas y signos vitales con la frecuencia indicada; registrar la tendencia.",
+            "Glucemia capilar ante cualquier cambio."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Vía aérea permeable: posición lateral o cabecera elevada según indicación; aspirar si hace falta.",
+            "Nada por boca hasta evaluar la deglución.",
+            "Cuidado de ojos (humectar, mantener cerrados), boca y piel.",
+            "Cambios de posición, alineación corporal y prevención de lesiones por presión.",
+            "Barandas y medidas para evitar caídas; hablarle y explicarle lo que se le hace."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Baja de la escala de conciencia o cambio de pupilas.",
+            "Convulsiones, vómitos o respiración irregular."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Evaluación neurológica",
+              "ruta": "/valoracion/neurologica"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-caidas",
+      "modulo": "cuidados",
+      "titulo": "Prevención de caídas",
+      "categoria": "Neurológico",
+      "sinonimos": [
+        "caídas",
+        "riesgo de caídas",
+        "seguridad del paciente",
+        "prevención de caídas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Quiénes tienen más riesgo",
+          "puntos": [
+            "Personas mayores, con confusión o delirium, mareos, debilidad, alteraciones de la marcha o la visión.",
+            "Con medicamentos que dan sueño o bajan la presión, diuréticos, sondas o sueros que dificultan moverse.",
+            "Con caídas previas."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Valorar el riesgo al ingreso y cuando cambia el estado, con la escala que use tu institución.",
+            "Cama baja y frenada, timbre y objetos al alcance, luz nocturna.",
+            "Calzado cerrado y antideslizante; acompañar al levantarse y al ir al baño.",
+            "Ordenar el entorno: sin cables ni objetos en el piso, piso seco.",
+            "Educar al paciente y la familia; señalizar el riesgo según el protocolo."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Caída: valorar, no levantar si hay dolor intenso o sospecha de fractura o golpe en la cabeza, avisar y registrar.",
+            "Confusión o agitación nuevas."
+          ],
+          "irA": [
+            {
+              "texto": "Delirium",
+              "ruta": "/ficha/patologias/pat-delirium"
+            },
+            {
+              "texto": "Fractura de cadera",
+              "ruta": "/ficha/patologias/pat-fx-cadera"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-nauseas-vomitos",
+      "modulo": "cuidados",
+      "titulo": "Náuseas y vómitos",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "náuseas",
+        "vómitos",
+        "emesis",
+        "intolerancia oral"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Posición semisentada o de costado para evitar la aspiración, sobre todo si está somnoliento.",
+            "Higiene de la boca después de vomitar; ambiente ventilado y sin olores fuertes.",
+            "Ofrecer líquidos en pequeñas cantidades cuando tolere, según indicación.",
+            "Administrar el antiemético indicado y reevaluar.",
+            "Registrar cantidad, aspecto y frecuencia en el balance."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Vómitos con sangre, en borra de café o fecaloides.",
+            "Signos de deshidratación o diuresis escasa.",
+            "Dolor abdominal intenso o abdomen distendido."
+          ],
+          "irA": [
+            {
+              "texto": "Ondansetrón",
+              "ruta": "/ficha/vademecum/vad-ondansetron"
+            },
+            {
+              "texto": "Metoclopramida",
+              "ruta": "/ficha/vademecum/vad-metoclopramida"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-evacuacion",
+      "modulo": "cuidados",
+      "titulo": "Constipación y diarrea",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "constipación",
+        "estreñimiento",
+        "diarrea",
+        "deposiciones",
+        "tránsito intestinal"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Constipación",
+          "puntos": [
+            "Registrar la frecuencia y el aspecto de las deposiciones.",
+            "Movilización, hidratación y fibra si no hay contraindicación; privacidad y horario para ir al baño.",
+            "Prevenirla en pacientes con opioides o inmovilizados, según indicación."
+          ]
+        },
+        {
+          "titulo": "Diarrea",
+          "puntos": [
+            "Registrar cantidad, frecuencia y aspecto; balance hídrico.",
+            "Cuidar la piel de la zona perianal (higiene suave, secar, barrera protectora).",
+            "Precauciones de contacto si se sospecha origen infeccioso; higiene de manos."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Varios días sin deposiciones con dolor, distensión o vómitos.",
+            "Diarrea con sangre, fiebre o signos de deshidratación."
+          ],
+          "irA": [
+            {
+              "texto": "Deshidratación en pediatría",
+              "ruta": "/ficha/patologias/pat-deshidratacion"
+            },
+            {
+              "texto": "Hemorragia digestiva",
+              "ruta": "/ficha/patologias/pat-hda"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-nutricion-enteral",
+      "modulo": "cuidados",
+      "titulo": "Nutrición enteral por sonda",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "nutrición enteral",
+        "alimentación por sonda",
+        "SNG",
+        "gastrostomía",
+        "sonda de alimentación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes de alimentar",
+          "puntos": [
+            "Comprobar la ubicación de la sonda según el protocolo y la marca en la nariz.",
+            "Cabecera a 30-45 grados durante la alimentación y un rato después."
+          ]
+        },
+        {
+          "titulo": "Durante y después",
+          "puntos": [
+            "Administrar la fórmula y el ritmo indicados (bomba o gravedad).",
+            "Lavar la sonda con agua antes y después de la alimentación y de cada medicamento.",
+            "Controlar tolerancia: náuseas, vómitos, distensión, diarrea.",
+            "Cuidar la nariz o el estoma y fijar sin presionar."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Tos, ahogo o dificultad para respirar durante la alimentación.",
+            "Vómitos, distensión o diarrea persistente.",
+            "Sonda desplazada u obstruida."
+          ],
+          "irA": [
+            {
+              "texto": "Sonda nasogástrica (paso a paso)",
+              "ruta": "/checklist/proc-sng"
+            },
+            {
+              "texto": "Gastrostomía",
+              "ruta": "/ficha/ostomias/ost-gastrostomia"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-sonda-vesical",
+      "modulo": "cuidados",
+      "titulo": "Paciente con sonda vesical",
+      "categoria": "Genitourinario",
+      "sinonimos": [
+        "sonda vesical",
+        "catéter urinario",
+        "Foley",
+        "infección urinaria asociada a sonda"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Mantener el sistema cerrado y la bolsa por debajo de la vejiga, sin apoyarla en el piso.",
+            "Fijar la sonda al muslo sin tensión; evitar acodaduras.",
+            "Higiene diaria de la zona genital con agua y jabón.",
+            "Vaciar la bolsa con técnica limpia y registrar la diuresis.",
+            "Revisar todos los días si la sonda sigue siendo necesaria: cuanto antes se retire, menos riesgo de infección."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Orina turbia, con mal olor o con sangre, o fiebre.",
+            "Diuresis que cae o sonda que no drena (revisar acodaduras).",
+            "Dolor o pérdida alrededor de la sonda."
+          ],
+          "irA": [
+            {
+              "texto": "Sondaje vesical (paso a paso)",
+              "ruta": "/checklist/proc-sondaje-vesical"
+            },
+            {
+              "texto": "Urocultivo",
+              "ruta": "/ficha/laboratorio/muestra-urocultivo"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-incontinencia",
+      "modulo": "cuidados",
+      "titulo": "Incontinencia urinaria",
+      "categoria": "Genitourinario",
+      "sinonimos": [
+        "incontinencia",
+        "pérdida de orina",
+        "pañal",
+        "dermatitis asociada a incontinencia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Valorar el tipo (de esfuerzo, de urgencia, por rebosamiento) y registrar el patrón.",
+            "Ofrecer ir al baño o el orinal a intervalos regulares.",
+            "Higiene suave después de cada episodio, secar bien y usar barrera protectora.",
+            "Evitar la sonda vesical solo por comodidad.",
+            "Cuidar la dignidad y la intimidad."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Piel enrojecida o lesionada en la zona del pañal.",
+            "Incontinencia nueva, con fiebre o dolor (posible infección o retención)."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "cs-higiene-confort",
+      "modulo": "cuidados",
+      "titulo": "Higiene y confort",
+      "categoria": "Integridad cutánea",
+      "sinonimos": [
+        "higiene",
+        "baño en cama",
+        "confort",
+        "cuidado de la piel",
+        "higiene bucal"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidados orientativos. Se adaptan a la indicación médica y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Baño en cama o asistido según la autonomía; agua tibia y jabón suave; secar bien los pliegues.",
+            "Revisar la piel en cada higiene: es el mejor momento para detectar lesiones.",
+            "Hidratar la piel seca sin dejar humedad en los pliegues.",
+            "Higiene bucal varias veces por día, también en pacientes sin dientes o con sonda.",
+            "Cuidar la intimidad y fomentar que participe en lo que pueda."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Enrojecimiento que no blanquea, lesiones o ampollas.",
+            "Lesiones en la boca o dolor al tragar."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            },
+            {
+              "texto": "Estadios de las lesiones por presión",
+              "ruta": "/cuidados/estadios-lpp"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
 }

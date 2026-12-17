@@ -1213,3 +1213,18 @@ describe('Cuidados por sistema (AMBO-196)', () => {
     expect(fichas.filter((f) => !SISTEMAS_CUIDADOS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
+
+describe('Cuidados por sistema: contenido (AMBO-197)', () => {
+  const fichas = (cuidadosSistema as unknown as PaqueteContenido).fichas;
+
+  it('los 6 sistemas tienen al menos una ficha', () => {
+    for (const s of SISTEMAS_CUIDADOS) expect(fichas.some((f) => f.categoria === s), s).toBe(true);
+  });
+
+  it('cada ficha termina con "Avisar si aparece" y enlaza a otras pantallas', () => {
+    for (const f of fichas) {
+      expect(f.cuerpo[f.cuerpo.length - 1].titulo, f.id).toBe('Avisar si aparece');
+      expect(f.cuerpo.some((s) => (s.irA ?? []).length > 0), f.id).toBe(true);
+    }
+  });
+});
