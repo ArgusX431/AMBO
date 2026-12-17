@@ -777,3 +777,22 @@ describe('Procedimientos: sondas, aspiración y drenajes (AMBO-152)', () => {
     }
   });
 });
+
+describe('Oxigenoterapia: administración y cuidados (AMBO-155)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists;
+  const o2 = lista.find((l) => l.id === 'proc-oxigenoterapia')!;
+
+  it('es un procedimiento paso a paso con fuente y remite a la tabla de dispositivos', () => {
+    expect(o2.pasoAPaso).toBe(true);
+    expect(o2.modulo).toBe('procedimientos');
+    expect(o2.fuente).toContain('BTS');
+    expect(o2.descripcion).toContain('Oxigenoterapia: dispositivos');
+    const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'oxigenoterapia-dispositivos');
+    expect(tabla).toBeDefined();
+  });
+
+  it('cubre objetivo de saturación, piel y seguridad con el fuego', () => {
+    const texto = JSON.stringify(o2);
+    for (const tema of ['objetivo', 'piel', 'fumar']) expect(texto).toContain(tema);
+  });
+});

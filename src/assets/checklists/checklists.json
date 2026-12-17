@@ -1531,6 +1531,119 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "proc-oxigenoterapia",
+      "titulo": "Oxigenoterapia: administración y cuidados",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para poner oxígeno y cuidarlo en cada control. Los flujos y la FiO2 de cada dispositivo están en la tabla \"Oxigenoterapia: dispositivos\". Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "o2-indicacion",
+              "texto": "Confirmar la indicación: dispositivo, flujo o FiO2 y el objetivo de saturación",
+              "ayuda": "El oxígeno es un medicamento: siempre con un objetivo."
+            },
+            {
+              "id": "o2-objetivo",
+              "texto": "Tener claro el objetivo: en la mayoría de los adultos suele ser 94 a 98 %; en quienes pueden retener CO2 (por ejemplo, EPOC) suele ser 88 a 92 %",
+              "ayuda": "El objetivo de cada paciente lo indica el médico."
+            },
+            {
+              "id": "o2-identificar",
+              "texto": "Identificar al paciente y explicarle"
+            },
+            {
+              "id": "o2-manos",
+              "texto": "Higiene de manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "o2-fuente",
+              "texto": "Conectar el flujímetro a la toma correcta (oxígeno, no aire) y comprobar que salga"
+            },
+            {
+              "id": "o2-humidificar",
+              "texto": "Humidificar si el flujo es alto o según el protocolo",
+              "ayuda": "Alto flujo siempre con humidificación calentada."
+            },
+            {
+              "id": "o2-dispositivo",
+              "texto": "Colocar el dispositivo y ajustarlo sin que apriete"
+            },
+            {
+              "id": "o2-regular",
+              "texto": "Regular el flujo indicado; con Venturi, poner el flujo impreso en la válvula elegida"
+            },
+            {
+              "id": "o2-reservorio",
+              "texto": "Si es máscara con reservorio, llenar la bolsa antes de ponerla y comprobar que no se vacíe al inspirar"
+            }
+          ]
+        },
+        {
+          "titulo": "Controles",
+          "items": [
+            {
+              "id": "o2-saturacion",
+              "texto": "Controlar saturación, frecuencia respiratoria y estado de conciencia al rato de empezar y en cada control"
+            },
+            {
+              "id": "o2-ajustar",
+              "texto": "Si la saturación sale del objetivo, avisar o ajustar según la indicación"
+            },
+            {
+              "id": "o2-piel",
+              "texto": "Revisar la piel detrás de las orejas, en la nariz y debajo del mentón; proteger si hay lesión"
+            },
+            {
+              "id": "o2-boca",
+              "texto": "Cuidar la boca y la nariz: hidratación de mucosas"
+            },
+            {
+              "id": "o2-conexiones",
+              "texto": "Revisar que las conexiones y la tubuladura no estén acodadas o sueltas"
+            }
+          ]
+        },
+        {
+          "titulo": "Seguridad",
+          "items": [
+            {
+              "id": "o2-fuego",
+              "texto": "Nada de fumar ni llamas cerca; avisar al paciente y a la familia"
+            },
+            {
+              "id": "o2-cuerpos-grasos",
+              "texto": "No usar cremas a base de aceite o vaselina en la cara"
+            },
+            {
+              "id": "o2-tubo",
+              "texto": "En traslados, comprobar que el tubo tenga carga suficiente y esté sujeto"
+            },
+            {
+              "id": "o2-registro",
+              "texto": "Registrar dispositivo, flujo o FiO2, saturación y cambios"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Retirar o bajar el oxígeno también se hace según la indicación, mirando la saturación.",
+        "Los valores de FiO2 de la tabla son aproximados."
+      ],
+      "fuente": "BTS Guideline for oxygen use in healthcare and emergency settings (O'Driscoll BR y col., Thorax 2017); StatPearls, Oxygen Delivery Systems (NCBI Bookshelf).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
