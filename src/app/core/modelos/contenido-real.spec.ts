@@ -1105,3 +1105,19 @@ describe('Patologías: pediatría (AMBO-186)', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'pat-suh'))).toContain('notificación obligatoria');
   });
 });
+
+describe('Patologías: neonatología (AMBO-187)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-prematurez', 'pat-sdr', 'pat-ictericia-neonatal', 'pat-sepsis-neonatal', 'pat-hipoglucemia-neonatal'];
+
+  it('trae prematurez, SDR, ictericia, sepsis e hipoglucemia en Neonatología', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Neonatología');
+  });
+
+  it('cada una tiene las cuatro secciones y aclara que las cantidades se indican según el peso', () => {
+    for (const f of fichas.filter((x) => ids.includes(x.id))) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+      expect(f.avisos[0].texto).toContain('según el peso');
+    }
+  });
+});
