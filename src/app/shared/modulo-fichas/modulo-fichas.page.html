@@ -1,0 +1,17 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="volverA()" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ titulo() }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (aviso()) {
+    <div class="ion-padding-horizontal ion-padding-top">
+      <app-aviso nivel="info">{{ aviso() }}</app-aviso>
+    </div>
+  }
+  <app-lista-fichas [paquete]="paquete()" [categorias]="categorias()"></app-lista-fichas>
+</ion-content>
