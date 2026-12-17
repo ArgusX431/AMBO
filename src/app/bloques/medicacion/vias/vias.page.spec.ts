@@ -24,5 +24,6 @@ describe('ViasPage (AMBO-128)', () => {
     const pantalla = fixture.nativeElement as HTMLElement;
     expect(pantalla.querySelector('app-aviso')?.textContent).toContain('Sin dosis');
     expect(pantalla.textContent).toContain('Vía intramuscular');
+    expect(pantalla.querySelectorAll('app-ilustracion-via svg').length).toBe(2);
   });
 });
