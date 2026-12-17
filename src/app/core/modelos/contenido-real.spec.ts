@@ -803,3 +803,11 @@ describe('Regla de pupilas (AMBO-146)', () => {
     expect(JSON.stringify(politica)).toContain('calibración de la pantalla');
   });
 });
+
+describe('Escala de corrección cargada por el usuario (AMBO-125)', () => {
+  it('la política de privacidad menciona que se guarda la escala que cargues', () => {
+    const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
+    expect(JSON.stringify(politica)).toContain('escala de corrección de insulina que cargues');
+    expect(politica.version).toBeGreaterThanOrEqual(5);
+  });
+});

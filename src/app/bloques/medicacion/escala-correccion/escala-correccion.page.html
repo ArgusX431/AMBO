@@ -1,0 +1,58 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/medicacion" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Escala de corrección</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-aviso nivel="critico">{{ aviso }}</app-aviso>
+  <p class="descripcion">
+    Copiá la escala tal como te la indicaron: rango de glucemia en mg/dL y unidades de insulina. Se guarda solo en tu
+    teléfono y no lleva datos del paciente. La última fila puede quedar sin "hasta" (quiere decir "o más").
+  </p>
+
+  <div class="tabla" role="table" aria-label="Escala de corrección">
+    <div class="encabezado" role="row">
+      <span role="columnheader">Desde (mg/dL)</span>
+      <span role="columnheader">Hasta (mg/dL)</span>
+      <span role="columnheader">Unidades</span>
+      <span></span>
+    </div>
+    @for (f of borrador(); track $index; let i = $index) {
+      <div class="fila" role="row">
+        <ion-input type="number" inputmode="decimal" [attr.aria-label]="'Desde, fila ' + (i + 1)" [value]="f.desde"
+          (ionInput)="alCambiar(i, 'desde', $event)"></ion-input>
+        <ion-input type="number" inputmode="decimal" [attr.aria-label]="'Hasta, fila ' + (i + 1)" [value]="f.hasta"
+          placeholder="o más" (ionInput)="alCambiar(i, 'hasta', $event)"></ion-input>
+        <ion-input type="number" inputmode="decimal" [attr.aria-label]="'Unidades, fila ' + (i + 1)" [value]="f.unidades"
+          (ionInput)="alCambiar(i, 'unidades', $event)"></ion-input>
+        <ion-button fill="clear" color="danger" class="quitar" [attr.aria-label]="'Quitar fila ' + (i + 1)" (click)="quitarFila(i)">✕</ion-button>
+      </div>
+    } @empty {
+      <p class="vacio">Todavía no cargaste ninguna escala.</p>
+    }
+  </div>
+
+  <ion-button class="agregar-fila" fill="outline" expand="block" (click)="agregarFila()">Agregar fila</ion-button>
+
+  @if (errores().length) {
+    <ul class="errores" role="alert">
+      @for (e of errores(); track $index) {
+        <li>{{ e }}</li>
+      }
+    </ul>
+  }
+  @if (guardado()) {
+    <p class="ok" role="status">Escala guardada en tu teléfono.</p>
+  }
+
+  <div class="botones">
+    <ion-button class="guardar-escala" (click)="guardar()">Guardar</ion-button>
+    @if (escala.filas().length || borrador().length) {
+      <ion-button class="borrar-escala" fill="clear" color="danger" (click)="borrarTodo()">Borrar todo</ion-button>
+    }
+  </div>
+</ion-content>

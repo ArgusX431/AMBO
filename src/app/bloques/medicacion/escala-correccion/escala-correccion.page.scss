@@ -1,0 +1,10 @@
+.descripcion { color: var(--ion-color-medium-shade); }
+.tabla { margin: 12px 0; }
+.encabezado, .fila { display: grid; grid-template-columns: 1fr 1fr 1fr 40px; gap: 8px; align-items: center; }
+.encabezado { font-size: 0.8rem; font-weight: 600; color: var(--ion-color-medium-shade); }
+.fila ion-input { border: 1px solid var(--ion-color-light-shade, #d7d8da); border-radius: 6px; --padding-start: 8px; }
+.fila { margin: 6px 0; }
+.vacio { color: var(--ion-color-medium); }
+.errores { color: var(--ion-color-danger); padding-left: 18px; }
+.ok { color: var(--ion-color-success-shade, #2e7d32); font-weight: 600; }
+.botones { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }

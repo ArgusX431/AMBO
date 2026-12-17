@@ -25,4 +25,11 @@ describe('MedicacionPage', () => {
     expect(enlace.textContent).toContain('Vademécum');
     expect(enlace.getAttribute('routerLink') ?? enlace.getAttribute('ng-reflect-router-link') ?? '/medicacion/vademecum').toContain('vademecum');
   });
+
+  it('tiene el acceso a la escala de corrección (AMBO-125)', () => {
+    const fixture = TestBed.createComponent(MedicacionPage);
+    fixture.detectChanges();
+    const enlace = fixture.nativeElement.querySelector('.ir-escala-correccion') as HTMLElement;
+    expect(enlace.textContent).toContain('Escala de corrección');
+  });
 });
