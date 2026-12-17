@@ -1164,3 +1164,21 @@ describe('Patologías: cirugía y trauma (AMBO-189)', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'pat-politrauma'))).toContain('ABCDE');
   });
 });
+
+describe('Patologías: salud mental (AMBO-190)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-ansiedad', 'pat-abstinencia-oh', 'pat-delirium', 'pat-consumo-problematico'];
+  const salud = () => fichas.filter((x) => ids.includes(x.id));
+
+  it('trae ansiedad, abstinencia alcohólica, delirium y consumo problemático en Salud mental', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Salud mental');
+  });
+
+  it('cada una tiene las cuatro secciones, cita la Ley 26.657 y recuerda el trato digno', () => {
+    for (const f of salud()) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+      expect(f.fuente).toContain('26.657');
+      expect(f.avisos[0].texto).toContain('trato digno');
+    }
+  });
+});

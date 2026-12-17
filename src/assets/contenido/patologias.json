@@ -3166,6 +3166,309 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-ansiedad",
+      "modulo": "patologias",
+      "titulo": "Crisis de ansiedad",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "ansiedad",
+        "crisis de angustia",
+        "ataque de pánico",
+        "angustia",
+        "trastorno de ansiedad"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. La persona tiene derecho a un trato digno, sin discriminación, a recibir información y a participar de las decisiones sobre su atención (Ley 26.657)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Miedo o malestar intenso que aparece de golpe y llega al máximo en minutos.",
+            "Puede presentarse sola o en el contexto de una enfermedad, una internación o una situación difícil.",
+            "Antes de atribuir los síntomas a la ansiedad hay que descartar causas físicas (cardíacas, respiratorias, hipoglucemia, abstinencia)."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Palpitaciones, falta de aire, opresión en el pecho, temblor, sudor, mareo, hormigueo en manos o boca.",
+            "Sensación de perder el control o de muerte inminente.",
+            "Respiración rápida que empeora los síntomas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar signos vitales y glucemia para descartar otras causas, según el protocolo.",
+            "Acompañar, con voz tranquila y frases cortas; ambiente con pocos estímulos.",
+            "Guiar la respiración lenta (inspirar por la nariz y soltar el aire despacio).",
+            "Validar lo que siente sin minimizarlo y explicar lo que está pasando.",
+            "Administrar la medicación indicada si corresponde y registrar la evolución.",
+            "Si la persona expresa ideas de hacerse daño o de dañar a otros, no dejarla sola, retirar objetos de riesgo del entorno y avisar enseguida al equipo de salud mental."
+          ],
+          "irA": [
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor de pecho, falta de aire que no mejora o síntomas que no ceden.",
+            "Ideas de hacerse daño o de dañar a otros.",
+            "Confusión o alteración de la conciencia."
+          ]
+        }
+      ],
+      "fuente": "Ley 26.657 de Salud Mental (2010) y su Decreto reglamentario 603/2013; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-abstinencia-oh",
+      "modulo": "patologias",
+      "titulo": "Abstinencia alcohólica",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "abstinencia alcohólica",
+        "síndrome de abstinencia",
+        "delirium tremens",
+        "alcoholismo",
+        "consumo de alcohol",
+        "Wernicke"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. La persona tiene derecho a un trato digno, sin discriminación, a recibir información y a participar de las decisiones sobre su atención (Ley 26.657)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "La abstinencia alcohólica puede ser grave (convulsiones, delirium tremens). En una persona con consumo de alcohol internada, preguntar por el último consumo y vigilar los síntomas desde el ingreso."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Síntomas que aparecen al disminuir o suspender el alcohol en una persona con consumo intenso y prolongado.",
+            "Suelen empezar entre horas y un par de días después del último consumo.",
+            "Formas graves: convulsiones y delirium tremens. También hay riesgo de encefalopatía de Wernicke por falta de tiamina."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Temblor, sudor, ansiedad, insomnio, náuseas, taquicardia, presión alta.",
+            "Alucinaciones (sobre todo visuales).",
+            "Delirium tremens: confusión, agitación, fiebre, desorientación.",
+            "Wernicke: confusión, marcha inestable, alteraciones en los movimientos de los ojos."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Preguntar sin juzgar por la cantidad y el último consumo; registrar.",
+            "Controlar signos vitales, conciencia y síntomas con la escala o el protocolo de tu institución.",
+            "Ambiente tranquilo, iluminado, orientar a la persona; prevenir caídas.",
+            "Administrar la tiamina indicada antes de la glucosa, según protocolo, y la medicación indicada para la abstinencia.",
+            "Hidratación y nutrición; controlar glucemia y electrolitos indicados.",
+            "Ofrecer acompañamiento e información sobre tratamiento del consumo.",
+            "Si la persona expresa ideas de hacerse daño o de dañar a otros, no dejarla sola, retirar objetos de riesgo del entorno y avisar enseguida al equipo de salud mental."
+          ],
+          "irA": [
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Convulsión.",
+            "Confusión, agitación o alucinaciones.",
+            "Fiebre, taquicardia o presión que aumentan.",
+            "Marcha inestable o alteración de los movimientos de los ojos."
+          ]
+        }
+      ],
+      "fuente": "Ley 26.657 de Salud Mental (2010) y su Decreto reglamentario 603/2013; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-delirium",
+      "modulo": "patologias",
+      "titulo": "Delirium (síndrome confusional agudo)",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "delirium",
+        "síndrome confusional agudo",
+        "confusión aguda",
+        "delirio",
+        "excitación psicomotriz"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. La persona tiene derecho a un trato digno, sin discriminación, a recibir información y a participar de las decisiones sobre su atención (Ley 26.657)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "El delirium es una urgencia médica, no un problema de conducta: siempre hay una causa física que buscar."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Alteración aguda y fluctuante de la atención y la conciencia, causada por un problema médico (infección, deshidratación, medicamentos, dolor, retención urinaria, abstinencia, falta de oxígeno, etc.).",
+            "Muy frecuente en personas mayores internadas, en cuidados intensivos y después de una cirugía.",
+            "Puede ser hiperactivo (agitación) o hipoactivo (somnolencia, apatía, el que más pasa desapercibido)."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Aparece en horas o días y cambia a lo largo del día (suele empeorar a la tarde y a la noche).",
+            "Le cuesta prestar atención, está desorientado, habla de forma desorganizada.",
+            "Agitación o, al revés, muy quieto y somnoliento.",
+            "Alteración del sueño, alucinaciones."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Detectar el cambio respecto de cómo estaba antes y avisar: puede ser el primer signo de una complicación.",
+            "Buscar causas que enfermería detecta: dolor, retención urinaria, constipación, fiebre, hipoxemia, hipoglucemia.",
+            "Orientar con frecuencia (reloj, calendario, presentarse), anteojos y audífonos puestos, luz de día y oscuridad de noche.",
+            "Favorecer la presencia de la familia y el sueño nocturno.",
+            "Evitar las sujeciones físicas; si se usan, solo con indicación y según el protocolo y la ley.",
+            "Prevenir caídas y retiro de dispositivos."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Sondaje vesical (paso a paso)",
+              "ruta": "/checklist/proc-sondaje-vesical"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquier cambio agudo en la atención o la conciencia.",
+            "Agitación con riesgo para la persona o para otros.",
+            "Somnolencia que aumenta."
+          ]
+        }
+      ],
+      "fuente": "Ley 26.657 de Salud Mental (2010) y su Decreto reglamentario 603/2013; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-consumo-problematico",
+      "modulo": "patologias",
+      "titulo": "Consumo problemático de sustancias",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "consumo problemático",
+        "adicciones",
+        "drogas",
+        "sustancias psicoactivas",
+        "alcohol",
+        "intoxicación",
+        "IACOP"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. La persona tiene derecho a un trato digno, sin discriminación, a recibir información y a participar de las decisiones sobre su atención (Ley 26.657)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Uso de alcohol, tabaco, medicamentos u otras sustancias que afecta la salud física o mental, las relaciones, el trabajo o el estudio.",
+            "La ley argentina lo aborda como un problema de salud mental: la persona tiene los mismos derechos que cualquier usuario del sistema de salud.",
+            "No se define solo por la sustancia o la cantidad, sino por el daño que produce."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Cambios de conducta, abandono de actividades, problemas para dejar o controlar el consumo.",
+            "Intoxicación: depende de la sustancia (somnolencia o excitación, pupilas alteradas, cambios en la respiración, la frecuencia y la presión).",
+            "Abstinencia cuando se suspende."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Preguntar sin juzgar, en un lugar privado, y respetar la confidencialidad.",
+            "Ante intoxicación: vía aérea, respiración y conciencia primero; controlar signos vitales y avisar.",
+            "Vigilar signos de abstinencia durante la internación.",
+            "Ofrecer información y facilitar el contacto con los dispositivos de tratamiento.",
+            "Evitar el estigma en el trato y en los registros (por ejemplo, \"persona con consumo problemático\" en lugar de \"adicto\").",
+            "Si la persona expresa ideas de hacerse daño o de dañar a otros, no dejarla sola, retirar objetos de riesgo del entorno y avisar enseguida al equipo de salud mental."
+          ],
+          "irA": [
+            {
+              "texto": "Abstinencia alcohólica",
+              "ruta": "/ficha/patologias/pat-abstinencia-oh"
+            },
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Naloxona",
+              "ruta": "/ficha/vademecum/vad-naloxona"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Respiración lenta o superficial, somnolencia profunda.",
+            "Agitación, convulsión, dolor de pecho o fiebre alta.",
+            "Ideas de hacerse daño o de dañar a otros."
+          ]
+        }
+      ],
+      "fuente": "Ley 26.657 de Salud Mental (2010) y su Decreto reglamentario 603/2013; Ley 26.934, Plan Integral para el Abordaje de los Consumos Problemáticos (IACOP); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
