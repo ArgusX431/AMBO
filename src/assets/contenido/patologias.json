@@ -1,5 +1,533 @@
 {
   "modulo": "patologias",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "pat-hta",
+      "modulo": "patologias",
+      "titulo": "Hipertensión arterial (HTA)",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "HTA",
+        "presión alta",
+        "hipertensión",
+        "crisis hipertensiva",
+        "emergencia hipertensiva"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Presión arterial elevada en forma sostenida. Suele no dar síntomas y por eso se la llama \"asesina silenciosa\".",
+            "Con el tiempo daña corazón, cerebro, riñón, ojos y arterias.",
+            "El diagnóstico se hace con varias mediciones bien tomadas, no con un solo valor alto."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Muchas veces sin síntomas.",
+            "Puede haber dolor de cabeza en la nuca, mareos, zumbidos o visión borrosa.",
+            "Urgencia: presión muy alta sin daño de órganos. Emergencia: presión muy alta con daño agudo (dolor de pecho, falta de aire, déficit neurológico, confusión, visión alterada)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Tomar la presión con la técnica correcta: paciente sentado y en reposo unos minutos, brazo apoyado a la altura del corazón, manguito del tamaño adecuado, sin hablar.",
+            "Si el valor es alto, repetir y registrar ambos; informar según el protocolo.",
+            "Controlar la medicación antihipertensiva indicada y los efectos como mareos al pararse.",
+            "Educar: dieta con poca sal, actividad física, dejar de fumar, tomar la medicación aunque no haya síntomas."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Presión muy alta con dolor de pecho, falta de aire, confusión, debilidad de un lado del cuerpo, dificultad para hablar o visión alterada.",
+            "Cefalea intensa y repentina."
+          ],
+          "irA": [
+            {
+              "texto": "Evaluación neurológica (signos de ACV)",
+              "ruta": "/ficha/neurologica/neuro-acv"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía de Práctica Clínica Nacional sobre Prevención, Diagnóstico y Tratamiento de la Hipertensión Arterial (HTA), 2019; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-diabetes",
+      "modulo": "patologias",
+      "titulo": "Diabetes y sus descompensaciones",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "diabetes",
+        "DBT",
+        "DM",
+        "hipoglucemia",
+        "hiperglucemia",
+        "cetoacidosis",
+        "CAD",
+        "estado hiperosmolar"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Hipoglucemia con paciente que no puede tragar o está inconsciente: no dar nada por boca, pedir ayuda y seguir el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Enfermedad en la que la glucosa en sangre queda alta porque falta insulina o el cuerpo no la usa bien.",
+            "Tipo 1: el cuerpo no produce insulina. Tipo 2: la más frecuente, ligada a sobrepeso, sedentarismo y herencia.",
+            "Las descompensaciones agudas son la hipoglucemia, la cetoacidosis diabética y el estado hiperglucémico hiperosmolar."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Hipoglucemia: sudor frío, temblor, palpitaciones, hambre, confusión, conducta rara; puede llegar a convulsión o coma. Aparece rápido.",
+            "Cetoacidosis (más en tipo 1): sed, mucha orina, náuseas, vómitos, dolor abdominal, respiración profunda y rápida, aliento a frutas, somnolencia.",
+            "Estado hiperosmolar (más en tipo 2, personas mayores): deshidratación marcada y alteración de la conciencia; se instala en días."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia capilar en los horarios indicados y ante cualquier síntoma.",
+            "Ante sospecha de hipoglucemia, medir y actuar según el protocolo sin demorar.",
+            "Administrar la insulina indicada con la técnica correcta y controlar la ingesta: si no come, avisar antes de aplicar.",
+            "Controlar hidratación, diuresis y conciencia en las descompensaciones; balance hídrico.",
+            "Cuidar los pies: revisar, secar entre los dedos, calzado adecuado.",
+            "Educar en el reconocimiento de la hipoglucemia y el automonitoreo."
+          ],
+          "irA": [
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Hipoglucemia: qué hacer",
+              "ruta": "/ficha/medicacion/ins-hipoglucemia"
+            },
+            {
+              "texto": "Tipos de insulina",
+              "ruta": "/tabla/insulinas-tipos"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Hipoglucemia que no mejora o con alteración de la conciencia.",
+            "Glucemias muy altas repetidas, vómitos, respiración rápida y profunda o somnolencia.",
+            "Herida o lesión nueva en el pie."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía de Práctica Clínica Nacional sobre Prevención, Diagnóstico y Tratamiento de la Diabetes Mellitus Tipo 2 (DM2), 2019; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-ic",
+      "modulo": "patologias",
+      "titulo": "Insuficiencia cardíaca",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "IC",
+        "insuficiencia cardíaca",
+        "ICC",
+        "edema agudo de pulmón",
+        "EAP",
+        "falla cardíaca"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "El corazón no bombea o no se llena bien, y no alcanza a cubrir lo que el cuerpo necesita.",
+            "Se acumula líquido en los pulmones y en el resto del cuerpo.",
+            "Puede descompensarse por no tomar la medicación, exceso de sal o líquidos, infecciones, arritmias o un infarto."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Falta de aire al esfuerzo, que con el tiempo aparece en reposo o al acostarse (necesita varias almohadas).",
+            "Despertarse ahogado de noche.",
+            "Hinchazón de piernas y aumento de peso rápido por retención de líquidos.",
+            "Cansancio, tos, rales al auscultar.",
+            "Edema agudo de pulmón: falta de aire intensa, ansiedad, sudor, espuma rosada."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Posición semisentada o sentada con las piernas colgando si le falta el aire.",
+            "Controlar signos vitales, saturación y la oxigenoterapia indicada.",
+            "Pesar todos los días a la misma hora, en ayunas y con la misma balanza.",
+            "Balance hídrico estricto y la restricción de líquidos y sal indicada.",
+            "Controlar la diuresis después de los diuréticos y los signos de deshidratación o de potasio alterado.",
+            "Educar: pesarse en casa, poca sal, reconocer los signos de alarma."
+          ],
+          "irA": [
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            },
+            {
+              "texto": "Oxigenoterapia (paso a paso)",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Falta de aire que empeora, saturación que baja o espuma rosada.",
+            "Aumento de peso rápido de un día a otro.",
+            "Dolor de pecho, palpitaciones o desmayo.",
+            "Diuresis que cae mucho."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-epoc",
+      "modulo": "patologias",
+      "titulo": "EPOC",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "EPOC",
+        "enfermedad pulmonar obstructiva crónica",
+        "bronquitis crónica",
+        "enfisema",
+        "exacerbación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "En la EPOC el oxígeno se da con el objetivo de saturación que indique el médico: más oxígeno no siempre es mejor."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Enfermedad crónica de los pulmones que obstruye el paso del aire y no se revierte del todo.",
+            "La causa principal es el tabaco; también el humo de leña o biomasa y la exposición laboral.",
+            "Avanza con el tiempo y tiene exacerbaciones, muchas veces por infecciones."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Falta de aire al esfuerzo que va progresando.",
+            "Tos crónica con expectoración, sobre todo a la mañana.",
+            "Exacerbación: más falta de aire, más tos, esputo que cambia de color o cantidad.",
+            "En casos avanzados: tórax en tonel, labios fruncidos al espirar, uso de músculos accesorios."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Posición sentada o semisentada, inclinado hacia adelante si le ayuda.",
+            "Oxígeno con el dispositivo y el objetivo de saturación indicados; vigilar somnolencia.",
+            "Controlar la técnica de los inhaladores y las nebulizaciones indicadas.",
+            "Enseñar respiración con labios fruncidos y a toser en forma efectiva.",
+            "Hidratación adecuada si no hay restricción, para fluidificar secreciones.",
+            "Apoyar la cesación tabáquica y las vacunas indicadas."
+          ],
+          "irA": [
+            {
+              "texto": "Oxigenoterapia (paso a paso)",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Dispositivos de oxigenoterapia",
+              "ruta": "/tabla/oxigenoterapia-dispositivos"
+            },
+            {
+              "texto": "Nebulización (paso a paso)",
+              "ruta": "/checklist/proc-nebulizacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Falta de aire en reposo que no mejora.",
+            "Somnolencia, confusión o dolor de cabeza con el oxígeno (puede estar reteniendo dióxido de carbono).",
+            "Labios o uñas azulados.",
+            "Fiebre o esputo purulento."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía de Práctica Clínica Nacional de Diagnóstico y Tratamiento de la Enfermedad Pulmonar Obstructiva Crónica (EPOC); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-asma",
+      "modulo": "patologias",
+      "titulo": "Asma y crisis asmática",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "asma",
+        "crisis asmática",
+        "broncoespasmo",
+        "sibilancias"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Inflamación crónica de los bronquios que hace que se cierren ante distintos estímulos.",
+            "Los desencadenantes más comunes son infecciones, alérgenos, humo, frío y ejercicio.",
+            "Entre crisis la persona puede estar sin síntomas."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Falta de aire, silbidos al respirar (sibilancias), tos (a veces de noche) y opresión en el pecho.",
+            "Crisis grave: no puede hablar frases completas, usa músculos del cuello, está agitado o somnoliento, saturación baja.",
+            "Tórax silencioso (casi no se escucha entrada de aire): es un signo de gravedad, no de mejoría."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Posición sentada, ambiente tranquilo y sin desencadenantes.",
+            "Oxígeno según indicación, controlar saturación y frecuencia respiratoria.",
+            "Administrar los broncodilatadores indicados (inhalador con aerocámara o nebulización) y reevaluar.",
+            "Controlar la técnica del inhalador y enseñar el uso de la aerocámara.",
+            "Educar sobre desencadenantes y el plan de acción ante una crisis."
+          ],
+          "irA": [
+            {
+              "texto": "Nebulización (paso a paso)",
+              "ruta": "/checklist/proc-nebulizacion"
+            },
+            {
+              "texto": "Salbutamol",
+              "ruta": "/ficha/vademecum/vad-salbutamol"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "No puede hablar, está somnoliento o confuso.",
+            "Saturación que baja o labios azulados.",
+            "No mejora después del broncodilatador.",
+            "Tórax silencioso."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía de Práctica Clínica Nacional del Tratamiento del Asma Leve en personas adultas, 2022; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-neumonia",
+      "modulo": "patologias",
+      "titulo": "Neumonía",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "neumonía",
+        "NAC",
+        "neumonía aguda de la comunidad",
+        "infección respiratoria baja",
+        "neumonía intrahospitalaria"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección del pulmón, en general por bacterias o virus.",
+            "Puede adquirirse en la comunidad o durante una internación (más grave).",
+            "Más riesgo en personas mayores, con enfermedades crónicas, inmunosuprimidas o con trastornos de la deglución."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Fiebre, escalofríos, tos con expectoración, dolor en el pecho al respirar y falta de aire.",
+            "En personas mayores puede presentarse solo con confusión, caídas o decaimiento, sin fiebre.",
+            "Respiración rápida, saturación baja y crepitantes al auscultar."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar signos vitales, saturación y conciencia; registrar la evolución.",
+            "Oxígeno según indicación; cabecera elevada.",
+            "Tomar los cultivos indicados antes del primer antibiótico, si el protocolo lo pide, y no demorar el antibiótico.",
+            "Ayudar a movilizar secreciones: hidratación, tos efectiva, cambios de posición, aspiración solo si hace falta.",
+            "Prevenir la neumonía aspirativa: cabecera elevada y control de la deglución antes de dar de comer.",
+            "Aislamiento respiratorio si el germen lo requiere."
+          ],
+          "irA": [
+            {
+              "texto": "Hemocultivos",
+              "ruta": "/ficha/laboratorio/muestra-hemocultivos"
+            },
+            {
+              "texto": "Oxigenoterapia (paso a paso)",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Aspiración de secreciones (paso a paso)",
+              "ruta": "/checklist/proc-aspiracion"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Saturación que baja o respiración cada vez más rápida.",
+            "Confusión nueva, hipotensión o taquicardia (posible sepsis).",
+            "Fiebre que no cede con el tratamiento."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-sca",
+      "modulo": "patologias",
+      "titulo": "Síndrome coronario agudo (SCA)",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "SCA",
+        "infarto",
+        "IAM",
+        "angina",
+        "dolor precordial",
+        "dolor de pecho",
+        "síndrome coronario"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Dolor de pecho de posible origen cardíaco: avisar enseguida, ECG lo antes posible y tener el carro de paro cerca. El tiempo hasta reperfundir salva músculo cardíaco."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Falta de llegada de sangre al músculo del corazón por obstrucción de una arteria coronaria.",
+            "Incluye la angina inestable y el infarto agudo de miocardio, con o sin elevación del ST en el ECG."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Dolor u opresión en el pecho, que puede ir al brazo izquierdo, cuello, mandíbula o espalda, y dura más de unos minutos.",
+            "Sudor frío, náuseas, falta de aire, sensación de muerte.",
+            "En mujeres, personas mayores y con diabetes puede presentarse distinto: cansancio, falta de aire o malestar sin dolor típico."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Reposo, avisar enseguida y hacer el ECG lo antes posible según el protocolo.",
+            "Monitoreo cardíaco, signos vitales y saturación; oxígeno solo si la saturación está baja o lo indican.",
+            "Acceso venoso y muestras de laboratorio indicadas.",
+            "Valorar el dolor con una escala y registrar su evolución.",
+            "Administrar la medicación indicada y controlar presión y frecuencia antes y después.",
+            "Tener el carro de paro y el desfibrilador cerca; acompañar y tranquilizar."
+          ],
+          "irA": [
+            {
+              "texto": "Carro de paro (lista)",
+              "ruta": "/checklist/carro-de-paro"
+            },
+            {
+              "texto": "Escala del dolor (EVA)",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "RCP",
+              "ruta": "/rcp"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor que vuelve o aumenta.",
+            "Arritmias en el monitor, hipotensión o pérdida de conciencia.",
+            "Falta de aire nueva o saturación que baja."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guía de práctica clínica Nacional para la reperfusión del infarto agudo de miocardio; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
 }
