@@ -862,3 +862,16 @@ describe('Vías de administración: módulo (AMBO-128)', () => {
     for (const t of ['Ventroglúteo', '90°', 'Volúmenes']) expect(im).toContain(t);
   });
 });
+
+describe('Vías de administración: contenido (AMBO-130)', () => {
+  const fichas = (vias as unknown as PaqueteContenido).fichas;
+
+  it('cubre IM, SC, ID, EV y oral/sublingual', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['via-im', 'via-sc', 'via-id', 'via-ev', 'via-oral-sl']);
+  });
+
+  it('cada vía dice su ángulo cuando es inyectable', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'via-sc'))).toContain('45° a 90°');
+    expect(JSON.stringify(fichas.find((f) => f.id === 'via-id'))).toContain('10° a 15°');
+  });
+});

@@ -70,6 +70,234 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "via-sc",
+      "modulo": "medicacion",
+      "titulo": "Vía subcutánea (SC)",
+      "categoria": "Vías de administración",
+      "sinonimos": [
+        "SC",
+        "subcutánea",
+        "hipodermis",
+        "insulina",
+        "heparina",
+        "enoxaparina"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Seguí el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Sitios",
+          "puntos": [
+            "Abdomen, a unos 5 cm alrededor del ombligo.",
+            "Cara externa del brazo, en la parte de atrás.",
+            "Cara anterior y lateral del muslo.",
+            "Zona alta de los glúteos.",
+            "Rotar los sitios para evitar endurecimientos (lipodistrofia)."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Formar un pliegue (pellizco) si hace falta para no llegar al músculo.",
+            "Ángulo de 45° a 90° según el largo de la aguja y el tejido del paciente; con agujas cortas de insulina, en general 90°.",
+            "Inyectar despacio y esperar unos segundos antes de retirar la aguja.",
+            "No aspirar ni masajear (sobre todo con heparinas, para evitar hematomas)."
+          ]
+        },
+        {
+          "titulo": "Volumen orientativo",
+          "puntos": [
+            "En general, hasta 1 a 1,5 mL por sitio en adultos."
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Las jeringas prellenadas de heparina de bajo peso molecular suelen traer una burbuja que no se saca.",
+            "Insulina: confirmar tipo, concentración y jeringa o lapicera correctas; es un medicamento de alto riesgo."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier), capítulo de administración de medicamentos; OMS, WHO best practices for injections and related procedures toolkit (2010).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "via-id",
+      "modulo": "medicacion",
+      "titulo": "Vía intradérmica (ID)",
+      "categoria": "Vías de administración",
+      "sinonimos": [
+        "ID",
+        "intradérmica",
+        "PPD",
+        "tuberculina",
+        "Mantoux",
+        "prueba de alergia"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Pruebas diagnósticas (por ejemplo, la tuberculina o PPD) y pruebas de alergia.",
+            "Algunas vacunas, como la BCG."
+          ]
+        },
+        {
+          "titulo": "Sitios",
+          "puntos": [
+            "Cara anterior del antebrazo, en el tercio medio, sin vello ni lesiones.",
+            "Para la BCG, la región deltoidea del brazo derecho, según el calendario."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Estirar la piel y entrar con el bisel hacia arriba, casi paralelo a la piel (ángulo de 10° a 15°).",
+            "Inyectar despacio un volumen muy chico (en general 0,1 mL): se forma un habón (una ampollita blanquecina).",
+            "Retirar sin masajear ni tapar; marcar la zona si hay que leer el resultado después."
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Si no se forma el habón, quedó muy profunda.",
+            "La lectura de la PPD se hace a las 48 a 72 horas, midiendo la induración (no el enrojecimiento)."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier), capítulo de administración de medicamentos; OMS, WHO best practices for injections and related procedures toolkit (2010).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "via-ev",
+      "modulo": "medicacion",
+      "titulo": "Vía endovenosa periférica (EV)",
+      "categoria": "Vías de administración",
+      "sinonimos": [
+        "EV",
+        "IV",
+        "endovenosa",
+        "intravenosa",
+        "bolo",
+        "goteo",
+        "infusión",
+        "flebitis",
+        "infiltración"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Seguí el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Formas de administrar",
+          "puntos": [
+            "Bolo directo: en pocos segundos o minutos, por la vía o la llave, según el medicamento.",
+            "Infusión intermitente: diluido en un volumen pequeño, en un tiempo indicado.",
+            "Infusión continua: con goteo o bomba, a un ritmo indicado."
+          ]
+        },
+        {
+          "titulo": "Antes de cada uso",
+          "puntos": [
+            "Comprobar que la vía esté permeable: lavar con solución fisiológica sin dolor ni hinchazón.",
+            "Desinfectar el conector antes de cada acceso.",
+            "Verificar compatibilidad entre medicamentos que pasan por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados del acceso",
+          "puntos": [
+            "Valorar el sitio en cada turno: dolor, enrojecimiento, calor, hinchazón, cordón palpable.",
+            "Apósito limpio, seco e íntegro, rotulado con la fecha.",
+            "Retirar la vía si ya no se necesita."
+          ]
+        },
+        {
+          "titulo": "Complicaciones",
+          "puntos": [
+            "Flebitis: dolor, enrojecimiento y cordón en el trayecto de la vena. Suspender, retirar y avisar.",
+            "Infiltración o extravasación: hinchazón, frialdad o dolor en el sitio. Suspender enseguida; con medicamentos irritantes, avisar y seguir el protocolo de extravasación.",
+            "Infección: secreción o fiebre sin otra causa."
+          ]
+        },
+        {
+          "titulo": "Para colocarla",
+          "puntos": [
+            "Ver el procedimiento de canalización venosa periférica y su bandeja en Procedimientos."
+          ]
+        }
+      ],
+      "fuente": "Gorski LA y col., Infusion Therapy Standards of Practice, 9.ª ed., Infusion Nurses Society (2024); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier), capítulo de administración de medicamentos; OMS, WHO best practices for injections and related procedures toolkit (2010).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "via-oral-sl",
+      "modulo": "medicacion",
+      "titulo": "Vía oral y sublingual",
+      "categoria": "Vías de administración",
+      "sinonimos": [
+        "VO",
+        "oral",
+        "sublingual",
+        "SL",
+        "comprimidos",
+        "triturar"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Seguí el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Vía oral",
+          "puntos": [
+            "Paciente despierto, sentado o semisentado, que pueda tragar.",
+            "Con agua, salvo otra indicación.",
+            "No triturar ni partir comprimidos de liberación prolongada, entéricos o con cubierta sin consultar a farmacia.",
+            "Si tiene sonda, preguntar a farmacia qué se puede triturar y lavar la sonda antes y después."
+          ]
+        },
+        {
+          "titulo": "Vía sublingual",
+          "puntos": [
+            "Debajo de la lengua, hasta que se disuelva: no tragar ni masticar.",
+            "Se absorbe rápido; controlar la respuesta (por ejemplo, la presión arterial)."
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Quedarse hasta que lo tome y registrar si no lo tomó o lo vomitó.",
+            "Valorar si hay riesgo de aspiración antes de dar algo por boca."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier), capítulo de administración de medicamentos; OMS, WHO best practices for injections and related procedures toolkit (2010).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
