@@ -1085,3 +1085,23 @@ describe('Patologías: infectología (AMBO-185)', () => {
     for (const f of infecto()) expect(JSON.stringify(f), f.id).toMatch(/precauciones|aislamiento|mosquitero/i);
   });
 });
+
+describe('Patologías: pediatría (AMBO-186)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-bronquiolitis', 'pat-suh', 'pat-deshidratacion', 'pat-convulsion-febril', 'pat-quemaduras-ped', 'pat-intox-co'];
+
+  it('trae bronquiolitis, SUH, deshidratación, convulsión febril, quemaduras e intoxicación por CO en Pediatría', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Pediatría');
+  });
+
+  it('cada una tiene las cuatro secciones y aclara que las cantidades se indican según el peso', () => {
+    for (const f of fichas.filter((x) => ids.includes(x.id))) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+      expect(f.avisos[0].texto).toContain('según el peso');
+    }
+  });
+
+  it('el SUH recuerda la notificación obligatoria', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'pat-suh'))).toContain('notificación obligatoria');
+  });
+});
