@@ -891,3 +891,17 @@ describe('Ostomías y traqueostomía: módulo (AMBO-157)', () => {
     }
   });
 });
+
+describe('Ostomías y traqueostomía: contenido (AMBO-159)', () => {
+  const fichas = (ostomias as unknown as PaqueteContenido).fichas;
+
+  it('cubre ostomía intestinal, traqueostomía, urostomía y gastrostomía', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['ost-intestinal', 'ost-traqueostomia', 'ost-urostomia', 'ost-gastrostomia']);
+  });
+
+  it('la traqueostomía pide material de emergencia a mano y tiene aviso crítico', () => {
+    const tqt = fichas.find((f) => f.id === 'ost-traqueostomia')!;
+    expect(tqt.avisos.some((a) => a.nivel === 'critico')).toBe(true);
+    expect(JSON.stringify(tqt)).toContain('cánula de repuesto');
+  });
+});

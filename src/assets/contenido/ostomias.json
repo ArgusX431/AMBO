@@ -71,6 +71,157 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "ost-traqueostomia",
+      "modulo": "cuidados",
+      "titulo": "Traqueostomía: cuidados",
+      "categoria": "Ostomías y traqueostomía",
+      "sinonimos": [
+        "traqueostomía",
+        "TQT",
+        "cánula",
+        "cánula interna",
+        "cuff",
+        "balón",
+        "decanulación"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "La traqueostomía obstruida o desplazada es una emergencia: pedí ayuda y seguí el algoritmo de emergencia de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Tener siempre a mano",
+          "puntos": [
+            "Una cánula de repuesto del mismo tamaño y otra un número menor.",
+            "Aspirador listo, sondas, oxígeno y bolsa de reanimación.",
+            "Jeringa para el cuff y obturador (guía) de la cánula."
+          ]
+        },
+        {
+          "titulo": "Cuidados del estoma y la cánula",
+          "puntos": [
+            "Limpiar la piel alrededor con solución fisiológica y secar, de adentro hacia afuera.",
+            "Cambiar la gasa o el apósito de la cánula cuando se moja o ensucia.",
+            "Revisar que las cintas de fijación no aprieten: tiene que pasar un dedo.",
+            "Limpiar o cambiar la cánula interna según el protocolo y cuando hay secreciones adheridas."
+          ]
+        },
+        {
+          "titulo": "Vía aérea",
+          "puntos": [
+            "Humidificar el aire que respira (nariz artificial o humidificación), porque la cánula saltea la nariz.",
+            "Aspirar solo cuando hace falta (ver el procedimiento de aspiración de secreciones).",
+            "Si tiene cuff, controlar la presión según el protocolo y no inflarlo de más."
+          ]
+        },
+        {
+          "titulo": "Avisar enseguida si aparece",
+          "puntos": [
+            "Dificultad para respirar, ruidos o saturación que baja: puede estar obstruida (aspirar, retirar y limpiar la cánula interna).",
+            "La cánula se sale (decanulación): pedir ayuda, mantener el estoma abierto, oxígeno, y seguir el protocolo de emergencia.",
+            "Sangrado por la cánula o alrededor.",
+            "Enfisema (crepitación) en el cuello o el pecho."
+          ]
+        }
+      ],
+      "fuente": "NTSP (National Tracheostomy Safety Project, Reino Unido), Emergency tracheostomy management (algoritmos y guía); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "ost-urostomia",
+      "modulo": "cuidados",
+      "titulo": "Urostomía: cuidados",
+      "categoria": "Ostomías y traqueostomía",
+      "sinonimos": [
+        "urostomía",
+        "conducto ileal",
+        "Bricker",
+        "nefrostomía"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Qué tiene de distinto",
+          "puntos": [
+            "Sale orina en forma continua, también con algo de moco: es normal.",
+            "El dispositivo tiene válvula para vaciar y se puede conectar a una bolsa de noche."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Vaciar la bolsa cuando está a un tercio o a la mitad.",
+            "Cambiar el dispositivo cuando sale menos orina (por ejemplo, a la mañana temprano).",
+            "Recortar a la medida del estoma; la orina sobre la piel la irrita rápido.",
+            "Estimular a tomar líquidos si no hay restricción."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Orina con mal olor, turbia o con sangre, fiebre o dolor lumbar.",
+            "Baja marcada de la orina o no sale.",
+            "Estoma pálido, morado o negro, o piel periestomal con heridas o costras."
+          ]
+        }
+      ],
+      "fuente": "WCET, International Ostomy Guideline, 2.ª ed. (2020); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "ost-gastrostomia",
+      "modulo": "cuidados",
+      "titulo": "Gastrostomía: cuidados",
+      "categoria": "Ostomías y traqueostomía",
+      "sinonimos": [
+        "gastrostomía",
+        "GTT",
+        "PEG",
+        "botón gástrico",
+        "sonda de gastrostomía"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Cuidados del sitio",
+          "puntos": [
+            "Limpiar alrededor con agua y jabón o solución fisiológica, y secar bien.",
+            "Mirar la piel: enrojecimiento, pérdida de contenido, granuloma (tejido rojo que crece).",
+            "Comprobar la marca de la sonda en la piel en cada control: no debería cambiar."
+          ]
+        },
+        {
+          "titulo": "Sonda y alimentación",
+          "puntos": [
+            "Lavar la sonda con agua antes y después de cada alimentación o medicación para que no se tape.",
+            "Paciente semisentado durante la alimentación y un rato después.",
+            "Si el protocolo lo indica, girar la sonda y moverla suavemente para que no se adhiera (no en todas las sondas: consultar)."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "La sonda se sale: tapar el orificio con una gasa y avisar enseguida, porque puede cerrarse en pocas horas.",
+            "Dolor al alimentar, pérdida de contenido alrededor o fiebre.",
+            "La sonda se tapa y no se destapa con agua tibia."
+          ]
+        }
+      ],
+      "fuente": "ESPGHAN/ESPEN y otros, consenso sobre cuidados de la gastrostomía; Boullata JI y col., ASPEN Safe Practices for Enteral Nutrition Therapy, JPEN 2017; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
