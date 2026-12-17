@@ -10,3 +10,10 @@
   font-weight: 700;
   vertical-align: middle;
 }
+
+.filtro-categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 0 8px 4px;
+}

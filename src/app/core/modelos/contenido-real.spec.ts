@@ -12,6 +12,8 @@ import neurologica from '../../../assets/contenido/neurologica.json';
 import vias from '../../../assets/contenido/vias.json';
 import ostomias from '../../../assets/contenido/ostomias.json';
 import heridas from '../../../assets/contenido/heridas.json';
+import patologias from '../../../assets/contenido/patologias.json';
+import { SERVICIOS_PATOLOGIAS } from './patologias';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -43,6 +45,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   vias: vias as unknown as PaqueteContenido,
   ostomias: ostomias as unknown as PaqueteContenido,
   heridas: heridas as unknown as PaqueteContenido,
+  patologias: patologias as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -576,7 +579,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1002,5 +1005,13 @@ describe('Enlaces internos de las fichas', () => {
       p.fichas.flatMap((f) => f.cuerpo.flatMap((s) => s.puntos.filter((x) => /\(ver /i.test(x)).map(() => f.id))),
     );
     expect(conVer).toEqual([]);
+  });
+});
+
+describe('Patologías (AMBO-180)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+
+  it('cada ficha está en uno de los 8 servicios del filtro', () => {
+    expect(fichas.filter((f) => !SERVICIOS_PATOLOGIAS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });

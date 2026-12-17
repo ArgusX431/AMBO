@@ -14,9 +14,9 @@ describe('ListaFichasComponent', () => {
     modulo: 'medicacion',
     version: 1,
     fichas: [
-      { id: 'sf', modulo: 'medicacion', titulo: 'Solución fisiológica', sinonimos: ['SF'], avisos: [],
+      { id: 'sf', modulo: 'medicacion', titulo: 'Solución fisiológica', categoria: 'Cristaloides', sinonimos: ['SF'], avisos: [],
         cuerpo: [], fuente: 'Prueba', autor: 'Test', revisor: null, fecha: '2026-11-30', version: 1 },
-      { id: 'clk', modulo: 'medicacion', titulo: 'Cloruro de potasio', sinonimos: ['KCl'], avisos: [], altoRiesgo: true,
+      { id: 'clk', modulo: 'medicacion', titulo: 'Cloruro de potasio', categoria: 'Electrolitos', sinonimos: ['KCl'], avisos: [], altoRiesgo: true,
         cuerpo: [], fuente: 'Prueba', autor: 'Test', revisor: null, fecha: '2026-11-30', version: 1 },
     ],
   };
@@ -86,5 +86,57 @@ describe('ListaFichasComponent', () => {
     const enlaces = fixture.debugElement.queryAll(By.directive(RouterLink));
     const urls = enlaces.map((e) => router.serializeUrl(e.injector.get(RouterLink).urlTree!));
     expect(urls).toEqual(['/ficha/ejemplo/sf', '/ficha/ejemplo/clk']);
+  });
+
+  describe('filtro por categoría (AMBO-180)', () => {
+    function crearConFiltro() {
+      const fixture = TestBed.createComponent(ListaFichasComponent);
+      fixture.componentRef.setInput('paquete', 'ejemplo');
+      fixture.componentRef.setInput('categorias', ['Cristaloides', 'Electrolitos', 'Coloides']);
+      fixture.detectChanges();
+      servidorFalso.expectOne('assets/contenido/ejemplo.json').flush(paquete);
+      fixture.detectChanges();
+      return fixture;
+    }
+    const fichasVisibles = (el: HTMLElement) => el.querySelectorAll('ion-item').length;
+    const chip = (el: HTMLElement, texto: string) =>
+      Array.from(el.querySelectorAll('.categoria-chip')).find((c) => c.textContent?.trim() === texto) as HTMLElement;
+
+    it('sin categorías no muestra el filtro', () => {
+      expect(crear().nativeElement.querySelector('.filtro-categorias')).toBeNull();
+    });
+
+    it('muestra "Todas" y una opción por categoría, aunque todavía no tenga fichas', () => {
+      const el = crearConFiltro().nativeElement as HTMLElement;
+      expect(Array.from(el.querySelectorAll('.categoria-chip')).map((c) => c.textContent?.trim())).toEqual(['Todas', 'Cristaloides', 'Electrolitos', 'Coloides']);
+    });
+
+    it('al elegir una categoría muestra solo sus fichas, y tocarla de nuevo vuelve a todas', () => {
+      const fixture = crearConFiltro();
+      const el = fixture.nativeElement as HTMLElement;
+      chip(el, 'Electrolitos').click();
+      fixture.detectChanges();
+      expect(fichasVisibles(el)).toBe(1);
+      expect(el.textContent).toContain('Cloruro de potasio');
+      chip(el, 'Electrolitos').click();
+      fixture.detectChanges();
+      expect(fichasVisibles(el)).toBe(2);
+    });
+
+    it('avisa cuando la categoría todavía no tiene fichas', () => {
+      const fixture = crearConFiltro();
+      const el = fixture.nativeElement as HTMLElement;
+      chip(el, 'Coloides').click();
+      fixture.detectChanges();
+      expect(el.textContent).toContain('Todavía no hay fichas de Coloides.');
+    });
+
+    it('el filtro y la búsqueda se combinan', () => {
+      const fixture = crearConFiltro();
+      fixture.componentInstance.elegirCategoria('Cristaloides');
+      fixture.componentInstance['texto'].set('kcl');
+      fixture.detectChanges();
+      expect(fichasVisibles(fixture.nativeElement)).toBe(0);
+    });
   });
 });
