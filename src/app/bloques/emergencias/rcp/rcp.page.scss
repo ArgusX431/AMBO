@@ -39,31 +39,89 @@
   text-align: center;
 }
 
-.latido {
-  width: 72px;
-  height: 72px;
-  margin: 8px auto 16px;
-  border-radius: 50%;
-  transition: transform 60ms, background-color 60ms;
-}
-
-.latido.encendido {
-  transform: scale(1.15);
-  background: var(--ion-color-danger);
-}
-
-.latido.apagado {
+.senal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28vh;
+  margin: 8px 0 16px;
+  border-radius: 16px;
   background: var(--ion-color-step-150, #d7d8da);
+  color: #fff;
+}
+
+.senal-texto {
+  font-size: clamp(2.5rem, 14vw, 5rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.senal.andando {
+  background: #7a1010;
+}
+
+.senal.andando.ventilar {
+  background: #8a5a00;
+}
+
+/* Dos animaciones iguales con distinto nombre: al alternar, el destello vuelve a empezar en cada latido. */
+.senal.pulso-a {
+  animation: destello-a 260ms ease-out;
+}
+
+.senal.pulso-b {
+  animation: destello-b 260ms ease-out;
+}
+
+@keyframes destello-a {
+  from {
+    background: var(--ion-color-danger);
+    transform: scale(1.03);
+  }
+}
+
+@keyframes destello-b {
+  from {
+    background: var(--ion-color-danger);
+    transform: scale(1.03);
+  }
+}
+
+.senal.ventilar.pulso-a,
+.senal.ventilar.pulso-b {
+  animation-name: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .latido {
-    transition: none;
+  @keyframes destello-a {
+    from {
+      background: var(--ion-color-danger);
+    }
   }
 
-  .latido.encendido {
-    transform: none;
+  @keyframes destello-b {
+    from {
+      background: var(--ion-color-danger);
+    }
   }
+}
+
+.opciones-senal {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pantalla-encendida {
+  color: var(--ion-color-medium);
+  font-size: 0.9em;
+}
+
+.sin-vibracion,
+.pantalla-apagable {
+  color: var(--ambo-texto-precaucion);
 }
 
 .bpm {

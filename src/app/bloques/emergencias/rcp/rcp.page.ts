@@ -1,4 +1,4 @@
-import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
+import { Component, DestroyRef, computed, effect, inject, signal, untracked } from '@angular/core';
 import {
   IonBackButton,
   IonButton,
@@ -43,6 +43,8 @@ import {
 } from '../../../core/rcp/registro';
 import { DOCUMENT } from '@angular/common';
 import { MetronomoSonidoService, TonoLatido } from '../../../core/servicios/metronomo-sonido.service';
+import { VibracionService } from '../../../core/servicios/vibracion.service';
+import { PantallaEncendidaService } from '../../../core/servicios/pantalla-encendida.service';
 
 /**
  * RCP: escenario (adulto, niño o lactante + reanimadores, en dos toques como máximo), técnica de cada
@@ -99,8 +101,32 @@ export class RcpPage {
   protected readonly cronometro = computed(() => formatearCronometro(this.transcurrido()));
   protected readonly proximoCambio = computed(() => formatearCronometro(faltaParaCambio(this.transcurrido())));
 
+  /** La pantalla no se apaga mientras el metrónomo está andando (AMBO-87). */
+  protected readonly pantalla = inject(PantallaEncendidaService);
+
+  /** Sonido y vibración del metrónomo (AMBO-86). La señal en pantalla está siempre. */
+  readonly sonido = signal(true);
+  readonly vibracion = signal(true);
+  private readonly vibrador = inject(VibracionService);
+  protected readonly puedeVibrar = this.vibrador.disponible;
+  /** Qué se ve en la señal grande: comprimir o ventilar. */
+  protected readonly senal = computed(() => {
+    const ventilar = this.viaAerea() ? this.ventilarAhora() : this.fase().fase === 'ventilaciones';
+    return ventilar ? 'Ventilá' : 'Comprimí';
+  });
+
   constructor() {
+    // Una vibración por latido: corta en las compresiones, más larga en el aviso; nada en la pausa para ventilar.
+    effect(() => {
+      const latido = this.metronomo.latido();
+      untracked(() => {
+        if (latido < 0 || !this.metronomo.funcionando() || !this.vibracion()) return;
+        const tono = this.tonoPara(latido);
+        if (tono !== 'silencio') this.vibrador.vibrar(tono === 'aviso' ? 150 : 40);
+      });
+    });
     inject(DestroyRef).onDestroy(() => {
+      void this.pantalla.liberar();
       this.metronomo.detener();
       this.detenerReloj();
     });
@@ -199,6 +225,15 @@ export class RcpPage {
     return this.registro.cantidad(tipo);
   }
 
+  alternarSonido(): void {
+    this.sonido.set(!this.sonido());
+    this.metronomo.silencio.set(!this.sonido());
+  }
+
+  alternarVibracion(): void {
+    this.vibracion.set(!this.vibracion());
+  }
+
   alternarViaAerea(): void {
     this.viaAerea.set(!this.viaAerea());
     if (this.viaAerea() && this.metronomo.funcionando()) this.anotar('via-aerea');
@@ -207,7 +242,7 @@ export class RcpPage {
     this.inicioCiclo.set(siguiente);
   }
 
-  private tonoPara(indice: number): TonoLatido {
+  protected tonoPara(indice: number): TonoLatido {
     if (this.viaAerea()) {
       return esLatidoDeVentilacion(indice - this.inicioViaAerea(), this.metronomo.bpm(), this.intervaloVentilacion())
         ? 'aviso'
@@ -219,6 +254,7 @@ export class RcpPage {
   alternarMetronomo(): void {
     if (this.metronomo.funcionando()) {
       this.metronomo.detener();
+      void this.pantalla.liberar();
       this.detenerReloj();
       this.anotar('fin');
       return;
@@ -232,7 +268,9 @@ export class RcpPage {
     this.latidosVentilacion = latidosDeVentilacion(this.metronomo.bpm());
     this.inicioCiclo.set(0);
     this.inicioViaAerea.set(0);
+    this.metronomo.silencio.set(!this.sonido());
     this.metronomo.iniciar((indice) => this.tonoPara(indice));
+    void this.pantalla.mantener();
   }
 
   cambiarRitmo(evento: Event): void {

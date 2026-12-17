@@ -1,7 +1,9 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { RcpPage } from './rcp.page';
 import { MetronomoSonidoService } from '../../../core/servicios/metronomo-sonido.service';
+import { VibracionService } from '../../../core/servicios/vibracion.service';
+import { PantallaEncendidaService } from '../../../core/servicios/pantalla-encendida.service';
 
 describe('RcpPage', () => {
   let fixture: ComponentFixture<RcpPage>;
@@ -218,6 +220,93 @@ describe('RcpPage', () => {
       servicio.latido.set(10);
       fixture.detectChanges();
       expect(texto('.contador .instruccion')).toBe('Compresión 11 de 30');
+    });
+  });
+
+  describe('señal visual y vibración (AMBO-86)', () => {
+    afterEach(() => {
+      TestBed.inject(MetronomoSonidoService).detener();
+      vi.restoreAllMocks();
+    });
+
+    it('muestra una señal grande que dice qué hacer: comprimir y después ventilar', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.alternarMetronomo();
+      servicio.latido.set(4);
+      fixture.detectChanges();
+      expect(texto('.senal .senal-texto')).toBe('Comprimí');
+      expect(fixture.nativeElement.querySelector('.senal').classList).toContain('pulso-a');
+      servicio.latido.set(5);
+      fixture.detectChanges();
+      expect(fixture.nativeElement.querySelector('.senal').classList).toContain('pulso-b');
+      servicio.latido.set(30);
+      fixture.detectChanges();
+      expect(texto('.senal .senal-texto')).toBe('Ventilá');
+      expect(fixture.nativeElement.querySelector('.senal').classList).toContain('ventilar');
+    });
+
+    it('con el sonido apagado el metrónomo sigue marcando los latidos', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      pagina.alternarSonido();
+      pagina.alternarMetronomo();
+      fixture.detectChanges();
+      expect(servicio.silencio()).toBe(true);
+      expect(texto('.alternar-sonido')).toBe('Sonido: no');
+      servicio.latido.set(2);
+      fixture.detectChanges();
+      expect(texto('.senal .senal-texto')).toBe('Comprimí');
+      expect(fixture.nativeElement.querySelector('.sin-sonido')).toBeTruthy();
+    });
+
+    it('vibra en cada compresión y no durante la pausa para ventilar', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      const vibrar = vi.spyOn(TestBed.inject(VibracionService), 'vibrar').mockReturnValue(true);
+      pagina.alternarMetronomo();
+      servicio.latido.set(3);
+      fixture.detectChanges();
+      expect(vibrar).toHaveBeenCalledTimes(1);
+      vibrar.mockClear();
+      servicio.latido.set(31); // segundo latido de la pausa de ventilación
+      fixture.detectChanges();
+      expect(vibrar).not.toHaveBeenCalled();
+    });
+
+    it('la vibración se puede apagar', () => {
+      const servicio = TestBed.inject(MetronomoSonidoService);
+      const vibrar = vi.spyOn(TestBed.inject(VibracionService), 'vibrar').mockReturnValue(true);
+      pagina.alternarVibracion();
+      pagina.alternarMetronomo();
+      servicio.latido.set(3);
+      fixture.detectChanges();
+      expect(vibrar).not.toHaveBeenCalled();
+      expect(texto('.alternar-vibracion')).toBe('Vibración: no');
+    });
+  });
+
+  describe('pantalla encendida (AMBO-87)', () => {
+    afterEach(() => {
+      TestBed.inject(MetronomoSonidoService).detener();
+      vi.restoreAllMocks();
+    });
+
+    it('pide mantener la pantalla encendida al iniciar y la libera al detener', () => {
+      const pantalla = TestBed.inject(PantallaEncendidaService);
+      const mantener = vi.spyOn(pantalla, 'mantener').mockResolvedValue(true);
+      const liberar = vi.spyOn(pantalla, 'liberar').mockResolvedValue();
+      pagina.alternarMetronomo();
+      expect(mantener).toHaveBeenCalledTimes(1);
+      pagina.alternarMetronomo();
+      expect(liberar).toHaveBeenCalled();
+    });
+
+    it('avisa cuando la pantalla queda encendida', () => {
+      const pantalla = TestBed.inject(PantallaEncendidaService);
+      vi.spyOn(pantalla, 'mantener').mockResolvedValue(true);
+      pagina.alternarMetronomo();
+      pantalla.activa.set(true);
+      fixture.detectChanges();
+      expect(texto('.pantalla-encendida')).toContain('encendida');
+      pantalla.activa.set(false);
     });
   });
 });
