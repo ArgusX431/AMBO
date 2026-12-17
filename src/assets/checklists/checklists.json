@@ -907,27 +907,27 @@
       "pasoAPaso": true,
       "secciones": [
         {
-          "titulo": "Los 5 momentos",
+          "titulo": "Los 5 momentos (repasá cuándo)",
           "items": [
             {
               "id": "hm-m1",
-              "texto": "1. Antes de tocar al paciente"
+              "texto": "Antes de tocar al paciente"
             },
             {
               "id": "hm-m2",
-              "texto": "2. Antes de una tarea limpia o aséptica"
+              "texto": "Antes de una tarea limpia o aséptica"
             },
             {
               "id": "hm-m3",
-              "texto": "3. Después del riesgo de exposición a líquidos corporales"
+              "texto": "Después del riesgo de exposición a líquidos corporales"
             },
             {
               "id": "hm-m4",
-              "texto": "4. Después de tocar al paciente"
+              "texto": "Después de tocar al paciente"
             },
             {
               "id": "hm-m5",
-              "texto": "5. Después de tocar el entorno del paciente"
+              "texto": "Después de tocar el entorno del paciente"
             }
           ]
         },
