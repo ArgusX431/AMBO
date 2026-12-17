@@ -94,4 +94,11 @@ describe('VistaBandejaPage', () => {
     expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
     expect(pantalla.querySelectorAll('.numero').length).toBe(12);
   });
+
+  it('la bandeja de curaciones tiene su dibujo con números (AMBO-339)', () => {
+    const pantalla = abrir('curaciones').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-curaciones')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(12);
+  });
 });

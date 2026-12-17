@@ -462,14 +462,169 @@
     {
       "id": "curaciones",
       "titulo": "Bandeja de curaciones",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para hacer la curación de una herida con técnica aséptica.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "pinzas",
+          "nombre": "Pinzas de curación",
+          "otrosNombres": [
+            "pinza de disección",
+            "pinza Kocher",
+            "pinza Kelly",
+            "equipo de curación"
+          ],
+          "funcion": "Para tomar las gasas y el material sin tocarlos con la mano y para retirar restos del lecho. Suelen venir en una caja o sobre estéril.",
+          "calibres": "De disección con o sin dientes, y pinzas de presión (Kocher, Kelly).",
+          "guardado": "Central de esterilización o depósito, en caja o sobre estéril.",
+          "foto": null
+        },
+        {
+          "id": "tijera",
+          "nombre": "Tijera",
+          "otrosNombres": [
+            "tijera de curación",
+            "tijera Mayo",
+            "tijera recta"
+          ],
+          "funcion": "Para cortar gasas, apósitos o cinta a medida. Si viene en el equipo estéril, se usa sobre la herida; si no, solo fuera del campo.",
+          "calibres": "Recta o curva.",
+          "guardado": "Junto con las pinzas, en el equipo de curación.",
+          "foto": null
+        },
+        {
+          "id": "solucion",
+          "nombre": "Solución fisiológica",
+          "otrosNombres": [
+            "SF",
+            "suero fisiológico",
+            "solución salina"
+          ],
+          "funcion": "Para limpiar el lecho de la herida y la piel de alrededor, por arrastre.",
+          "calibres": "Frascos o sachets de distintos volúmenes; una vez abierto se rotula o se descarta según el protocolo.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa para irrigar",
+          "otrosNombres": [
+            "jeringa de 20",
+            "jeringa de lavado"
+          ],
+          "funcion": "Para lavar la herida con solución fisiológica a una presión suave, sobre todo en cavidades o tunelizaciones.",
+          "calibres": "20 mL con aguja o catéter romo, o según el protocolo.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas estériles",
+          "otrosNombres": [
+            "gasas en sobre",
+            "apósitos de gasa"
+          ],
+          "funcion": "Para limpiar con la solución y secar la piel de alrededor.",
+          "calibres": "Sobres estériles de distintos tamaños.",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "regla",
+          "nombre": "Regla o cinta para medir heridas",
+          "otrosNombres": [
+            "medidor de heridas",
+            "regla de papel"
+          ],
+          "funcion": "Para medir largo y ancho de la herida y comparar entre curaciones. Es descartable o se limpia, porque toca la piel.",
+          "calibres": "En centímetros.",
+          "guardado": "Office de enfermería o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "aposito",
+          "nombre": "Apósito",
+          "otrosNombres": [
+            "apósito adhesivo",
+            "cobertura",
+            "parche"
+          ],
+          "funcion": "Cubre y protege la herida. El tipo (gasa, hidrocoloide, espuma, alginato, etc.) depende de la herida y del protocolo.",
+          "calibres": "Muchos tamaños y materiales; el equipo de heridas indica cuál usar.",
+          "guardado": "Depósito de insumos estériles o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes estériles",
+          "otrosNombres": [
+            "guantes quirúrgicos"
+          ],
+          "funcion": "Para tocar la herida o el material estéril sin contaminarlos. Para retirar el apósito sucio se usan guantes de procedimiento.",
+          "calibres": "Talles por número (6½ a 8½).",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Antiséptico",
+          "otrosNombres": [
+            "clorhexidina",
+            "iodopovidona",
+            "yodo"
+          ],
+          "funcion": "Solo si lo indica el protocolo o el equipo de heridas: no es de uso rutinario en el lecho de todas las heridas.",
+          "calibres": "El producto lo define el protocolo de cada institución.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "cinta hipoalergénica",
+            "micropore (marca usada como nombre)"
+          ],
+          "funcion": "Fija el apósito cuando no es autoadhesivo, cuidando la piel.",
+          "calibres": "Distintos anchos; preferir la hipoalergénica.",
+          "guardado": "Office de enfermería o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "residuos",
+          "nombre": "Bolsa de residuos patogénicos",
+          "otrosNombres": [
+            "bolsa roja",
+            "residuos biopatogénicos"
+          ],
+          "funcion": "Para descartar el apósito retirado, las gasas usadas y todo lo que tuvo contacto con la herida.",
+          "calibres": "Bolsa roja, según la normativa de residuos.",
+          "guardado": "En el carro o junto a la cama durante la curación.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "La curación se hace de lo más limpio a lo más sucio, sin volver a pasar la misma gasa.",
+        "El tipo de apósito y la frecuencia de la curación los indica el protocolo o el equipo de heridas."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); World Union of Wound Healing Societies (WUWHS), Principios de las mejores prácticas: la infección de las heridas en la práctica clínica, 2008; Ley 24.051 de Residuos Peligrosos y normativa de residuos patogénicos de cada jurisdicción.",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {
