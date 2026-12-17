@@ -66,6 +66,217 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "neuro-fuerza",
+      "modulo": "valoracion",
+      "titulo": "Fuerza muscular",
+      "categoria": "Evaluación neurológica",
+      "sinonimos": [
+        "fuerza",
+        "motor",
+        "escala de Daniels",
+        "MRC",
+        "paresia",
+        "plejia",
+        "hemiparesia"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarla",
+          "puntos": [
+            "Comparar siempre un lado con el otro, de arriba hacia abajo.",
+            "Pedir que apriete tus dedos, que levante y sostenga los brazos con los ojos cerrados y que levante cada pierna.",
+            "Ver si un brazo extendido cae o gira hacia adentro (prueba de los brazos extendidos)."
+          ]
+        },
+        {
+          "titulo": "Escala de 0 a 5 (Daniels / MRC)",
+          "puntos": [
+            "0: no hay contracción.",
+            "1: se ve o se palpa una contracción, sin movimiento.",
+            "2: mueve, pero no contra la gravedad.",
+            "3: vence la gravedad, pero no resistencia.",
+            "4: vence algo de resistencia.",
+            "5: fuerza normal."
+          ]
+        },
+        {
+          "titulo": "Términos",
+          "puntos": [
+            "Paresia: debilidad; plejia: no hay movimiento.",
+            "Hemiparesia o hemiplejia: de un lado del cuerpo.",
+            "Paraparesia o paraplejia: de las dos piernas; cuadriparesia: de los cuatro miembros."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Debilidad nueva o que empeora, sobre todo si es de un lado."
+          ]
+        }
+      ],
+      "fuente": "Medical Research Council, Aids to the examination of the peripheral nervous system (escala de fuerza 0 a 5); Manual MSD (versión para profesionales), Exploración neurológica.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neuro-sensibilidad",
+      "modulo": "valoracion",
+      "titulo": "Sensibilidad",
+      "categoria": "Evaluación neurológica",
+      "sinonimos": [
+        "sensibilidad",
+        "parestesias",
+        "hormigueo",
+        "anestesia",
+        "hipoestesia"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarla",
+          "puntos": [
+            "Con los ojos del paciente cerrados, tocar suave con un algodón o el dedo y preguntar si lo siente y dónde.",
+            "Comparar un lado con el otro y de arriba hacia abajo.",
+            "Preguntar por hormigueos, adormecimiento o dolor nuevo."
+          ]
+        },
+        {
+          "titulo": "Términos",
+          "puntos": [
+            "Hipoestesia: siente menos; anestesia: no siente.",
+            "Parestesias: hormigueo o adormecimiento sin estímulo.",
+            "Hiperestesia: siente de más o le duele el roce."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Pérdida de sensibilidad nueva, de un lado del cuerpo o desde un nivel hacia abajo (por ejemplo, del ombligo para abajo).",
+            "Junto con pérdida de fuerza o de control de esfínteres."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales), Exploración neurológica.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neuro-pupilas",
+      "modulo": "valoracion",
+      "titulo": "Pupilas: tipos y reactividad",
+      "categoria": "Evaluación neurológica",
+      "sinonimos": [
+        "pupilas",
+        "miosis",
+        "midriasis",
+        "anisocoria",
+        "isocoria",
+        "reactividad pupilar",
+        "pupilas puntiformes"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Una pupila que se dilata y no reacciona, con deterioro de la conciencia, es una urgencia: avisar enseguida."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué se valora",
+          "puntos": [
+            "Tamaño de cada una (podés usar la regla de pupilas), si son iguales y si se achican con la luz.",
+            "Con la misma luz en los dos ojos, iluminando de costado hacia el centro."
+          ]
+        },
+        {
+          "titulo": "Tipos",
+          "puntos": [
+            "Isocoria: las dos iguales. Anisocoria: distintas.",
+            "Miosis: pupilas chicas. Midriasis: pupilas grandes.",
+            "Puntiformes: muy chicas, como la punta de un alfiler (se ven, por ejemplo, con opioides o en lesiones del tronco).",
+            "Reactivas: se achican con la luz; arreactivas o fijas: no cambian."
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Una anisocoria leve puede ser normal en algunas personas: importa si es nueva o cambia.",
+            "Algunos colirios y medicamentos cambian el tamaño de las pupilas."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Una pupila que se agranda o deja de reaccionar.",
+            "Anisocoria nueva, sobre todo con baja del nivel de conciencia."
+          ]
+        }
+      ],
+      "fuente": "Teasdale G. y col., The Glasgow Coma Scale at 40 years, Lancet Neurol 2014; Manual MSD (versión para profesionales), Exploración neurológica.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neuro-acv",
+      "modulo": "valoracion",
+      "titulo": "Signos de alarma de ACV",
+      "categoria": "Evaluación neurológica",
+      "sinonimos": [
+        "ACV",
+        "accidente cerebrovascular",
+        "stroke",
+        "FAST",
+        "código ACV",
+        "ataque cerebral"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Ante un signo de ACV, el tiempo es cerebro: avisar enseguida y anotar la hora en que se lo vio bien por última vez."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Reconocerlo rápido",
+          "puntos": [
+            "Cara: pedirle que sonría; ver si un lado de la boca cae.",
+            "Brazos: que levante los dos; ver si uno cae o no lo puede levantar.",
+            "Habla: que repita una frase; ver si arrastra las palabras, no entiende o no puede hablar.",
+            "Tiempo: si aparece cualquiera de estos signos, es una urgencia."
+          ]
+        },
+        {
+          "titulo": "Otros signos",
+          "puntos": [
+            "Pérdida brusca de la visión de un ojo o de la mitad del campo visual.",
+            "Pérdida del equilibrio o mareo intenso con dificultad para caminar.",
+            "Dolor de cabeza muy fuerte y repentino."
+          ]
+        },
+        {
+          "titulo": "Qué hacer",
+          "puntos": [
+            "Avisar enseguida y activar el protocolo de ACV de la institución.",
+            "Anotar la hora en que se lo vio bien por última vez: es clave para el tratamiento.",
+            "Controlar signos vitales y glucemia capilar.",
+            "No dar nada por boca hasta valorar la deglución."
+          ]
+        }
+      ],
+      "fuente": "American Stroke Association / AHA, Stroke Warning Signs (F.A.S.T.); Ministerio de Salud de la Nación (Argentina), material de reconocimiento del ACV.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }

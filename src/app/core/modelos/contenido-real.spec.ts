@@ -826,3 +826,18 @@ describe('Evaluación neurológica: módulo (AMBO-144)', () => {
     }
   });
 });
+
+describe('Evaluación neurológica: contenido (AMBO-147)', () => {
+  const fichas = (neurologica as unknown as PaqueteContenido).fichas;
+
+  it('cubre conciencia, fuerza, sensibilidad, pupilas y ACV', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['neuro-conciencia', 'neuro-fuerza', 'neuro-sensibilidad', 'neuro-pupilas', 'neuro-acv']);
+  });
+
+  it('la escala de fuerza va de 0 a 5 y el ACV pide anotar la hora', () => {
+    const fuerza = JSON.stringify(fichas.find((f) => f.id === 'neuro-fuerza'));
+    expect(fuerza).toContain('0: no hay contracción');
+    expect(fuerza).toContain('5: fuerza normal');
+    expect(JSON.stringify(fichas.find((f) => f.id === 'neuro-acv'))).toContain('se lo vio bien por última vez');
+  });
+});
