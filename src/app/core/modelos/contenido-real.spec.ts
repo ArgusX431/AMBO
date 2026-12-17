@@ -510,6 +510,21 @@ describe('Colores personalizados (AMBO-332)', () => {
   });
 });
 
+describe('Escala EVA del dolor (AMBO-70)', () => {
+  const eva = (escalas as unknown as PaqueteEscalas).escalas.find((e) => e.id === 'eva-dolor')!;
+
+  it('va del 0 al 10 con un solo ítem', () => {
+    expect(eva.items.length).toBe(1);
+    expect(eva.items[0].opciones.map((o) => o.puntos)).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  });
+
+  it('de 7 a 10 es dolor intenso y se marca como crítico', () => {
+    const intenso = eva.interpretacion.find((i) => i.desde === 7)!;
+    expect(intenso.hasta).toBe(10);
+    expect(intenso.nivel).toBe('critico');
+  });
+});
+
 describe('Vademécum (AMBO-112)', () => {
   const fichas = (vademecum as unknown as PaqueteContenido).fichas;
   const DATOS_OBLIGATORIOS = ['Familia', 'Presentación', 'Vías'];
