@@ -5,6 +5,13 @@ import { filtrarFichas } from '../utilidades/filtrar-fichas';
 import indice from '../../../assets/contenido/indice.json';
 import medicacion from '../../../assets/contenido/medicacion.json';
 import emergencias from '../../../assets/contenido/emergencias.json';
+import vademecum from '../../../assets/contenido/vademecum.json';
+import valoracion from '../../../assets/contenido/valoracion.json';
+import laboratorio from '../../../assets/contenido/laboratorio.json';
+import neurologica from '../../../assets/contenido/neurologica.json';
+import vias from '../../../assets/contenido/vias.json';
+import ostomias from '../../../assets/contenido/ostomias.json';
+import heridas from '../../../assets/contenido/heridas.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -16,6 +23,10 @@ import tablas from '../../../assets/tablas/tablas.json';
 import bandejas from '../../../assets/bandejas/bandejas.json';
 import { PaqueteBandejas } from './bandeja.model';
 import { PaqueteTablas } from './tabla.model';
+import estadiosLpp from '../../../assets/heridas/estadios-lpp.json';
+import apositos from '../../../assets/heridas/apositos.json';
+import { PaqueteEstadiosLpp } from './estadio-lpp.model';
+import { PaqueteApositos } from './aposito.model';
 
 /**
  * Revisa los JSON de contenido reales (no datos de prueba).
@@ -24,6 +35,13 @@ import { PaqueteTablas } from './tabla.model';
 const PAQUETES: Record<string, PaqueteContenido> = {
   medicacion: medicacion as unknown as PaqueteContenido,
   emergencias: emergencias as unknown as PaqueteContenido,
+  vademecum: vademecum as unknown as PaqueteContenido,
+  valoracion: valoracion as unknown as PaqueteContenido,
+  laboratorio: laboratorio as unknown as PaqueteContenido,
+  neurologica: neurologica as unknown as PaqueteContenido,
+  vias: vias as unknown as PaqueteContenido,
+  ostomias: ostomias as unknown as PaqueteContenido,
+  heridas: heridas as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -489,5 +507,451 @@ describe('Colores personalizados (AMBO-332)', () => {
   it('la política de privacidad menciona que se guardan los colores personalizados', () => {
     const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
     expect(JSON.stringify(politica)).toContain('colores que personalices');
+  });
+});
+
+describe('Vademécum (AMBO-112)', () => {
+  const fichas = (vademecum as unknown as PaqueteContenido).fichas;
+  const DATOS_OBLIGATORIOS = ['Familia', 'Presentación', 'Vías'];
+  const DOSIS = /mg\s*\/\s*kg|dosis (adulto|pediátrica|máxima|usual)|c\/\s*\d+\s*h|cada \d+\s*h(s|oras)?\b/i;
+
+  it('cada ficha tiene familia, presentación y vías, y cita la guía del Hospital Posadas', () => {
+    for (const f of fichas) {
+      const etiquetas = (f.datos ?? []).map((d) => d.etiqueta);
+      for (const e of DATOS_OBLIGATORIOS) expect(etiquetas, `${f.id}: falta ${e}`).toContain(e);
+      expect(f.fuente, f.id).toContain('Posadas');
+      expect(f.modulo).toBe('medicacion');
+    }
+  });
+
+  it('ninguna ficha tiene dosis y todas avisan verificar con la institución', () => {
+    for (const f of fichas) {
+      expect(JSON.stringify(f), f.id).not.toMatch(DOSIS);
+      expect(f.avisos.some((a) => a.texto.startsWith('Sin dosis')), f.id).toBe(true);
+    }
+  });
+});
+
+describe('Vademécum: enlace al VNM de ANMAT (AMBO-113)', () => {
+  const VNM = 'http://anmatvademecum.servicios.pami.org.ar/index.html';
+
+  it('cada ficha del vademécum enlaza a la consulta oficial del Vademécum Nacional', () => {
+    for (const f of (vademecum as unknown as PaqueteContenido).fichas) {
+      expect(f.enlaces?.map((e) => e.url), f.id).toContain(VNM);
+    }
+  });
+
+  it('todos los enlaces del contenido son direcciones web completas', () => {
+    for (const p of Object.values(PAQUETES)) {
+      for (const f of p.fichas) for (const e of f.enlaces ?? []) expect(e.url, f.id).toMatch(/^https?:\/\//);
+    }
+  });
+});
+
+describe('Vademécum completo (AMBO-119)', () => {
+  it('tiene los 50 fármacos de la lista, sin repetir', () => {
+    const fichas = (vademecum as unknown as PaqueteContenido).fichas;
+    expect(fichas.length).toBe(50);
+    expect(new Set(fichas.map((f) => f.id)).size).toBe(50);
+  });
+});
+
+describe('Autor de los borradores (AMBO-334)', () => {
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+
+  function autores(valor: unknown, encontrados: string[] = []): string[] {
+    if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
+    else if (valor && typeof valor === 'object') {
+      for (const [clave, v] of Object.entries(valor)) {
+        if (clave === 'autor' && typeof v === 'string' && v) encontrados.push(v);
+        else autores(v, encontrados);
+      }
+    }
+    return encontrados;
+  }
+
+  it('todos los autores del contenido son "Equipo Ambo"', () => {
+    const lista = autores(TODOS);
+    expect(lista.length).toBeGreaterThan(40);
+    expect([...new Set(lista)]).toEqual(['Equipo Ambo']);
+  });
+});
+
+describe('Alto riesgo: Anexo IX de la guía del Hospital Posadas (AMBO-336)', () => {
+  const ficha = (medicacion as unknown as PaqueteContenido).fichas.find((f) => f.id === 'seg-alto-riesgo') as Ficha;
+  const titulos = () => (ficha.cuerpo ?? []).map((s) => s.titulo);
+  const texto = () => JSON.stringify(ficha);
+
+  it('suma los tres principios, los grupos que más errores concentran y los errores comunes', () => {
+    expect(titulos()).toEqual(
+      expect.arrayContaining([
+        'Tres principios para prevenir errores',
+        'Los grupos que más errores concentran (guía del Hospital Posadas)',
+        'Errores comunes',
+        'Medidas de seguridad',
+      ]),
+    );
+  });
+
+  it('nombra los grupos marcados en la guía', () => {
+    for (const grupo of ['Anticoagulantes orales', 'cloruro de potasio', 'Insulinas', 'epidural o intratecal', 'Metotrexato', 'Opioides', 'Paracetamol']) {
+      expect(texto().toLowerCase()).toContain(grupo.toLowerCase());
+    }
+  });
+
+  it('cita la guía, no trae dosis y sube la versión', () => {
+    expect(ficha.fuente).toContain('Posadas');
+    expect(ficha.fuente).toContain('Anexo IX');
+    expect(texto()).not.toMatch(/mg\s*\/\s*kg|\d+\s*mEq\s*\/\s*h|\d+\s*-\s*\d+\s*g diarios|c\/\s*\d+\s*h/i);
+    expect(ficha.version).toBeGreaterThanOrEqual(2);
+    expect(ficha.revisor).toBeNull();
+  });
+});
+
+describe('Valoración por sistemas: checklist (AMBO-140)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'valoracion-por-sistemas')!;
+
+  it('está en el bloque de valoración', () => {
+    expect(lista).toBeDefined();
+    expect(lista.modulo).toBe('valoracion');
+  });
+
+  it('tiene una sección por cada sistema pedido en la tarjeta', () => {
+    const titulos = lista.secciones.map((s) => s.titulo);
+    for (const sistema of ['Neurológico', 'Respiratorio', 'Cardiovascular', 'Digestivo', 'Genitourinario', 'Tegumentario', 'Osteomuscular']) {
+      expect(titulos.some((t) => t.startsWith(sistema))).toBe(true);
+    }
+  });
+
+  it('no pide datos del paciente y queda sin revisar', () => {
+    expect(lista.descripcion).toContain('no se guardan datos del paciente');
+    expect(lista.revisor).toBeNull();
+    expect(lista.autor).toBe('Equipo Ambo');
+  });
+});
+
+describe('Valoración por sistemas: contenido (AMBO-141)', () => {
+  const fichas = (valoracion as unknown as PaqueteContenido).fichas;
+
+  it('tiene una ficha por sistema, todas en la misma categoría', () => {
+    expect(fichas.map((f) => f.id)).toEqual([
+      'sistema-neurologico',
+      'sistema-respiratorio',
+      'sistema-cardiovascular',
+      'sistema-digestivo',
+      'sistema-genitourinario',
+      'sistema-tegumentario',
+      'sistema-osteomuscular',
+    ]);
+    expect(new Set(fichas.map((f) => f.categoria))).toEqual(new Set(['Valoración por sistemas']));
+  });
+
+  it('cada ficha explica cómo valorar, lo esperable, cuándo avisar y qué registrar, con fuente', () => {
+    for (const ficha of fichas) {
+      const titulos = ficha.cuerpo.map((s) => s.titulo);
+      expect(titulos).toEqual(expect.arrayContaining(['Cómo valorarlo', 'Lo esperable', 'Avisar si aparece', 'Qué registrar']));
+      expect(ficha.fuente).toMatch(/https?:\/\//);
+      expect(ficha.revisor).toBeNull();
+    }
+  });
+});
+
+describe('Estadios de lesiones por presión (AMBO-162)', () => {
+  const d = estadiosLpp as unknown as PaqueteEstadiosLpp;
+
+  it('trae los seis estadios, sin repetir, cada uno con aspecto y cuidados', () => {
+    expect(d.estadios.map((e) => e.id)).toEqual(['estadio-1', 'estadio-2', 'estadio-3', 'estadio-4', 'no-estadificable', 'tejidos-profundos']);
+    for (const e of d.estadios) {
+      expect(e.aspecto.length).toBeGreaterThan(0);
+      expect(e.cuidados.length).toBeGreaterThan(0);
+      expect(e.dibujo).toBe(e.id);
+    }
+  });
+
+  it('cita la fuente, el autor es el equipo y queda sin revisar', () => {
+    expect(d.fuente).toContain('Pressure Injury Staging');
+    expect(d.autor).toBe('Equipo Ambo');
+    expect(d.revisor).toBeNull();
+  });
+});
+
+describe('Heridas: checklist de valoración (AMBO-163)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'valoracion-heridas')!;
+
+  it('está en Cuidados generales', () => {
+    expect(lista).toBeDefined();
+    expect(lista.modulo).toBe('cuidados');
+  });
+
+  it('cubre lo que pide la tarjeta: tamaño, lecho, exudado, bordes, piel perilesional e infección', () => {
+    const titulos = lista.secciones.map((s) => s.titulo);
+    for (const parte of ['Localización y tamaño', 'Lecho', 'Exudado', 'Bordes', 'Piel perilesional', 'Signos de infección']) {
+      expect(titulos).toContain(parte);
+    }
+  });
+
+  it('no guarda datos del paciente y queda sin revisar', () => {
+    expect(lista.descripcion).toContain('no se guardan datos del paciente');
+    expect(lista.autor).toBe('Equipo Ambo');
+    expect(lista.revisor).toBeNull();
+  });
+});
+
+describe('Toma de muestras: contenido (AMBO-172)', () => {
+  const fichas = (laboratorio as unknown as PaqueteContenido).fichas;
+
+  it('trae las muestras que pide la tarjeta', () => {
+    const ids = fichas.map((f) => f.id);
+    for (const id of ['muestra-hemocultivos', 'muestra-urocultivo', 'muestra-glucemia-capilar']) expect(ids).toContain(id);
+    expect(new Set(fichas.map((f) => f.categoria))).toEqual(new Set(['Toma de muestras']));
+  });
+
+  it('cada ficha indica su fuente y recuerda seguir al laboratorio', () => {
+    for (const f of fichas) {
+      expect(f.fuente.trim().length).toBeGreaterThan(10);
+      expect(JSON.stringify(f.avisos)).toContain('laboratorio');
+      expect(f.revisor).toBeNull();
+    }
+  });
+
+  it('el urocultivo con sonda nunca se toma de la bolsa', () => {
+    const uro = fichas.find((f) => f.id === 'muestra-urocultivo')!;
+    expect(JSON.stringify(uro.cuerpo)).toContain('Nunca tomar la muestra de la bolsa colectora');
+  });
+});
+
+describe('Procedimientos paso a paso (AMBO-149)', () => {
+  const procedimientos = (checklists as unknown as PaqueteChecklists).checklists.filter((l) => l.modulo === 'procedimientos');
+
+  it('hay procedimientos paso a paso en el bloque, con fuente y sin datos del paciente', () => {
+    expect(procedimientos.map((p) => p.id)).toEqual(expect.arrayContaining(['proc-canalizacion', 'proc-extraccion', 'proc-nebulizacion']));
+    for (const p of procedimientos) {
+      expect(p.pasoAPaso).toBe(true);
+      expect(p.fuente.trim()).not.toBe('');
+      expect(p.descripcion).toContain('no se guardan datos del paciente');
+      expect(p.revisor).toBeNull();
+    }
+  });
+});
+
+describe('Procedimientos enlazados con su bandeja (AMBO-150)', () => {
+  it('cada bandeja que nombra un procedimiento existe', () => {
+    const ids = new Set((bandejas as unknown as PaqueteBandejas).bandejas.map((b) => b.id));
+    const conBandeja = (checklists as unknown as PaqueteChecklists).checklists.filter((l) => l.bandeja);
+    expect(conBandeja.length).toBeGreaterThanOrEqual(3);
+    for (const l of conBandeja) expect(ids.has(l.bandeja!), l.id).toBe(true);
+  });
+});
+
+describe('Procedimientos: lavado de manos, EPP y curaciones (AMBO-151)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists;
+
+  it('están los tres, paso a paso y con fuente', () => {
+    for (const id of ['proc-lavado-manos', 'proc-epp', 'proc-curacion']) {
+      const p = lista.find((l) => l.id === id)!;
+      expect(p, id).toBeDefined();
+      expect(p.pasoAPaso).toBe(true);
+      expect(p.fuente.trim()).not.toBe('');
+    }
+  });
+
+  it('la higiene de manos trae los 5 momentos y la curación enlaza su bandeja', () => {
+    const manos = lista.find((l) => l.id === 'proc-lavado-manos')!;
+    expect(manos.secciones[0].items.length).toBe(5);
+    expect(lista.find((l) => l.id === 'proc-curacion')!.bandeja).toBe('curaciones');
+  });
+});
+
+describe('Procedimientos: sondas, aspiración y drenajes (AMBO-152)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists;
+
+  it('están los cuatro, paso a paso y con fuente', () => {
+    for (const id of ['proc-sondaje-vesical', 'proc-sng', 'proc-aspiracion', 'proc-drenajes']) {
+      const p = lista.find((l) => l.id === id)!;
+      expect(p, id).toBeDefined();
+      expect(p.pasoAPaso).toBe(true);
+      expect(p.fuente.trim()).not.toBe('');
+    }
+  });
+
+  it('las sondas enlazan su bandeja y la SNG no se confirma solo auscultando', () => {
+    expect(lista.find((l) => l.id === 'proc-sondaje-vesical')!.bandeja).toBe('sondaje-vesical');
+    const sng = lista.find((l) => l.id === 'proc-sng')!;
+    expect(sng.bandeja).toBe('sng');
+    expect(JSON.stringify(sng)).toContain('no es un método seguro');
+  });
+
+  it('los textos de los pasos no traen número propio (la lista ya numera)', () => {
+    for (const p of lista.filter((l) => l.pasoAPaso)) {
+      for (const s of p.secciones) for (const i of s.items) expect(i.texto, i.id).not.toMatch(/^\d+[.)]\s/);
+    }
+  });
+});
+
+describe('Oxigenoterapia: administración y cuidados (AMBO-155)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists;
+  const o2 = lista.find((l) => l.id === 'proc-oxigenoterapia')!;
+
+  it('es un procedimiento paso a paso con fuente y remite a la tabla de dispositivos', () => {
+    expect(o2.pasoAPaso).toBe(true);
+    expect(o2.modulo).toBe('procedimientos');
+    expect(o2.fuente).toContain('BTS');
+    expect(o2.descripcion).toContain('Oxigenoterapia: dispositivos');
+    const tabla = (tablas as unknown as PaqueteTablas).tablas.find((t) => t.id === 'oxigenoterapia-dispositivos');
+    expect(tabla).toBeDefined();
+  });
+
+  it('cubre objetivo de saturación, piel y seguridad con el fuego', () => {
+    const texto = JSON.stringify(o2);
+    for (const tema of ['objetivo', 'piel', 'fumar']) expect(texto).toContain(tema);
+  });
+});
+
+describe('Regla de pupilas (AMBO-146)', () => {
+  it('la política de privacidad menciona que se guarda la calibración de la pantalla', () => {
+    const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
+    expect(JSON.stringify(politica)).toContain('calibración de la pantalla');
+  });
+});
+
+describe('Escala de corrección cargada por el usuario (AMBO-125)', () => {
+  it('la política de privacidad menciona que se guarda la escala que cargues', () => {
+    const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
+    expect(JSON.stringify(politica)).toContain('escala de corrección de insulina que cargues');
+    expect(politica.version).toBeGreaterThanOrEqual(5);
+  });
+});
+
+describe('Evaluación neurológica: módulo (AMBO-144)', () => {
+  const fichas = (neurologica as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del motor de fichas, en Valoración, con su categoría', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('valoracion');
+      expect(f.categoria).toBe('Evaluación neurológica');
+      expect(f.fuente.trim()).not.toBe('');
+    }
+  });
+});
+
+describe('Evaluación neurológica: contenido (AMBO-147)', () => {
+  const fichas = (neurologica as unknown as PaqueteContenido).fichas;
+
+  it('cubre conciencia, fuerza, sensibilidad, pupilas y ACV', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['neuro-conciencia', 'neuro-fuerza', 'neuro-sensibilidad', 'neuro-pupilas', 'neuro-acv']);
+  });
+
+  it('la escala de fuerza va de 0 a 5 y el ACV pide anotar la hora', () => {
+    const fuerza = JSON.stringify(fichas.find((f) => f.id === 'neuro-fuerza'));
+    expect(fuerza).toContain('0: no hay contracción');
+    expect(fuerza).toContain('5: fuerza normal');
+    expect(JSON.stringify(fichas.find((f) => f.id === 'neuro-acv'))).toContain('se lo vio bien por última vez');
+  });
+});
+
+describe('Vías de administración: módulo (AMBO-128)', () => {
+  const fichas = (vias as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del motor de fichas, en Medicación, con fuente y sin dosis', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('medicacion');
+      expect(f.categoria).toBe('Vías de administración');
+      expect(f.fuente.trim()).not.toBe('');
+      expect(JSON.stringify(f)).not.toMatch(/mg\s*\/\s*kg/i);
+    }
+  });
+
+  it('la intramuscular trae sitios, ángulo y volúmenes', () => {
+    const im = JSON.stringify(fichas.find((f) => f.id === 'via-im'));
+    for (const t of ['Ventroglúteo', '90°', 'Volúmenes']) expect(im).toContain(t);
+  });
+});
+
+describe('Vías de administración: contenido (AMBO-130)', () => {
+  const fichas = (vias as unknown as PaqueteContenido).fichas;
+
+  it('cubre IM, SC, ID, EV y oral/sublingual', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['via-im', 'via-sc', 'via-id', 'via-ev', 'via-oral-sl']);
+  });
+
+  it('cada vía dice su ángulo cuando es inyectable', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'via-sc'))).toContain('45° a 90°');
+    expect(JSON.stringify(fichas.find((f) => f.id === 'via-id'))).toContain('10° a 15°');
+  });
+});
+
+describe('Ostomías y traqueostomía: módulo (AMBO-157)', () => {
+  const fichas = (ostomias as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del motor de fichas, en Cuidados, con fuente y signos de alarma', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('cuidados');
+      expect(f.categoria).toBe('Ostomías y traqueostomía');
+      expect(f.fuente.trim()).not.toBe('');
+      expect(f.cuerpo.map((s) => s.titulo)).toContain('Avisar si aparece');
+    }
+  });
+});
+
+describe('Ostomías y traqueostomía: contenido (AMBO-159)', () => {
+  const fichas = (ostomias as unknown as PaqueteContenido).fichas;
+
+  it('cubre ostomía intestinal, traqueostomía, urostomía y gastrostomía', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['ost-intestinal', 'ost-traqueostomia', 'ost-urostomia', 'ost-gastrostomia']);
+  });
+
+  it('la traqueostomía pide material de emergencia a mano y tiene aviso crítico', () => {
+    const tqt = fichas.find((f) => f.id === 'ost-traqueostomia')!;
+    expect(tqt.avisos.some((a) => a.nivel === 'critico')).toBe(true);
+    expect(JSON.stringify(tqt)).toContain('cánula de repuesto');
+  });
+});
+
+describe('Tipos de apósito (AMBO-164)', () => {
+  const d = apositos as unknown as PaqueteApositos;
+  const curaciones = (bandejas as unknown as { bandejas: { id: string; elementos: { id: string }[] }[] }).bandejas.find((b) => b.id === d.bandeja);
+
+  it('cada apósito tiene id único, para qué sirve y qué tener en cuenta', () => {
+    expect(d.apositos.length).toBeGreaterThanOrEqual(6);
+    expect(new Set(d.apositos.map((a) => a.id)).size).toBe(d.apositos.length);
+    for (const a of d.apositos) {
+      expect(a.sirvePara.length).toBeGreaterThan(0);
+      expect(a.cuidado.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('enlaza a un elemento que existe en la bandeja de curaciones', () => {
+    expect(d.bandeja).toBe('curaciones');
+    expect(curaciones?.elementos.map((e) => e.id)).toContain(d.elementoBandeja);
+  });
+
+  it('cita la fuente, el autor es el equipo, queda sin revisar y no trae marcas', () => {
+    expect(d.fuente).toContain('WUWHS');
+    expect(d.autor).toBe('Equipo Ambo');
+    expect(d.revisor).toBeNull();
+    expect(JSON.stringify(d)).not.toMatch(/®|™/);
+  });
+});
+
+describe('Heridas: contenido (AMBO-165)', () => {
+  const fichas = (heridas as unknown as PaqueteContenido).fichas;
+
+  it('cubre tipos, cicatrización, lecho, infección, prevención y herida quirúrgica', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['her-tipos', 'her-cicatrizacion', 'her-lecho', 'her-infeccion', 'her-prevencion-lpp', 'her-quirurgica']);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('cuidados');
+      expect(f.categoria).toBe('Heridas');
+      expect(f.fuente).toContain('EPUAP');
+      expect(f.revisor).toBeNull();
+    }
+  });
+
+  it('infección y herida quirúrgica dicen cuándo avisar', () => {
+    for (const id of ['her-infeccion', 'her-quirurgica']) {
+      expect(fichas.find((f) => f.id === id)!.cuerpo.map((s) => s.titulo)).toContain('Avisar si aparece');
+    }
   });
 });

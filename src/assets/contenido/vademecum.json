@@ -1,0 +1,4345 @@
+{
+  "modulo": "medicacion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "vad-ceftriaxona",
+      "modulo": "medicacion",
+      "titulo": "Ceftriaxona",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de tercera generación",
+        "C3G",
+        "ceftriaxone"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "No mezclar ni pasar junto con soluciones que tengan calcio (Ringer lactato, nutrición parenteral, gluconato de calcio)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 3.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "40 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí, hasta 1 g por sitio de inyección"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones bacterianas que requieren un antibiótico de amplio espectro por vía parenteral (por ejemplo, neumonía, meningitis, infecciones urinarias o abdominales complicadas), según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluido en SF o dextrosa 5 %, en 15 a 30 minutos.",
+            "IV directa (bolo): lenta, en 3 a 4 minutos, sin pasar los 40 mg/ml.",
+            "IM: reconstituir con 3,6 ml de agua destilada o de lidocaína al 1 % (disminuye el dolor). Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "En recién nacidos con ictericia se prefiere otra cefalosporina: la ceftriaxona compite con la bilirrubina por la unión a la albúmina.",
+            "En insuficiencia hepática con insuficiencia renal, consultar: la guía sugiere otra opción."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Lavar la vía antes y después si se pasan otras soluciones, en especial las que tienen calcio.",
+            "Observar el sitio de infusión y signos de reacción alérgica durante la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ceftriaxona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ampicilina",
+      "modulo": "medicacion",
+      "titulo": "Ampicilina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminopenicilina",
+        "penicilina"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "info",
+          "texto": "Reconstituida dura 1 hora a temperatura ambiente: prepararla en el momento."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, aminopenicilina"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg y de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "500 mg: 5 ml de agua destilada; 1 g: 10 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "1 h a temperatura ambiente; 4 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF (en dextrosa 5 % es menos estable)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "8 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "30 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes sensibles, según indicación (por ejemplo, en pediatría y neonatología)."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF, en 15 a 30 minutos.",
+            "IV directa (bolo): en más de 5 minutos, sin pasar los 100 mg/ml.",
+            "IM: el frasco de 500 mg se reconstituye con 1,8 ml de agua destilada y el de 1 g con 3,5 ml."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "No administrar al mismo tiempo que un aminoglucósido (gentamicina, amikacina) por la misma vía.",
+            "Reconstituida dura muy poco: prepararla justo antes de usarla."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ampicilina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ampicilina-sulbactam",
+      "modulo": "medicacion",
+      "titulo": "Ampicilina + sulbactam",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "ampicilina sulbactam",
+        "aminopenicilina con inhibidor de betalactamasas"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, aminopenicilina con inhibidor de betalactamasas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g de ampicilina + 500 mg de sulbactam (1,5 g en total)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "IV: 10 ml de agua destilada; IM: 3,2 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "1 h a temperatura ambiente; 4 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "8 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml (de ampicilina)"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "30 mg/ml (de ampicilina)"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes productores de betalactamasas sensibles, según indicación (por ejemplo, infecciones de piel, abdominales o respiratorias)."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF, en 30 a 60 minutos.",
+            "IV directa (bolo): en 10 a 15 minutos, sin pasar los 100 mg/ml.",
+            "IM: reconstituir con 3,2 ml (mitad agua destilada y mitad lidocaína al 1 %). Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "No administrar al mismo tiempo que un aminoglucósido por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ampicilina + sulbactam en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-amoxicilina",
+      "modulo": "medicacion",
+      "titulo": "Amoxicilina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminopenicilina",
+        "amoxi"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, aminopenicilina"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Suspensión oral de 250 mg/5 ml y 500 mg/5 ml (polvo para preparar); comprimidos"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "Polvo con agua, según el frasco"
+        },
+        {
+          "etiqueta": "Estabilidad de la suspensión",
+          "valor": "7 días a temperatura ambiente; 14 días en heladera"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimento"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones respiratorias, de oído y otras por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "Se puede dar con comida o mezclada con jugo o leche para que se tolere mejor.",
+            "Agitar bien la suspensión antes de cada toma.",
+            "Los comprimidos se pueden triturar y pasar por sonda nasogástrica."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos más comunes",
+          "puntos": [
+            "Diarrea y molestias digestivas."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Anotar en el frasco la fecha en que se preparó la suspensión.",
+            "Usar la jeringa o el vasito medidor, nunca una cuchara de cocina."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar amoxicilina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VII (suspensiones orales de antimicrobianos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-cefazolina",
+      "modulo": "medicacion",
+      "titulo": "Cefazolina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de primera generación",
+        "C1G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 1.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "5 a 10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "20 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Profilaxis antibiótica en cirugía (es de elección).",
+            "Infecciones por estafilococo sensible a meticilina, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "IV directa (bolo): en 3 a 5 minutos, sin pasar los 100 a 130 mg/ml.",
+            "IM: reconstituir con 3 ml de agua destilada o de lidocaína al 1 %. Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "En la profilaxis quirúrgica, respetar el momento indicado antes de la incisión.",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar cefazolina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-cefalotina",
+      "modulo": "medicacion",
+      "titulo": "Cefalotina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de primera generación",
+        "C1G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 1.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "12 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "20 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí: reconstituir con 4 ml de agua destilada o SF"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Profilaxis quirúrgica e infecciones por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "IV directa (bolo): en 3 a 5 minutos, sin pasar los 100 mg/ml."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "La solución puede precipitar en la heladera: a temperatura ambiente se vuelve a disolver. Si no se disuelve, descartarla."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar cefalotina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ceftazidima",
+      "modulo": "medicacion",
+      "titulo": "Ceftazidima",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de tercera generación",
+        "C3G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 3.ª generación con acción contra Pseudomonas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "10 a 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "40 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 50 a 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí: reconstituir con 3,6 ml de agua destilada o de lidocaína al 1 %"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes Gram negativos, incluida Pseudomonas, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 15 a 30 minutos.",
+            "IV directa (bolo): en 3 a 5 minutos, sin pasar los 180 mg/ml.",
+            "Con lidocaína, nunca por vía IV."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ceftazidima en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-cefepime",
+      "modulo": "medicacion",
+      "titulo": "Cefepime",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "cefalosporina de cuarta generación",
+        "C4G"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo de toxicidad neurológica, mayor en la insuficiencia renal: vigilar confusión, mioclonías o convulsiones."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, cefalosporina de 4.ª generación"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 1 g y de 2 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones de amplio espectro (Gram positivos y Gram negativos, incluida Pseudomonas), por ejemplo infecciones intrahospitalarias o fiebre en pacientes neutropénicos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "Se describieron efectos neurológicos graves (confusión, mioclonías, convulsiones), con más riesgo en la insuficiencia renal: avisar cualquier cambio neurológico."
+          ]
+        },
+        {
+          "titulo": "Reconstitución y dilución",
+          "puntos": [
+            "La guía no trae su tabla de dilución: seguir el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar el estado neurológico en cada turno, sobre todo si hay insuficiencia renal.",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar cefepime en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-piperacilina-tazobactam",
+      "modulo": "medicacion",
+      "titulo": "Piperacilina + tazobactam",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "pipe-tazo",
+        "piperacilina tazobactam"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico betalactámico, ureidopenicilina con inhibidor de betalactamasas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 4 g de piperacilina + 500 mg de tazobactam"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "20 ml de agua destilada o SF"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "Menos de 20 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "200 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves de amplio espectro, incluida Pseudomonas, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "La guía no recomienda la IV directa: si hace falta, lenta, en 3 a 5 minutos.",
+            "La guía tampoco recomienda la infusión continua ni la vía IM."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar piperacilina + tazobactam en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-imipenem",
+      "modulo": "medicacion",
+      "titulo": "Imipenem",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "imipenem cilastatina",
+        "carbapenem"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo de convulsiones. La suspensión IM nunca va por vía IV."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico carbapenem (asociado a cilastatina)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV (la presentación IM es otra: es una suspensión que nunca va por vía IV)"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml del mismo frasco de SF (o dextrosa 5 %) en el que se va a diluir"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "8 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF (en dextrosa 5 % es menos estable)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "4 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "7 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 100 ml)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves por gérmenes multirresistentes, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: en 30 a 60 minutos. Para infusión prolongada, diluir a 2,5 mg/ml.",
+            "Diluido dura solo 4 horas a temperatura ambiente: prepararlo cerca de la hora de pasarlo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "Puede producir convulsiones; la guía no lo recomienda en infecciones del sistema nervioso central.",
+            "El ganciclovir aumenta el riesgo de convulsiones."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar signos neurológicos (temblores, convulsiones).",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar imipenem en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-meropenem",
+      "modulo": "medicacion",
+      "titulo": "Meropenem",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "carbapenem"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "info",
+          "texto": "Diluido en SF dura 2 horas a temperatura ambiente (1 hora en dextrosa 5 %)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico carbapenem"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg y de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "500 mg: 10 ml de agua destilada; 1 g: 20 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "2 h a temperatura ambiente; 12 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF (en dextrosa 5 % dura menos)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "En SF: 2 h a temperatura ambiente y 18 h en heladera. En dextrosa 5 %: 1 h y 8 h"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 50 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "50 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "15 a 30 min (volumen sugerido 100 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves por gérmenes multirresistentes, según indicación. Es el carbapenem de elección en infecciones del sistema nervioso central."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluido en SF, en 15 a 30 minutos.",
+            "IV directa (bolo): en 5 minutos, sin pasar los 50 mg/ml."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Antes de administrar, preguntar por alergias a antibióticos, sobre todo a penicilinas y cefalosporinas.",
+            "Diluido dura muy poco a temperatura ambiente: prepararlo cerca de la hora de pasarlo."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar meropenem en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-vancomicina",
+      "modulo": "medicacion",
+      "titulo": "Vancomicina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "glucopéptido",
+        "vanco"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Nunca en bolo: pasarla en al menos 1 hora. Si se pasa rápido produce el síndrome del cuello rojo."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico glucopéptido"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg y de 1 g"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "500 mg: 10 ml de agua destilada; 1 g: 20 ml"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "48 h en heladera"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "5 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 120 min, nunca menos de 1 hora (volumen sugerido 100 a 250 ml para 500 mg; 250 a 500 ml para 1 g)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por cocos Gram positivos (por ejemplo, estafilococo resistente a meticilina): neumonías, endocarditis, bacteriemias, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión lenta, de al menos 1 hora.",
+            "Si aparece el síndrome del cuello rojo, se pasa en 2 horas y a la concentración más baja."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Síndrome del cuello rojo (enrojecimiento de cara, cuello y tronco, picazón, hipotensión): se relaciona con la velocidad de infusión.",
+            "Daño renal, hipotensión, baja de plaquetas y de neutrófilos."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Se controlan sus niveles en sangre para ajustar el esquema: respetar los horarios de extracción indicados."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir siempre con bomba, nunca en bolo.",
+            "Controlar diuresis y función renal según indicación.",
+            "Extraer los niveles en el horario indicado (antes de la dosis, si es valle) y registrar la hora exacta.",
+            "Rotular el frasco reconstituido con fecha y hora, y respetar la estabilidad.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar vancomicina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-gentamicina",
+      "modulo": "medicacion",
+      "titulo": "Gentamicina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminoglucósido"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico aminoglucósido"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 80 mg/2 ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h en jeringa sin diluir a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "1 a 2 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "10 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 120 min (volumen sugerido 50 a 200 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí, sin diluir"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes Gram negativos, según indicación (por ejemplo, en neonatología y pediatría)."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 120 minutos.",
+            "IV directa (bolo): en 15 minutos."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Daño renal y del oído (audición y equilibrio), como todos los aminoglucósidos.",
+            "Puede producir bloqueo neuromuscular: precaución en anestesia, miastenia gravis o hipocalcemia."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No pasarla al mismo tiempo que una penicilina por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar diuresis y función renal según indicación.",
+            "Preguntar por zumbidos, mareos o pérdida de audición.",
+            "Respetar los horarios de extracción de niveles si están indicados."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar gentamicina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-amikacina",
+      "modulo": "medicacion",
+      "titulo": "Amikacina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "aminoglucósido"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico aminoglucósido"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 100 mg/2 ml y de 500 mg/2 ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h en jeringa sin diluir a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 24 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "10 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml para 100 mg; 100 a 200 ml para 500 mg)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "Sí, sin diluir"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones graves por gérmenes Gram negativos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida en SF o dextrosa 5 %, en 30 a 60 minutos.",
+            "No se recomienda en bolo.",
+            "Diluida puede oscurecerse: no significa que pierda actividad."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Daño renal y del oído (audición y equilibrio).",
+            "Puede producir bloqueo neuromuscular: precaución en anestesia, miastenia gravis o hipocalcemia."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "No pasarla al mismo tiempo que una penicilina por la misma vía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar diuresis y función renal según indicación.",
+            "Preguntar por zumbidos, mareos o pérdida de audición.",
+            "Respetar los horarios de extracción de niveles si están indicados."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar amikacina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ciprofloxacina",
+      "modulo": "medicacion",
+      "titulo": "Ciprofloxacina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "quinolona",
+        "fluoroquinolona",
+        "cipro"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico fluoroquinolona"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Solución lista para infundir de 200 mg/100 ml (2 mg/ml); comprimidos"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "Viene lista; si hace falta, SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente; 48 h en heladera"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "1 a 2 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "2 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 min"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: mejor en ayunas y nunca con lácteos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones urinarias, abdominales y otras por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión de 60 minutos. Nunca en bolo.",
+            "Guardar protegida de la luz."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Náuseas, vómitos y dolor abdominal.",
+            "Sensibilidad al sol (fotosensibilidad).",
+            "Dolor de cabeza, mareos y convulsiones, sobre todo en personas con epilepsia o traumatismo de cráneo.",
+            "Alteraciones del ritmo cardíaco (prolongación del QT)."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "En menores de 18 años se usa solo en situaciones puntuales, según indicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Aconsejar protección solar.",
+            "Separar la toma oral de lácteos y antiácidos.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ciprofloxacina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-clindamicina",
+      "modulo": "medicacion",
+      "titulo": "Clindamicina",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "lincosamida"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Nunca en bolo ni IM (la guía advierte necrosis en el sitio de inyección)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico lincosamida"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 600 mg/4 ml; cápsulas de 300 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "48 h en jeringa, diluida o no, a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "24 h a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "12 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "18 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min (volumen sugerido 50 a 100 ml); velocidad máxima 30 mg por minuto"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No: produce necrosis en el sitio de inyección"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones de piel, partes blandas, hueso y abdominales por gérmenes sensibles, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión: diluida, sin superar 30 mg por minuto.",
+            "Nunca en bolo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Puede potenciar a los bloqueantes neuromusculares.",
+            "Evitar usarla junto con eritromicina."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar diarrea: avisar si es abundante o persistente.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar clindamicina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-metronidazol",
+      "modulo": "medicacion",
+      "titulo": "Metronidazol",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "nitroimidazol"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico y antiparasitario, nitroimidazol"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Solución lista para infundir de 500 mg/100 ml; comprimidos"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "Viene lista; si hace falta (por ejemplo, en neonatología), SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Conservación",
+          "valor": "Temperatura ambiente y protegido de la luz: en la heladera precipita"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "5 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "30 a 60 min"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Evitar el alcohol"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por gérmenes anaerobios y por parásitos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión de 30 a 60 minutos.",
+            "No guardarlo en la heladera."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Evitar bebidas alcohólicas durante el tratamiento."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Explicar al paciente que no tome alcohol.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar metronidazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-trimetoprima-sulfametoxazol",
+      "modulo": "medicacion",
+      "titulo": "Trimetoprima + sulfametoxazol",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "TMS",
+        "cotrimoxazol",
+        "Bactrim",
+        "TMP-SMX"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antibiótico, asociación de trimetoprima y una sulfonamida"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampolla de 80 mg de trimetoprima + 400 mg de sulfametoxazol en 5 ml; comprimidos; suspensión"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h en jeringa sin diluir a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 %"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "4 h a temperatura ambiente"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "0,6 mg/ml (de trimetoprima)"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "1 mg/ml; con restricción de líquidos, hasta 1,6 mg/ml (dura 1 a 2 h)"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 90 min (volumen sugerido 125 a 250 ml por ampolla)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones urinarias, profilaxis y tratamiento de Pneumocystis y otras, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión de 60 a 90 minutos. No se recomienda en bolo.",
+            "Diluido dura solo 4 horas: prepararlo cerca de la hora de pasarlo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Preguntar por alergia a las sulfas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar trimetoprima + sulfametoxazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-fluconazol",
+      "modulo": "medicacion",
+      "titulo": "Fluconazol",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "antifúngico",
+        "azol"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antifúngico azólico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Solución lista para infundir de 200 mg/100 ml (2 mg/ml); cápsulas"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "Viene lista (compatible con SF)"
+        },
+        {
+          "etiqueta": "Estabilidad",
+          "valor": "24 h a temperatura ambiente una vez abierta"
+        },
+        {
+          "etiqueta": "Concentración",
+          "valor": "2 mg/ml"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 120 min; máximo 200 mg por hora"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por hongos (cándida y otros), según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión, nunca en bolo.",
+            "Por vía oral se absorbe igual que por vena: si el paciente puede tomar, la vía oral rinde lo mismo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Tiene muchas interacciones con otros medicamentos: consultar la tabla de interacciones o a farmacia.",
+            "No sirve para la meningitis (no pasa al sistema nervioso central)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar fluconazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-aciclovir",
+      "modulo": "medicacion",
+      "titulo": "Aciclovir",
+      "categoria": "Antimicrobianos",
+      "sinonimos": [
+        "antiviral"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiviral"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 500 mg; comprimidos; suspensión"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "10 ml de agua destilada"
+        },
+        {
+          "etiqueta": "Estabilidad en el vial",
+          "valor": "Hasta 12 h a temperatura ambiente; no refrigerar"
+        },
+        {
+          "etiqueta": "Solvente para diluir",
+          "valor": "SF o dextrosa 5 % (también Ringer lactato)"
+        },
+        {
+          "etiqueta": "Estabilidad diluido",
+          "valor": "12 h a temperatura ambiente; no refrigerar"
+        },
+        {
+          "etiqueta": "Concentración recomendada",
+          "valor": "2,5 a 5 mg/ml"
+        },
+        {
+          "etiqueta": "Concentración máxima",
+          "valor": "7 mg/ml (10 mg/ml en casos puntuales)"
+        },
+        {
+          "etiqueta": "Tiempo de infusión",
+          "valor": "60 a 180 min (volumen sugerido 100 a 200 ml)"
+        },
+        {
+          "etiqueta": "IM",
+          "valor": "No"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Infecciones por herpes simple y varicela zóster, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "IV en infusión lenta. Nunca en bolo ni por vía subcutánea."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Mantener una buena hidratación durante el tratamiento, para cuidar el riñón."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar ingresos y egresos y la diuresis.",
+            "Observar el sitio de infusión y signos de reacción alérgica, sobre todo en la primera administración."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar aciclovir en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): monografía, Anexo VI (interacciones con alimentos) y Anexo VIII (antimicrobianos de uso parenteral: estabilidad y administración).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-paracetamol",
+      "modulo": "medicacion",
+      "titulo": "Paracetamol",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "acetaminofén",
+        "acetaminofeno"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo: el jarabe (2 %) y las gotas (10 %) tienen distinta concentración."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico y antitérmico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 500 mg; jarabe al 2 %; gotas al 10 %; ampollas de 500 mg (10 mg/ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos; con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor leve a moderado y fiebre, según indicación."
+          ]
+        },
+        {
+          "titulo": "Riesgo principal",
+          "puntos": [
+            "En exceso daña el hígado (puede producir insuficiencia hepática grave). Sumar todas las fuentes: muchos productos de venta libre lo contienen."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir las gotas al 10 % con el jarabe al 2 %: tienen distinta concentración.",
+            "Indicaciones ambiguas o duplicadas (paracetamol más otro producto que también lo contiene)."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar la presentación y la concentración antes de cargar la dosis.",
+            "Controlar la temperatura y el dolor después de administrarlo y registrar la respuesta."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar paracetamol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dipirona",
+      "modulo": "medicacion",
+      "titulo": "Dipirona (metamizol)",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "metamizol",
+        "novalgina"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico y antitérmico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 1 g; suspensión al 2 % y al 4 %; jarabe al 5 %"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Fiebre y dolor, según indicación. La guía la prefiere como antitérmico en internados con la vía oral suspendida."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "La guía indica no usarla por más de 48 a 72 horas.",
+            "Puede producir neutropenia y aplasia medular: avisar fiebre, dolor de garganta o llagas en la boca.",
+            "IV: administrarla lento, porque puede bajar la presión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar presión arterial y temperatura después de administrarla."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dipirona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ketorolac",
+      "modulo": "medicacion",
+      "titulo": "Ketorolac",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "ketorolaco",
+        "AINE"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Riesgo alto de hemorragia digestiva."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiinflamatorio no esteroideo (AINE)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 30 mg; comprimidos de 10 y 20 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida o leche se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor moderado a intenso, por poco tiempo, según indicación. La guía lo restringe a obstetricia y quirófano."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Tiene alta frecuencia de hemorragia digestiva.",
+            "Precaución en insuficiencia renal, úlcera, sangrado o deshidratación."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Vigilar signos de sangrado digestivo (dolor abdominal, vómitos con sangre, materia fecal negra).",
+            "Controlar la diuresis."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ketorolac en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-diclofenac",
+      "modulo": "medicacion",
+      "titulo": "Diclofenac",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "diclofenaco",
+        "AINE"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiinflamatorio no esteroideo (AINE)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 75 mg; comprimidos de 75 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IM, IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor e inflamación, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Precaución en úlcera, sangrado, insuficiencia renal, cardíaca o hipertensión.",
+            "Preguntar por alergia a aspirina u otros AINE."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "IM: inyección profunda en el glúteo y rotando sitios.",
+            "Vigilar dolor abdominal o signos de sangrado."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar diclofenac en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-morfina",
+      "modulo": "medicacion",
+      "titulo": "Morfina",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "opioide",
+        "opiáceo"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: puede producir depresión respiratoria. Tené naloxona a mano."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico opioide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 10 mg (1 %); gotas al 2 % (preparado de farmacia)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IV y oral"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Estupefaciente: uso controlado"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor intenso (posoperatorio, oncológico, cuidados paliativos) y disnea en cuidados paliativos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Somnolencia excesiva, confusión y depresión respiratoria.",
+            "Náuseas, vómitos y constipación."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir presentaciones, concentraciones o vías (por ejemplo, de liberación inmediata y prolongada).",
+            "Errores al programar bombas de infusión o de analgesia controlada por el paciente."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar dolor, nivel de sedación y frecuencia respiratoria antes y después de cada administración.",
+            "Tener naloxona disponible.",
+            "Preguntar por alergias a opioides antes de la primera administración.",
+            "Registrar y custodiar según la normativa de estupefacientes de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar morfina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-tramadol",
+      "modulo": "medicacion",
+      "titulo": "Tramadol",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "opioide"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Medicamento de alto riesgo. Las gotas no son iguales entre marcas: revisá cuántas gotas tiene 1 ml de la que tenés."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico opioide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 50 mg; ampollas de 50 mg/ml; gotas"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e inyectable"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Receta archivada"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con o sin alimentos; las gotas, con un poco de líquido o azúcar"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor moderado a intenso, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Las gotas cambian mucho entre marcas: cuántas gotas tiene 1 ml no es igual en todas. Verificar la marca antes de contar gotas."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Somnolencia excesiva, confusión y depresión respiratoria.",
+            "Náuseas, vómitos y constipación."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar dolor, nivel de sedación y frecuencia respiratoria antes y después de cada administración.",
+            "Tener naloxona disponible.",
+            "Preguntar por alergias a opioides antes de la primera administración.",
+            "Registrar y custodiar según la normativa de estupefacientes de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar tramadol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-fentanilo",
+      "modulo": "medicacion",
+      "titulo": "Fentanilo",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "opioide",
+        "fentanil"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo. Se mide en microgramos (mcg): no confundir con miligramos."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Analgésico opioide potente"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 250 mcg (50 mcg/ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Estupefaciente: uso controlado"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Analgesia y sedoanalgesia en terapia intensiva y quirófano, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Somnolencia excesiva, confusión y depresión respiratoria.",
+            "Náuseas, vómitos y constipación."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir microgramos (mcg) con miligramos (mg).",
+            "Parches: no retirar el parche usado o poner varios a la vez.",
+            "Errores al programar bombas de infusión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar dolor, nivel de sedación y frecuencia respiratoria antes y después de cada administración.",
+            "Tener naloxona disponible.",
+            "Preguntar por alergias a opioides antes de la primera administración.",
+            "Registrar y custodiar según la normativa de estupefacientes de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar fentanilo en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-midazolam",
+      "modulo": "medicacion",
+      "titulo": "Midazolam",
+      "categoria": "Analgesia y sedación",
+      "sinonimos": [
+        "benzodiacepina",
+        "sedante"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo para sedación IV: monitoreo de la respiración y flumazenil disponible."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Benzodiacepina, sedante"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 15 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV e IM"
+        },
+        {
+          "etiqueta": "Control",
+          "valor": "Psicotrópico: uso controlado"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas y sin jugo de pomelo"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Sedación para procedimientos, sedación en terapia intensiva y convulsiones, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Depresión respiratoria, hipotensión y sedación excesiva, sobre todo junto con opioides."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Monitorear saturación, frecuencia respiratoria y nivel de sedación.",
+            "Tener a mano el material de vía aérea y flumazenil.",
+            "Registrar y custodiar según la normativa de psicotrópicos de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar midazolam en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-heparina-sodica",
+      "modulo": "medicacion",
+      "titulo": "Heparina sódica",
+      "categoria": "Anticoagulación",
+      "sinonimos": [
+        "heparina no fraccionada",
+        "HNF"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: doble chequeo. Escribí \"unidades\", nunca \"U\"."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticoagulante (heparina no fraccionada)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 5.000 UI/ml (de 5 y 10 ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC e IV"
+        },
+        {
+          "etiqueta": "Equivalencia",
+          "valor": "1 mg = 100 UI"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Prevención y tratamiento de la trombosis, y para mantener permeables circuitos y vías, según indicación."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Leer la abreviatura \"U\" (unidades) como un cero: escribir siempre \"unidades\".",
+            "Confundirla con otros medicamentos que se miden en unidades, como la insulina.",
+            "Duplicar anticoagulantes (dar dos antitrombóticos sin querer).",
+            "Errores al preparar diluciones o al programar bombas."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Doble chequeo independiente antes de administrarla o de cambiar la bomba.",
+            "Controlar los estudios de coagulación en el horario indicado.",
+            "Vigilar sangrados: encías, orina, materia fecal, sitios de punción.",
+            "SC: en el abdomen, sin aspirar y sin masajear."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar heparina sódica en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-enoxaparina",
+      "modulo": "medicacion",
+      "titulo": "Enoxaparina",
+      "categoria": "Anticoagulación",
+      "sinonimos": [
+        "heparina de bajo peso molecular",
+        "HBPM"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: doble chequeo y atención a la función renal."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticoagulante (heparina de bajo peso molecular)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Jeringas prellenadas de 20, 40, 60 y 80 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Prevención y tratamiento de la trombosis venosa profunda, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "En insuficiencia renal se acumula: avisar si cambia la función renal."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Leer la abreviatura \"U\" (unidades) como un cero: escribir siempre \"unidades\".",
+            "Confundirla con otros medicamentos que se miden en unidades, como la insulina.",
+            "Duplicar anticoagulantes (dar dos antitrombóticos sin querer).",
+            "Errores al preparar diluciones o al programar bombas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "SC en el abdomen, alternando lados, sin purgar la burbuja de aire de la jeringa prellenada.",
+            "No aspirar ni masajear después de la inyección.",
+            "Vigilar sangrados y hematomas en el sitio de inyección.",
+            "Verificar que no reciba otro anticoagulante al mismo tiempo sin indicación."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar enoxaparina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-adrenalina",
+      "modulo": "medicacion",
+      "titulo": "Adrenalina (epinefrina)",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "epinefrina",
+        "catecolamina",
+        "vasopresor"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: confirmá vía, concentración y presentación antes de administrar."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Catecolamina (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 1 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IM e IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Paro cardiorrespiratorio, anafilaxia y shock, según indicación y protocolo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Taquicardia, arritmias e hipertensión.",
+            "En la anafilaxia, la vía IM (cara anterolateral del muslo) es la de elección según los protocolos habituales."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar adrenalina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-noradrenalina",
+      "modulo": "medicacion",
+      "titulo": "Noradrenalina (norepinefrina)",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "norepinefrina",
+        "vasopresor"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: bomba, vía exclusiva y monitoreo continuo."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Catecolamina vasopresora (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 4 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        },
+        {
+          "etiqueta": "Equivalencia",
+          "valor": "1 mg de noradrenalina bitartrato = 0,5 mg de noradrenalina base"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Shock con hipotensión que no responde a líquidos, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Verificar si la indicación está escrita como bitartrato o como base: no son lo mismo.",
+            "No suspender de golpe: la presión puede caer."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar noradrenalina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dopamina",
+      "modulo": "medicacion",
+      "titulo": "Dopamina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "inotrópico",
+        "vasopresor"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: bomba, vía exclusiva y monitoreo continuo."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Catecolamina (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 100 mg y de 200 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Hipotensión y shock, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Taquicardia y arritmias."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dopamina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dobutamina",
+      "modulo": "medicacion",
+      "titulo": "Dobutamina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "inotrópico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo (en el listado pediátrico de la guía): bomba y monitoreo continuo."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Inotrópico (agonista adrenérgico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 250 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Insuficiencia cardíaca con bajo gasto y shock cardiogénico, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Taquicardia, arritmias, hipotensión o hipertensión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Infundir con bomba y, en lo posible, por vía central y exclusiva.",
+            "Monitorear presión arterial, frecuencia cardíaca y ritmo de forma continua.",
+            "Rotular la jeringa o el sachet con el nombre, la concentración y la hora.",
+            "Controlar el sitio de infusión: la extravasación puede dañar el tejido."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dobutamina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-amiodarona",
+      "modulo": "medicacion",
+      "titulo": "Amiodarona",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "antiarrítmico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: monitoreo cardíaco durante la administración IV."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiarrítmico de clase III"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 150 mg; comprimidos de 200 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con comida y siempre igual respecto de las comidas; evitar el jugo de pomelo"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Arritmias ventriculares y supraventriculares, y en el paro cardíaco con ritmo desfibrilable, según indicación y protocolo."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Hipotensión y bradicardia durante la infusión.",
+            "Flebitis en venas periféricas.",
+            "Muchas interacciones con otros medicamentos."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Monitorear ritmo, frecuencia cardíaca y presión durante la administración.",
+            "Vigilar el sitio de infusión (flebitis)."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar amiodarona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-atropina",
+      "modulo": "medicacion",
+      "titulo": "Atropina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "sulfato de atropina",
+        "anticolinérgico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticolinérgico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 1 mg/ml (0,1 %)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IV e IM"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Bradicardia sintomática, premedicación anestésica e intoxicaciones por organofosforados, según indicación y protocolo."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Taquicardia, boca seca, retención urinaria, visión borrosa y confusión."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Monitorear frecuencia cardíaca y ritmo.",
+            "Controlar la diuresis."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar atropina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-furosemida",
+      "modulo": "medicacion",
+      "titulo": "Furosemida",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "diurético de asa",
+        "Lasix"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Diurético de asa"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 20 mg; comprimidos de 40 mg; gotas al 2 %; suspensión de 2 mg/ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida se tolera mejor"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Edemas, sobrecarga de volumen, insuficiencia cardíaca e hipertensión, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Baja el potasio, el sodio y el magnesio.",
+            "Deshidratación e hipotensión.",
+            "IV rápida en dosis altas puede afectar la audición."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar diuresis, peso diario y balance hídrico.",
+            "Controlar presión arterial y los electrolitos indicados.",
+            "Programar la administración para que la diuresis no interrumpa el descanso nocturno."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar furosemida en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-nitroglicerina",
+      "modulo": "medicacion",
+      "titulo": "Nitroglicerina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "nitrato",
+        "vasodilatador"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Vasodilatador (nitrato)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 25 mg; parches de 5 y 10 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y transdérmica"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Angina, síndrome coronario agudo, edema agudo de pulmón e hipertensión, según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Hipotensión y dolor de cabeza.",
+            "No usar junto con sildenafil u otros medicamentos para la disfunción eréctil."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "IV: con bomba y control frecuente de la presión arterial.",
+            "Parches: rotar el sitio y retirar el anterior antes de poner uno nuevo."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar nitroglicerina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-labetalol",
+      "modulo": "medicacion",
+      "titulo": "Labetalol",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "betabloqueante",
+        "alfa y betabloqueante"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo por vía IV: control de presión y frecuencia cardíaca."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Alfa y betabloqueante"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 20 mg; comprimidos de 200 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: con comida, siempre a la misma hora respecto de las comidas"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Crisis hipertensiva e hipertensión en el embarazo (por ejemplo, preeclampsia), según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Hipotensión, bradicardia y broncoespasmo (precaución en asma)."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Con la persona acostada, controlar presión y frecuencia cardíaca durante y después de la administración IV.",
+            "Levantarla de a poco: puede marearse al ponerse de pie."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar labetalol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-digoxina",
+      "modulo": "medicacion",
+      "titulo": "Digoxina",
+      "categoria": "Emergencias y cardiovascular",
+      "sinonimos": [
+        "digital",
+        "glucósido cardíaco"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: margen terapéutico estrecho. Controlá el pulso antes de administrarla."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Glucósido cardíaco (inotrópico)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 0,25 mg; ampollas de 0,25 mg (1 ml); gotas de 0,75 mg/ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas (1 hora antes o 2 horas después de comer)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Insuficiencia cardíaca y control de la frecuencia en la fibrilación auricular, según indicación."
+          ]
+        },
+        {
+          "titulo": "Riesgo principal",
+          "puntos": [
+            "Tiene un margen terapéutico estrecho: la intoxicación da náuseas, vómitos, visión amarilla o borrosa, confusión y arritmias. Se controla con niveles en sangre."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Confundir sus ampollas con otras de aspecto parecido.",
+            "Las gotas cambian entre marcas: cuántas gotas tiene 1 ml no es igual en todas."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar el pulso apical un minuto completo antes de administrarla y avisar si está bajo.",
+            "Vigilar el potasio: si está bajo, aumenta el riesgo de intoxicación.",
+            "Respetar los horarios de extracción de niveles si están indicados."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar digoxina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-acenocumarol",
+      "modulo": "medicacion",
+      "titulo": "Acenocumarol",
+      "categoria": "Anticoagulación",
+      "sinonimos": [
+        "anticoagulante oral",
+        "Sintrom",
+        "antagonista de la vitamina K"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Medicamento de alto riesgo: controlá el RIN y vigilá sangrados."
+        }
+      ],
+      "altoRiesgo": true,
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Anticoagulante oral (antagonista de la vitamina K)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 4 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Siempre a la misma hora; dieta estable, sin cambios bruscos en alimentos con vitamina K"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Prevención y tratamiento de trombosis y embolias (por ejemplo, en fibrilación auricular o válvulas cardíacas), según indicación."
+          ]
+        },
+        {
+          "titulo": "Interacciones con alimentos",
+          "puntos": [
+            "Los alimentos ricos en vitamina K disminuyen su efecto: hígado, cebolla, palta, coliflor, espárragos, espinaca y lechuga. No hace falta prohibirlos, pero sí mantener la dieta estable.",
+            "Evitar suplementos con vitaminas A, D y E.",
+            "Los preparados de ajo aumentan su efecto."
+          ]
+        },
+        {
+          "titulo": "Errores comunes (alto riesgo)",
+          "puntos": [
+            "Indicaciones ambiguas o confusión entre esquemas.",
+            "Falta de control del RIN.",
+            "Interacciones con otros medicamentos que no se detectan."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar el último RIN antes de administrarlo.",
+            "Vigilar sangrados (encías, orina, materia fecal, hematomas).",
+            "Revisar que no reciba otro anticoagulante al mismo tiempo sin indicación.",
+            "Antes de una cirugía se suspende según un protocolo de pase a heparina: confirmar la indicación."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar acenocumarol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía), Anexo VI (interacciones con alimentos) y Anexo IX (medicamentos de alto riesgo).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-omeprazol",
+      "modulo": "medicacion",
+      "titulo": "Omeprazol",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "inhibidor de la bomba de protones",
+        "IBP"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Inhibidor de la bomba de protones"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Cápsulas y comprimidos de 20 mg; suspensión de 2 mg/ml (con bicarbonato); frasco ampolla de 40 mg con ampolla de diluyente"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        },
+        {
+          "etiqueta": "Reconstitución",
+          "valor": "IV: con la ampolla de diluyente que trae el frasco"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Oral: en ayunas (1 hora antes o 2 horas después de comer)"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Úlcera, reflujo y protección gástrica, según indicación."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "Las cápsulas se pueden abrir, pero los gránulos no se mastican ni se trituran: se pueden dar con puré de manzana, yogur o jugo de naranja.",
+            "Por sonda: si los gránulos no pasan y no hay suspensión, se pueden triturar y dispersar en bicarbonato de sodio 1 M para uso inmediato, según la guía."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Darlo antes del desayuno si es una vez al día.",
+            "Lavar la sonda antes y después."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar omeprazol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-metoclopramida",
+      "modulo": "medicacion",
+      "titulo": "Metoclopramida",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "antiemético",
+        "procinético",
+        "Reliveran"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiemético y procinético"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 10 mg; gotas de 5 mg/ml"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Náuseas y vómitos, y para mejorar el vaciamiento gástrico, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Movimientos involuntarios (sobre todo en niños y jóvenes), somnolencia e inquietud."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "IV: administrar lento."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Avisar si aparecen movimientos anormales de cara, cuello o lengua."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar metoclopramida en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-ondansetron",
+      "modulo": "medicacion",
+      "titulo": "Ondansetrón",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "antiemético"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiemético (antagonista de la serotonina)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 4 y 8 mg; ampollas de 8 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral e IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Náuseas y vómitos por quimioterapia, posoperatorios y otros, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Dolor de cabeza y constipación.",
+            "Alteraciones del ritmo cardíaco (prolongación del QT)."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar las deposiciones."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar ondansetrón en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-butilescopolamina",
+      "modulo": "medicacion",
+      "titulo": "Butilescopolamina (hioscina)",
+      "categoria": "Digestivo",
+      "sinonimos": [
+        "hioscina",
+        "Buscapina",
+        "antiespasmódico"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antiespasmódico anticolinérgico"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 20 mg; comprimidos de 10 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Dolor cólico abdominal, biliar o urinario, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Boca seca, taquicardia, retención urinaria y visión borrosa."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Precaución en glaucoma, retención urinaria y taquicardia."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar frecuencia cardíaca y diuresis."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar butilescopolamina en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-dexametasona",
+      "modulo": "medicacion",
+      "titulo": "Dexametasona",
+      "categoria": "Corticoides y respiratorio",
+      "sinonimos": [
+        "corticoide"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Corticoide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Comprimidos de 0,5, 4 y 8 mg; ampollas de 8 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Oral, IM e IV"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida se tolera mejor; reducir la sal"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Edema cerebral, procesos inflamatorios y alérgicos, náuseas por quimioterapia y otros, según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Aumento de la glucemia, retención de líquidos, hipertensión e irritación gástrica.",
+            "Mayor riesgo de infecciones."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia, sobre todo en personas con diabetes.",
+            "No suspender de golpe después de un tratamiento prolongado.",
+            "Aconsejar poca sal y alimentos con potasio y calcio, como indica la guía para los corticoides."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar dexametasona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-hidrocortisona",
+      "modulo": "medicacion",
+      "titulo": "Hidrocortisona",
+      "categoria": "Corticoides y respiratorio",
+      "sinonimos": [
+        "cortisol",
+        "corticoide"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Corticoide"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Frasco ampolla de 100 y 500 mg; comprimidos de 10 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV, IM y oral"
+        },
+        {
+          "etiqueta": "Con o sin comida",
+          "valor": "Con comida o leche se tolera mejor; reducir la sal"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Insuficiencia suprarrenal, shock que no responde, anafilaxia, crisis asmática y otros, según indicación."
+          ]
+        },
+        {
+          "titulo": "Interacciones con alimentos",
+          "puntos": [
+            "Los corticoides retienen sodio y agua: reducir la sal.",
+            "Aconsejar alimentos con potasio (frutas y verduras frescas) y calcio (lácteos descremados)."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Aumento de la glucemia, retención de líquidos, hipertensión e irritación gástrica."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia y la presión arterial.",
+            "No suspender de golpe después de un tratamiento prolongado."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar hidrocortisona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía) y Anexo VI (interacciones con alimentos).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-salbutamol",
+      "modulo": "medicacion",
+      "titulo": "Salbutamol",
+      "categoria": "Corticoides y respiratorio",
+      "sinonimos": [
+        "albuterol",
+        "broncodilatador",
+        "Ventolin"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Broncodilatador (agonista beta-2 de acción corta)"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Aerosol de 100 mcg por disparo (200 disparos); solución para nebulizar al 0,5 % (5 mg/ml)"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "Inhalatoria y nebulización"
+        },
+        {
+          "etiqueta": "Equivalencia",
+          "valor": "Solución para nebulizar: 1 ml = 20 gotas"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Broncoespasmo (asma, EPOC, bronquiolitis), según indicación."
+          ]
+        },
+        {
+          "titulo": "Efectos adversos",
+          "puntos": [
+            "Taquicardia, temblor y nerviosismo.",
+            "Baja de potasio con nebulizaciones repetidas."
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "puntos": [
+            "Aerosol: con aerocámara, una inhalación por vez, esperando entre disparos.",
+            "Nebulización: diluir en SF según indicación (ver la bandeja de nebulización)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar frecuencia cardíaca, frecuencia respiratoria y saturación antes y después.",
+            "Enseñar la técnica con aerocámara."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar salbutamol en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-naloxona",
+      "modulo": "medicacion",
+      "titulo": "Naloxona",
+      "categoria": "Antídotos",
+      "sinonimos": [
+        "antídoto de opioides",
+        "Narcan"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antídoto: antagonista de los opioides"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 0,4 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "SC, IM e IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Revertir la depresión respiratoria o la sedación por opioides (morfina, fentanilo, tramadol y otros), según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Su efecto dura menos que el de muchos opioides: la depresión respiratoria puede volver.",
+            "En personas que usan opioides de forma crónica puede producir abstinencia brusca y dolor."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Tenerla disponible siempre que se usen opioides.",
+            "Seguir controlando la respiración y la sedación después de administrarla."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar naloxona en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "vad-flumazenil",
+      "modulo": "medicacion",
+      "titulo": "Flumazenil",
+      "categoria": "Antídotos",
+      "sinonimos": [
+        "flumazenilo",
+        "antídoto de benzodiacepinas"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "Sin dosis: la dosis la define la indicación médica. Verificá la reconstitución y la dilución con el protocolo y la farmacia de tu institución (datos de la Guía Farmacoterapéutica del Hospital Posadas, 2022)."
+        }
+      ],
+      "datos": [
+        {
+          "etiqueta": "Familia",
+          "valor": "Antídoto: antagonista de las benzodiacepinas"
+        },
+        {
+          "etiqueta": "Presentación",
+          "valor": "Ampollas de 0,5 mg"
+        },
+        {
+          "etiqueta": "Vías",
+          "valor": "IV"
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué se usa",
+          "puntos": [
+            "Revertir la sedación por benzodiacepinas (por ejemplo, midazolam), según indicación."
+          ]
+        },
+        {
+          "titulo": "Precauciones",
+          "puntos": [
+            "Su efecto dura menos que el de muchas benzodiacepinas: la sedación puede volver.",
+            "Puede desencadenar convulsiones, sobre todo en quienes toman benzodiacepinas de forma crónica o en intoxicaciones mixtas."
+          ]
+        },
+        {
+          "titulo": "Preparación",
+          "puntos": [
+            "La guía no trae datos de dilución para este medicamento: seguí el prospecto y el protocolo de farmacia de tu institución."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Tenerlo disponible cuando se usa midazolam para sedación.",
+            "Seguir controlando la respiración y la sedación después de administrarlo."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Buscar flumazenil en el Vademécum Nacional de Medicamentos (ANMAT)",
+          "url": "http://anmatvademecum.servicios.pami.org.ar/index.html"
+        }
+      ],
+      "fuente": "Hospital Nacional Prof. Alejandro Posadas, Guía Farmacoterapéutica (versión enero 2022): listado por grupo terapéutico (presentación y vía).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    }
+  ]
+}

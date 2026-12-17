@@ -16,6 +16,7 @@ import {
 } from '@ionic/angular';
 import { Escala } from '../../core/modelos/escala.model';
 import { EscalasService } from '../../core/servicios/escalas.service';
+import { ListaFichasComponent } from '../../shared/lista-fichas/lista-fichas.component';
 
 /** Bloque 3: lista de escalas (cada una se arma desde assets/escalas/escalas.json). */
 @Component({
@@ -36,6 +37,7 @@ import { EscalasService } from '../../core/servicios/escalas.service';
     IonItem,
     IonLabel,
     IonSpinner,
+    ListaFichasComponent,
   ],
 })
 export class ValoracionPage implements OnInit {

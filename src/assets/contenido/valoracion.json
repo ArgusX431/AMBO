@@ -1,0 +1,435 @@
+{
+  "modulo": "valoracion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "sistema-neurologico",
+      "modulo": "valoracion",
+      "titulo": "Valoración neurológica",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "neuro",
+        "sistema nervioso",
+        "conciencia",
+        "estado mental"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Empezar por el nivel de conciencia: ¿responde al hablarle, al tocarlo o solo al dolor?",
+            "Preguntar quién es, dónde está y qué día es (orientación en persona, lugar y tiempo).",
+            "Mirar las pupilas con una linterna: tamaño, si son iguales y si se achican con la luz.",
+            "Pedirle que apriete tus manos y que levante brazos y piernas, comparando un lado con el otro.",
+            "Escuchar cómo habla y si entiende lo que se le pide."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Despierto, orientado, colabora.",
+            "Pupilas iguales que se contraen con la luz.",
+            "Fuerza y movimientos parecidos en los dos lados.",
+            "Habla clara y coherente."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cambio brusco en el nivel de conciencia, somnolencia nueva o agitación.",
+            "Pupilas desiguales o que no reaccionan.",
+            "Pérdida de fuerza o de sensibilidad de un lado, boca desviada, habla trabada.",
+            "Convulsiones o cefalea intensa y repentina."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Nivel de conciencia y orientación; si corresponde, el puntaje de Glasgow.",
+            "Pupilas: tamaño, simetría y reacción.",
+            "Fuerza por miembro y cualquier cambio respecto del control anterior."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "sistema-respiratorio",
+      "modulo": "valoracion",
+      "titulo": "Valoración respiratoria",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "respiratorio",
+        "pulmones",
+        "respiración",
+        "auscultación pulmonar"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Contar la frecuencia respiratoria durante un minuto sin que el paciente lo note.",
+            "Mirar el ritmo, la profundidad y si usa músculos del cuello o entre las costillas (tiraje).",
+            "Controlar la saturación de oxígeno y el color de labios y uñas.",
+            "Auscultar los dos campos, de arriba hacia abajo y comparando lados.",
+            "Preguntar por tos y mirar las secreciones."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Respiración tranquila, regular y sin esfuerzo.",
+            "Buena entrada de aire en ambos campos, sin ruidos agregados.",
+            "Saturación dentro de lo indicado para ese paciente."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dificultad para respirar, tiraje, aleteo nasal o respiración muy rápida o muy lenta.",
+            "Saturación que baja o necesidad de más oxígeno.",
+            "Ruidos nuevos (sibilancias, estridor) o entrada de aire disminuida de un lado.",
+            "Labios o uñas azulados, secreciones con sangre."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Frecuencia, patrón y saturación, con o sin oxígeno (dispositivo y flujo).",
+            "Hallazgos de la auscultación.",
+            "Tos y características de las secreciones."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "sistema-cardiovascular",
+      "modulo": "valoracion",
+      "titulo": "Valoración cardiovascular",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "cardiovascular",
+        "corazón",
+        "circulación",
+        "pulsos",
+        "perfusión"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Tomar el pulso radial un minuto: frecuencia, ritmo y fuerza; comparar con el otro lado y con los pulsos de los pies.",
+            "Controlar la presión arterial con el manguito del tamaño adecuado.",
+            "Apretar la uña o la yema de un dedo y ver cuánto tarda en volver el color (relleno capilar).",
+            "Mirar la piel: color y temperatura de manos y pies.",
+            "Buscar edemas en tobillos, piernas y zona sacra, presionando unos segundos.",
+            "Revisar los accesos venosos."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Pulso regular y parejo en los dos lados.",
+            "Relleno capilar rápido, manos y pies tibios y rosados.",
+            "Sin edemas, o sin cambios respecto del control anterior."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Pulso muy rápido, muy lento o irregular nuevo.",
+            "Presión muy baja o muy alta para ese paciente.",
+            "Piel fría, pálida o moteada, relleno capilar lento.",
+            "Dolor de pecho, edemas que aumentan, un miembro frío o sin pulso.",
+            "Acceso venoso con dolor, enrojecimiento o hinchazón."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Frecuencia y ritmo, presión arterial, relleno capilar.",
+            "Edemas: dónde y cuánto.",
+            "Estado del acceso venoso y fecha de colocación."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "sistema-digestivo",
+      "modulo": "valoracion",
+      "titulo": "Valoración digestiva",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "digestivo",
+        "abdomen",
+        "gastrointestinal",
+        "alimentación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Preguntar por apetito, náuseas, vómitos, dolor y cuándo fue la última deposición.",
+            "Mirar boca y mucosas: hidratación, lesiones, estado de los dientes o prótesis.",
+            "Con el paciente acostado, mirar el abdomen: forma, distensión, cicatrices.",
+            "Auscultar antes de palpar, para no cambiar los ruidos.",
+            "Palpar suave, empezando lejos de la zona que duele, y mirar la cara del paciente.",
+            "Revisar sondas, ostomías y lo que drenan."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Abdomen blando, sin dolor a la palpación.",
+            "Ruidos hidroaéreos presentes.",
+            "Tolera la dieta indicada y tiene deposiciones con su frecuencia habitual."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Abdomen duro o muy distendido, dolor que aumenta.",
+            "Vómitos repetidos, con sangre o con aspecto de borra de café.",
+            "Deposiciones con sangre o negras.",
+            "Muchos días sin deposiciones o sin eliminar gases.",
+            "Sonda que no drena o cambio en el aspecto de una ostomía."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Tolerancia a la dieta, náuseas o vómitos.",
+            "Características del abdomen y de los ruidos.",
+            "Última deposición y su aspecto; débito de sondas u ostomías."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "sistema-genitourinario",
+      "modulo": "valoracion",
+      "titulo": "Valoración genitourinaria",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "genitourinario",
+        "urinario",
+        "diuresis",
+        "riñón",
+        "vejiga"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Preguntar si orina bien, si le arde, si tiene urgencia o pérdidas.",
+            "Mirar la orina: cantidad, color, aspecto y olor.",
+            "Palpar por encima del pubis buscando una vejiga llena (globo vesical) si no orina.",
+            "Con sonda: revisar fijación, que la bolsa esté por debajo de la vejiga y que el circuito siga cerrado.",
+            "Valorar la zona genital y perineal durante la higiene."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Orina clara, sin molestias al orinar.",
+            "Diuresis acorde a lo que ingresa, sin globo vesical.",
+            "Sonda permeable y bien fijada."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Diuresis que baja mucho o no orina.",
+            "Orina con sangre, muy oscura o turbia y con mal olor.",
+            "Dolor, fiebre o globo vesical.",
+            "Sonda que no drena o con pérdidas alrededor."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Diuresis y características de la orina (en el balance si corresponde).",
+            "Molestias o incontinencia.",
+            "Estado y fecha de colocación de la sonda."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "sistema-tegumentario",
+      "modulo": "valoracion",
+      "titulo": "Valoración de la piel (tegumentario)",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "piel",
+        "tegumentario",
+        "úlceras",
+        "lesiones por presión",
+        "heridas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Mirar la piel de pies a cabeza con buena luz, incluidas las zonas de apoyo.",
+            "Tocar para valorar temperatura, humedad y turgencia (pellizcar suave y ver si vuelve).",
+            "Revisar sacro, talones, caderas, codos, omóplatos y la nuca en pacientes que se mueven poco.",
+            "Valorar heridas, drenajes y apósitos.",
+            "Buscar hematomas, erupciones o marcas de dispositivos (sondas, máscaras, sujeciones)."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Piel íntegra, tibia, hidratada y de color habitual.",
+            "Zonas de apoyo sin enrojecimiento que persista.",
+            "Heridas que evolucionan bien."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Enrojecimiento que no desaparece al presionar o piel rota en una zona de apoyo.",
+            "Herida con más dolor, calor, secreción o mal olor.",
+            "Erupción nueva, ampollas o picazón después de un medicamento.",
+            "Piel fría y pálida, o muy seca y con pliegue que no vuelve."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Estado de la piel y de cada zona de apoyo.",
+            "Heridas: lugar, tamaño, aspecto y curación hecha.",
+            "Riesgo de lesiones por presión según la escala del servicio."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "sistema-osteomuscular",
+      "modulo": "valoracion",
+      "titulo": "Valoración osteomuscular",
+      "categoria": "Valoración por sistemas",
+      "sinonimos": [
+        "osteomuscular",
+        "musculoesquelético",
+        "movilidad",
+        "articulaciones",
+        "caídas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía de repaso para adultos. Lo esperable cambia con la edad y la situación del paciente: comparalo siempre con su valoración anterior."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Observar cómo se mueve en la cama, cómo se sienta y, si puede, cómo camina.",
+            "Preguntar si necesita ayuda para moverse o si usa bastón, andador o silla.",
+            "Mirar y tocar las articulaciones: dolor, hinchazón, calor o limitación.",
+            "Revisar yesos, férulas o tracciones: color, temperatura y sensibilidad por debajo.",
+            "Valorar el riesgo de caídas y el entorno: barandas, timbre, calzado, piso."
+          ]
+        },
+        {
+          "titulo": "Lo esperable",
+          "puntos": [
+            "Se moviliza solo o con la ayuda habitual.",
+            "Articulaciones sin dolor ni hinchazón nuevos.",
+            "Miembro inmovilizado tibio, rosado y con sensibilidad."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor nuevo o que aumenta en un miembro, sobre todo después de una caída.",
+            "Miembro con yeso frío, pálido, muy hinchado o con hormigueo.",
+            "Deformidad o acortamiento de un miembro.",
+            "Paciente que antes caminaba y ahora no puede."
+          ]
+        },
+        {
+          "titulo": "Qué registrar",
+          "puntos": [
+            "Grado de dependencia y ayudas que usa.",
+            "Hallazgos en articulaciones e inmovilizaciones.",
+            "Riesgo de caídas y medidas tomadas."
+          ]
+        }
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    }
+  ]
+}

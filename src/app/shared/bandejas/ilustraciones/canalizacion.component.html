@@ -1,0 +1,155 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="ilustracion" role="group" aria-label="Dibujo de la bandeja de canalización periférica">
+  <!-- bandeja -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'bandeja'" role="button" tabindex="0" [attr.aria-label]="etiqueta('bandeja')" [attr.aria-pressed]="resaltado() === 'bandeja'" (click)="elegir.emit('bandeja')" (keydown.enter)="tecla($event, 'bandeja')" (keydown.space)="tecla($event, 'bandeja')">
+    <rect x="30" y="40" width="590" height="430" rx="34" fill="#d2d7da" stroke="#8a99a6" stroke-width="4" />
+    <rect x="52" y="62" width="546" height="386" rx="22" fill="#e8ecee" stroke="#b3c0ca" stroke-width="2" />
+  </g>
+  <!-- torniquete -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'torniquete'" role="button" tabindex="0" [attr.aria-label]="etiqueta('torniquete')" [attr.aria-pressed]="resaltado() === 'torniquete'" (click)="elegir.emit('torniquete')" (keydown.enter)="tecla($event, 'torniquete')" (keydown.space)="tecla($event, 'torniquete')">
+    <rect class="zona" x="66" y="72" width="250" height="66" />
+    <path d="M78 108 C 130 84, 220 84, 300 104" fill="none" stroke="#1e88e5" stroke-width="16" stroke-linecap="round" />
+    <path d="M78 108 C 130 84, 220 84, 300 104" fill="none" stroke="#64b5f6" stroke-width="4" stroke-dasharray="10 8" />
+    <rect x="176" y="80" width="36" height="24" rx="5" fill="#263238" stroke="#000000" stroke-width="1.5" />
+    <rect x="184" y="86" width="20" height="12" rx="2" fill="#546e7a" />
+  </g>
+  <!-- catéteres periféricos por calibre -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'cateteres'" role="button" tabindex="0" [attr.aria-label]="etiqueta('cateteres')" [attr.aria-pressed]="resaltado() === 'cateteres'" (click)="elegir.emit('cateteres')" (keydown.enter)="tecla($event, 'cateteres')" (keydown.space)="tecla($event, 'cateteres')">
+    <rect class="zona" x="326" y="74" width="276" height="134" />
+    <rect x="343" y="84" width="18" height="10" rx="2" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5" />
+    <rect x="341" y="94" width="22" height="30" rx="4" fill="#F57C00" stroke="rgba(0,0,0,0.3)" stroke-width="1.5" />
+    <rect x="348" y="124" width="8" height="10" fill="#ffffff" stroke="#b0bec5" stroke-width="1" />
+    <line x1="352" y1="134" x2="352" y2="178" stroke="#b0bec5" stroke-width="4" stroke-linecap="round" />
+    <line x1="352" y1="134" x2="352" y2="184" stroke="#9e9e9e" stroke-width="1.5" />
+    <text x="352" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="#455a64">14 G</text>
+    <rect x="387" y="84" width="18" height="10" rx="2" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5" />
+    <rect x="385" y="94" width="22" height="30" rx="4" fill="#9E9E9E" stroke="rgba(0,0,0,0.3)" stroke-width="1.5" />
+    <rect x="392" y="124" width="8" height="10" fill="#ffffff" stroke="#b0bec5" stroke-width="1" />
+    <line x1="396" y1="134" x2="396" y2="178" stroke="#b0bec5" stroke-width="4" stroke-linecap="round" />
+    <line x1="396" y1="134" x2="396" y2="184" stroke="#9e9e9e" stroke-width="1.5" />
+    <text x="396" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="#455a64">16 G</text>
+    <rect x="431" y="84" width="18" height="10" rx="2" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5" />
+    <rect x="429" y="94" width="22" height="30" rx="4" fill="#43A047" stroke="rgba(0,0,0,0.3)" stroke-width="1.5" />
+    <rect x="436" y="124" width="8" height="10" fill="#ffffff" stroke="#b0bec5" stroke-width="1" />
+    <line x1="440" y1="134" x2="440" y2="178" stroke="#b0bec5" stroke-width="4" stroke-linecap="round" />
+    <line x1="440" y1="134" x2="440" y2="184" stroke="#9e9e9e" stroke-width="1.5" />
+    <text x="440" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="#455a64">18 G</text>
+    <rect x="475" y="84" width="18" height="10" rx="2" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5" />
+    <rect x="473" y="94" width="22" height="30" rx="4" fill="#EC407A" stroke="rgba(0,0,0,0.3)" stroke-width="1.5" />
+    <rect x="480" y="124" width="8" height="10" fill="#ffffff" stroke="#b0bec5" stroke-width="1" />
+    <line x1="484" y1="134" x2="484" y2="178" stroke="#b0bec5" stroke-width="4" stroke-linecap="round" />
+    <line x1="484" y1="134" x2="484" y2="184" stroke="#9e9e9e" stroke-width="1.5" />
+    <text x="484" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="#455a64">20 G</text>
+    <rect x="519" y="84" width="18" height="10" rx="2" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5" />
+    <rect x="517" y="94" width="22" height="30" rx="4" fill="#1E88E5" stroke="rgba(0,0,0,0.3)" stroke-width="1.5" />
+    <rect x="524" y="124" width="8" height="10" fill="#ffffff" stroke="#b0bec5" stroke-width="1" />
+    <line x1="528" y1="134" x2="528" y2="178" stroke="#b0bec5" stroke-width="4" stroke-linecap="round" />
+    <line x1="528" y1="134" x2="528" y2="184" stroke="#9e9e9e" stroke-width="1.5" />
+    <text x="528" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="#455a64">22 G</text>
+    <rect x="563" y="84" width="18" height="10" rx="2" fill="#eceff1" stroke="#90a4ae" stroke-width="1.5" />
+    <rect x="561" y="94" width="22" height="30" rx="4" fill="#FDD835" stroke="rgba(0,0,0,0.3)" stroke-width="1.5" />
+    <rect x="568" y="124" width="8" height="10" fill="#ffffff" stroke="#b0bec5" stroke-width="1" />
+    <line x1="572" y1="134" x2="572" y2="178" stroke="#b0bec5" stroke-width="4" stroke-linecap="round" />
+    <line x1="572" y1="134" x2="572" y2="184" stroke="#9e9e9e" stroke-width="1.5" />
+    <text x="572" y="200" font-size="11" font-weight="700" text-anchor="middle" fill="#455a64">24 G</text>
+  </g>
+  <!-- llave de tres vías -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'llave'" role="button" tabindex="0" [attr.aria-label]="etiqueta('llave')" [attr.aria-pressed]="resaltado() === 'llave'" (click)="elegir.emit('llave')" (keydown.enter)="tecla($event, 'llave')" (keydown.space)="tecla($event, 'llave')">
+    <rect class="zona" x="66" y="146" width="130" height="110" />
+    <rect x="80" y="192" width="100" height="22" rx="6" fill="#ffffff" stroke="#78909c" stroke-width="2.5" />
+    <rect x="119" y="214" width="22" height="30" rx="4" fill="#ffffff" stroke="#78909c" stroke-width="2.5" />
+    <circle cx="130" cy="203" r="12" fill="#1e88e5" stroke="#0d47a1" stroke-width="2" />
+    <path d="M130 160 l12 22 h-24 z" fill="#1e88e5" stroke="#0d47a1" stroke-width="2" />
+    <path d="M100 203 h-12 M160 203 h12" stroke="#0d47a1" stroke-width="3" stroke-linecap="round" />
+  </g>
+  <!-- prolongador -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'prolongador'" role="button" tabindex="0" [attr.aria-label]="etiqueta('prolongador')" [attr.aria-pressed]="resaltado() === 'prolongador'" (click)="elegir.emit('prolongador')" (keydown.enter)="tecla($event, 'prolongador')" (keydown.space)="tecla($event, 'prolongador')">
+    <rect class="zona" x="206" y="146" width="112" height="114" />
+    <g fill="none" stroke-linecap="round">
+      <ellipse cx="262" cy="204" rx="40" ry="28" stroke="#cfd8dc" stroke-width="7" />
+      <ellipse cx="258" cy="200" rx="26" ry="18" stroke="#cfd8dc" stroke-width="7" />
+      <ellipse cx="262" cy="204" rx="40" ry="28" stroke="#eceff1" stroke-width="2" />
+      <ellipse cx="258" cy="200" rx="26" ry="18" stroke="#eceff1" stroke-width="2" />
+    </g>
+    <rect x="214" y="222" width="18" height="12" rx="3" fill="#ffffff" stroke="#78909c" stroke-width="2" />
+    <rect x="292" y="170" width="18" height="12" rx="3" fill="#ffffff" stroke="#78909c" stroke-width="2" />
+    <rect x="252" y="160" width="14" height="10" rx="2" fill="#e53935" />
+  </g>
+  <!-- conector o tapón -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'conector'" role="button" tabindex="0" [attr.aria-label]="etiqueta('conector')" [attr.aria-pressed]="resaltado() === 'conector'" (click)="elegir.emit('conector')" (keydown.enter)="tecla($event, 'conector')" (keydown.space)="tecla($event, 'conector')">
+    <rect class="zona" x="66" y="266" width="100" height="74" />
+    <rect x="86" y="292" width="26" height="22" rx="5" fill="#ffffff" stroke="#78909c" stroke-width="2.5" />
+    <rect x="112" y="286" width="30" height="34" rx="8" fill="#26a69a" stroke="#00796b" stroke-width="2.5" />
+    <circle cx="127" cy="303" r="6" fill="#b2dfdb" />
+  </g>
+  <!-- jeringa con solución fisiológica -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'jeringa'" role="button" tabindex="0" [attr.aria-label]="etiqueta('jeringa')" [attr.aria-pressed]="resaltado() === 'jeringa'" (click)="elegir.emit('jeringa')" (keydown.enter)="tecla($event, 'jeringa')" (keydown.space)="tecla($event, 'jeringa')">
+    <rect class="zona" x="172" y="266" width="146" height="74" />
+    <rect x="178" y="296" width="16" height="14" rx="3" fill="#b4bcc0" stroke="#607d8b" stroke-width="2" />
+    <rect x="192" y="299" width="20" height="8" fill="#d1d6d8" stroke="#607d8b" stroke-width="1.5" />
+    <rect x="210" y="288" width="84" height="30" rx="4" fill="#e3f2fd" stroke="#78909c" stroke-width="3" />
+    <rect x="210" y="288" width="12" height="30" fill="#4b575c" />
+    <text x="258" y="308" font-size="11" font-weight="700" text-anchor="middle" fill="#437eb1">SF</text>
+    <path d="M294 296 h14 v14 h-14 z" fill="#eceeef" stroke="#78909c" stroke-width="2" />
+  </g>
+  <!-- antiséptico -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'antiseptico'" role="button" tabindex="0" [attr.aria-label]="etiqueta('antiseptico')" [attr.aria-pressed]="resaltado() === 'antiseptico'" (click)="elegir.emit('antiseptico')" (keydown.enter)="tecla($event, 'antiseptico')" (keydown.space)="tecla($event, 'antiseptico')">
+    <rect class="zona" x="326" y="212" width="96" height="140" />
+    <rect x="360" y="218" width="22" height="16" rx="3" fill="#ffffff" stroke="#78909c" stroke-width="2" />
+    <path d="M348 234 h46 l8 12 v92 a8 8 0 0 1 -8 8 h-46 a8 8 0 0 1 -8 -8 v-92 z" fill="#ffffff" stroke="#78909c" stroke-width="3" />
+    <rect x="346" y="262" width="50" height="54" rx="3" fill="#ec407a" opacity="0.85" />
+    <text x="371" y="285" font-size="8" font-weight="700" text-anchor="middle" fill="#ffffff">CLORHEX.</text>
+    <text x="371" y="300" font-size="9" text-anchor="middle" fill="#ffffff">alcohólica</text>
+  </g>
+  <!-- apósito transparente -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'aposito'" role="button" tabindex="0" [attr.aria-label]="etiqueta('aposito')" [attr.aria-pressed]="resaltado() === 'aposito'" (click)="elegir.emit('aposito')" (keydown.enter)="tecla($event, 'aposito')" (keydown.space)="tecla($event, 'aposito')">
+    <rect class="zona" x="430" y="212" width="172" height="100" />
+    <rect x="442" y="222" width="148" height="80" rx="10" fill="#e1f5fe" fill-opacity="0.6" stroke="#4fc3f7" stroke-width="2.5" />
+    <path d="M490 302 v-22 h52 v22" fill="none" stroke="#4fc3f7" stroke-width="2" stroke-dasharray="4 3" />
+    <rect x="452" y="230" width="128" height="10" rx="3" fill="#ffffff" stroke="#b3e5fc" stroke-width="1" />
+  </g>
+  <!-- gasas -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'gasas'" role="button" tabindex="0" [attr.aria-label]="etiqueta('gasas')" [attr.aria-pressed]="resaltado() === 'gasas'" (click)="elegir.emit('gasas')" (keydown.enter)="tecla($event, 'gasas')" (keydown.space)="tecla($event, 'gasas')">
+    <rect class="zona" x="66" y="346" width="136" height="96" />
+    <rect x="76" y="360" width="70" height="44" rx="3" fill="#ffffff" stroke="#b0bec5" stroke-width="2" transform="rotate(-6 111 382)" />
+    <rect x="116" y="366" width="70" height="44" rx="3" fill="#fafafa" stroke="#b0bec5" stroke-width="2" transform="rotate(5 151 388)" />
+    <g stroke="#e0e0e0" stroke-width="1.5"><line x1="126" y1="378" x2="180" y2="383" /><line x1="125" y1="388" x2="179" y2="393" /><line x1="124" y1="398" x2="178" y2="403" /></g>
+  </g>
+  <!-- tela adhesiva -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'fijacion'" role="button" tabindex="0" [attr.aria-label]="etiqueta('fijacion')" [attr.aria-pressed]="resaltado() === 'fijacion'" (click)="elegir.emit('fijacion')" (keydown.enter)="tecla($event, 'fijacion')" (keydown.space)="tecla($event, 'fijacion')">
+    <rect class="zona" x="208" y="346" width="112" height="96" />
+    <ellipse cx="256" cy="396" rx="38" ry="38" fill="#fafafa" stroke="#b0bec5" stroke-width="3" />
+    <ellipse cx="256" cy="396" rx="18" ry="18" fill="#e8ecee" stroke="#b0bec5" stroke-width="2.5" />
+    <path d="M290 382 h24 v18 h-24" fill="#fafafa" stroke="#b0bec5" stroke-width="2" />
+  </g>
+  <!-- guantes de procedimiento -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'guantes'" role="button" tabindex="0" [attr.aria-label]="etiqueta('guantes')" [attr.aria-pressed]="resaltado() === 'guantes'" (click)="elegir.emit('guantes')" (keydown.enter)="tecla($event, 'guantes')" (keydown.space)="tecla($event, 'guantes')">
+    <rect class="zona" x="436" y="356" width="164" height="90" />
+    <g transform="translate(250 20) scale(0.82) translate(0 90)">
+      <path d="M260 398 v-46 c0 -8 12 -8 12 0 v-24 c0 -8 12 -8 12 0 v-6 c0 -8 12 -8 12 0 v6 c0 -8 12 -8 12 0 v28 l10 -12 c6 -6 15 2 10 9 l-22 34 c-6 10 -12 14 -24 14 h-6 c-10 0 -18 -2 -18 -3 z" fill="#a4c4de" stroke="#1e6fb8" stroke-width="3" stroke-linejoin="round" />
+      <path d="M286 404 v-40 c0 -8 12 -8 12 0 v-22 c0 -8 12 -8 12 0 v-6 c0 -8 12 -8 12 0 v6 c0 -8 12 -8 12 0 v26 l10 -12 c6 -6 15 2 10 9 l-22 34 c-6 10 -12 14 -24 14 z" fill="#c7daea" stroke="#1e6fb8" stroke-width="2.5" stroke-linejoin="round" opacity="0.9" />
+    </g>
+  </g>
+  <!-- descartador de cortopunzantes (fuera de la bandeja) -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'descartador'" role="button" tabindex="0" [attr.aria-label]="etiqueta('descartador')" [attr.aria-pressed]="resaltado() === 'descartador'" (click)="elegir.emit('descartador')" (keydown.enter)="tecla($event, 'descartador')" (keydown.space)="tecla($event, 'descartador')">
+    <rect class="zona" x="636" y="40" width="150" height="300" />
+    <path d="M660 110 h116 l-8 210 a10 10 0 0 1 -10 9 h-80 a10 10 0 0 1 -10 -9 z" fill="#fdd835" stroke="#f9a825" stroke-width="3" />
+    <rect x="652" y="82" width="132" height="32" rx="6" fill="#e53935" stroke="#b71c1c" stroke-width="3" />
+    <rect x="696" y="90" width="44" height="12" rx="3" fill="#7f0000" />
+    <rect x="676" y="180" width="84" height="56" rx="4" fill="#ffffff" stroke="#f9a825" stroke-width="2" />
+    <text x="718" y="204" font-size="11" font-weight="700" text-anchor="middle" fill="#b71c1c">CORTO-</text>
+    <text x="718" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="#b71c1c">PUNZANTES</text>
+  </g>
+  <!-- Números de referencia (estilo lámina). Se prenden y apagan desde la pantalla. -->
+  @if (mostrarNumeros()) {
+    <g class="numeros" aria-hidden="true">
+      @for (p of posiciones; track p.id) {
+        @if (numeros()[p.id]; as n) {
+          <g class="numero" [class.resaltado]="resaltado() === p.id">
+            <circle [attr.cx]="p.x" [attr.cy]="p.y" r="15" />
+            <text [attr.x]="p.x" [attr.y]="p.y + 5" text-anchor="middle">{{ n }}</text>
+          </g>
+        }
+      }
+    </g>
+  }
+</svg>

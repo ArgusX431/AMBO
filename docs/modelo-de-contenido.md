@@ -20,6 +20,7 @@ la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde 
 | `sinonimos` | lista de textos | Otras formas de buscarla. Ej.: `["SF", "suero fisiológico"]` |
 | `avisos` | lista | Advertencias destacadas. `nivel`: `critico`, `precaucion` o `info` |
 | `cuerpo` | lista de secciones | Cada sección tiene `titulo` y `puntos` (lista de textos) |
+| `enlaces` | lista (opcional) | Consultas oficiales que se abren en el navegador: `{ "texto": "...", "url": "https://..." }` |
 | `fuente` | texto | Bibliografía o guía de donde sale el contenido. **Obligatoria** |
 | `autor` | texto | Quién redactó la ficha |
 | `revisor` | texto o `null` | Quién la validó. `null` hasta que la revise **otra persona** |
@@ -46,5 +47,5 @@ la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde 
 ## Paquetes existentes
 | Paquete | Módulo | Estado |
 |---|---|---|
-| `medicacion.json` | Medicación y terapia EV | 18 fichas de soluciones (AMBO-60, 61 y 62). Borrador hecho con IA a partir de fuentes web: **todas pendientes de revisión** (AMBO-63). |
+| `medicacion.json` | Medicación y terapia EV | 18 fichas de soluciones (AMBO-60, 61 y 62). Borrador del Equipo Ambo: **todas pendientes de revisión** (AMBO-63). |
 | `ejemplo.json` | — | Solo como ejemplo del formato. No figura en `indice.json`. |

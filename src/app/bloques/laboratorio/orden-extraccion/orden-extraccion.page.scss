@@ -1,0 +1,35 @@
+.titulo { font-size: 1.3rem; margin: 0 0 4px; }
+.descripcion { margin: 0 0 12px; color: var(--ion-color-medium-shade); }
+.secuencia { list-style: none; padding: 0; margin: 16px 0; position: relative; }
+.secuencia::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 16px;
+  bottom: 16px;
+  width: 2px;
+  background: var(--ion-color-light-shade, #d7d8da);
+}
+.paso { display: grid; grid-template-columns: 32px auto 1fr; gap: 12px; align-items: start; padding: 10px 0; position: relative; }
+.numero {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast, #fff);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  z-index: 1;
+}
+.sin-numero .numero { background: var(--ion-color-medium); }
+.tubos { display: flex; gap: 4px; }
+.tubo { width: 24px; height: 64px; }
+.frasco { width: 40px; height: 64px; }
+.texto h2 { font-size: 1rem; margin: 0 0 2px; }
+.texto p { margin: 0 0 6px; font-size: 0.9rem; }
+.nombre-color { text-transform: capitalize; font-weight: 700; }
+.ojo { color: var(--ion-color-warning-shade, #b07a00); }
+.notas { padding-left: 18px; font-size: 0.9rem; }
+.ir-tubos { --background: var(--ion-color-light); border-radius: 8px; margin: 12px 0; }
+.fuente { font-size: 0.8rem; color: var(--ion-color-medium-shade); }

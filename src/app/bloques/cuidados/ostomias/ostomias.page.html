@@ -1,0 +1,20 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuidados" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Ostomías y traqueostomía</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <section class="dibujos" aria-label="Dibujos de ostomías y traqueostomía">
+    <h2>Dónde suele ir cada ostomía</h2>
+    <app-ilustracion-ostomia dibujo="abdomen"></app-ilustracion-ostomia>
+    <h2>El estoma y su dispositivo</h2>
+    <app-ilustracion-ostomia dibujo="estoma"></app-ilustracion-ostomia>
+    <h2>Traqueostomía</h2>
+    <app-ilustracion-ostomia dibujo="traqueostomia"></app-ilustracion-ostomia>
+  </section>
+  <app-lista-fichas paquete="ostomias"></app-lista-fichas>
+</ion-content>

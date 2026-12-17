@@ -2,7 +2,7 @@ import { Component, OnInit, inject, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { IonIcon, IonItem, IonLabel, IonList, IonListHeader, IonRouterLink } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { checkboxOutline, gridOutline } from 'ionicons/icons';
+import { checkboxOutline, gridOutline, listOutline } from 'ionicons/icons';
 import { forkJoin, of, catchError } from 'rxjs';
 import { ModuloId } from '../../core/modelos/ficha.model';
 import { ChecklistsService } from '../../core/servicios/checklists.service';
@@ -32,7 +32,7 @@ export class HerramientasModuloComponent implements OnInit {
   protected readonly herramientas = signal<Herramienta[]>([]);
 
   constructor() {
-    addIcons({ gridOutline, checkboxOutline });
+    addIcons({ gridOutline, checkboxOutline, listOutline });
   }
 
   ngOnInit(): void {
@@ -47,7 +47,7 @@ export class HerramientasModuloComponent implements OnInit {
           .map((t) => ({ titulo: t.titulo, descripcion: t.descripcion, ruta: ['/tabla', t.id], icono: 'grid-outline' })),
         ...listas
           .filter((l) => l.modulo === modulo)
-          .map((l) => ({ titulo: l.titulo, descripcion: l.descripcion, ruta: ['/checklist', l.id], icono: 'checkbox-outline' })),
+          .map((l) => ({ titulo: l.titulo, descripcion: l.descripcion, ruta: ['/checklist', l.id], icono: l.pasoAPaso ? 'list-outline' : 'checkbox-outline' })),
       ]);
     });
   }

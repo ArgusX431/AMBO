@@ -16,6 +16,13 @@
     <h1>{{ c.titulo }}</h1>
     <p class="descripcion">{{ c.descripcion }}</p>
 
+    @if (c.bandeja) {
+      <ion-item button detail lines="none" [routerLink]="['/bandeja', c.bandeja]" class="ir-bandeja">
+        <ion-icon slot="start" name="file-tray-stacked-outline" aria-hidden="true"></ion-icon>
+        <ion-label>Ver la bandeja de este procedimiento</ion-label>
+      </ion-item>
+    }
+
     <app-checklist [checklist]="c"></app-checklist>
 
     @if (c.conVencimientos) {

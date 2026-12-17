@@ -8,5 +8,14 @@
 </ion-header>
 
 <ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item button detail routerLink="/laboratorio/orden-extraccion" class="ir-orden-extraccion" id="item-orden-extraccion">
+      <ion-label>
+        <h2>Orden de extracción</h2>
+        <p>Qué tubo va primero, con los colores de tu hospital</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
   <app-herramientas-modulo modulo="laboratorio"></app-herramientas-modulo>
+  <app-lista-fichas paquete="laboratorio"></app-lista-fichas>
 </ion-content>

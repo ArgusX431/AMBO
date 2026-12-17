@@ -1,0 +1,16 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/medicacion" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Vademécum</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-aviso nivel="precaucion">
+    Sin dosis: la dosis la define la indicación médica. Reconstitución y dilución según la Guía Farmacoterapéutica del
+    Hospital Posadas (2022): verificá siempre con el protocolo y la farmacia de tu institución.
+  </app-aviso>
+  <app-lista-fichas paquete="vademecum"></app-lista-fichas>
+</ion-content>

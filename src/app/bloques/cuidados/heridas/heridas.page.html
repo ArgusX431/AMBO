@@ -1,0 +1,26 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuidados" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Heridas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-lista-fichas paquete="heridas"></app-lista-fichas>
+  <ion-list class="relacionados" aria-label="También en heridas">
+    <ion-item button detail routerLink="/cuidados/estadios-lpp" id="rel-estadios">
+      <ion-label>Estadios de las lesiones por presión</ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/checklist/valoracion-heridas" id="rel-valoracion">
+      <ion-label>Valoración de una herida (lista)</ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/cuidados/apositos" id="rel-apositos">
+      <ion-label>Tipos de apósito</ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/checklist/proc-curacion" id="rel-curacion">
+      <ion-label>Curación de una herida (paso a paso)</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

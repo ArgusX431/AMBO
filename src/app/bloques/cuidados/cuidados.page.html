@@ -7,6 +7,39 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-list-header><ion-label>Heridas</ion-label></ion-list-header>
+    <ion-item button detail routerLink="/cuidados/heridas" class="herramienta" id="item-heridas">
+      <ion-label>
+        <h2>Heridas: tipos, valoración y prevención</h2>
+        <p>Cicatrización, lecho (TIME), infección y herida quirúrgica</p>
+      </ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/cuidados/estadios-lpp" class="herramienta" id="item-estadios-lpp">
+      <ion-label>
+        <h2>Estadios de las lesiones por presión</h2>
+        <p>Con un dibujo de cada estadio</p>
+      </ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/checklist/valoracion-heridas" class="herramienta" id="item-valoracion-heridas">
+      <ion-label>
+        <h2>Valoración de una herida</h2>
+        <p>Lista para tildar en cada curación</p>
+      </ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/cuidados/apositos" class="herramienta" id="item-apositos">
+      <ion-label>
+        <h2>Tipos de apósito</h2>
+        <p>Para qué sirve cada uno, con enlace a la bandeja</p>
+      </ion-label>
+    </ion-item>
+    <ion-list-header><ion-label>Ostomías y traqueostomía</ion-label></ion-list-header>
+    <ion-item button detail routerLink="/cuidados/ostomias" class="herramienta" id="item-ostomias">
+      <ion-label>
+        <h2>Ostomías y traqueostomía</h2>
+        <p>Cuidados del estoma y de la cánula, y signos de alarma</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>

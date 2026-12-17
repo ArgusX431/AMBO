@@ -15,7 +15,11 @@ describe('ValoracionPage', () => {
     servidorFalso = TestBed.inject(HttpTestingController);
   });
 
-  afterEach(() => servidorFalso.verify());
+  afterEach(() => {
+    // La guía por sistemas (AMBO-141) pide su propio JSON; en estos tests no importa su contenido.
+    servidorFalso.match('assets/contenido/valoracion.json');
+    servidorFalso.verify();
+  });
 
   it('lista las escalas del módulo de valoración', () => {
     const fixture = TestBed.createComponent(ValoracionPage);
@@ -37,5 +41,41 @@ describe('ValoracionPage', () => {
     servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
     fixture.detectChanges();
     expect(fixture.nativeElement.querySelector('#item-frecuencias')?.textContent).toContain('frecuencia respiratoria');
+  });
+
+  it('tiene el acceso a la valoración por sistemas', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    const item = fixture.nativeElement.querySelector('#item-valoracion-sistemas') as HTMLElement;
+    expect(item?.textContent).toContain('Valoración por sistemas');
+    expect(item?.getAttribute('routerLink') ?? item?.getAttribute('ng-reflect-router-link') ?? '').toContain('valoracion-por-sistemas');
+  });
+
+  it('muestra la guía por sistemas debajo de las escalas (AMBO-141)', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.titulo-guia')?.textContent).toContain('Guía por sistemas');
+    expect(fixture.nativeElement.querySelector('app-lista-fichas')).not.toBeNull();
+    servidorFalso.expectOne('assets/contenido/valoracion.json');
+  });
+
+  it('tiene el acceso a la regla de pupilas (AMBO-146)', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('#item-pupilas')?.textContent).toContain('Regla de pupilas');
+  });
+
+  it('tiene el acceso a la evaluación neurológica (AMBO-144)', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('#item-neurologica')?.textContent).toContain('Evaluación neurológica');
   });
 });

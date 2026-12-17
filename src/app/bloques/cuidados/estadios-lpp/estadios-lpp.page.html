@@ -1,0 +1,64 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuidados" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title>Lesiones por presión</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding"><ion-spinner></ion-spinner></div>
+  } @else if (error() || !datos()) {
+    <p class="error">No se pudieron cargar los estadios.</p>
+  } @else {
+    @let d = datos()!;
+    <h1 class="titulo">{{ d.titulo }}</h1>
+    <p class="descripcion">{{ d.descripcion }}</p>
+    @for (a of d.avisos; track $index) {
+      <app-aviso [nivel]="a.nivel">{{ a.texto }}</app-aviso>
+    }
+
+    <ul class="referencias" aria-label="Capas del dibujo">
+      @for (c of capas; track c.id) {
+        <li><span class="muestra" [style.background]="c.color"></span>{{ c.nombre }}</li>
+      }
+    </ul>
+
+    @for (e of d.estadios; track e.id) {
+      <ion-card class="estadio" [id]="'estadio-' + e.id">
+        <app-ilustracion-lpp [dibujo]="e.dibujo" [titulo]="e.titulo"></app-ilustracion-lpp>
+        <ion-card-header>
+          <ion-card-title>{{ e.titulo }}</ion-card-title>
+          <ion-card-subtitle>{{ e.resumen }}</ion-card-subtitle>
+        </ion-card-header>
+        <ion-card-content>
+          <h3>Cómo se ve</h3>
+          <ul>
+            @for (p of e.aspecto; track $index) {
+              <li>{{ p }}</li>
+            }
+          </ul>
+          <h3>Cuidados</h3>
+          <ul>
+            @for (p of e.cuidados; track $index) {
+              <li>{{ p }}</li>
+            }
+          </ul>
+        </ion-card-content>
+      </ion-card>
+    }
+
+    <h2 class="subtitulo">Otras lesiones por presión</h2>
+    @for (o of d.otras; track o.titulo) {
+      <div class="otra">
+        <h3>{{ o.titulo }}</h3>
+        <p>{{ o.texto }}</p>
+      </div>
+    }
+
+    <p class="fuente"><strong>Fuente:</strong> {{ d.fuente }}</p>
+    <p class="fuente">Autor: {{ d.autor }} · {{ d.revisor ? 'Revisado por ' + d.revisor : 'Sin revisión profesional todavía' }}</p>
+  }
+</ion-content>

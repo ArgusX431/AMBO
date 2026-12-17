@@ -1,11 +1,11 @@
-# Integración continua: en cada push a develop/main y en cada pull request,
+# Integración continua: en cada push a develop/main, a una rama feature/ y en cada pull request,
 # GitHub instala el proyecto desde cero, corre los tests unitarios y compila la app.
-# Si algo falla, el PR queda marcado en rojo.
+# Si algo falla, la rama o el PR quedan marcados en rojo.
 name: CI
 
 on:
   push:
-    branches: [develop, main]
+    branches: [develop, main, 'feature/**']
   pull_request:
     branches: [develop, main]
 

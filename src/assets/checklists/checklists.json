@@ -132,7 +132,7 @@
         "Después de cada uso: reponer, controlar y volver a precintar."
       ],
       "fuente": "Recomendaciones generales sobre la dotación y el control del carro de paro (Medicina Intensiva, 2003; protocolo de carro de paro del Servicio Madrileño de Salud). A contrastar con la normativa local (Ministerio de Salud de CABA, Res. 127/2026).",
-      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-01",
       "version": 1
@@ -222,9 +222,1427 @@
         "Seguí siempre el procedimiento de tu institución y del servicio de hemoterapia."
       ],
       "fuente": "OMS, The Clinical Use of Blood (manual de bolsillo) y recomendaciones de transfusión segura; AAHITC, Estándares de la Asociación Argentina de Hemoterapia, Inmunohematología y Terapia Celular; Ley 22.990 de Sangre y Hemoderivados.",
-      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-01",
+      "version": 1
+    },
+    {
+      "id": "valoracion-por-sistemas",
+      "titulo": "Valoración por sistemas",
+      "modulo": "valoracion",
+      "descripcion": "Repaso ordenado del examen físico, sistema por sistema. Se tilda lo que ya se valoró; no se guardan datos del paciente.",
+      "secciones": [
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "sv-presentacion",
+              "texto": "Presentarse, identificar al paciente y explicarle qué se va a hacer"
+            },
+            {
+              "id": "sv-privacidad",
+              "texto": "Privacidad, buena luz y manos higienizadas"
+            },
+            {
+              "id": "sv-signos",
+              "texto": "Signos vitales, dolor y saturación controlados",
+              "ayuda": "El contador de frecuencias está en este mismo bloque."
+            },
+            {
+              "id": "sv-aspecto",
+              "texto": "Aspecto general: postura, facies, hidratación, estado nutricional"
+            }
+          ]
+        },
+        {
+          "titulo": "Neurológico",
+          "items": [
+            {
+              "id": "neuro-conciencia",
+              "texto": "Nivel de conciencia y orientación en tiempo, espacio y persona",
+              "ayuda": "Si está alterado, aplicá la escala de Glasgow."
+            },
+            {
+              "id": "neuro-pupilas",
+              "texto": "Pupilas: tamaño, simetría y reacción a la luz"
+            },
+            {
+              "id": "neuro-habla",
+              "texto": "Habla y comprensión"
+            },
+            {
+              "id": "neuro-motor",
+              "texto": "Fuerza y movilidad de los cuatro miembros, y sensibilidad"
+            },
+            {
+              "id": "neuro-alertas",
+              "texto": "Signos de alarma: cefalea intensa, convulsiones, desviación de la comisura, pérdida de fuerza de un lado"
+            }
+          ]
+        },
+        {
+          "titulo": "Respiratorio",
+          "items": [
+            {
+              "id": "resp-patron",
+              "texto": "Frecuencia, ritmo y profundidad de la respiración"
+            },
+            {
+              "id": "resp-trabajo",
+              "texto": "Trabajo respiratorio: tiraje, aleteo nasal, uso de músculos accesorios"
+            },
+            {
+              "id": "resp-auscultacion",
+              "texto": "Auscultación: entrada de aire y ruidos agregados en ambos campos"
+            },
+            {
+              "id": "resp-tos",
+              "texto": "Tos y secreciones: cantidad, color y aspecto"
+            },
+            {
+              "id": "resp-oxigeno",
+              "texto": "Oxigenoterapia: dispositivo, flujo indicado y estado de la piel donde apoya"
+            }
+          ]
+        },
+        {
+          "titulo": "Cardiovascular",
+          "items": [
+            {
+              "id": "cv-pulsos",
+              "texto": "Pulsos centrales y periféricos: frecuencia, ritmo, amplitud y simetría"
+            },
+            {
+              "id": "cv-relleno",
+              "texto": "Relleno capilar, color y temperatura de la piel"
+            },
+            {
+              "id": "cv-auscultacion",
+              "texto": "Auscultación cardíaca: ritmo y ruidos"
+            },
+            {
+              "id": "cv-edemas",
+              "texto": "Edemas: dónde, cuánto y si deja fóvea"
+            },
+            {
+              "id": "cv-accesos",
+              "texto": "Accesos venosos: sitio, fecha de colocación y signos de flebitis o infiltración"
+            }
+          ]
+        },
+        {
+          "titulo": "Digestivo",
+          "items": [
+            {
+              "id": "dig-boca",
+              "texto": "Boca y mucosas: hidratación, lesiones, prótesis"
+            },
+            {
+              "id": "dig-abdomen",
+              "texto": "Abdomen: forma, distensión, dolor a la palpación"
+            },
+            {
+              "id": "dig-ruidos",
+              "texto": "Ruidos hidroaéreos"
+            },
+            {
+              "id": "dig-dieta",
+              "texto": "Tolerancia a la dieta, náuseas y vómitos"
+            },
+            {
+              "id": "dig-catarsis",
+              "texto": "Deposiciones: última, frecuencia y características"
+            },
+            {
+              "id": "dig-sondas",
+              "texto": "Sondas u ostomías: posición, permeabilidad y lo que drenan"
+            }
+          ]
+        },
+        {
+          "titulo": "Genitourinario",
+          "items": [
+            {
+              "id": "gu-diuresis",
+              "texto": "Diuresis: cantidad, color, aspecto y olor"
+            },
+            {
+              "id": "gu-miccion",
+              "texto": "Molestias al orinar, urgencia o incontinencia"
+            },
+            {
+              "id": "gu-globo",
+              "texto": "Globo vesical"
+            },
+            {
+              "id": "gu-sonda",
+              "texto": "Sonda vesical: fijación, bolsa por debajo de la vejiga, circuito cerrado"
+            },
+            {
+              "id": "gu-genitales",
+              "texto": "Genitales y región perineal: higiene, lesiones, secreciones"
+            }
+          ]
+        },
+        {
+          "titulo": "Tegumentario (piel)",
+          "items": [
+            {
+              "id": "piel-color",
+              "texto": "Color, temperatura, turgencia e hidratación de la piel"
+            },
+            {
+              "id": "piel-presion",
+              "texto": "Zonas de apoyo: sacro, talones, trocánteres, codos, occipital",
+              "ayuda": "Si hay riesgo, aplicá la escala de Braden."
+            },
+            {
+              "id": "piel-heridas",
+              "texto": "Heridas, drenajes y apósitos: aspecto y fecha de curación"
+            },
+            {
+              "id": "piel-otros",
+              "texto": "Hematomas, erupciones o lesiones nuevas"
+            }
+          ]
+        },
+        {
+          "titulo": "Osteomuscular",
+          "items": [
+            {
+              "id": "om-movilidad",
+              "texto": "Movilidad y grado de dependencia para moverse"
+            },
+            {
+              "id": "om-articulaciones",
+              "texto": "Articulaciones: dolor, inflamación o limitación"
+            },
+            {
+              "id": "om-deformidades",
+              "texto": "Deformidades, inmovilizaciones, yesos o tracciones"
+            },
+            {
+              "id": "om-caidas",
+              "texto": "Riesgo de caídas: barandas, timbre al alcance, calzado"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "fin-comodidad",
+              "texto": "Dejar al paciente cómodo y seguro"
+            },
+            {
+              "id": "fin-registro",
+              "texto": "Registrar los hallazgos en la historia clínica"
+            },
+            {
+              "id": "fin-avisar",
+              "texto": "Avisar al médico o al responsable cualquier hallazgo anormal"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Es una guía de repaso: el orden y lo que se valora dependen del paciente y del servicio.",
+        "Ante un paciente inestable, primero la valoración ABCDE y pedir ayuda."
+      ],
+      "fuente": "Amaya Suaza A., Montoya Vélez C. F., Manual de enfermería para la valoración física del adulto, Editorial UNAC, 2025 — https://sedunac.unac.edu.co/omp/index.php/sedunac/catalog/download/75/303/440?inline=1; Universidad de Sonora, Guía de valoración de enfermería — https://enfermeria.unison.mx/wp-content/uploads/2015/02/GUIA-DE-VALORACION-DE-ENFERMERIA-250915.pdf",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "valoracion-heridas",
+      "titulo": "Valoración de una herida",
+      "modulo": "cuidados",
+      "descripcion": "Qué mirar en cada curación, en orden. Se tilda lo que ya se valoró; no se guardan datos del paciente.",
+      "secciones": [
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "h-identificar",
+              "texto": "Identificar al paciente y explicarle la curación"
+            },
+            {
+              "id": "h-dolor-previo",
+              "texto": "Preguntar por dolor y, si hace falta, analgesia antes de empezar"
+            },
+            {
+              "id": "h-tecnica",
+              "texto": "Higiene de manos, guantes y técnica según el protocolo"
+            },
+            {
+              "id": "h-retirar",
+              "texto": "Retirar el apósito anterior y mirar qué absorbió"
+            }
+          ]
+        },
+        {
+          "titulo": "Localización y tamaño",
+          "items": [
+            {
+              "id": "h-lugar",
+              "texto": "Dónde está y de qué tipo es (por presión, quirúrgica, venosa, traumática…)"
+            },
+            {
+              "id": "h-medidas",
+              "texto": "Largo y ancho, siempre con el mismo método",
+              "ayuda": "Largo de cabeza a pies y ancho perpendicular, o con la regla o la foto que use tu servicio."
+            },
+            {
+              "id": "h-profundidad",
+              "texto": "Profundidad, túneles y cavidades"
+            },
+            {
+              "id": "h-estadio",
+              "texto": "Si es por presión: el estadio",
+              "ayuda": "Mirá la pantalla de estadios de este mismo bloque."
+            }
+          ]
+        },
+        {
+          "titulo": "Lecho",
+          "items": [
+            {
+              "id": "h-tejido",
+              "texto": "Qué tejido hay y cuánto: granulación (rojo), epitelización (rosado), esfacelo (amarillo), necrosis (negro)"
+            },
+            {
+              "id": "h-sangrado",
+              "texto": "Si sangra fácil al tocarlo"
+            },
+            {
+              "id": "h-cuerpo-extrano",
+              "texto": "Restos, suturas o cuerpos extraños"
+            }
+          ]
+        },
+        {
+          "titulo": "Exudado",
+          "items": [
+            {
+              "id": "h-cantidad",
+              "texto": "Cantidad: nada, poco, moderado o mucho (cuánto mojó el apósito)"
+            },
+            {
+              "id": "h-tipo",
+              "texto": "Tipo y color: seroso, sanguinolento, seropurulento o purulento"
+            },
+            {
+              "id": "h-olor",
+              "texto": "Olor, después de limpiar la herida"
+            }
+          ]
+        },
+        {
+          "titulo": "Bordes",
+          "items": [
+            {
+              "id": "h-bordes-forma",
+              "texto": "Bordes regulares o irregulares, adheridos o despegados"
+            },
+            {
+              "id": "h-bordes-aspecto",
+              "texto": "Bordes engrosados, enrollados o macerados"
+            },
+            {
+              "id": "h-avance",
+              "texto": "Si la piel avanza desde los bordes"
+            }
+          ]
+        },
+        {
+          "titulo": "Piel perilesional",
+          "items": [
+            {
+              "id": "h-peri-color",
+              "texto": "Color: enrojecimiento y cuánto se extiende"
+            },
+            {
+              "id": "h-peri-humedad",
+              "texto": "Maceración (blanca y blanda) o sequedad"
+            },
+            {
+              "id": "h-peri-lesiones",
+              "texto": "Eccema, irritación por adhesivos o lesiones nuevas"
+            },
+            {
+              "id": "h-peri-edema",
+              "texto": "Edema o induración alrededor"
+            }
+          ]
+        },
+        {
+          "titulo": "Signos de infección",
+          "items": [
+            {
+              "id": "h-inf-locales",
+              "texto": "Calor, enrojecimiento que se extiende, edema y dolor que aumenta"
+            },
+            {
+              "id": "h-inf-exudado",
+              "texto": "Más exudado, pus o mal olor"
+            },
+            {
+              "id": "h-inf-lecho",
+              "texto": "Lecho friable, granulación que sangra o se vuelve oscura, cicatrización que se frena"
+            },
+            {
+              "id": "h-inf-general",
+              "texto": "Fiebre, escalofríos o malestar general",
+              "ayuda": "Si aparecen, avisá enseguida al médico."
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "h-curacion",
+              "texto": "Curación y apósito según la indicación y el protocolo"
+            },
+            {
+              "id": "h-registro",
+              "texto": "Registrar todo lo valorado, con fecha, y comparar con la curación anterior"
+            },
+            {
+              "id": "h-avisar",
+              "texto": "Avisar si la herida empeora o hay signos de infección"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Valorar siempre de la misma forma permite ver si la herida mejora o empeora.",
+        "La curación, los apósitos y la frecuencia los indica el protocolo del servicio o el equipo de heridas."
+      ],
+      "fuente": "Schultz G. S. y col., Wound bed preparation: a systematic approach to wound management (esquema TIME), Wound Repair and Regeneration, 2003; World Union of Wound Healing Societies (WUWHS), Principios de las mejores prácticas: la infección de las heridas en la práctica clínica, 2008; EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP)",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "proc-canalizacion",
+      "titulo": "Canalización venosa periférica",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para colocar un catéter venoso periférico. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "canalizacion",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "cvp-indicacion",
+              "texto": "Confirmar la indicación y si hay algún brazo que no se pueda usar (fístula, vaciamiento axilar, lesiones)"
+            },
+            {
+              "id": "cvp-identificar",
+              "texto": "Identificar al paciente y explicarle el procedimiento"
+            },
+            {
+              "id": "cvp-manos",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "cvp-material",
+              "texto": "Preparar la bandeja y purgar el prolongador o la llave con solución fisiológica",
+              "ayuda": "Ver la bandeja de canalización."
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "cvp-vena",
+              "texto": "Colocar el torniquete y elegir la vena: preferir el antebrazo, lejos de las articulaciones"
+            },
+            {
+              "id": "cvp-guantes",
+              "texto": "Ponerse guantes"
+            },
+            {
+              "id": "cvp-antisepsia",
+              "texto": "Desinfectar la piel y dejar secar sin volver a tocar"
+            },
+            {
+              "id": "cvp-punzar",
+              "texto": "Fijar la vena traccionando la piel y punzar con el bisel hacia arriba"
+            },
+            {
+              "id": "cvp-reflujo",
+              "texto": "Al ver reflujo, avanzar un poco más, deslizar el catéter y retirar la aguja"
+            },
+            {
+              "id": "cvp-torniquete",
+              "texto": "Soltar el torniquete y comprimir por encima de la punta antes de sacar la aguja del todo"
+            },
+            {
+              "id": "cvp-descartar",
+              "texto": "Descartar la aguja enseguida en el descartador"
+            },
+            {
+              "id": "cvp-conectar",
+              "texto": "Conectar el prolongador o la llave y lavar: tiene que pasar sin dolor ni hinchazón"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "cvp-fijar",
+              "texto": "Fijar con apósito transparente sin tapar el sitio"
+            },
+            {
+              "id": "cvp-rotular",
+              "texto": "Rotular con fecha, hora y calibre"
+            },
+            {
+              "id": "cvp-registro",
+              "texto": "Registrar sitio, calibre, intentos y cómo quedó"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Si no se logra en dos intentos, pedir ayuda.",
+        "El calibre se elige según la indicación: el más fino que sirva."
+      ],
+      "fuente": "Gorski LA y col., Infusion Therapy Standards of Practice, 9.ª ed., Infusion Nurses Society (2024); CDC/HICPAC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualizada 2017).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-extraccion",
+      "titulo": "Extracción de sangre venosa",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para una extracción con sistema de vacío. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "extraccion",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "ext-orden",
+              "texto": "Revisar qué estudios se piden y preparar los tubos en el orden de extracción",
+              "ayuda": "Ver el orden de extracción en Laboratorio."
+            },
+            {
+              "id": "ext-identificar",
+              "texto": "Identificar al paciente con dos datos y explicarle"
+            },
+            {
+              "id": "ext-ayuno",
+              "texto": "Confirmar ayuno o condiciones que pida el laboratorio"
+            },
+            {
+              "id": "ext-manos",
+              "texto": "Higiene de manos y guantes"
+            }
+          ]
+        },
+        {
+          "titulo": "Extracción",
+          "items": [
+            {
+              "id": "ext-torniquete",
+              "texto": "Colocar el torniquete (no más de un minuto) y elegir la vena"
+            },
+            {
+              "id": "ext-antisepsia",
+              "texto": "Desinfectar y dejar secar"
+            },
+            {
+              "id": "ext-punzar",
+              "texto": "Punzar con el bisel hacia arriba con la aguja montada en la camisa"
+            },
+            {
+              "id": "ext-tubos",
+              "texto": "Llenar los tubos en orden, hasta la marca, sin pasar sangre de uno a otro"
+            },
+            {
+              "id": "ext-soltar",
+              "texto": "Soltar el torniquete cuando empieza a fluir o antes de retirar la aguja"
+            },
+            {
+              "id": "ext-retirar",
+              "texto": "Retirar la aguja, descartarla sin recapuchar y comprimir el sitio"
+            },
+            {
+              "id": "ext-invertir",
+              "texto": "Invertir suavemente los tubos con aditivo"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "ext-rotular",
+              "texto": "Rotular cada tubo junto al paciente"
+            },
+            {
+              "id": "ext-curita",
+              "texto": "Cubrir el sitio cuando deja de sangrar"
+            },
+            {
+              "id": "ext-enviar",
+              "texto": "Enviar al laboratorio como corresponda y registrar"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "No extraer del brazo donde pasa una infusión."
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía (2010); CLSI GP41 (7.ª ed., 2017).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-nebulizacion",
+      "titulo": "Nebulización",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para administrar una nebulización con máscara. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "nebulizacion",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "neb-indicacion",
+              "texto": "Controlar la indicación (medicamento, dilución, gas y frecuencia)"
+            },
+            {
+              "id": "neb-identificar",
+              "texto": "Identificar al paciente y explicarle"
+            },
+            {
+              "id": "neb-manos",
+              "texto": "Higiene de manos y guantes"
+            },
+            {
+              "id": "neb-cargar",
+              "texto": "Cargar la medicación y la solución en la cazoleta"
+            }
+          ]
+        },
+        {
+          "titulo": "Administración",
+          "items": [
+            {
+              "id": "neb-posicion",
+              "texto": "Sentar al paciente o semisentarlo"
+            },
+            {
+              "id": "neb-conectar",
+              "texto": "Conectar la tubuladura al flujímetro y regular el flujo hasta ver niebla",
+              "ayuda": "El flujo habitual depende del equipo; seguí el protocolo."
+            },
+            {
+              "id": "neb-mascara",
+              "texto": "Colocar la máscara cubriendo nariz y boca"
+            },
+            {
+              "id": "neb-respirar",
+              "texto": "Indicarle que respire tranquilo por la boca hasta que se termine"
+            },
+            {
+              "id": "neb-observar",
+              "texto": "Observar la respuesta: frecuencia respiratoria, saturación, temblor o palpitaciones"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "neb-cerrar",
+              "texto": "Cerrar el flujo, retirar la máscara y secar la cara"
+            },
+            {
+              "id": "neb-boca",
+              "texto": "Si fue con corticoide inhalado, que se enjuague la boca"
+            },
+            {
+              "id": "neb-limpiar",
+              "texto": "Limpiar y guardar el equipo según el protocolo"
+            },
+            {
+              "id": "neb-registro",
+              "texto": "Registrar la medicación y la respuesta"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "La medicación y su dosis las define la indicación médica."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); BTS, Guideline for oxygen use in healthcare and emergency settings (2017), sección de nebulizadores.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-lavado-manos",
+      "titulo": "Higiene de manos",
+      "modulo": "procedimientos",
+      "descripcion": "Los 5 momentos y la técnica con agua y jabón o con solución alcohólica. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Los 5 momentos (repasá cuándo)",
+          "items": [
+            {
+              "id": "hm-m1",
+              "texto": "Antes de tocar al paciente"
+            },
+            {
+              "id": "hm-m2",
+              "texto": "Antes de una tarea limpia o aséptica"
+            },
+            {
+              "id": "hm-m3",
+              "texto": "Después del riesgo de exposición a líquidos corporales"
+            },
+            {
+              "id": "hm-m4",
+              "texto": "Después de tocar al paciente"
+            },
+            {
+              "id": "hm-m5",
+              "texto": "Después de tocar el entorno del paciente"
+            }
+          ]
+        },
+        {
+          "titulo": "Con solución alcohólica (20 a 30 segundos)",
+          "items": [
+            {
+              "id": "hm-a-cargar",
+              "texto": "Cargar la palma con producto suficiente para cubrir toda la mano"
+            },
+            {
+              "id": "hm-a-palmas",
+              "texto": "Frotar palma con palma"
+            },
+            {
+              "id": "hm-a-dorsos",
+              "texto": "Palma derecha sobre dorso izquierdo con los dedos entrelazados, y al revés"
+            },
+            {
+              "id": "hm-a-entre",
+              "texto": "Palma con palma con los dedos entrelazados"
+            },
+            {
+              "id": "hm-a-dedos",
+              "texto": "Dorso de los dedos contra la palma opuesta, con los dedos trabados"
+            },
+            {
+              "id": "hm-a-pulgar",
+              "texto": "Frotar cada pulgar con rotación dentro de la otra mano"
+            },
+            {
+              "id": "hm-a-yemas",
+              "texto": "Frotar las yemas contra la palma opuesta, con movimiento circular"
+            },
+            {
+              "id": "hm-a-secar",
+              "texto": "Dejar que se seque solo"
+            }
+          ]
+        },
+        {
+          "titulo": "Con agua y jabón (40 a 60 segundos)",
+          "items": [
+            {
+              "id": "hm-j-mojar",
+              "texto": "Mojar las manos y aplicar jabón"
+            },
+            {
+              "id": "hm-j-frotar",
+              "texto": "Frotar con los mismos movimientos que con la solución alcohólica"
+            },
+            {
+              "id": "hm-j-enjuagar",
+              "texto": "Enjuagar bien"
+            },
+            {
+              "id": "hm-j-secar",
+              "texto": "Secar con toalla descartable"
+            },
+            {
+              "id": "hm-j-canilla",
+              "texto": "Cerrar la canilla con la toalla"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Con las manos visiblemente sucias, después de ir al baño o ante gérmenes que forman esporas (por ejemplo, Clostridioides difficile), usar agua y jabón.",
+        "Uñas cortas, sin anillos ni reloj; los guantes no reemplazan la higiene de manos."
+      ],
+      "fuente": "OMS, Guía de la OMS sobre higiene de manos en la atención de la salud (2009) y material de la campaña \"Salve vidas: límpiese las manos\"; OMS, Mis 5 momentos para la higiene de las manos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-epp",
+      "titulo": "Colocación y retiro del EPP",
+      "modulo": "procedimientos",
+      "descripcion": "Orden para ponerse y sacarse el equipo de protección personal (camisolín, barbijo, protección ocular y guantes). Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "epp-manos1",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "epp-camisolin",
+              "texto": "Camisolín: cubrir del cuello a las rodillas y atarlo atrás"
+            },
+            {
+              "id": "epp-barbijo",
+              "texto": "Barbijo o respirador: ajustar a la nariz y debajo del mentón; si es respirador, hacer la prueba de ajuste",
+              "ayuda": "El tipo de barbijo depende del aislamiento (gotas o aéreo)."
+            },
+            {
+              "id": "epp-ocular",
+              "texto": "Antiparras o máscara facial"
+            },
+            {
+              "id": "epp-guantes",
+              "texto": "Guantes: que cubran el puño del camisolín"
+            }
+          ]
+        },
+        {
+          "titulo": "Retiro (lo más contaminado primero)",
+          "items": [
+            {
+              "id": "epp-r-guantes",
+              "texto": "Guantes: sacar uno tomándolo por fuera y el otro por dentro, sin tocar la piel"
+            },
+            {
+              "id": "epp-r-manos1",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "epp-r-ocular",
+              "texto": "Antiparras o máscara: tomar por las patillas o la banda de atrás"
+            },
+            {
+              "id": "epp-r-camisolin",
+              "texto": "Camisolín: desatar y sacarlo hacia adelante enrollándolo con lo de afuera hacia adentro"
+            },
+            {
+              "id": "epp-r-manos2",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "epp-r-barbijo",
+              "texto": "Barbijo: sacar por los elásticos, sin tocar el frente, fuera de la habitación si es respirador"
+            },
+            {
+              "id": "epp-r-manos3",
+              "texto": "Higiene de manos al terminar"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "El orden de retiro puede variar según el protocolo de la institución (por ejemplo, guantes y camisolín juntos): lo importante es no tocar lo de afuera con las manos limpias.",
+        "Descartar todo en el lugar indicado y no salir con el EPP puesto a los pasillos."
+      ],
+      "fuente": "CDC, Sequence for Putting On and Removing Personal Protective Equipment (PPE); OMS, Cómo ponerse y quitarse el equipo de protección personal (2020).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-curacion",
+      "titulo": "Curación de una herida",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para curar una herida con técnica aséptica. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "curaciones",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "cur-indicacion",
+              "texto": "Revisar la indicación y la última curación (tipo de apósito, frecuencia)"
+            },
+            {
+              "id": "cur-identificar",
+              "texto": "Identificar al paciente, explicarle y valorar el dolor",
+              "ayuda": "Si hace falta, analgesia antes de empezar."
+            },
+            {
+              "id": "cur-manos",
+              "texto": "Higiene de manos y preparar la bandeja",
+              "ayuda": "Ver la bandeja de curaciones."
+            },
+            {
+              "id": "cur-posicion",
+              "texto": "Ubicar al paciente con la herida accesible y cuidando su privacidad"
+            }
+          ]
+        },
+        {
+          "titulo": "Curación",
+          "items": [
+            {
+              "id": "cur-retirar",
+              "texto": "Con guantes de procedimiento, retirar el apósito y mirar qué absorbió"
+            },
+            {
+              "id": "cur-descartar",
+              "texto": "Descartar el apósito y los guantes, y higiene de manos"
+            },
+            {
+              "id": "cur-campo",
+              "texto": "Abrir el material estéril y ponerse guantes estériles (o técnica sin tocar, según el protocolo)"
+            },
+            {
+              "id": "cur-valorar",
+              "texto": "Valorar la herida: tamaño, lecho, exudado, bordes y piel alrededor",
+              "ayuda": "Usá la lista de valoración de heridas de Cuidados generales."
+            },
+            {
+              "id": "cur-limpiar",
+              "texto": "Limpiar de lo más limpio a lo más sucio con solución fisiológica, sin volver a pasar la misma gasa"
+            },
+            {
+              "id": "cur-secar",
+              "texto": "Secar la piel de alrededor sin frotar el lecho"
+            },
+            {
+              "id": "cur-aposito",
+              "texto": "Aplicar el apósito indicado"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "cur-rotular",
+              "texto": "Rotular el apósito con la fecha"
+            },
+            {
+              "id": "cur-residuos",
+              "texto": "Descartar los residuos en la bolsa roja y lavarse las manos"
+            },
+            {
+              "id": "cur-registro",
+              "texto": "Registrar lo valorado y la curación hecha, y avisar si empeoró"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "El tipo de apósito y la frecuencia los indica el protocolo o el equipo de heridas."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); WUWHS, Principios de las mejores prácticas: la infección de las heridas en la práctica clínica (2008).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-sondaje-vesical",
+      "titulo": "Sondaje vesical permanente",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para colocar una sonda vesical con técnica estéril y circuito cerrado. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "sondaje-vesical",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "sv-indicacion",
+              "texto": "Confirmar la indicación y el calibre"
+            },
+            {
+              "id": "sv-identificar",
+              "texto": "Identificar al paciente, explicarle y cuidar su privacidad"
+            },
+            {
+              "id": "sv-manos",
+              "texto": "Higiene de manos y preparar la bandeja",
+              "ayuda": "Ver la bandeja de sondaje vesical."
+            },
+            {
+              "id": "sv-higiene",
+              "texto": "Con guantes de procedimiento, higiene de los genitales y retirar los guantes"
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "sv-esteril",
+              "texto": "Higiene de manos, abrir el material y ponerse guantes estériles"
+            },
+            {
+              "id": "sv-campo",
+              "texto": "Colocar el campo fenestrado"
+            },
+            {
+              "id": "sv-probar",
+              "texto": "Conectar la sonda a la bolsa (circuito cerrado) y lubricar la punta",
+              "ayuda": "Probar el balón antes solo si lo indica el fabricante."
+            },
+            {
+              "id": "sv-meato",
+              "texto": "Limpiar el meato con la solución, de adelante hacia atrás"
+            },
+            {
+              "id": "sv-introducir",
+              "texto": "Introducir la sonda suavemente hasta que salga orina, y avanzar un poco más",
+              "ayuda": "Si hay resistencia, no forzar: avisar."
+            },
+            {
+              "id": "sv-balon",
+              "texto": "Inflar el balón con agua destilada, con el volumen marcado en la válvula"
+            },
+            {
+              "id": "sv-traccionar",
+              "texto": "Traccionar suavemente hasta sentir que el balón apoya"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "sv-fijar",
+              "texto": "Fijar la sonda al muslo o al abdomen sin tensión"
+            },
+            {
+              "id": "sv-bolsa",
+              "texto": "Dejar la bolsa por debajo de la vejiga, sin tocar el piso"
+            },
+            {
+              "id": "sv-prepucio",
+              "texto": "Si corresponde, volver el prepucio a su lugar"
+            },
+            {
+              "id": "sv-registro",
+              "texto": "Registrar fecha, calibre, volumen del balón y características de la orina"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "La bolsa nunca se apoya en el piso ni se eleva por encima de la vejiga; el circuito no se abre para vaciarla.",
+        "Revisar a diario si la sonda sigue siendo necesaria."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); CDC/HICPAC, Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009); EAUN, Catheterisation: indwelling catheters in adults (2012).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-sng",
+      "titulo": "Colocación de sonda nasogástrica",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para colocar una sonda nasogástrica y confirmar su posición. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "sng",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "sng-indicacion",
+              "texto": "Confirmar la indicación (drenaje o alimentación) y el tipo de sonda"
+            },
+            {
+              "id": "sng-identificar",
+              "texto": "Identificar al paciente, explicarle y acordar una seña para parar"
+            },
+            {
+              "id": "sng-manos",
+              "texto": "Higiene de manos, guantes y preparar la bandeja",
+              "ayuda": "Ver la bandeja de sonda nasogástrica."
+            },
+            {
+              "id": "sng-posicion",
+              "texto": "Sentar al paciente con la cabeza levemente flexionada"
+            },
+            {
+              "id": "sng-medir",
+              "texto": "Medir la longitud: punta de la nariz, lóbulo de la oreja y apéndice xifoides, y marcarla"
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "sng-nariz",
+              "texto": "Elegir la narina más permeable y lubricar la punta"
+            },
+            {
+              "id": "sng-introducir",
+              "texto": "Introducir por la nariz hacia atrás y abajo; al llegar a la garganta, pedirle que trague"
+            },
+            {
+              "id": "sng-avanzar",
+              "texto": "Avanzar hasta la marca acompañando la deglución"
+            },
+            {
+              "id": "sng-parar",
+              "texto": "Si tose mucho, se pone cianótico o no puede hablar, retirar: puede estar en la vía aérea"
+            }
+          ]
+        },
+        {
+          "titulo": "Confirmar y fijar",
+          "items": [
+            {
+              "id": "sng-aspirar",
+              "texto": "Aspirar contenido y medir el pH con la tira",
+              "ayuda": "Un pH ácido orienta a que está en el estómago."
+            },
+            {
+              "id": "sng-rx",
+              "texto": "Si no se puede confirmar, no usar la sonda hasta confirmar por radiografía u otro método del protocolo",
+              "ayuda": "Auscultar el aire insuflado no es un método seguro."
+            },
+            {
+              "id": "sng-fijar",
+              "texto": "Fijar a la nariz sin apretar el ala nasal"
+            },
+            {
+              "id": "sng-registro",
+              "texto": "Registrar la marca de la sonda en la nariz, el método de confirmación y lo que drenó"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Controlar la marca de la sonda antes de cada uso.",
+        "La indicación y lo que se administra los define el equipo médico."
+      ],
+      "fuente": "NHS Improvement, Patient Safety Alert: Nasogastric tube misplacement (2016); Boullata JI y col., ASPEN Safe Practices for Enteral Nutrition Therapy, JPEN 2017; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-aspiracion",
+      "titulo": "Aspiración de secreciones",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para aspirar secreciones por boca o nariz, o por tubo endotraqueal o traqueostomía. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "asp-necesidad",
+              "texto": "Valorar si hace falta: ruidos, secreciones visibles, saturación que baja o más trabajo para respirar"
+            },
+            {
+              "id": "asp-identificar",
+              "texto": "Identificar al paciente y explicarle"
+            },
+            {
+              "id": "asp-equipo",
+              "texto": "Comprobar el aspirador y regular la presión según el protocolo"
+            },
+            {
+              "id": "asp-sonda",
+              "texto": "Elegir la sonda: lo más fina que sirva; en tubo o traqueostomía, no más de la mitad de su diámetro interno"
+            },
+            {
+              "id": "asp-manos",
+              "texto": "Higiene de manos, protección ocular y guantes (estériles si es por vía artificial)"
+            }
+          ]
+        },
+        {
+          "titulo": "Aspiración",
+          "items": [
+            {
+              "id": "asp-oxigenar",
+              "texto": "Si corresponde, preoxigenar según la indicación"
+            },
+            {
+              "id": "asp-introducir",
+              "texto": "Introducir la sonda sin aspirar"
+            },
+            {
+              "id": "asp-aspirar",
+              "texto": "Aspirar mientras se retira con un movimiento giratorio"
+            },
+            {
+              "id": "asp-tiempo",
+              "texto": "Cada intento, no más de 10 a 15 segundos"
+            },
+            {
+              "id": "asp-observar",
+              "texto": "Observar saturación, frecuencia cardíaca y color entre intentos, y dejar que se recupere"
+            },
+            {
+              "id": "asp-lavar",
+              "texto": "Lavar la tubuladura con agua o solución"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "asp-orden",
+              "texto": "Si se aspira boca y tubo con la misma sonda, primero el tubo y después la boca (nunca al revés)"
+            },
+            {
+              "id": "asp-descartar",
+              "texto": "Descartar la sonda y los guantes, y higiene de manos"
+            },
+            {
+              "id": "asp-registro",
+              "texto": "Registrar cantidad, color y consistencia de las secreciones y cómo lo toleró"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "No aspirar de rutina: solo cuando hace falta.",
+        "Ante bradicardia, desaturación marcada o sangrado, suspender y avisar."
+      ],
+      "fuente": "AARC Clinical Practice Guidelines: Endotracheal Suctioning of Mechanically Ventilated Patients With Artificial Airways (2010); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-drenajes",
+      "titulo": "Cuidados de un drenaje",
+      "modulo": "procedimientos",
+      "descripcion": "Control y cuidados de un drenaje quirúrgico o pleural en cada turno. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Control",
+          "items": [
+            {
+              "id": "dr-identificar",
+              "texto": "Identificar qué drenaje es, dónde está y si hay varios, numerarlos"
+            },
+            {
+              "id": "dr-permeable",
+              "texto": "Comprobar que esté permeable: sin acodaduras, pinzas abiertas salvo indicación"
+            },
+            {
+              "id": "dr-vacio",
+              "texto": "Si es con vacío (fuelle o botella), comprobar que lo mantenga"
+            },
+            {
+              "id": "dr-debito",
+              "texto": "Medir el débito en el horario indicado"
+            },
+            {
+              "id": "dr-aspecto",
+              "texto": "Mirar el aspecto: seroso, hemático, purulento, bilioso u otro"
+            },
+            {
+              "id": "dr-pleural",
+              "texto": "Si es pleural: el frasco siempre por debajo del tórax y mirar si oscila o burbujea"
+            }
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "items": [
+            {
+              "id": "dr-fijacion",
+              "texto": "Fijación segura, sin tracción"
+            },
+            {
+              "id": "dr-sitio",
+              "texto": "Valorar el sitio de salida: enrojecimiento, pérdida, dolor"
+            },
+            {
+              "id": "dr-curacion",
+              "texto": "Curar el sitio según el protocolo"
+            },
+            {
+              "id": "dr-altura",
+              "texto": "No elevar el recipiente por encima del sitio de salida"
+            },
+            {
+              "id": "dr-vaciar",
+              "texto": "Vaciar o cambiar el recipiente con técnica aséptica, según el tipo"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar y registrar",
+          "items": [
+            {
+              "id": "dr-avisar",
+              "texto": "Avisar si el débito aumenta de golpe, cambia a sangre fresca, deja de drenar de golpe o se sale"
+            },
+            {
+              "id": "dr-registro",
+              "texto": "Registrar débito, aspecto y estado del sitio en cada control"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Los tiempos de control y cuándo se retira los define el equipo médico."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); British Thoracic Society, Guideline for pleural disease (2023), sección de cuidados del drenaje pleural.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-oxigenoterapia",
+      "titulo": "Oxigenoterapia: administración y cuidados",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para poner oxígeno y cuidarlo en cada control. Los flujos y la FiO2 de cada dispositivo están en la tabla \"Oxigenoterapia: dispositivos\". Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Antes de empezar",
+          "items": [
+            {
+              "id": "o2-indicacion",
+              "texto": "Confirmar la indicación: dispositivo, flujo o FiO2 y el objetivo de saturación",
+              "ayuda": "El oxígeno es un medicamento: siempre con un objetivo."
+            },
+            {
+              "id": "o2-objetivo",
+              "texto": "Tener claro el objetivo: en la mayoría de los adultos suele ser 94 a 98 %; en quienes pueden retener CO2 (por ejemplo, EPOC) suele ser 88 a 92 %",
+              "ayuda": "El objetivo de cada paciente lo indica el médico."
+            },
+            {
+              "id": "o2-identificar",
+              "texto": "Identificar al paciente y explicarle"
+            },
+            {
+              "id": "o2-manos",
+              "texto": "Higiene de manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "o2-fuente",
+              "texto": "Conectar el flujímetro a la toma correcta (oxígeno, no aire) y comprobar que salga"
+            },
+            {
+              "id": "o2-humidificar",
+              "texto": "Humidificar si el flujo es alto o según el protocolo",
+              "ayuda": "Alto flujo siempre con humidificación calentada."
+            },
+            {
+              "id": "o2-dispositivo",
+              "texto": "Colocar el dispositivo y ajustarlo sin que apriete"
+            },
+            {
+              "id": "o2-regular",
+              "texto": "Regular el flujo indicado; con Venturi, poner el flujo impreso en la válvula elegida"
+            },
+            {
+              "id": "o2-reservorio",
+              "texto": "Si es máscara con reservorio, llenar la bolsa antes de ponerla y comprobar que no se vacíe al inspirar"
+            }
+          ]
+        },
+        {
+          "titulo": "Controles",
+          "items": [
+            {
+              "id": "o2-saturacion",
+              "texto": "Controlar saturación, frecuencia respiratoria y estado de conciencia al rato de empezar y en cada control"
+            },
+            {
+              "id": "o2-ajustar",
+              "texto": "Si la saturación sale del objetivo, avisar o ajustar según la indicación"
+            },
+            {
+              "id": "o2-piel",
+              "texto": "Revisar la piel detrás de las orejas, en la nariz y debajo del mentón; proteger si hay lesión"
+            },
+            {
+              "id": "o2-boca",
+              "texto": "Cuidar la boca y la nariz: hidratación de mucosas"
+            },
+            {
+              "id": "o2-conexiones",
+              "texto": "Revisar que las conexiones y la tubuladura no estén acodadas o sueltas"
+            }
+          ]
+        },
+        {
+          "titulo": "Seguridad",
+          "items": [
+            {
+              "id": "o2-fuego",
+              "texto": "Nada de fumar ni llamas cerca; avisar al paciente y a la familia"
+            },
+            {
+              "id": "o2-cuerpos-grasos",
+              "texto": "No usar cremas a base de aceite o vaselina en la cara"
+            },
+            {
+              "id": "o2-tubo",
+              "texto": "En traslados, comprobar que el tubo tenga carga suficiente y esté sujeto"
+            },
+            {
+              "id": "o2-registro",
+              "texto": "Registrar dispositivo, flujo o FiO2, saturación y cambios"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Retirar o bajar el oxígeno también se hace según la indicación, mirando la saturación.",
+        "Los valores de FiO2 de la tabla son aproximados."
+      ],
+      "fuente": "BTS Guideline for oxygen use in healthcare and emergency settings (O'Driscoll BR y col., Thorax 2017); StatPearls, Oxygen Delivery Systems (NCBI Bookshelf).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
       "version": 1
     }
   ]
