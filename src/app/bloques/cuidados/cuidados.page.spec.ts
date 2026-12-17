@@ -27,4 +27,10 @@ describe('CuidadosPage', () => {
     const item = fixture.nativeElement.querySelector('#item-valoracion-heridas') as HTMLElement;
     expect(item.textContent).toContain('Valoración de una herida');
   });
+
+  it('tiene el acceso a ostomías y traqueostomía (AMBO-157)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-ostomias') as HTMLElement).textContent).toContain('Ostomías');
+  });
 });

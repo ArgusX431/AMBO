@@ -10,6 +10,7 @@ import valoracion from '../../../assets/contenido/valoracion.json';
 import laboratorio from '../../../assets/contenido/laboratorio.json';
 import neurologica from '../../../assets/contenido/neurologica.json';
 import vias from '../../../assets/contenido/vias.json';
+import ostomias from '../../../assets/contenido/ostomias.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -36,6 +37,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   laboratorio: laboratorio as unknown as PaqueteContenido,
   neurologica: neurologica as unknown as PaqueteContenido,
   vias: vias as unknown as PaqueteContenido,
+  ostomias: ostomias as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -551,7 +553,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, estadiosLpp, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, estadiosLpp, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -873,5 +875,19 @@ describe('Vías de administración: contenido (AMBO-130)', () => {
   it('cada vía dice su ángulo cuando es inyectable', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'via-sc'))).toContain('45° a 90°');
     expect(JSON.stringify(fichas.find((f) => f.id === 'via-id'))).toContain('10° a 15°');
+  });
+});
+
+describe('Ostomías y traqueostomía: módulo (AMBO-157)', () => {
+  const fichas = (ostomias as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del motor de fichas, en Cuidados, con fuente y signos de alarma', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('cuidados');
+      expect(f.categoria).toBe('Ostomías y traqueostomía');
+      expect(f.fuente.trim()).not.toBe('');
+      expect(f.cuerpo.map((s) => s.titulo)).toContain('Avisar si aparece');
+    }
   });
 });

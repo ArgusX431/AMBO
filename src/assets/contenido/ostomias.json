@@ -1,0 +1,76 @@
+{
+  "modulo": "cuidados",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "ost-intestinal",
+      "modulo": "cuidados",
+      "titulo": "Colostomía e ileostomía: cuidados",
+      "categoria": "Ostomías y traqueostomía",
+      "sinonimos": [
+        "colostomía",
+        "ileostomía",
+        "estoma",
+        "ostomía",
+        "bolsa de colostomía",
+        "dispositivo",
+        "piel periestomal"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "El tipo de dispositivo y los productos para la piel los indica el equipo o la enfermera estomaterapeuta de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Valorar el estoma",
+          "puntos": [
+            "Color: rosado o rojo y húmedo es lo esperable.",
+            "Tamaño y forma: medirlo, sobre todo en las primeras semanas, porque se achica.",
+            "Altura: si sobresale, está al ras o hundido.",
+            "Si funciona: qué y cuánto sale (gases, heces líquidas o formadas)."
+          ]
+        },
+        {
+          "titulo": "Piel periestomal",
+          "puntos": [
+            "Tiene que estar sana, igual que el resto del abdomen.",
+            "Enrojecimiento, ardor o heridas suelen indicar que el efluente toca la piel: revisar el recorte del dispositivo.",
+            "Limpiar con agua tibia y secar bien, sin alcohol ni cremas grasas que despeguen el adhesivo."
+          ]
+        },
+        {
+          "titulo": "Cambio del dispositivo",
+          "puntos": [
+            "Vaciar la bolsa cuando está a un tercio o a la mitad.",
+            "Retirar el adhesivo con suavidad, de arriba hacia abajo, sosteniendo la piel.",
+            "Recortar el orificio a la medida del estoma, con 1 a 2 mm de margen.",
+            "Colocar desde abajo hacia arriba sobre piel seca y presionar unos minutos.",
+            "En la ileostomía el efluente es líquido y más irritante: cuidar mucho la piel y el balance de líquidos."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Estoma pálido, morado o negro (puede faltarle irrigación).",
+            "Sangrado que no para, o estoma que se hunde, se sale mucho o se ve una hernia alrededor.",
+            "Sin gases ni heces por muchas horas, con dolor o vómitos.",
+            "Mucha salida por ileostomía con signos de deshidratación."
+          ]
+        },
+        {
+          "titulo": "Registrar",
+          "puntos": [
+            "Aspecto del estoma y de la piel, tipo y cantidad de efluente, cambio de dispositivo y educación dada al paciente."
+          ]
+        }
+      ],
+      "fuente": "WCET (World Council of Enterostomal Therapists), International Ostomy Guideline, 2.ª ed. (2020); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier), cuidados de las ostomías.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
+}
