@@ -62,4 +62,12 @@ describe('ValoracionPage', () => {
     expect(fixture.nativeElement.querySelector('app-lista-fichas')).not.toBeNull();
     servidorFalso.expectOne('assets/contenido/valoracion.json');
   });
+
+  it('tiene el acceso a la regla de pupilas (AMBO-146)', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('#item-pupilas')?.textContent).toContain('Regla de pupilas');
+  });
 });

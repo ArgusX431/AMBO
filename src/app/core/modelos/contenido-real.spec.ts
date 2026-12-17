@@ -796,3 +796,10 @@ describe('Oxigenoterapia: administración y cuidados (AMBO-155)', () => {
     for (const tema of ['objetivo', 'piel', 'fumar']) expect(texto).toContain(tema);
   });
 });
+
+describe('Regla de pupilas (AMBO-146)', () => {
+  it('la política de privacidad menciona que se guarda la calibración de la pantalla', () => {
+    const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
+    expect(JSON.stringify(politica)).toContain('calibración de la pantalla');
+  });
+});
