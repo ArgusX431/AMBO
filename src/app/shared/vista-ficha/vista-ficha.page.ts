@@ -7,6 +7,7 @@ import {
   IonContent,
   IonHeader,
   IonIcon,
+  IonItem,
   IonLabel,
   IonRouterLink,
   IonSegment,
@@ -16,7 +17,7 @@ import {
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { flagOutline, star, starOutline } from 'ionicons/icons';
+import { arrowForwardCircleOutline, flagOutline, star, starOutline } from 'ionicons/icons';
 import { environment } from '../../../environments/environment';
 import { Ficha } from '../../core/modelos/ficha.model';
 import { ContenidoService } from '../../core/servicios/contenido.service';
@@ -42,6 +43,7 @@ import { AVISO_ALTO_RIESGO } from '../../core/modelos/alto-riesgo';
     IonSpinner,
     IonButton,
     IonIcon,
+    IonItem,
     IonSegment,
     IonSegmentButton,
     IonLabel,

@@ -56,6 +56,16 @@
           <li>{{ punto }}</li>
         }
       </ul>
+      @if (seccion.irA?.length) {
+        <div class="ir-a">
+          @for (e of seccion.irA; track e.ruta) {
+            <ion-item button detail lines="none" class="ir-a-enlace" [routerLink]="e.ruta">
+              <ion-icon slot="start" name="arrow-forward-circle-outline" aria-hidden="true"></ion-icon>
+              <ion-label>{{ e.texto }}</ion-label>
+            </ion-item>
+          }
+        </div>
+      }
     }
 
     @if (f.usarEnCalculos) {

@@ -4180,7 +4180,17 @@
           "titulo": "Administración",
           "puntos": [
             "Aerosol: con aerocámara, una inhalación por vez, esperando entre disparos.",
-            "Nebulización: diluir en SF según indicación (ver la bandeja de nebulización)."
+            "Nebulización: diluir en SF según indicación."
+          ],
+          "irA": [
+            {
+              "texto": "Nebulización (paso a paso)",
+              "ruta": "/checklist/proc-nebulizacion"
+            },
+            {
+              "texto": "Bandeja de nebulización",
+              "ruta": "/bandeja/nebulizacion"
+            }
           ]
         },
         {

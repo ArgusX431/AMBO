@@ -19,7 +19,7 @@ la **búsqueda global** (`/buscar`) para buscar en todos los módulos. El molde 
 | `usarEnCalculos` | `true` (opcional) | Solución que se puede pasar a la calculadora de goteo y al balance |
 | `sinonimos` | lista de textos | Otras formas de buscarla. Ej.: `["SF", "suero fisiológico"]` |
 | `avisos` | lista | Advertencias destacadas. `nivel`: `critico`, `precaucion` o `info` |
-| `cuerpo` | lista de secciones | Cada sección tiene `titulo` y `puntos` (lista de textos) |
+| `cuerpo` | lista de secciones | Cada sección tiene `titulo` y `puntos` (lista de textos). Opcional: `irA`, enlaces a otras pantallas de la app que se muestran debajo de los puntos: `{ "texto": "Bandeja de canalización", "ruta": "/bandeja/canalizacion" }`. Un test controla que cada ruta exista. |
 | `enlaces` | lista (opcional) | Consultas oficiales que se abren en el navegador: `{ "texto": "...", "url": "https://..." }` |
 | `fuente` | texto | Bibliografía o guía de donde sale el contenido. **Obligatoria** |
 | `autor` | texto | Quién redactó la ficha |

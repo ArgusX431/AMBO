@@ -33,12 +33,18 @@
           "puntos": [
             "Quirúrgica: hecha en una cirugía; suele estar cerrada con sutura o grapas.",
             "Traumática: cortes, raspones, laceraciones y mordeduras; pueden estar sucias.",
-            "Por presión: sobre prominencias óseas o donde apoya un dispositivo (ver Estadios de las lesiones por presión).",
+            "Por presión: sobre prominencias óseas o donde apoya un dispositivo.",
             "Venosa: en la parte baja de la pierna, poco profunda, con mucho exudado y piel de alrededor oscura o con edema.",
             "Arterial: en pies y dedos, con bordes netos, lecho pálido, piel fría y dolor que empeora con la pierna elevada.",
             "Pie diabético: en zonas de apoyo del pie; puede doler poco por la falta de sensibilidad.",
             "Lesión por humedad: piel enrojecida y macerada por orina, heces o sudor; es superficial y no está sobre una prominencia.",
             "Desgarro cutáneo: en piel frágil (personas mayores), por roce o al retirar adhesivos."
+          ],
+          "irA": [
+            {
+              "texto": "Estadios de las lesiones por presión",
+              "ruta": "/cuidados/estadios-lpp"
+            }
           ]
         },
         {
@@ -145,8 +151,14 @@
         {
           "titulo": "I: infección o inflamación",
           "puntos": [
-            "Buscar signos de infección (ver la ficha Signos de infección de una herida).",
+            "Buscar signos de infección.",
             "Si los hay, avisar: puede cambiar el apósito y el tratamiento."
+          ],
+          "irA": [
+            {
+              "texto": "Signos de infección de una herida",
+              "ruta": "/ficha/heridas/her-infeccion"
+            }
           ]
         },
         {
@@ -318,7 +330,13 @@
         {
           "titulo": "Drenajes",
           "puntos": [
-            "Si tiene drenaje, valorar el sitio de salida y registrar cantidad y aspecto de lo drenado (ver Manejo de drenajes en Procedimientos)."
+            "Si tiene drenaje, valorar el sitio de salida y registrar cantidad y aspecto de lo drenado."
+          ],
+          "irA": [
+            {
+              "texto": "Cuidados de un drenaje (paso a paso)",
+              "ruta": "/checklist/proc-drenajes"
+            }
           ]
         },
         {

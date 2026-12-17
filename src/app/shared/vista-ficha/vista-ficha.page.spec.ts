@@ -23,7 +23,7 @@ describe('VistaFichaPage', () => {
         avisos: [{ nivel: 'critico', texto: 'Nunca en bolo.' }],
         datos: [{ etiqueta: 'Presentación', valor: 'Ampollas de 5 mL' }],
         enlaces: [{ texto: 'Buscar en el Vademécum Nacional', url: 'http://anmatvademecum.servicios.pami.org.ar/index.html' }],
-        cuerpo: [{ titulo: 'Cuidados de enfermería', puntos: ['Verificar la dilución.'] }],
+        cuerpo: [{ titulo: 'Cuidados de enfermería', puntos: ['Verificar la dilución.'], irA: [{ texto: 'Canalización venosa periférica (paso a paso)', ruta: '/checklist/proc-canalizacion' }] }],
         fuente: 'Guía de prueba',
         autor: 'Agustina',
         revisor: null,
@@ -174,5 +174,22 @@ describe('VistaFichaPage', () => {
 
   it('sin enlaces no muestra la sección', () => {
     expect(abrir('sf').querySelector('.enlaces')).toBeNull();
+  });
+
+  it('una sección puede enlazar a otra pantalla de la app', () => {
+    const enlaces = abrir('clk').querySelectorAll('.ir-a .ir-a-enlace');
+    expect(enlaces.length).toBe(1);
+    expect(enlaces[0].textContent).toContain('Canalización venosa periférica');
+  });
+
+  it('el enlace lleva a esa pantalla', () => {
+    const fixture = abrirFixture('clk');
+    const router = TestBed.inject(Router);
+    const enlace = fixture.debugElement.query(By.css('.ir-a-enlace'));
+    expect(router.serializeUrl(enlace.injector.get(RouterLink).urlTree!)).toBe('/checklist/proc-canalizacion');
+  });
+
+  it('sin enlaces internos no muestra el bloque', () => {
+    expect(abrir('sf').querySelector('.ir-a')).toBeNull();
   });
 });
