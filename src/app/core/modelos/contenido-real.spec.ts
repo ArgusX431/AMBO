@@ -988,6 +988,8 @@ describe('Enlaces internos de las fichas', () => {
     if (tipo === 'checklist') return idsChecklists.includes(a);
     if (tipo === 'bandeja') return idsBandejas.includes(a);
     if (tipo === 'ficha') return !!PAQUETES[a]?.fichas.some((f) => f.id === b);
+    if (tipo === 'tabla') return (tablas as unknown as PaqueteTablas).tablas.some((t) => t.id === a);
+    if (tipo === 'escala') return (escalas as unknown as PaqueteEscalas).escalas.some((e) => e.id === a);
     return rutasFijas.includes(ruta);
   }
 
@@ -1013,5 +1015,30 @@ describe('Patologías (AMBO-180)', () => {
 
   it('cada ficha está en uno de los 8 servicios del filtro', () => {
     expect(fichas.filter((f) => !SERVICIOS_PATOLOGIAS.includes(f.categoria ?? ''))).toEqual([]);
+  });
+});
+
+describe('Patologías: clínica médica parte 1 (AMBO-183)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-hta', 'pat-diabetes', 'pat-ic', 'pat-epoc', 'pat-asma', 'pat-neumonia', 'pat-sca'];
+
+  it('trae HTA, diabetes, insuficiencia cardíaca, EPOC, asma, neumonía y SCA en Clínica médica', () => {
+    for (const id of ids) {
+      const f = fichas.find((x) => x.id === id);
+      expect(f, id).toBeDefined();
+      expect(f!.categoria).toBe('Clínica médica');
+    }
+  });
+
+  it('cada una dice qué es, cómo se presenta, los cuidados y cuándo avisar; con fuente y sin revisar', () => {
+    for (const f of fichas.filter((x) => ids.includes(x.id))) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+      expect(f.fuente.trim()).not.toBe('');
+      expect(f.revisor).toBeNull();
+    }
+  });
+
+  it('el SCA tiene aviso crítico', () => {
+    expect(fichas.find((f) => f.id === 'pat-sca')!.avisos.some((a) => a.nivel === 'critico')).toBe(true);
   });
 });
