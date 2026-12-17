@@ -2048,6 +2048,348 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-prematurez",
+      "modulo": "patologias",
+      "titulo": "Prematurez",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "prematuro",
+        "prematurez",
+        "pretérmino",
+        "RNPT",
+        "recién nacido prematuro",
+        "bajo peso al nacer"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en neonatología los indica el médico según el peso, la edad gestacional y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Nacimiento antes de las 37 semanas de gestación.",
+            "Cuanto más prematuro, más inmaduros están los pulmones, el cerebro, el intestino, la piel y la regulación de la temperatura.",
+            "Necesita cuidados para crecer y madurar fuera del útero, con la familia como parte del cuidado."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Bajo peso, piel fina y brillante, poco tejido graso, tono muscular bajo.",
+            "Dificultad para mantener la temperatura, respirar y alimentarse.",
+            "Riesgo de apneas, hipoglucemia, ictericia, infecciones y hemorragias cerebrales."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Termorregulación: incubadora o contacto piel a piel (contacto madre canguro) según el estado; evitar pérdidas de calor.",
+            "Controlar respiración, frecuencia cardíaca, saturación y temperatura; vigilar apneas.",
+            "Cuidado de la piel: adhesivos mínimos y con cuidado, cambios de posición, superficies suaves.",
+            "Alimentación indicada (leche materna como primera opción), controlar tolerancia y peso.",
+            "Cuidado del desarrollo: luz y ruido bajos, agrupar procedimientos, posición en flexión contenida.",
+            "Prevenir infecciones: higiene de manos estricta, cuidado de catéteres.",
+            "Integrar a la familia en el cuidado y acompañarla."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Apgar",
+              "ruta": "/escala/apgar"
+            },
+            {
+              "texto": "Reanimación neonatal",
+              "ruta": "/ficha/emergencias/algoritmo-reanimacion-neonatal"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Apneas, bradicardia o desaturación.",
+            "Temperatura baja o alta.",
+            "Distensión abdominal, vómitos biliosos o sangre en la materia fecal.",
+            "Decaimiento o cambio de color."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos (recepción, estabilización, traslado y admisión; cuidados respiratorios; manejo hidroelectrolítico, termorregulación y cuidado de la piel); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-sdr",
+      "modulo": "patologias",
+      "titulo": "Síndrome de dificultad respiratoria (SDR)",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "SDR",
+        "distrés respiratorio",
+        "enfermedad de membrana hialina",
+        "EMH",
+        "dificultad respiratoria neonatal",
+        "surfactante"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en neonatología los indica el médico según el peso, la edad gestacional y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dificultad para respirar en el recién nacido, sobre todo prematuro, por falta de surfactante: los alvéolos se colapsan.",
+            "Es más frecuente cuanto menor es la edad gestacional. Los corticoides prenatales indicados a la madre disminuyen el riesgo."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Al nacer o en las primeras horas: respiración rápida, quejido espiratorio, aleteo nasal, tiraje.",
+            "Cianosis o saturación baja.",
+            "Empeora en las primeras horas si no se trata."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Mantener la vía aérea permeable, con la posición adecuada.",
+            "Asistencia respiratoria indicada (CPAP u otra); controlar el dispositivo, la piel de la nariz y la posición.",
+            "Monitorear saturación, frecuencia respiratoria y cardíaca y el trabajo respiratorio.",
+            "Termorregulación y mínima manipulación.",
+            "Asistir en la administración de surfactante si se indica y controlar al bebé después."
+          ],
+          "irA": [
+            {
+              "texto": "Reanimación neonatal",
+              "ruta": "/ficha/emergencias/algoritmo-reanimacion-neonatal"
+            },
+            {
+              "texto": "Dispositivos de oxigenoterapia",
+              "ruta": "/tabla/oxigenoterapia-dispositivos"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Aumento del trabajo respiratorio o del quejido.",
+            "Desaturación o necesidad de más oxígeno.",
+            "Apneas o bradicardia.",
+            "Cambio brusco (posible neumotórax)."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos (recepción, estabilización, traslado y admisión; cuidados respiratorios; manejo hidroelectrolítico, termorregulación y cuidado de la piel); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-ictericia-neonatal",
+      "modulo": "patologias",
+      "titulo": "Ictericia neonatal",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "ictericia",
+        "hiperbilirrubinemia",
+        "bilirrubina",
+        "fototerapia",
+        "kernicterus"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en neonatología los indica el médico según el peso, la edad gestacional y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Color amarillo de la piel y los ojos por aumento de la bilirrubina.",
+            "Muy frecuente; la mayoría es fisiológica y aparece después de las primeras 24 horas.",
+            "Si la bilirrubina sube mucho puede dañar el cerebro (kernicterus); por eso se controla."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Avanza de la cabeza hacia los pies: cuanto más abajo llega, más alta suele estar.",
+            "Señales de cuidado: ictericia en las primeras 24 horas, que sube rápido, o que dura más de dos semanas.",
+            "Materia fecal clara u orina oscura sugieren otra causa (colestasis)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar la ictericia con buena luz natural y registrar hasta dónde llega.",
+            "Favorecer la lactancia frecuente y controlar pañales mojados y deposiciones.",
+            "En fototerapia: bebé desnudo con pañal, ojos protegidos, cambios de posición, control de temperatura e hidratación, y tiempo de contacto con la madre según indicación.",
+            "Tomar las muestras de bilirrubina indicadas."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Ictericia en las primeras 24 horas o que avanza rápido.",
+            "Bebé dormido, que no quiere comer, hipotónico o con llanto agudo.",
+            "Materia fecal blanca o muy clara."
+          ]
+        }
+      ],
+      "fuente": "Sociedad Argentina de Pediatría, Consenso de hiperbilirrubinemia del primer trimestre de la vida (Arch Argent Pediatr 2020;118(1)); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-sepsis-neonatal",
+      "modulo": "patologias",
+      "titulo": "Sepsis neonatal",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "sepsis neonatal",
+        "infección neonatal",
+        "sepsis precoz",
+        "sepsis tardía",
+        "estreptococo del grupo B"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en neonatología los indica el médico según el peso, la edad gestacional y el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "En el recién nacido los signos de infección pueden ser muy sutiles: cualquier cambio en cómo come, respira o se mueve se avisa enseguida."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Infección generalizada en el primer mes de vida.",
+            "Precoz: en los primeros días, en general por gérmenes del canal de parto (como el estreptococo del grupo B).",
+            "Tardía: después, a menudo asociada a la internación y a dispositivos (catéteres)."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Signos poco específicos: no quiere comer, está decaído o irritable, temperatura alta o baja.",
+            "Apneas, respiración rápida, color pálido, gris o moteado.",
+            "Distensión abdominal, vómitos, glucemia alterada, ictericia."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Detectar y avisar los cambios temprano; controlar signos vitales y temperatura.",
+            "Tomar hemocultivos y las muestras indicadas antes del antibiótico, sin demorarlo.",
+            "Administrar el antibiótico en tiempo y controlar la vía.",
+            "Higiene de manos estricta y cuidado de catéteres para prevenir infecciones.",
+            "Termorregulación, glucemia y balance."
+          ],
+          "irA": [
+            {
+              "texto": "Hemocultivos",
+              "ruta": "/ficha/laboratorio/muestra-hemocultivos"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquier cambio en la alimentación, el tono o la respiración.",
+            "Apneas, mala perfusión o temperatura inestable.",
+            "Convulsiones."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos (recepción, estabilización, traslado y admisión; cuidados respiratorios; manejo hidroelectrolítico, termorregulación y cuidado de la piel); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-hipoglucemia-neonatal",
+      "modulo": "patologias",
+      "titulo": "Hipoglucemia neonatal",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "hipoglucemia neonatal",
+        "glucemia baja en el recién nacido",
+        "hijo de madre diabética",
+        "RN pequeño para la edad gestacional"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento y las cantidades en neonatología los indica el médico según el peso, la edad gestacional y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Glucosa en sangre baja en el recién nacido.",
+            "Más riesgo en hijos de madre con diabetes, prematuros, bebés pequeños o grandes para la edad gestacional, con frío, estrés o infección.",
+            "Si no se trata puede dañar el cerebro."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Muchas veces sin síntomas: por eso se controla en los bebés con riesgo.",
+            "Temblores, irritabilidad, succión débil, letargo, hipotonía.",
+            "Apneas, cianosis, convulsiones."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la glucemia en los bebés con riesgo en los horarios que indique el protocolo.",
+            "Favorecer el contacto piel a piel y la alimentación temprana y frecuente.",
+            "Mantener la temperatura: el frío consume glucosa.",
+            "Si se indica hidratación con glucosa por vía venosa, controlar el goteo y la vía.",
+            "Registrar los valores y la alimentación."
+          ],
+          "irA": [
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Glucemia baja según el protocolo, aunque no tenga síntomas.",
+            "Temblores, letargo, apneas o convulsión."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos (recepción, estabilización, traslado y admisión; cuidados respiratorios; manejo hidroelectrolítico, termorregulación y cuidado de la piel); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
