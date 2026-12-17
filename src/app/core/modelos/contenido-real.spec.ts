@@ -751,3 +751,29 @@ describe('Procedimientos: lavado de manos, EPP y curaciones (AMBO-151)', () => {
     expect(lista.find((l) => l.id === 'proc-curacion')!.bandeja).toBe('curaciones');
   });
 });
+
+describe('Procedimientos: sondas, aspiración y drenajes (AMBO-152)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists;
+
+  it('están los cuatro, paso a paso y con fuente', () => {
+    for (const id of ['proc-sondaje-vesical', 'proc-sng', 'proc-aspiracion', 'proc-drenajes']) {
+      const p = lista.find((l) => l.id === id)!;
+      expect(p, id).toBeDefined();
+      expect(p.pasoAPaso).toBe(true);
+      expect(p.fuente.trim()).not.toBe('');
+    }
+  });
+
+  it('las sondas enlazan su bandeja y la SNG no se confirma solo auscultando', () => {
+    expect(lista.find((l) => l.id === 'proc-sondaje-vesical')!.bandeja).toBe('sondaje-vesical');
+    const sng = lista.find((l) => l.id === 'proc-sng')!;
+    expect(sng.bandeja).toBe('sng');
+    expect(JSON.stringify(sng)).toContain('no es un método seguro');
+  });
+
+  it('los textos de los pasos no traen número propio (la lista ya numera)', () => {
+    for (const p of lista.filter((l) => l.pasoAPaso)) {
+      for (const s of p.secciones) for (const i of s.items) expect(i.texto, i.id).not.toMatch(/^\d+[.)]\s/);
+    }
+  });
+});

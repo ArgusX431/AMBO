@@ -1172,6 +1172,365 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "proc-sondaje-vesical",
+      "titulo": "Sondaje vesical permanente",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para colocar una sonda vesical con técnica estéril y circuito cerrado. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "sondaje-vesical",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "sv-indicacion",
+              "texto": "Confirmar la indicación y el calibre"
+            },
+            {
+              "id": "sv-identificar",
+              "texto": "Identificar al paciente, explicarle y cuidar su privacidad"
+            },
+            {
+              "id": "sv-manos",
+              "texto": "Higiene de manos y preparar la bandeja",
+              "ayuda": "Ver la bandeja de sondaje vesical."
+            },
+            {
+              "id": "sv-higiene",
+              "texto": "Con guantes de procedimiento, higiene de los genitales y retirar los guantes"
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "sv-esteril",
+              "texto": "Higiene de manos, abrir el material y ponerse guantes estériles"
+            },
+            {
+              "id": "sv-campo",
+              "texto": "Colocar el campo fenestrado"
+            },
+            {
+              "id": "sv-probar",
+              "texto": "Conectar la sonda a la bolsa (circuito cerrado) y lubricar la punta",
+              "ayuda": "Probar el balón antes solo si lo indica el fabricante."
+            },
+            {
+              "id": "sv-meato",
+              "texto": "Limpiar el meato con la solución, de adelante hacia atrás"
+            },
+            {
+              "id": "sv-introducir",
+              "texto": "Introducir la sonda suavemente hasta que salga orina, y avanzar un poco más",
+              "ayuda": "Si hay resistencia, no forzar: avisar."
+            },
+            {
+              "id": "sv-balon",
+              "texto": "Inflar el balón con agua destilada, con el volumen marcado en la válvula"
+            },
+            {
+              "id": "sv-traccionar",
+              "texto": "Traccionar suavemente hasta sentir que el balón apoya"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "sv-fijar",
+              "texto": "Fijar la sonda al muslo o al abdomen sin tensión"
+            },
+            {
+              "id": "sv-bolsa",
+              "texto": "Dejar la bolsa por debajo de la vejiga, sin tocar el piso"
+            },
+            {
+              "id": "sv-prepucio",
+              "texto": "Si corresponde, volver el prepucio a su lugar"
+            },
+            {
+              "id": "sv-registro",
+              "texto": "Registrar fecha, calibre, volumen del balón y características de la orina"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "La bolsa nunca se apoya en el piso ni se eleva por encima de la vejiga; el circuito no se abre para vaciarla.",
+        "Revisar a diario si la sonda sigue siendo necesaria."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); CDC/HICPAC, Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009); EAUN, Catheterisation: indwelling catheters in adults (2012).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-sng",
+      "titulo": "Colocación de sonda nasogástrica",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para colocar una sonda nasogástrica y confirmar su posición. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "sng",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "sng-indicacion",
+              "texto": "Confirmar la indicación (drenaje o alimentación) y el tipo de sonda"
+            },
+            {
+              "id": "sng-identificar",
+              "texto": "Identificar al paciente, explicarle y acordar una seña para parar"
+            },
+            {
+              "id": "sng-manos",
+              "texto": "Higiene de manos, guantes y preparar la bandeja",
+              "ayuda": "Ver la bandeja de sonda nasogástrica."
+            },
+            {
+              "id": "sng-posicion",
+              "texto": "Sentar al paciente con la cabeza levemente flexionada"
+            },
+            {
+              "id": "sng-medir",
+              "texto": "Medir la longitud: punta de la nariz, lóbulo de la oreja y apéndice xifoides, y marcarla"
+            }
+          ]
+        },
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "sng-nariz",
+              "texto": "Elegir la narina más permeable y lubricar la punta"
+            },
+            {
+              "id": "sng-introducir",
+              "texto": "Introducir por la nariz hacia atrás y abajo; al llegar a la garganta, pedirle que trague"
+            },
+            {
+              "id": "sng-avanzar",
+              "texto": "Avanzar hasta la marca acompañando la deglución"
+            },
+            {
+              "id": "sng-parar",
+              "texto": "Si tose mucho, se pone cianótico o no puede hablar, retirar: puede estar en la vía aérea"
+            }
+          ]
+        },
+        {
+          "titulo": "Confirmar y fijar",
+          "items": [
+            {
+              "id": "sng-aspirar",
+              "texto": "Aspirar contenido y medir el pH con la tira",
+              "ayuda": "Un pH ácido orienta a que está en el estómago."
+            },
+            {
+              "id": "sng-rx",
+              "texto": "Si no se puede confirmar, no usar la sonda hasta confirmar por radiografía u otro método del protocolo",
+              "ayuda": "Auscultar el aire insuflado no es un método seguro."
+            },
+            {
+              "id": "sng-fijar",
+              "texto": "Fijar a la nariz sin apretar el ala nasal"
+            },
+            {
+              "id": "sng-registro",
+              "texto": "Registrar la marca de la sonda en la nariz, el método de confirmación y lo que drenó"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Controlar la marca de la sonda antes de cada uso.",
+        "La indicación y lo que se administra los define el equipo médico."
+      ],
+      "fuente": "NHS Improvement, Patient Safety Alert: Nasogastric tube misplacement (2016); Boullata JI y col., ASPEN Safe Practices for Enteral Nutrition Therapy, JPEN 2017; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-aspiracion",
+      "titulo": "Aspiración de secreciones",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para aspirar secreciones por boca o nariz, o por tubo endotraqueal o traqueostomía. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "asp-necesidad",
+              "texto": "Valorar si hace falta: ruidos, secreciones visibles, saturación que baja o más trabajo para respirar"
+            },
+            {
+              "id": "asp-identificar",
+              "texto": "Identificar al paciente y explicarle"
+            },
+            {
+              "id": "asp-equipo",
+              "texto": "Comprobar el aspirador y regular la presión según el protocolo"
+            },
+            {
+              "id": "asp-sonda",
+              "texto": "Elegir la sonda: lo más fina que sirva; en tubo o traqueostomía, no más de la mitad de su diámetro interno"
+            },
+            {
+              "id": "asp-manos",
+              "texto": "Higiene de manos, protección ocular y guantes (estériles si es por vía artificial)"
+            }
+          ]
+        },
+        {
+          "titulo": "Aspiración",
+          "items": [
+            {
+              "id": "asp-oxigenar",
+              "texto": "Si corresponde, preoxigenar según la indicación"
+            },
+            {
+              "id": "asp-introducir",
+              "texto": "Introducir la sonda sin aspirar"
+            },
+            {
+              "id": "asp-aspirar",
+              "texto": "Aspirar mientras se retira con un movimiento giratorio"
+            },
+            {
+              "id": "asp-tiempo",
+              "texto": "Cada intento, no más de 10 a 15 segundos"
+            },
+            {
+              "id": "asp-observar",
+              "texto": "Observar saturación, frecuencia cardíaca y color entre intentos, y dejar que se recupere"
+            },
+            {
+              "id": "asp-lavar",
+              "texto": "Lavar la tubuladura con agua o solución"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "asp-orden",
+              "texto": "Si se aspira boca y tubo con la misma sonda, primero el tubo y después la boca (nunca al revés)"
+            },
+            {
+              "id": "asp-descartar",
+              "texto": "Descartar la sonda y los guantes, y higiene de manos"
+            },
+            {
+              "id": "asp-registro",
+              "texto": "Registrar cantidad, color y consistencia de las secreciones y cómo lo toleró"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "No aspirar de rutina: solo cuando hace falta.",
+        "Ante bradicardia, desaturación marcada o sangrado, suspender y avisar."
+      ],
+      "fuente": "AARC Clinical Practice Guidelines: Endotracheal Suctioning of Mechanically Ventilated Patients With Artificial Airways (2010); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-drenajes",
+      "titulo": "Cuidados de un drenaje",
+      "modulo": "procedimientos",
+      "descripcion": "Control y cuidados de un drenaje quirúrgico o pleural en cada turno. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Control",
+          "items": [
+            {
+              "id": "dr-identificar",
+              "texto": "Identificar qué drenaje es, dónde está y si hay varios, numerarlos"
+            },
+            {
+              "id": "dr-permeable",
+              "texto": "Comprobar que esté permeable: sin acodaduras, pinzas abiertas salvo indicación"
+            },
+            {
+              "id": "dr-vacio",
+              "texto": "Si es con vacío (fuelle o botella), comprobar que lo mantenga"
+            },
+            {
+              "id": "dr-debito",
+              "texto": "Medir el débito en el horario indicado"
+            },
+            {
+              "id": "dr-aspecto",
+              "texto": "Mirar el aspecto: seroso, hemático, purulento, bilioso u otro"
+            },
+            {
+              "id": "dr-pleural",
+              "texto": "Si es pleural: el frasco siempre por debajo del tórax y mirar si oscila o burbujea"
+            }
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "items": [
+            {
+              "id": "dr-fijacion",
+              "texto": "Fijación segura, sin tracción"
+            },
+            {
+              "id": "dr-sitio",
+              "texto": "Valorar el sitio de salida: enrojecimiento, pérdida, dolor"
+            },
+            {
+              "id": "dr-curacion",
+              "texto": "Curar el sitio según el protocolo"
+            },
+            {
+              "id": "dr-altura",
+              "texto": "No elevar el recipiente por encima del sitio de salida"
+            },
+            {
+              "id": "dr-vaciar",
+              "texto": "Vaciar o cambiar el recipiente con técnica aséptica, según el tipo"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar y registrar",
+          "items": [
+            {
+              "id": "dr-avisar",
+              "texto": "Avisar si el débito aumenta de golpe, cambia a sangre fresca, deja de drenar de golpe o se sale"
+            },
+            {
+              "id": "dr-registro",
+              "texto": "Registrar débito, aspecto y estado del sitio en cada control"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Los tiempos de control y cuándo se retira los define el equipo médico."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); British Thoracic Society, Guideline for pleural disease (2023), sección de cuidados del drenaje pleural.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
