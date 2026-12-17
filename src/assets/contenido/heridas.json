@@ -1,0 +1,340 @@
+{
+  "modulo": "cuidados",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "her-tipos",
+      "modulo": "cuidados",
+      "titulo": "Tipos de heridas",
+      "categoria": "Heridas",
+      "sinonimos": [
+        "heridas",
+        "lesiones",
+        "herida aguda",
+        "herida crónica",
+        "úlcera"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Saber de qué tipo es la herida orienta los cuidados, pero el tratamiento lo define la valoración y el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Agudas y crónicas",
+          "puntos": [
+            "Aguda: sigue las fases de la cicatrización en el tiempo esperable (por ejemplo, una herida quirúrgica o un corte).",
+            "Crónica: se estanca y no avanza en semanas; casi siempre hay una causa que sigue actuando (presión, mala circulación, diabetes, infección)."
+          ]
+        },
+        {
+          "titulo": "Según la causa",
+          "puntos": [
+            "Quirúrgica: hecha en una cirugía; suele estar cerrada con sutura o grapas.",
+            "Traumática: cortes, raspones, laceraciones y mordeduras; pueden estar sucias.",
+            "Por presión: sobre prominencias óseas o donde apoya un dispositivo (ver Estadios de las lesiones por presión).",
+            "Venosa: en la parte baja de la pierna, poco profunda, con mucho exudado y piel de alrededor oscura o con edema.",
+            "Arterial: en pies y dedos, con bordes netos, lecho pálido, piel fría y dolor que empeora con la pierna elevada.",
+            "Pie diabético: en zonas de apoyo del pie; puede doler poco por la falta de sensibilidad.",
+            "Lesión por humedad: piel enrojecida y macerada por orina, heces o sudor; es superficial y no está sobre una prominencia.",
+            "Desgarro cutáneo: en piel frágil (personas mayores), por roce o al retirar adhesivos."
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Una herida venosa y una arterial se tratan distinto: no comprimir una pierna sin que el equipo lo indique.",
+            "En lesiones por humedad la clave es controlar la causa y proteger la piel."
+          ]
+        }
+      ],
+      "fuente": "WUWHS, Principios de las mejores prácticas (documentos de consenso); EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "her-cicatrizacion",
+      "modulo": "cuidados",
+      "titulo": "Cicatrización: tipos y fases",
+      "categoria": "Heridas",
+      "sinonimos": [
+        "cicatrización",
+        "primera intención",
+        "segunda intención",
+        "tercera intención",
+        "granulación",
+        "epitelización"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Tipos de cierre",
+          "puntos": [
+            "Primera intención: bordes unidos (sutura, grapas, adhesivo); cicatriza rápido y deja poca cicatriz.",
+            "Segunda intención: la herida queda abierta y se rellena desde el fondo con tejido nuevo; tarda más.",
+            "Tercera intención (cierre diferido): se deja abierta un tiempo (por ejemplo, por infección) y después se cierra."
+          ]
+        },
+        {
+          "titulo": "Fases",
+          "puntos": [
+            "Hemostasia: se forma el coágulo en minutos.",
+            "Inflamación: los primeros días; enrojecimiento, calor y algo de edema son esperables alrededor.",
+            "Proliferación: aparece tejido de granulación rojo y granular y los bordes avanzan.",
+            "Maduración: la cicatriz se reorganiza durante meses y cambia de color."
+          ]
+        },
+        {
+          "titulo": "Qué la retrasa",
+          "puntos": [
+            "Presión o roce que siguen actuando.",
+            "Mala circulación, edema o tabaquismo.",
+            "Infección o mucha carga de microorganismos.",
+            "Desnutrición o deshidratación.",
+            "Diabetes mal controlada y algunos medicamentos (por ejemplo, corticoides).",
+            "Lecho demasiado seco o demasiado húmedo."
+          ]
+        }
+      ],
+      "fuente": "WUWHS, Principios de las mejores prácticas (documentos de consenso); EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "her-lecho",
+      "modulo": "cuidados",
+      "titulo": "Valoración del lecho de la herida (TIME)",
+      "categoria": "Heridas",
+      "sinonimos": [
+        "TIME",
+        "lecho",
+        "esfacelo",
+        "necrosis",
+        "granulación",
+        "exudado",
+        "bordes"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Para ir tildando en cada curación está la lista Valoración de una herida, en este mismo bloque."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es TIME",
+          "puntos": [
+            "Es una forma de ordenar qué mirar y qué corregir en el lecho: Tejido, Infección o inflamación, Humedad y Bordes (Edges, en inglés)."
+          ]
+        },
+        {
+          "titulo": "T: tejido",
+          "puntos": [
+            "Granulación: rojo, húmedo y granular; es lo que se busca.",
+            "Epitelización: rosado, en los bordes; la herida está cerrando.",
+            "Esfacelo: amarillo o blanquecino, blando; retrasa la cicatrización.",
+            "Necrosis: negra o marrón, seca y dura; tejido muerto.",
+            "Si hay esfacelo o necrosis, el equipo decide si y cómo desbridar."
+          ]
+        },
+        {
+          "titulo": "I: infección o inflamación",
+          "puntos": [
+            "Buscar signos de infección (ver la ficha Signos de infección de una herida).",
+            "Si los hay, avisar: puede cambiar el apósito y el tratamiento."
+          ]
+        },
+        {
+          "titulo": "H: humedad",
+          "puntos": [
+            "Lecho seco: no avanza; buscar conservar la humedad.",
+            "Exceso de exudado: macera los bordes y la piel de alrededor.",
+            "Registrar cantidad (escaso, moderado, abundante), color y olor."
+          ]
+        },
+        {
+          "titulo": "B: bordes",
+          "puntos": [
+            "Avanzan, están pegados al lecho y son finos: buena evolución.",
+            "Engrosados, enrollados o despegados: la herida está estancada; avisar.",
+            "Piel de alrededor: macerada, enrojecida o con lesiones por adhesivos."
+          ]
+        }
+      ],
+      "fuente": "WUWHS, Principios de las mejores prácticas (documentos de consenso); EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "her-infeccion",
+      "modulo": "cuidados",
+      "titulo": "Signos de infección de una herida",
+      "categoria": "Heridas",
+      "sinonimos": [
+        "infección",
+        "herida infectada",
+        "celulitis",
+        "pus",
+        "fiebre"
+      ],
+      "avisos": [
+        {
+          "nivel": "precaucion",
+          "texto": "En personas mayores, con diabetes o inmunosuprimidas los signos pueden ser leves: cualquier cambio cuenta."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Infección local",
+          "puntos": [
+            "Enrojecimiento, calor e hinchazón que aumentan, más allá de los bordes.",
+            "Dolor nuevo o que aumenta.",
+            "Exudado que cambia: más cantidad, turbio o purulento.",
+            "Mal olor que persiste después de limpiar.",
+            "Tejido de granulación que sangra fácil o se ve frágil y oscuro.",
+            "La herida se agranda o deja de avanzar."
+          ]
+        },
+        {
+          "titulo": "Cuando se extiende",
+          "puntos": [
+            "Enrojecimiento que avanza por la piel (marcar el borde y fechar ayuda a ver si crece).",
+            "Crepitación al tocar, o dolor mucho mayor del que se espera.",
+            "Ganglios inflamados."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquier signo de infección local o que se extiende.",
+            "Fiebre, escalofríos, taquicardia, hipotensión o confusión: puede ser una infección generalizada y es urgente.",
+            "Una herida quirúrgica que se abre o drena pus."
+          ]
+        }
+      ],
+      "fuente": "WUWHS, Principios de las mejores prácticas (documentos de consenso); EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "her-prevencion-lpp",
+      "modulo": "cuidados",
+      "titulo": "Prevención de lesiones por presión",
+      "categoria": "Heridas",
+      "sinonimos": [
+        "prevención",
+        "lesiones por presión",
+        "úlceras por presión",
+        "escaras",
+        "cambios posturales",
+        "decúbitos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Las medidas y la frecuencia de los cambios de posición se ajustan al riesgo de cada paciente y al protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Valorar el riesgo",
+          "puntos": [
+            "Al ingreso y cada vez que cambia el estado del paciente, con la escala que use tu institución.",
+            "Más riesgo: poca movilidad, incontinencia, mala nutrición, piel frágil, sedación, dispositivos médicos."
+          ]
+        },
+        {
+          "titulo": "Piel",
+          "puntos": [
+            "Revisar la piel en cada turno, sobre todo sacro, talones, caderas, codos, occipucio y zonas donde apoyan dispositivos.",
+            "Mantenerla limpia, seca e hidratada; proteger de la humedad por incontinencia.",
+            "No masajear las zonas enrojecidas ni sobre prominencias óseas."
+          ]
+        },
+        {
+          "titulo": "Sacar la presión",
+          "puntos": [
+            "Cambios de posición programados y registrados.",
+            "Decúbito lateral a 30°, no apoyado sobre el trocánter; cabecera lo más baja que permita la indicación.",
+            "Talones sin apoyo (en el aire, con almohada bajo las pantorrillas).",
+            "Superficie de apoyo adecuada al riesgo (colchón o cojín especial).",
+            "Levantar al paciente al moverlo en la cama, sin arrastrarlo, para evitar el cizallamiento."
+          ]
+        },
+        {
+          "titulo": "Dispositivos y nutrición",
+          "puntos": [
+            "Revisar y mover o almohadillar sondas, máscaras, sujeciones y férulas.",
+            "Avisar si el paciente come poco o pierde peso: la nutrición forma parte de la prevención."
+          ]
+        }
+      ],
+      "fuente": "WUWHS, Principios de las mejores prácticas (documentos de consenso); EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "her-quirurgica",
+      "modulo": "cuidados",
+      "titulo": "Herida quirúrgica: cuidados",
+      "categoria": "Heridas",
+      "sinonimos": [
+        "herida quirúrgica",
+        "herida operatoria",
+        "sutura",
+        "grapas",
+        "dehiscencia",
+        "puntos"
+      ],
+      "avisos": [],
+      "cuerpo": [
+        {
+          "titulo": "Primeros días",
+          "puntos": [
+            "Respetar el apósito del quirófano el tiempo que indique el equipo; cambiarlo antes si está mojado, despegado o muy manchado.",
+            "Curar con técnica aséptica, limpiando la incisión primero y después la piel de alrededor.",
+            "Registrar cómo se ve: bordes unidos, color, exudado y dolor."
+          ]
+        },
+        {
+          "titulo": "Esperable",
+          "puntos": [
+            "Leve enrojecimiento y edema en los bordes los primeros días.",
+            "Un poco de exudado seroso o serohemático al principio.",
+            "Una cresta firme bajo la incisión cuando empieza a cicatrizar."
+          ]
+        },
+        {
+          "titulo": "Drenajes",
+          "puntos": [
+            "Si tiene drenaje, valorar el sitio de salida y registrar cantidad y aspecto de lo drenado (ver Manejo de drenajes en Procedimientos)."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Bordes que se separan (dehiscencia) o algo que asoma por la herida: cubrir con gasa húmeda estéril y avisar enseguida.",
+            "Signos de infección: pus, mal olor, enrojecimiento que avanza, fiebre.",
+            "Sangrado que empapa el apósito."
+          ]
+        }
+      ],
+      "fuente": "WUWHS, Principios de las mejores prácticas (documentos de consenso); EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
+}

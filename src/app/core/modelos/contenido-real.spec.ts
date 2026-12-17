@@ -11,6 +11,7 @@ import laboratorio from '../../../assets/contenido/laboratorio.json';
 import neurologica from '../../../assets/contenido/neurologica.json';
 import vias from '../../../assets/contenido/vias.json';
 import ostomias from '../../../assets/contenido/ostomias.json';
+import heridas from '../../../assets/contenido/heridas.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -40,6 +41,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   neurologica: neurologica as unknown as PaqueteContenido,
   vias: vias as unknown as PaqueteContenido,
   ostomias: ostomias as unknown as PaqueteContenido,
+  heridas: heridas as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -555,7 +557,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -931,5 +933,25 @@ describe('Tipos de apósito (AMBO-164)', () => {
     expect(d.autor).toBe('Equipo Ambo');
     expect(d.revisor).toBeNull();
     expect(JSON.stringify(d)).not.toMatch(/®|™/);
+  });
+});
+
+describe('Heridas: contenido (AMBO-165)', () => {
+  const fichas = (heridas as unknown as PaqueteContenido).fichas;
+
+  it('cubre tipos, cicatrización, lecho, infección, prevención y herida quirúrgica', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['her-tipos', 'her-cicatrizacion', 'her-lecho', 'her-infeccion', 'her-prevencion-lpp', 'her-quirurgica']);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('cuidados');
+      expect(f.categoria).toBe('Heridas');
+      expect(f.fuente).toContain('EPUAP');
+      expect(f.revisor).toBeNull();
+    }
+  });
+
+  it('infección y herida quirúrgica dicen cuándo avisar', () => {
+    for (const id of ['her-infeccion', 'her-quirurgica']) {
+      expect(fichas.find((f) => f.id === id)!.cuerpo.map((s) => s.titulo)).toContain('Avisar si aparece');
+    }
   });
 });

@@ -34,4 +34,10 @@ describe('CuidadosPage', () => {
     expect((fixture.nativeElement.querySelector('#item-ostomias') as HTMLElement).textContent).toContain('Ostomías');
     expect((fixture.nativeElement.querySelector('#item-apositos') as HTMLElement).textContent).toContain('apósito');
   });
+
+  it('tiene el acceso al contenido de heridas (AMBO-165)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-heridas') as HTMLElement).textContent).toContain('Heridas');
+  });
 });
