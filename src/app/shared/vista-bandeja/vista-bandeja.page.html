@@ -38,6 +38,10 @@
         <app-ilustracion-curaciones [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
           [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-curaciones>
       }
+      @case ('extraccion') {
+        <app-ilustracion-extraccion [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-extraccion>
+      }
       @default {
         <p class="sin-dibujo">El dibujo de esta bandeja todavía no está.</p>
       }

@@ -630,14 +630,184 @@
     {
       "id": "extraccion",
       "titulo": "Bandeja de extracción sanguínea",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para una extracción de sangre venosa con sistema de vacío o con jeringa.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la punción y el manejo de las muestras.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "torniquete",
+          "nombre": "Torniquete",
+          "otrosNombres": [
+            "lazo",
+            "ligadura",
+            "compresor"
+          ],
+          "funcion": "Se ajusta por encima del sitio para que la vena se llene y se vea mejor. Se suelta antes de retirar la aguja y no se deja más de un minuto.",
+          "calibres": "Elástico con traba o de goma; idealmente de un solo uso o que se pueda limpiar entre pacientes.",
+          "guardado": "Carro de procedimientos o bandeja de extracción.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Alcohol al 70 %",
+          "otrosNombres": [
+            "alcohol",
+            "antiséptico",
+            "torunda con alcohol"
+          ],
+          "funcion": "Para desinfectar la piel antes de punzar. Hay que dejarlo secar: si no, arde y puede alterar la muestra.",
+          "calibres": "Frasco o toallitas individuales.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "algodon",
+          "nombre": "Algodón o gasa",
+          "otrosNombres": [
+            "torundas",
+            "copos de algodón",
+            "gasa"
+          ],
+          "funcion": "Seco, para comprimir el sitio al retirar la aguja.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "aguja",
+          "nombre": "Aguja de doble punta",
+          "otrosNombres": [
+            "aguja de vacío",
+            "aguja para Vacutainer (marca usada como nombre)",
+            "aguja de extracción"
+          ],
+          "funcion": "Una punta va en la vena y la otra, cubierta, perfora el tapón de cada tubo dentro de la camisa.",
+          "calibres": "El calibre más usado en adultos es 21 G (verde); el servicio elige según la vena.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "camisa",
+          "nombre": "Camisa o portatubos",
+          "otrosNombres": [
+            "holder",
+            "adaptador",
+            "campana"
+          ],
+          "funcion": "Sostiene la aguja de doble punta y guía cada tubo para que se llene por vacío.",
+          "calibres": "Un solo uso o según el protocolo del servicio.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "tubos",
+          "nombre": "Tubos de extracción en la gradilla",
+          "otrosNombres": [
+            "tubos de vacío",
+            "tubos de laboratorio",
+            "gradilla"
+          ],
+          "funcion": "Cada color de tapa lleva un aditivo distinto. Se llenan en el orden de extracción y hasta la marca.",
+          "calibres": "Los colores y aditivos están en la tabla de tubos de Laboratorio.",
+          "guardado": "Depósito de insumos o laboratorio.",
+          "foto": null
+        },
+        {
+          "id": "mariposa",
+          "nombre": "Aguja tipo mariposa",
+          "otrosNombres": [
+            "butterfly",
+            "alas",
+            "scalp"
+          ],
+          "funcion": "Para venas finas o frágiles. Si se usa con tubos de vacío y el primero es de coagulación, antes se llena un tubo de descarte para sacar el aire de la tubuladura.",
+          "calibres": "Calibres 21 a 23 G, entre otros.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa con aguja",
+          "otrosNombres": [
+            "jeringa descartable"
+          ],
+          "funcion": "Alternativa al vacío cuando las venas colapsan. La sangre se pasa a los tubos con un dispositivo de transferencia, no pinchando el tapón a mano.",
+          "calibres": "Según el volumen a extraer.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "curita",
+          "nombre": "Apósito adhesivo",
+          "otrosNombres": [
+            "curita",
+            "cinta con gasa",
+            "banda adhesiva"
+          ],
+          "funcion": "Cubre el sitio de punción después de comprimir.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "rotulos",
+          "nombre": "Etiquetas para rotular",
+          "otrosNombres": [
+            "rótulos",
+            "stickers",
+            "etiquetas del laboratorio"
+          ],
+          "funcion": "Para identificar cada tubo junto al paciente, después de la extracción, con los datos que pide el laboratorio.",
+          "calibres": "",
+          "guardado": "Office de enfermería o las provee el laboratorio.",
+          "foto": null
+        },
+        {
+          "id": "descartador",
+          "nombre": "Descartador de cortopunzantes",
+          "otrosNombres": [
+            "descartador",
+            "caja de cortopunzantes",
+            "guardián"
+          ],
+          "funcion": "Recipiente rígido donde se descarta la aguja enseguida, sin recapucharla. Se cambia cuando llega a la marca de llenado.",
+          "calibres": "Distintos tamaños.",
+          "guardado": "En el carro o al alcance de la mano durante el procedimiento.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "El orden de los tubos y cómo rotularlos están en Laboratorio (orden de extracción y tabla de tubos).",
+        "Nunca recapuchar la aguja: va directo al descartador."
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía (2010); CLSI GP41, Collection of Diagnostic Venous Blood Specimens (7.ª ed., 2017).",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {

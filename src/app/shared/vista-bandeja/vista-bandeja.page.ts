@@ -7,9 +7,10 @@ import { IlustracionNebulizacionComponent } from '../bandejas/ilustraciones/nebu
 import { IlustracionSondajeVesicalComponent } from '../bandejas/ilustraciones/sondaje-vesical.component';
 import { IlustracionSngComponent } from '../bandejas/ilustraciones/sng.component';
 import { IlustracionCuracionesComponent } from '../bandejas/ilustraciones/curaciones.component';
+import { IlustracionExtraccionComponent } from '../bandejas/ilustraciones/extraccion.component';
 
 /** Bandejas que ya tienen su dibujo (estilo lámina). */
-export const BANDEJAS_DIBUJADAS: readonly string[] = ['nebulizacion', 'sondaje-vesical', 'sng', 'curaciones'];
+export const BANDEJAS_DIBUJADAS: readonly string[] = ['nebulizacion', 'sondaje-vesical', 'sng', 'curaciones', 'extraccion'];
 
 /**
  * Pantalla de una bandeja (AMBO-331, AMBO-77, AMBO-79, AMBO-80). Ruta: /bandeja/:id
@@ -19,7 +20,7 @@ export const BANDEJAS_DIBUJADAS: readonly string[] = ['nebulizacion', 'sondaje-v
   selector: 'app-vista-bandeja',
   templateUrl: './vista-bandeja.page.html',
   styleUrls: ['../vista-escala/vista-escala.page.scss', './vista-bandeja.page.scss'],
-  imports: [IlustracionNebulizacionComponent, IlustracionSondajeVesicalComponent, IlustracionSngComponent, IlustracionCuracionesComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+  imports: [IlustracionNebulizacionComponent, IlustracionSondajeVesicalComponent, IlustracionSngComponent, IlustracionCuracionesComponent, IlustracionExtraccionComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
 })
 export class VistaBandejaPage implements OnInit {
   private readonly bandejas = inject(BandejasService);

@@ -101,4 +101,11 @@ describe('VistaBandejaPage', () => {
     expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
     expect(pantalla.querySelectorAll('.numero').length).toBe(12);
   });
+
+  it('la bandeja de extracción tiene su dibujo con números (AMBO-340)', () => {
+    const pantalla = abrir('extraccion').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-extraccion')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(13);
+  });
 });
