@@ -1,0 +1,71 @@
+{
+  "modulo": "valoracion",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "neuro-conciencia",
+      "modulo": "valoracion",
+      "titulo": "Nivel de conciencia",
+      "categoria": "Evaluación neurológica",
+      "sinonimos": [
+        "conciencia",
+        "sensorio",
+        "AVDI",
+        "AVPU",
+        "somnolencia",
+        "estupor",
+        "coma"
+      ],
+      "avisos": [
+        {
+          "nivel": "critico",
+          "texto": "Un cambio brusco del nivel de conciencia es una urgencia: avisar enseguida y valorar ABCDE."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo valorarlo",
+          "puntos": [
+            "Primero mirar: ¿está despierto y con los ojos abiertos?",
+            "Si no, hablarle; si no responde, tocarlo; recién después, un estímulo doloroso según el protocolo.",
+            "Valorar orientación en persona, lugar y tiempo, y si obedece órdenes simples.",
+            "Para registrar y comparar entre turnos, usar la escala de Glasgow."
+          ]
+        },
+        {
+          "titulo": "Escala rápida AVDI",
+          "puntos": [
+            "A: alerta.",
+            "V: responde a la voz.",
+            "D: responde solo al dolor.",
+            "I: inconsciente, no responde.",
+            "Sirve para una primera mirada; no reemplaza a Glasgow."
+          ]
+        },
+        {
+          "titulo": "Términos que se usan",
+          "puntos": [
+            "Somnolencia: se duerme, pero se despierta con la voz y responde bien.",
+            "Obnubilación: despierta con estímulos, responde lento o confuso.",
+            "Estupor: solo responde a estímulos fuertes o dolorosos.",
+            "Coma: no despierta ni con estímulos dolorosos.",
+            "Es mejor describir lo que se vio (abre los ojos al dolor, no habla) que usar solo la palabra."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Baja de golpe el nivel de conciencia o del puntaje de Glasgow.",
+            "Confusión o agitación nueva.",
+            "Junto con pupilas distintas, pérdida de fuerza de un lado o convulsiones."
+          ]
+        }
+      ],
+      "fuente": "Teasdale G. y col., The Glasgow Coma Scale at 40 years: standing the test of time, Lancet Neurol 2014; Manual MSD (versión para profesionales), Exploración neurológica y Coma y deterioro de la conciencia.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
+}

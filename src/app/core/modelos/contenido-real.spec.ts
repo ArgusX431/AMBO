@@ -8,6 +8,7 @@ import emergencias from '../../../assets/contenido/emergencias.json';
 import vademecum from '../../../assets/contenido/vademecum.json';
 import valoracion from '../../../assets/contenido/valoracion.json';
 import laboratorio from '../../../assets/contenido/laboratorio.json';
+import neurologica from '../../../assets/contenido/neurologica.json';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
 import legal from '../../../assets/legal/legal.json';
@@ -32,6 +33,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   vademecum: vademecum as unknown as PaqueteContenido,
   valoracion: valoracion as unknown as PaqueteContenido,
   laboratorio: laboratorio as unknown as PaqueteContenido,
+  neurologica: neurologica as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -547,7 +549,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, estadiosLpp, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, estadiosLpp, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -809,5 +811,18 @@ describe('Escala de corrección cargada por el usuario (AMBO-125)', () => {
     const politica = (legal as unknown as PaqueteLegal).documentos.find((d) => d.id === 'privacidad')!;
     expect(JSON.stringify(politica)).toContain('escala de corrección de insulina que cargues');
     expect(politica.version).toBeGreaterThanOrEqual(5);
+  });
+});
+
+describe('Evaluación neurológica: módulo (AMBO-144)', () => {
+  const fichas = (neurologica as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del motor de fichas, en Valoración, con su categoría', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(f.modulo).toBe('valoracion');
+      expect(f.categoria).toBe('Evaluación neurológica');
+      expect(f.fuente.trim()).not.toBe('');
+    }
   });
 });

@@ -16,6 +16,7 @@ export const routes: Routes = [
   { path: 'valoracion', loadComponent: () => import('./bloques/valoracion/valoracion.page').then((m) => m.ValoracionPage) },
   { path: 'valoracion/frecuencias', loadComponent: () => import('./bloques/valoracion/frecuencias/frecuencias.page').then((m) => m.FrecuenciasPage) },
   { path: 'valoracion/pupilas', loadComponent: () => import('./bloques/valoracion/pupilas/pupilas.page').then((m) => m.PupilasPage) },
+  { path: 'valoracion/neurologica', loadComponent: () => import('./bloques/valoracion/neurologica/neurologica.page').then((m) => m.NeurologicaPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },
   { path: 'laboratorio', loadComponent: () => import('./bloques/laboratorio/laboratorio.page').then((m) => m.LaboratorioPage) },
   { path: 'laboratorio/orden-extraccion', loadComponent: () => import('./bloques/laboratorio/orden-extraccion/orden-extraccion.page').then((m) => m.OrdenExtraccionPage) },

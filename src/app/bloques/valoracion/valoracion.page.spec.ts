@@ -70,4 +70,12 @@ describe('ValoracionPage', () => {
     fixture.detectChanges();
     expect(fixture.nativeElement.querySelector('#item-pupilas')?.textContent).toContain('Regla de pupilas');
   });
+
+  it('tiene el acceso a la evaluación neurológica (AMBO-144)', () => {
+    const fixture = TestBed.createComponent(ValoracionPage);
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/escalas/escalas.json').flush({ escalas: [] });
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('#item-neurologica')?.textContent).toContain('Evaluación neurológica');
+  });
 });
