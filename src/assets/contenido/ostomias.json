@@ -114,8 +114,14 @@
           "titulo": "Vía aérea",
           "puntos": [
             "Humidificar el aire que respira (nariz artificial o humidificación), porque la cánula saltea la nariz.",
-            "Aspirar solo cuando hace falta (ver el procedimiento de aspiración de secreciones).",
+            "Aspirar solo cuando hace falta.",
             "Si tiene cuff, controlar la presión según el protocolo y no inflarlo de más."
+          ],
+          "irA": [
+            {
+              "texto": "Aspiración de secreciones (paso a paso)",
+              "ruta": "/checklist/proc-aspiracion"
+            }
           ]
         },
         {

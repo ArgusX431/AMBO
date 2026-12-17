@@ -239,7 +239,17 @@
         {
           "titulo": "Para colocarla",
           "puntos": [
-            "Ver el procedimiento de canalización venosa periférica y su bandeja en Procedimientos."
+            "El paso a paso y la bandeja están en Procedimientos:"
+          ],
+          "irA": [
+            {
+              "texto": "Canalización venosa periférica (paso a paso)",
+              "ruta": "/checklist/proc-canalizacion"
+            },
+            {
+              "texto": "Bandeja de canalización",
+              "ruta": "/bandeja/canalizacion"
+            }
           ]
         }
       ],

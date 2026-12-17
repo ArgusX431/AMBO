@@ -27,6 +27,7 @@ import estadiosLpp from '../../../assets/heridas/estadios-lpp.json';
 import apositos from '../../../assets/heridas/apositos.json';
 import { PaqueteEstadiosLpp } from './estadio-lpp.model';
 import { PaqueteApositos } from './aposito.model';
+import { routes } from '../../app.routes';
 
 /**
  * Revisa los JSON de contenido reales (no datos de prueba).
@@ -63,6 +64,9 @@ function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
   for (const seccion of ficha.cuerpo ?? []) {
     if (!seccion.titulo?.trim()) p.push(`${quien}: una sección no tiene título`);
     if (!seccion.puntos?.length || seccion.puntos.some((x) => !x.trim())) p.push(`${quien}: sección "${seccion.titulo}" sin puntos`);
+    for (const e of seccion.irA ?? []) {
+      if (!e.texto?.trim() || !e.ruta?.startsWith('/')) p.push(`${quien}: enlace interno inválido en "${seccion.titulo}"`);
+    }
   }
   if (!ficha.fuente?.trim()) p.push(`${quien}: falta la fuente (es obligatoria)`);
   if (!ficha.autor?.trim()) p.push(`${quien}: falta el autor`);
@@ -968,5 +972,35 @@ describe('Heridas: contenido (AMBO-165)', () => {
     for (const id of ['her-infeccion', 'her-quirurgica']) {
       expect(fichas.find((f) => f.id === id)!.cuerpo.map((s) => s.titulo)).toContain('Avisar si aparece');
     }
+  });
+});
+
+describe('Enlaces internos de las fichas', () => {
+  const idsChecklists = (checklists as unknown as PaqueteChecklists).checklists.map((l) => l.id);
+  const idsBandejas = (bandejas as unknown as PaqueteBandejas).bandejas.map((b) => b.id);
+  const rutasFijas = routes.map((r) => '/' + r.path).filter((r) => !r.includes(':'));
+
+  function existe(ruta: string): boolean {
+    const [, tipo, a, b] = ruta.split('/');
+    if (tipo === 'checklist') return idsChecklists.includes(a);
+    if (tipo === 'bandeja') return idsBandejas.includes(a);
+    if (tipo === 'ficha') return !!PAQUETES[a]?.fichas.some((f) => f.id === b);
+    return rutasFijas.includes(ruta);
+  }
+
+  const enlaces = Object.values(PAQUETES).flatMap((p) =>
+    p.fichas.flatMap((f) => f.cuerpo.flatMap((s) => (s.irA ?? []).map((e) => ({ ficha: f.id, ruta: e.ruta })))),
+  );
+
+  it('hay enlaces y todos llevan a una pantalla que existe', () => {
+    expect(enlaces.length).toBeGreaterThanOrEqual(6);
+    expect(enlaces.filter((e) => !existe(e.ruta))).toEqual([]);
+  });
+
+  it('el texto no manda a buscar a mano lo que ya tiene enlace ("ver ..." entre paréntesis)', () => {
+    const conVer = Object.values(PAQUETES).flatMap((p) =>
+      p.fichas.flatMap((f) => f.cuerpo.flatMap((s) => s.puntos.filter((x) => /\(ver /i.test(x)).map(() => f.id))),
+    );
+    expect(conVer).toEqual([]);
   });
 });

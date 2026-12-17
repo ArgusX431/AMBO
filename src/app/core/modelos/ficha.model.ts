@@ -9,6 +9,14 @@ export type ModuloId =
 export interface SeccionFicha {
   titulo: string;
   puntos: string[];
+  /** Enlaces a otras pantallas de la app que se muestran debajo de los puntos (procedimiento, bandeja, ficha...). Opcional. */
+  irA?: EnlaceInterno[];
+}
+
+/** Enlace a una pantalla de la app. `ruta` empieza con "/" (por ejemplo "/checklist/proc-canalizacion"). */
+export interface EnlaceInterno {
+  texto: string;
+  ruta: string;
 }
 
 /** Un dato corto de la tabla de datos rápidos. Ej.: { etiqueta: 'Osmolaridad', valor: 'Aprox. 308 mOsm/L' }. */
