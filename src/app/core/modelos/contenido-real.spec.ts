@@ -1121,3 +1121,24 @@ describe('Patologías: neonatología (AMBO-187)', () => {
     }
   });
 });
+
+describe('Patologías: obstetricia (AMBO-188)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-preeclampsia', 'pat-hellp', 'pat-hpp', 'pat-dbt-gestacional'];
+
+  it('trae preeclampsia y eclampsia, HELLP, hemorragia posparto y diabetes gestacional en Obstetricia', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Obstetricia');
+  });
+
+  it('cada una tiene las cuatro secciones', () => {
+    for (const f of fichas.filter((x) => ids.includes(x.id))) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+    }
+  });
+
+  it('eclampsia, HELLP y hemorragia posparto tienen aviso crítico', () => {
+    for (const id of ['pat-preeclampsia', 'pat-hellp', 'pat-hpp']) {
+      expect(fichas.find((f) => f.id === id)!.avisos.some((a) => a.nivel === 'critico'), id).toBe(true);
+    }
+  });
+});
