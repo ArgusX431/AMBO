@@ -79,4 +79,12 @@ describe('VistaBandejaPage', () => {
     expect(pantalla.querySelector('.numero-lista')).toBeNull();
     expect(pantalla.querySelector('.alternar-numeros')?.textContent).toContain('Mostrar números');
   });
+
+  it('la bandeja de sondaje vesical tiene su dibujo con números (AMBO-337)', () => {
+    const pantalla = abrir('sondaje-vesical').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-sondaje-vesical')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(11);
+    expect(pantalla.querySelector('.alternar-numeros')).not.toBeNull();
+  });
 });

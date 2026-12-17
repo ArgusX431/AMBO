@@ -144,14 +144,155 @@
     {
       "id": "sondaje-vesical",
       "titulo": "Bandeja de sondaje vesical",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para colocar una sonda vesical permanente con técnica estéril y circuito cerrado.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "campo",
+          "nombre": "Campo estéril fenestrado",
+          "otrosNombres": [
+            "campo fenestrado",
+            "campo de ojo",
+            "compresa estéril"
+          ],
+          "funcion": "Arma una zona estéril alrededor de los genitales: la abertura deja libre el meato y el resto queda cubierto.",
+          "calibres": "Viene solo o dentro de los kits de sondaje.",
+          "guardado": "Depósito de insumos estériles o dentro del kit.",
+          "foto": null
+        },
+        {
+          "id": "sonda",
+          "nombre": "Sonda vesical tipo Foley",
+          "otrosNombres": [
+            "Foley",
+            "sonda de dos vías",
+            "sonda permanente"
+          ],
+          "funcion": "Se introduce por la uretra hasta la vejiga. Cerca de la punta tiene un balón que se infla para que no se salga; una vía drena la orina y la otra, con válvula, sirve para inflar el balón.",
+          "calibres": "Se mide en French (Fr) o Ch; el calibre y el material los elige el servicio según el paciente.",
+          "guardado": "Depósito de insumos descartables, por calibre.",
+          "foto": null
+        },
+        {
+          "id": "bolsa",
+          "nombre": "Bolsa colectora",
+          "otrosNombres": [
+            "bolsa recolectora",
+            "bolsa de orina",
+            "colector"
+          ],
+          "funcion": "Recibe la orina. Se conecta a la sonda formando un circuito cerrado; suele tener válvula antirreflujo, escala para medir y canilla de vaciado.",
+          "calibres": "Con o sin medición horaria (urimetro).",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes estériles",
+          "otrosNombres": [
+            "guantes quirúrgicos"
+          ],
+          "funcion": "Para manipular la sonda y el material estéril sin contaminarlos.",
+          "calibres": "Talles por número (6½ a 8½).",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "lubricante",
+          "nombre": "Lubricante hidrosoluble estéril",
+          "otrosNombres": [
+            "gel lubricante",
+            "vaselina líquida (no se usa)",
+            "gel anestésico"
+          ],
+          "funcion": "Lubrica la sonda para que pase por la uretra sin lastimar. Algunos servicios usan un gel con anestésico local, según indicación.",
+          "calibres": "Pomo o sachet de un solo uso.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa",
+          "otrosNombres": [
+            "jeringa descartable"
+          ],
+          "funcion": "Para inflar el balón con agua destilada por la válvula de la sonda, y para comprobar que quedó inflado.",
+          "calibres": "El volumen del balón viene marcado en la válvula de cada sonda.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "agua",
+          "nombre": "Agua destilada estéril",
+          "otrosNombres": [
+            "agua bidestilada",
+            "ampolla de agua"
+          ],
+          "funcion": "Se usa para inflar el balón. No se usa solución fisiológica ni aire.",
+          "calibres": "Ampollas de distintos volúmenes.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Solución para la higiene del meato",
+          "otrosNombres": [
+            "antiséptico",
+            "clorhexidina acuosa",
+            "solución jabonosa"
+          ],
+          "funcion": "Para limpiar los genitales y el meato antes de colocar la sonda, según el protocolo del servicio.",
+          "calibres": "El producto lo define el protocolo de cada institución.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas estériles",
+          "otrosNombres": [
+            "apósitos de gasa",
+            "gasas en sobre"
+          ],
+          "funcion": "Para la higiene del meato con la solución y para secar.",
+          "calibres": "Sobres estériles de distintos tamaños.",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva o fijador de sonda",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "fijador",
+            "sujetador de sonda"
+          ],
+          "funcion": "Sujeta la sonda a la piel (muslo o abdomen) para que no tire de la uretra.",
+          "calibres": "Cinta hipoalergénica o fijadores especiales.",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "La bolsa va siempre por debajo de la vejiga y sin apoyar en el piso; el circuito no se abre para vaciarla.",
+        "La indicación del sondaje y el calibre los define el equipo médico y el protocolo del servicio."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); CDC/HICPAC, Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009); EAUN, Catheterisation: indwelling catheters in adults, urethral and suprapubic (2012).",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {

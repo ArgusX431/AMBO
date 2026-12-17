@@ -4,6 +4,10 @@ import { Bandeja } from '../../core/modelos/bandeja.model';
 import { BandejasService } from '../../core/servicios/bandejas.service';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
 import { IlustracionNebulizacionComponent } from '../bandejas/ilustraciones/nebulizacion.component';
+import { IlustracionSondajeVesicalComponent } from '../bandejas/ilustraciones/sondaje-vesical.component';
+
+/** Bandejas que ya tienen su dibujo (estilo lámina). */
+export const BANDEJAS_DIBUJADAS: readonly string[] = ['nebulizacion', 'sondaje-vesical'];
 
 /**
  * Pantalla de una bandeja (AMBO-331, AMBO-77, AMBO-79, AMBO-80). Ruta: /bandeja/:id
@@ -13,7 +17,7 @@ import { IlustracionNebulizacionComponent } from '../bandejas/ilustraciones/nebu
   selector: 'app-vista-bandeja',
   templateUrl: './vista-bandeja.page.html',
   styleUrls: ['../vista-escala/vista-escala.page.scss', './vista-bandeja.page.scss'],
-  imports: [IlustracionNebulizacionComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+  imports: [IlustracionNebulizacionComponent, IlustracionSondajeVesicalComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
 })
 export class VistaBandejaPage implements OnInit {
   private readonly bandejas = inject(BandejasService);
@@ -34,6 +38,10 @@ export class VistaBandejaPage implements OnInit {
   protected readonly numeros = computed(() =>
     Object.fromEntries((this.bandeja()?.elementos ?? []).map((e, i) => [e.id, i + 1])),
   );
+
+  protected tieneDibujo(id: string): boolean {
+    return BANDEJAS_DIBUJADAS.includes(id);
+  }
 
   alternarNumeros(): void {
     this.mostrarNumeros.set(!this.mostrarNumeros());
