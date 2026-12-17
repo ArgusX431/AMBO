@@ -22,6 +22,7 @@ describe('VistaFichaPage', () => {
         sinonimos: ['KCl'],
         avisos: [{ nivel: 'critico', texto: 'Nunca en bolo.' }],
         datos: [{ etiqueta: 'Presentación', valor: 'Ampollas de 5 mL' }],
+        enlaces: [{ texto: 'Buscar en el Vademécum Nacional', url: 'http://anmatvademecum.servicios.pami.org.ar/index.html' }],
         cuerpo: [{ titulo: 'Cuidados de enfermería', puntos: ['Verificar la dilución.'] }],
         fuente: 'Guía de prueba',
         autor: 'Agustina',
@@ -161,5 +162,17 @@ describe('VistaFichaPage', () => {
 
   it('avisa si la ficha no existe', () => {
     expect(abrir('no-existe').textContent).toContain('No se encontró la ficha.');
+  });
+
+  it('muestra los enlaces oficiales y los abre en el navegador (AMBO-113)', () => {
+    const enlace = abrir('clk').querySelector('.enlaces a.enlace-externo') as HTMLAnchorElement;
+    expect(enlace.textContent).toContain('Vademécum Nacional');
+    expect(enlace.getAttribute('href')).toBe('http://anmatvademecum.servicios.pami.org.ar/index.html');
+    expect(enlace.getAttribute('target')).toBe('_blank');
+    expect(enlace.getAttribute('rel')).toContain('noopener');
+  });
+
+  it('sin enlaces no muestra la sección', () => {
+    expect(abrir('sf').querySelector('.enlaces')).toBeNull();
   });
 });

@@ -1,0 +1,22 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/medicacion" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Vías de administración</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-aviso nivel="precaucion">
+    Sitios, técnica, ángulos y volúmenes orientativos. Sin dosis: la dosis la define la indicación médica. Seguí siempre el
+    protocolo de tu institución.
+  </app-aviso>
+  <section class="dibujos" aria-label="Dibujos de las vías">
+    <h2>Sitios de inyección</h2>
+    <app-ilustracion-via dibujo="sitios"></app-ilustracion-via>
+    <h2>Ángulo de la aguja</h2>
+    <app-ilustracion-via dibujo="angulos"></app-ilustracion-via>
+  </section>
+  <app-lista-fichas paquete="vias"></app-lista-fichas>
+</ion-content>

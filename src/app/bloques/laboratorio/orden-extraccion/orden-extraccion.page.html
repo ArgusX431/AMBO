@@ -1,0 +1,84 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/laboratorio" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title>Orden de extracción</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding"><ion-spinner></ion-spinner></div>
+  } @else if (tabla(); as t) {
+    <h1 class="titulo">Orden de extracción de los tubos</h1>
+    <p class="descripcion">De arriba hacia abajo. Los colores son los de la tabla de tubos: si los cambiaste para tu hospital, acá se ven igual.</p>
+    @for (a of t.avisos; track $index) {
+      <app-aviso [nivel]="a.nivel">{{ a.texto }}</app-aviso>
+    }
+
+    <ol class="secuencia">
+      <li class="paso paso-hemocultivos">
+        <span class="numero" aria-hidden="true">0</span>
+        <div class="tubos">
+          <svg class="frasco" viewBox="0 0 40 64" aria-hidden="true">
+            <rect x="12" y="2" width="16" height="8" rx="2" fill="#607D8B" />
+            <rect x="6" y="10" width="28" height="50" rx="8" fill="#ECEFF1" stroke="#90A4AE" stroke-width="2" />
+            <rect x="9" y="34" width="22" height="22" rx="5" fill="#FFCC80" />
+          </svg>
+        </div>
+        <div class="texto">
+          <h2>Hemocultivos (frascos)</h2>
+          <p>Si te los piden, van primero, para no contaminarlos.</p>
+        </div>
+      </li>
+      @for (p of pasos(); track p.numero) {
+        <li class="paso" [class.sin-numero]="p.numero === null">
+          <span class="numero" aria-hidden="true">{{ p.numero ?? '…' }}</span>
+          <div class="tubos">
+            @for (f of p.filas; track f.id) {
+              @let color = colorDe(f.id, f.color);
+              <svg class="tubo" viewBox="0 0 24 64" role="img" [attr.aria-label]="'Tapa ' + color.nombre">
+                <rect x="2" y="2" width="20" height="12" rx="3" [attr.fill]="color.hex" stroke="rgba(0,0,0,0.25)" />
+                <rect x="5" y="14" width="14" height="46" rx="7" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1.5" />
+                <rect x="6.5" y="34" width="11" height="24" rx="5.5" fill="#C62828" opacity="0.7" />
+              </svg>
+            }
+          </div>
+          <div class="texto">
+            @for (f of p.filas; track f.id) {
+              @let color = colorDe(f.id, f.color);
+              <h2><span class="nombre-color">{{ color.nombre }}</span> · {{ f.celdas['aditivo'] }}</h2>
+              <p>{{ f.celdas['estudios'] }}</p>
+              @if (f.celdas['nota']) {
+                <p class="ojo">Ojo: {{ f.celdas['nota'] }}</p>
+              }
+            }
+            @if (p.numero === null) {
+              <p class="ojo">El lugar de este tubo depende de tu laboratorio.</p>
+            }
+          </div>
+        </li>
+      }
+    </ol>
+
+    @if (t.notas.length) {
+      <ul class="notas">
+        @for (n of t.notas; track $index) {
+          <li>{{ n }}</li>
+        }
+      </ul>
+    }
+
+    <ion-item button detail [routerLink]="['/tabla', idTabla]" class="ir-tubos" lines="none">
+      <ion-label>
+        <h2>Ver la tabla de tubos</h2>
+        <p>Aditivos, estudios y cambiar los colores de tu hospital</p>
+      </ion-label>
+    </ion-item>
+
+    <p class="fuente"><strong>Fuente:</strong> {{ t.fuente }}</p>
+  } @else {
+    <p class="ion-padding">No se encontró la tabla de tubos.</p>
+  }
+</ion-content>

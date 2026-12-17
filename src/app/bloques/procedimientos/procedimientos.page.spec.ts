@@ -31,6 +31,7 @@ describe('ProcedimientosPage', () => {
   });
 
   it('lista las 6 bandejas; las que todavía no están dibujadas dicen "Próximamente"', () => {
+    const pendientes = bandejas.bandejas.filter((b) => !b.disponible).length;
     const fixture = TestBed.createComponent(ProcedimientosPage);
     fixture.detectChanges();
     servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
@@ -38,6 +39,6 @@ describe('ProcedimientosPage', () => {
     servidorFalso.expectOne('assets/checklists/checklists.json').flush({ checklists: [] });
     fixture.detectChanges();
     expect(fixture.nativeElement.querySelectorAll('.bandeja').length).toBe(6);
-    expect(fixture.nativeElement.querySelectorAll('.bandeja.proximamente').length).toBe(5);
+    expect(fixture.nativeElement.querySelectorAll('.bandeja.proximamente').length).toBe(pendientes);
   });
 });

@@ -14,3 +14,10 @@ ion-checkbox {
 .reiniciar {
   margin-top: 16px;
 }
+
+/* Número de paso en los procedimientos (AMBO-149). */
+.paso {
+  font-weight: 700;
+  margin-right: 4px;
+  color: var(--ion-color-primary);
+}

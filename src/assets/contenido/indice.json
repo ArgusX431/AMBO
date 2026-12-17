@@ -1,6 +1,13 @@
 {
   "paquetes": [
     "medicacion",
-    "emergencias"
+    "emergencias",
+    "vademecum",
+    "valoracion",
+    "laboratorio",
+    "neurologica",
+    "vias",
+    "ostomias",
+    "heridas"
   ]
 }

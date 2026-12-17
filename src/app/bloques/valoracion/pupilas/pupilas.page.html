@@ -1,0 +1,71 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/valoracion" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Regla de pupilas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (!calibracion.calibrada()) {
+    <app-aviso nivel="precaucion">
+      Todavía no calibraste esta pantalla: los tamaños pueden no ser reales. Calibrala una vez con una tarjeta.
+    </app-aviso>
+  }
+
+  @if (calibrando()) {
+    <section class="calibracion" aria-labelledby="titulo-calibracion">
+      <h2 id="titulo-calibracion">Calibrar con una tarjeta</h2>
+      <p>
+        Apoyá una tarjeta de crédito, de débito o el DNI tarjeta sobre la pantalla y mové la barra hasta que el rectángulo
+        tenga el mismo ancho que la tarjeta ({{ anchoTarjetaMm }} mm).
+      </p>
+      <div class="tarjeta" [style.width.px]="anchoTarjetaPx()" aria-hidden="true"></div>
+      <ion-range
+        aria-label="Ancho de la tarjeta"
+        [min]="150"
+        [max]="700"
+        [step]="1"
+        [value]="anchoTarjetaPx()"
+        (ionInput)="ajustar($event)"
+      ></ion-range>
+      <div class="botones">
+        <ion-button class="guardar-calibracion" (click)="guardar()">Guardar</ion-button>
+        <ion-button fill="outline" (click)="cancelar()">Cancelar</ion-button>
+      </div>
+    </section>
+  } @else {
+    <p class="descripcion">Compará la pupila con los círculos, a la distancia en que mirás la pantalla. Tamaños en milímetros.</p>
+    <div class="regla" role="list" aria-label="Círculos de referencia">
+      @for (d of diametros(); track d.mm) {
+        <div class="referencia" role="listitem">
+          <span class="circulo" [style.width.px]="d.px" [style.height.px]="d.px" aria-hidden="true"></span>
+          <span class="mm">{{ d.mm }} mm</span>
+        </div>
+      }
+    </div>
+    <div class="botones">
+      <ion-button class="calibrar" fill="outline" (click)="empezarCalibracion()">
+        {{ calibracion.calibrada() ? 'Volver a calibrar' : 'Calibrar' }}
+      </ion-button>
+      @if (calibracion.calibrada()) {
+        <ion-button fill="clear" (click)="calibracion.restablecer()">Borrar calibración</ion-button>
+      }
+    </div>
+  }
+
+  <section class="guia">
+    <h2>Qué mirar</h2>
+    <ul>
+      <li>Tamaño de cada pupila en milímetros, con la misma luz en los dos ojos.</li>
+      <li>Si son iguales (isocoria) o distintas (anisocoria).</li>
+      <li>Si se achican con la luz (reactivas), lento o nada.</li>
+      <li>Avisar enseguida ante una pupila que se agranda o deja de reaccionar, o una anisocoria nueva.</li>
+    </ul>
+    <p class="fuente">
+      Fuente: Teasdale G. y col., The Glasgow Coma Scale at 40 years (Lancet Neurol, 2014), sobre la valoración pupilar;
+      ISO/IEC 7810 (medida de la tarjeta ID-1). Es una guía orientativa: no reemplaza la valoración clínica.
+    </p>
+  </section>
+</ion-content>

@@ -88,3 +88,23 @@
   font-size: 0.8rem;
   font-weight: 700;
 }
+
+/* Modo práctica (AMBO-83). */
+.botones-bandeja, .botones-practica { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.practicar, .otra-vez, .salir-practica {
+  font: inherit;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--ion-color-primary);
+  background: transparent;
+  color: var(--ion-color-primary);
+  cursor: pointer;
+}
+.practicar, .otra-vez { background: var(--ion-color-primary); color: var(--ion-color-primary-contrast, #fff); }
+.practica { margin: 8px 0 12px; padding: 12px; border-radius: 12px; background: var(--ion-color-light, #f4f5f8); }
+.pedido { font-size: 1.15rem; margin: 4px 0; }
+.avance-practica { font-size: 0.85rem; color: var(--ion-color-medium-shade); margin: 0; }
+.resultado { font-weight: 600; margin: 6px 0 0; }
+.resultado.acierto { color: var(--ion-color-success-shade, #2e7d32); }
+.resultado.error { color: var(--ion-color-danger); }
+.puntaje { font-size: 1.2rem; margin: 0 0 8px; }

@@ -1,0 +1,21 @@
+.titulo { font-size: 1.3rem; margin: 0 0 4px; }
+.descripcion { margin: 0 0 12px; color: var(--ion-color-medium-shade); }
+.referencias {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 0.85rem;
+  li { display: flex; align-items: center; gap: 6px; }
+}
+.muestra { width: 14px; height: 14px; border-radius: 3px; display: inline-block; border: 1px solid rgba(0, 0, 0, 0.15); }
+.estadio { margin: 16px 0; app-ilustracion-lpp { display: block; padding: 12px 12px 0; } }
+.estadio h3 { font-size: 0.95rem; font-weight: 600; margin: 8px 0 4px; }
+.estadio ul { padding-left: 18px; margin: 0; }
+.subtitulo { font-size: 1.1rem; margin: 24px 0 8px; }
+.otra h3 { font-size: 1rem; margin: 8px 0 2px; }
+.otra p { margin: 0 0 8px; }
+.fuente { font-size: 0.8rem; color: var(--ion-color-medium-shade); word-break: break-word; }
+.error { color: var(--ion-color-danger); }

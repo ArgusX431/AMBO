@@ -27,6 +27,14 @@ export class ChecklistComponent {
     return new Set(this.progreso.progreso()[this.checklist().id]?.filter((i) => validos.has(i)) ?? []);
   });
   protected readonly total = computed(() => this.idsValidos().size);
+  /** Número de paso de cada ítem, contando de corrido entre secciones (solo en procedimientos paso a paso). */
+  protected readonly numeros = computed(() => {
+    const numeros = new Map<string, number>();
+    if (!this.checklist().pasoAPaso) return numeros;
+    let n = 0;
+    for (const s of this.checklist().secciones) for (const i of s.items) numeros.set(i.id, ++n);
+    return numeros;
+  });
   protected readonly completa = computed(() => this.total() > 0 && this.marcados().size === this.total());
 
   alternar(item: string): void {

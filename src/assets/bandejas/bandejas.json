@@ -136,7 +136,7 @@
         "La medicación y su dosis las define la indicación médica."
       ],
       "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); BTS, Guideline for oxygen use in healthcare and emergency settings (2017), sección de nebulizadores.",
-      "autor": "Borrador con IA a partir de fuentes web (revisar)",
+      "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-02",
       "version": 1
@@ -144,66 +144,852 @@
     {
       "id": "sondaje-vesical",
       "titulo": "Bandeja de sondaje vesical",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para colocar una sonda vesical permanente con técnica estéril y circuito cerrado.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "campo",
+          "nombre": "Campo estéril fenestrado",
+          "otrosNombres": [
+            "campo fenestrado",
+            "campo de ojo",
+            "compresa estéril"
+          ],
+          "funcion": "Arma una zona estéril alrededor de los genitales: la abertura deja libre el meato y el resto queda cubierto.",
+          "calibres": "Viene solo o dentro de los kits de sondaje.",
+          "guardado": "Depósito de insumos estériles o dentro del kit.",
+          "foto": null
+        },
+        {
+          "id": "sonda",
+          "nombre": "Sonda vesical tipo Foley",
+          "otrosNombres": [
+            "Foley",
+            "sonda de dos vías",
+            "sonda permanente"
+          ],
+          "funcion": "Se introduce por la uretra hasta la vejiga. Cerca de la punta tiene un balón que se infla para que no se salga; una vía drena la orina y la otra, con válvula, sirve para inflar el balón.",
+          "calibres": "Se mide en French (Fr) o Ch; el calibre y el material los elige el servicio según el paciente.",
+          "guardado": "Depósito de insumos descartables, por calibre.",
+          "foto": null
+        },
+        {
+          "id": "bolsa",
+          "nombre": "Bolsa colectora",
+          "otrosNombres": [
+            "bolsa recolectora",
+            "bolsa de orina",
+            "colector"
+          ],
+          "funcion": "Recibe la orina. Se conecta a la sonda formando un circuito cerrado; suele tener válvula antirreflujo, escala para medir y canilla de vaciado.",
+          "calibres": "Con o sin medición horaria (urimetro).",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes estériles",
+          "otrosNombres": [
+            "guantes quirúrgicos"
+          ],
+          "funcion": "Para manipular la sonda y el material estéril sin contaminarlos.",
+          "calibres": "Talles por número (6½ a 8½).",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "lubricante",
+          "nombre": "Lubricante hidrosoluble estéril",
+          "otrosNombres": [
+            "gel lubricante",
+            "vaselina líquida (no se usa)",
+            "gel anestésico"
+          ],
+          "funcion": "Lubrica la sonda para que pase por la uretra sin lastimar. Algunos servicios usan un gel con anestésico local, según indicación.",
+          "calibres": "Pomo o sachet de un solo uso.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa",
+          "otrosNombres": [
+            "jeringa descartable"
+          ],
+          "funcion": "Para inflar el balón con agua destilada por la válvula de la sonda, y para comprobar que quedó inflado.",
+          "calibres": "El volumen del balón viene marcado en la válvula de cada sonda.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "agua",
+          "nombre": "Agua destilada estéril",
+          "otrosNombres": [
+            "agua bidestilada",
+            "ampolla de agua"
+          ],
+          "funcion": "Se usa para inflar el balón. No se usa solución fisiológica ni aire.",
+          "calibres": "Ampollas de distintos volúmenes.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Solución para la higiene del meato",
+          "otrosNombres": [
+            "antiséptico",
+            "clorhexidina acuosa",
+            "solución jabonosa"
+          ],
+          "funcion": "Para limpiar los genitales y el meato antes de colocar la sonda, según el protocolo del servicio.",
+          "calibres": "El producto lo define el protocolo de cada institución.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas estériles",
+          "otrosNombres": [
+            "apósitos de gasa",
+            "gasas en sobre"
+          ],
+          "funcion": "Para la higiene del meato con la solución y para secar.",
+          "calibres": "Sobres estériles de distintos tamaños.",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva o fijador de sonda",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "fijador",
+            "sujetador de sonda"
+          ],
+          "funcion": "Sujeta la sonda a la piel (muslo o abdomen) para que no tire de la uretra.",
+          "calibres": "Cinta hipoalergénica o fijadores especiales.",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "La bolsa va siempre por debajo de la vejiga y sin apoyar en el piso; el circuito no se abre para vaciarla.",
+        "La indicación del sondaje y el calibre los define el equipo médico y el protocolo del servicio."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); CDC/HICPAC, Guideline for Prevention of Catheter-Associated Urinary Tract Infections (2009); EAUN, Catheterisation: indwelling catheters in adults, urethral and suprapubic (2012).",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {
       "id": "sng",
       "titulo": "Bandeja de sonda nasogástrica",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para colocar una sonda nasogástrica y comprobar que quedó en el estómago.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "sonda",
+          "nombre": "Sonda nasogástrica",
+          "otrosNombres": [
+            "SNG",
+            "sonda de Levin",
+            "K-9 (marca usada como nombre)",
+            "sonda de alimentación"
+          ],
+          "funcion": "Tubo que se pasa por la nariz hasta el estómago para drenar, descomprimir o alimentar. Tiene marcas para saber cuánto se introdujo.",
+          "calibres": "Se mide en French (Fr); el calibre y el material (para drenaje o para alimentación) los elige el servicio.",
+          "guardado": "Depósito de insumos descartables, por calibre.",
+          "foto": null
+        },
+        {
+          "id": "lubricante",
+          "nombre": "Lubricante hidrosoluble",
+          "otrosNombres": [
+            "gel lubricante"
+          ],
+          "funcion": "Lubrica la punta de la sonda para que pase por la nariz sin lastimar. No se usa vaselina.",
+          "calibres": "Pomo o sachet de un solo uso.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa de 60 mL de cono ancho",
+          "otrosNombres": [
+            "jeringa de alimentación",
+            "jeringa de 60",
+            "jeringa enteral"
+          ],
+          "funcion": "Para aspirar contenido del estómago y comprobar la posición, y para lavar la sonda o administrar alimento o medicación si está indicado.",
+          "calibres": "Cono ancho o conexión enteral (ENFit), que no encaja en las vías venosas.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "tiras-ph",
+          "nombre": "Tiras reactivas de pH",
+          "otrosNombres": [
+            "tiras de pH",
+            "papel de pH"
+          ],
+          "funcion": "Se moja la tira con lo aspirado: un pH ácido orienta a que la sonda está en el estómago. Si no se puede confirmar, se hace según el protocolo (por ejemplo, radiografía).",
+          "calibres": "Con escala de colores en el envase.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "vaso",
+          "nombre": "Vaso con agua y sorbete",
+          "otrosNombres": [
+            "vaso de agua"
+          ],
+          "funcion": "Si el paciente puede tragar y no hay contraindicación, tragar pequeños sorbos ayuda a que la sonda pase al esófago.",
+          "calibres": "",
+          "guardado": "Office de enfermería.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la colocación y la manipulación de secreciones.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas",
+          "otrosNombres": [
+            "gasas descartables"
+          ],
+          "funcion": "Para limpiar la nariz antes de colocar la sonda y secar después.",
+          "calibres": "",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "marcador",
+          "nombre": "Marcador",
+          "otrosNombres": [
+            "fibrón",
+            "lapicera indeleble"
+          ],
+          "funcion": "Para marcar en la sonda la longitud medida (de la punta de la nariz al lóbulo de la oreja y de ahí al apéndice xifoides) y controlar después que no se movió.",
+          "calibres": "",
+          "guardado": "Office de enfermería.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva o fijador nasal",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "fijador de sonda",
+            "bigotera"
+          ],
+          "funcion": "Sujeta la sonda a la nariz sin apretar el ala nasal, para que no se salga ni lastime.",
+          "calibres": "Cinta hipoalergénica o fijadores especiales.",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "toalla",
+          "nombre": "Toalla o empapador",
+          "otrosNombres": [
+            "empapador",
+            "zalea",
+            "toalla descartable"
+          ],
+          "funcion": "Protege el pecho y la ropa del paciente durante la colocación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o ropería.",
+          "foto": null
+        },
+        {
+          "id": "bolsa",
+          "nombre": "Bolsa colectora o tapón",
+          "otrosNombres": [
+            "bolsa de drenaje",
+            "tapón de sonda"
+          ],
+          "funcion": "Si la sonda es para drenar, se conecta a la bolsa; si no, se cierra con su tapón.",
+          "calibres": "Bolsas graduadas de distintos volúmenes.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "Antes de usar la sonda por primera vez hay que confirmar que está en el estómago, como indique el protocolo. Auscultar el aire insuflado no es un método seguro para confirmarlo.",
+        "La indicación de la sonda, el calibre y lo que se administra por ella los define el equipo médico."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); NHS Improvement, Patient Safety Alert: Nasogastric tube misplacement, continuing risk of death and severe harm (2016); Boullata JI y col., ASPEN Safe Practices for Enteral Nutrition Therapy, JPEN 2017.",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {
       "id": "curaciones",
       "titulo": "Bandeja de curaciones",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para hacer la curación de una herida con técnica aséptica.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "pinzas",
+          "nombre": "Pinzas de curación",
+          "otrosNombres": [
+            "pinza de disección",
+            "pinza Kocher",
+            "pinza Kelly",
+            "equipo de curación"
+          ],
+          "funcion": "Para tomar las gasas y el material sin tocarlos con la mano y para retirar restos del lecho. Suelen venir en una caja o sobre estéril.",
+          "calibres": "De disección con o sin dientes, y pinzas de presión (Kocher, Kelly).",
+          "guardado": "Central de esterilización o depósito, en caja o sobre estéril.",
+          "foto": null
+        },
+        {
+          "id": "tijera",
+          "nombre": "Tijera",
+          "otrosNombres": [
+            "tijera de curación",
+            "tijera Mayo",
+            "tijera recta"
+          ],
+          "funcion": "Para cortar gasas, apósitos o cinta a medida. Si viene en el equipo estéril, se usa sobre la herida; si no, solo fuera del campo.",
+          "calibres": "Recta o curva.",
+          "guardado": "Junto con las pinzas, en el equipo de curación.",
+          "foto": null
+        },
+        {
+          "id": "solucion",
+          "nombre": "Solución fisiológica",
+          "otrosNombres": [
+            "SF",
+            "suero fisiológico",
+            "solución salina"
+          ],
+          "funcion": "Para limpiar el lecho de la herida y la piel de alrededor, por arrastre.",
+          "calibres": "Frascos o sachets de distintos volúmenes; una vez abierto se rotula o se descarta según el protocolo.",
+          "guardado": "Depósito de farmacia o del servicio.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa para irrigar",
+          "otrosNombres": [
+            "jeringa de 20",
+            "jeringa de lavado"
+          ],
+          "funcion": "Para lavar la herida con solución fisiológica a una presión suave, sobre todo en cavidades o tunelizaciones.",
+          "calibres": "20 mL con aguja o catéter romo, o según el protocolo.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas estériles",
+          "otrosNombres": [
+            "gasas en sobre",
+            "apósitos de gasa"
+          ],
+          "funcion": "Para limpiar con la solución y secar la piel de alrededor.",
+          "calibres": "Sobres estériles de distintos tamaños.",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "regla",
+          "nombre": "Regla o cinta para medir heridas",
+          "otrosNombres": [
+            "medidor de heridas",
+            "regla de papel"
+          ],
+          "funcion": "Para medir largo y ancho de la herida y comparar entre curaciones. Es descartable o se limpia, porque toca la piel.",
+          "calibres": "En centímetros.",
+          "guardado": "Office de enfermería o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "aposito",
+          "nombre": "Apósito",
+          "otrosNombres": [
+            "apósito adhesivo",
+            "cobertura",
+            "parche"
+          ],
+          "funcion": "Cubre y protege la herida. El tipo (gasa, hidrocoloide, espuma, alginato, etc.) depende de la herida y del protocolo.",
+          "calibres": "Muchos tamaños y materiales; el equipo de heridas indica cuál usar.",
+          "guardado": "Depósito de insumos estériles o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes estériles",
+          "otrosNombres": [
+            "guantes quirúrgicos"
+          ],
+          "funcion": "Para tocar la herida o el material estéril sin contaminarlos. Para retirar el apósito sucio se usan guantes de procedimiento.",
+          "calibres": "Talles por número (6½ a 8½).",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Antiséptico",
+          "otrosNombres": [
+            "clorhexidina",
+            "iodopovidona",
+            "yodo"
+          ],
+          "funcion": "Solo si lo indica el protocolo o el equipo de heridas: no es de uso rutinario en el lecho de todas las heridas.",
+          "calibres": "El producto lo define el protocolo de cada institución.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "cinta hipoalergénica",
+            "micropore (marca usada como nombre)"
+          ],
+          "funcion": "Fija el apósito cuando no es autoadhesivo, cuidando la piel.",
+          "calibres": "Distintos anchos; preferir la hipoalergénica.",
+          "guardado": "Office de enfermería o carro de curaciones.",
+          "foto": null
+        },
+        {
+          "id": "residuos",
+          "nombre": "Bolsa de residuos patogénicos",
+          "otrosNombres": [
+            "bolsa roja",
+            "residuos biopatogénicos"
+          ],
+          "funcion": "Para descartar el apósito retirado, las gasas usadas y todo lo que tuvo contacto con la herida.",
+          "calibres": "Bolsa roja, según la normativa de residuos.",
+          "guardado": "En el carro o junto a la cama durante la curación.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "La curación se hace de lo más limpio a lo más sucio, sin volver a pasar la misma gasa.",
+        "El tipo de apósito y la frecuencia de la curación los indica el protocolo o el equipo de heridas."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); World Union of Wound Healing Societies (WUWHS), Principios de las mejores prácticas: la infección de las heridas en la práctica clínica, 2008; Ley 24.051 de Residuos Peligrosos y normativa de residuos patogénicos de cada jurisdicción.",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {
       "id": "extraccion",
       "titulo": "Bandeja de extracción sanguínea",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para una extracción de sangre venosa con sistema de vacío o con jeringa.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la punción y el manejo de las muestras.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "torniquete",
+          "nombre": "Torniquete",
+          "otrosNombres": [
+            "lazo",
+            "ligadura",
+            "compresor"
+          ],
+          "funcion": "Se ajusta por encima del sitio para que la vena se llene y se vea mejor. Se suelta antes de retirar la aguja y no se deja más de un minuto.",
+          "calibres": "Elástico con traba o de goma; idealmente de un solo uso o que se pueda limpiar entre pacientes.",
+          "guardado": "Carro de procedimientos o bandeja de extracción.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Alcohol al 70 %",
+          "otrosNombres": [
+            "alcohol",
+            "antiséptico",
+            "torunda con alcohol"
+          ],
+          "funcion": "Para desinfectar la piel antes de punzar. Hay que dejarlo secar: si no, arde y puede alterar la muestra.",
+          "calibres": "Frasco o toallitas individuales.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "algodon",
+          "nombre": "Algodón o gasa",
+          "otrosNombres": [
+            "torundas",
+            "copos de algodón",
+            "gasa"
+          ],
+          "funcion": "Seco, para comprimir el sitio al retirar la aguja.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "aguja",
+          "nombre": "Aguja de doble punta",
+          "otrosNombres": [
+            "aguja de vacío",
+            "aguja para Vacutainer (marca usada como nombre)",
+            "aguja de extracción"
+          ],
+          "funcion": "Una punta va en la vena y la otra, cubierta, perfora el tapón de cada tubo dentro de la camisa.",
+          "calibres": "El calibre más usado en adultos es 21 G (verde); el servicio elige según la vena.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "camisa",
+          "nombre": "Camisa o portatubos",
+          "otrosNombres": [
+            "holder",
+            "adaptador",
+            "campana"
+          ],
+          "funcion": "Sostiene la aguja de doble punta y guía cada tubo para que se llene por vacío.",
+          "calibres": "Un solo uso o según el protocolo del servicio.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "tubos",
+          "nombre": "Tubos de extracción en la gradilla",
+          "otrosNombres": [
+            "tubos de vacío",
+            "tubos de laboratorio",
+            "gradilla"
+          ],
+          "funcion": "Cada color de tapa lleva un aditivo distinto. Se llenan en el orden de extracción y hasta la marca.",
+          "calibres": "Los colores y aditivos están en la tabla de tubos de Laboratorio.",
+          "guardado": "Depósito de insumos o laboratorio.",
+          "foto": null
+        },
+        {
+          "id": "mariposa",
+          "nombre": "Aguja tipo mariposa",
+          "otrosNombres": [
+            "butterfly",
+            "alas",
+            "scalp"
+          ],
+          "funcion": "Para venas finas o frágiles. Si se usa con tubos de vacío y el primero es de coagulación, antes se llena un tubo de descarte para sacar el aire de la tubuladura.",
+          "calibres": "Calibres 21 a 23 G, entre otros.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa con aguja",
+          "otrosNombres": [
+            "jeringa descartable"
+          ],
+          "funcion": "Alternativa al vacío cuando las venas colapsan. La sangre se pasa a los tubos con un dispositivo de transferencia, no pinchando el tapón a mano.",
+          "calibres": "Según el volumen a extraer.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "curita",
+          "nombre": "Apósito adhesivo",
+          "otrosNombres": [
+            "curita",
+            "cinta con gasa",
+            "banda adhesiva"
+          ],
+          "funcion": "Cubre el sitio de punción después de comprimir.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "rotulos",
+          "nombre": "Etiquetas para rotular",
+          "otrosNombres": [
+            "rótulos",
+            "stickers",
+            "etiquetas del laboratorio"
+          ],
+          "funcion": "Para identificar cada tubo junto al paciente, después de la extracción, con los datos que pide el laboratorio.",
+          "calibres": "",
+          "guardado": "Office de enfermería o las provee el laboratorio.",
+          "foto": null
+        },
+        {
+          "id": "descartador",
+          "nombre": "Descartador de cortopunzantes",
+          "otrosNombres": [
+            "descartador",
+            "caja de cortopunzantes",
+            "guardián"
+          ],
+          "funcion": "Recipiente rígido donde se descarta la aguja enseguida, sin recapucharla. Se cambia cuando llega a la marca de llenado.",
+          "calibres": "Distintos tamaños.",
+          "guardado": "En el carro o al alcance de la mano durante el procedimiento.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "El orden de los tubos y cómo rotularlos están en Laboratorio (orden de extracción y tabla de tubos).",
+        "Nunca recapuchar la aguja: va directo al descartador."
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía (2010); CLSI GP41, Collection of Diagnostic Venous Blood Specimens (7.ª ed., 2017).",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     },
     {
       "id": "canalizacion",
       "titulo": "Bandeja de canalización periférica",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para colocar un catéter venoso periférico.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la punción. Después de desinfectar la piel, no se vuelve a tocar el sitio.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "torniquete",
+          "nombre": "Torniquete",
+          "otrosNombres": [
+            "lazo",
+            "ligadura",
+            "compresor"
+          ],
+          "funcion": "Se ajusta por encima del sitio para que la vena se llene. Se suelta en cuanto refluye sangre en el catéter.",
+          "calibres": "Elástico con traba o de goma; idealmente de un solo uso o que se pueda limpiar entre pacientes.",
+          "guardado": "Carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Antiséptico para la piel",
+          "otrosNombres": [
+            "clorhexidina alcohólica",
+            "alcohol al 70 %",
+            "iodopovidona"
+          ],
+          "funcion": "Para desinfectar la piel antes de punzar. Se deja secar por completo antes de colocar el catéter.",
+          "calibres": "El producto lo define el protocolo; la clorhexidina alcohólica es la opción más recomendada si no hay contraindicación.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "cateteres",
+          "nombre": "Catéteres periféricos",
+          "otrosNombres": [
+            "abbocath (marca usada como nombre)",
+            "angiocath",
+            "teflón",
+            "vía periférica"
+          ],
+          "funcion": "Cánula plástica que queda en la vena, montada sobre una aguja que se retira. El color del cono indica el calibre: cuanto más grande el número G, más fino.",
+          "calibres": "14 G naranja, 16 G gris, 18 G verde, 20 G rosa, 22 G azul, 24 G amarillo (colores habituales según la norma ISO). Se elige el más fino que sirva para la indicación.",
+          "guardado": "Depósito de insumos descartables, por calibre.",
+          "foto": null
+        },
+        {
+          "id": "llave",
+          "nombre": "Llave de tres vías",
+          "otrosNombres": [
+            "llave de 3 vías",
+            "robinete"
+          ],
+          "funcion": "Permite conectar más de una línea y elegir por dónde pasa el líquido girando la manija.",
+          "calibres": "Con o sin prolongador incorporado.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "prolongador",
+          "nombre": "Prolongador",
+          "otrosNombres": [
+            "alargue",
+            "extensión",
+            "tubuladura corta"
+          ],
+          "funcion": "Tubo corto entre el catéter y la llave o el conector; evita mover el catéter al conectar y desconectar.",
+          "calibres": "Distintos largos, con o sin clamp.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "conector",
+          "nombre": "Conector o tapón",
+          "otrosNombres": [
+            "tapón",
+            "obturador",
+            "conector libre de agujas"
+          ],
+          "funcion": "Cierra la vía cuando no se usa. Se desinfecta antes de cada acceso.",
+          "calibres": "Tapón común o conector libre de agujas, según el servicio.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa con solución fisiológica",
+          "otrosNombres": [
+            "jeringa de lavado",
+            "flush",
+            "jeringa prellenada"
+          ],
+          "funcion": "Para comprobar que el catéter quedó permeable y lavarlo antes y después de cada uso.",
+          "calibres": "De 10 mL, cargada o prellenada.",
+          "guardado": "Depósito de insumos o de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "aposito",
+          "nombre": "Apósito transparente",
+          "otrosNombres": [
+            "Tegaderm (marca usada como nombre)",
+            "apósito semipermeable",
+            "film"
+          ],
+          "funcion": "Cubre y fija el sitio de inserción y deja verlo sin levantarlo, para controlar flebitis o infiltración.",
+          "calibres": "Con ventana o escotadura para la vía; anotar la fecha de colocación.",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas",
+          "otrosNombres": [
+            "gasas descartables"
+          ],
+          "funcion": "Para comprimir si sangra y secar la zona.",
+          "calibres": "",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "cinta hipoalergénica"
+          ],
+          "funcion": "Para fijar el prolongador y evitar tirones, sin tapar el sitio de inserción.",
+          "calibres": "Distintos anchos; preferir la hipoalergénica.",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "descartador",
+          "nombre": "Descartador de cortopunzantes",
+          "otrosNombres": [
+            "descartador",
+            "caja de cortopunzantes",
+            "guardián"
+          ],
+          "funcion": "Para descartar enseguida la aguja del catéter, sin recapucharla.",
+          "calibres": "Distintos tamaños.",
+          "guardado": "En el carro o al alcance de la mano durante el procedimiento.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "Rotular el apósito con la fecha y el calibre, y valorar el sitio en cada turno.",
+        "Si no se logra en dos intentos, pedir ayuda a alguien con más experiencia."
+      ],
+      "fuente": "Gorski LA y col., Infusion Therapy Standards of Practice, 9.ª ed., Infusion Nurses Society (2024); CDC/HICPAC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualizada 2017); ISO 10555-5, catéteres periféricos con aguja interna (código de colores).",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     }
   ]

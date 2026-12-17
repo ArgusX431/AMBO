@@ -1,17 +1,43 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { describe, it, expect, beforeEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { CuidadosPage } from './cuidados.page';
 
 describe('CuidadosPage', () => {
-  let component: CuidadosPage;
-  let fixture: ComponentFixture<CuidadosPage>;
-
   beforeEach(() => {
-    fixture = TestBed.createComponent(CuidadosPage);
-    component = fixture.componentInstance;
-    fixture.detectChanges();
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  it('se crea', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect(fixture.componentInstance).toBeTruthy();
+  });
+
+  it('tiene el acceso a los estadios de lesiones por presión (AMBO-162)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    const item = fixture.nativeElement.querySelector('#item-estadios-lpp') as HTMLElement;
+    expect(item.textContent).toContain('lesiones por presión');
+  });
+
+  it('tiene el acceso a la valoración de heridas (AMBO-163)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    const item = fixture.nativeElement.querySelector('#item-valoracion-heridas') as HTMLElement;
+    expect(item.textContent).toContain('Valoración de una herida');
+  });
+
+  it('tiene el acceso a ostomías y traqueostomía (AMBO-157)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-ostomias') as HTMLElement).textContent).toContain('Ostomías');
+    expect((fixture.nativeElement.querySelector('#item-apositos') as HTMLElement).textContent).toContain('apósito');
+  });
+
+  it('tiene el acceso al contenido de heridas (AMBO-165)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-heridas') as HTMLElement).textContent).toContain('Heridas');
   });
 });

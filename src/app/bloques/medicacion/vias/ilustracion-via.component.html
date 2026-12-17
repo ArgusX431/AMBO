@@ -1,0 +1,50 @@
+@switch (dibujo()) {
+  @case ('sitios') {
+    <svg viewBox="0 0 360 380" role="img" aria-label="Sitios de inyección: intramuscular en deltoides, ventroglúteo, vasto externo y dorsoglúteo; subcutánea en abdomen, cara posterior del brazo y muslo" class="dibujo">
+  <text x="70" y="370" text-anchor="middle" font-size="13" fill="#455a64">De frente</text>
+  <text x="270" y="370" text-anchor="middle" font-size="13" fill="#455a64">De espaldas</text>
+  <g>
+      <g fill="#f3d9c4" stroke="#b08968" stroke-width="2">
+        <circle cx="70" cy="34" r="22" />
+        <rect x="62" y="54" width="16" height="12" />
+        <path d="M30 70 h80 a10 10 0 0 1 10 10 l6 110 h-16 l-6 -84 v86 h-78 v-86 l-6 84 h-16 l6 -110 a10 10 0 0 1 10 -10 z" />
+        <path d="M36 176 h68 l-4 150 h-24 l-6 -118 l-6 118 h-24 z" />
+      </g>
+      <g fill="#f3d9c4" stroke="#b08968" stroke-width="2">
+        <circle cx="270" cy="34" r="22" />
+        <rect x="262" y="54" width="16" height="12" />
+        <path d="M230 70 h80 a10 10 0 0 1 10 10 l6 110 h-16 l-6 -84 v86 h-78 v-86 l-6 84 h-16 l6 -110 a10 10 0 0 1 10 -10 z" />
+        <path d="M236 176 h68 l-4 150 h-24 l-6 -118 l-6 118 h-24 z" />
+      </g>
+  </g>
+  <g>
+    <circle cx="36" cy="88" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Deltoides</title></circle><circle cx="104" cy="88" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Deltoides</title></circle>
+    <circle cx="38" cy="182" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Ventroglúteo</title></circle>
+    <circle cx="48" cy="236" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Vasto externo</title></circle><circle cx="92" cy="236" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Vasto externo</title></circle>
+    <circle cx="254" cy="196" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Dorsoglúteo (cuadrante superoexterno)</title></circle><circle cx="286" cy="196" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Dorsoglúteo (cuadrante superoexterno)</title></circle>
+    <circle cx="236" cy="104" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Deltoides</title></circle><circle cx="304" cy="104" r="7" fill="#d32f2f" stroke="#ffffff" stroke-width="2"><title>Deltoides</title></circle>
+    <circle cx="58" cy="140" r="7" fill="#1e88e5" stroke="#ffffff" stroke-width="2"><title>Abdomen</title></circle><circle cx="82" cy="140" r="7" fill="#1e88e5" stroke="#ffffff" stroke-width="2"><title>Abdomen</title></circle>
+    <circle cx="70" cy="252" r="7" fill="#1e88e5" stroke="#ffffff" stroke-width="2"><title>Muslo</title></circle>
+    <circle cx="226" cy="128" r="7" fill="#1e88e5" stroke="#ffffff" stroke-width="2"><title>Brazo, cara posterior</title></circle><circle cx="314" cy="128" r="7" fill="#1e88e5" stroke="#ffffff" stroke-width="2"><title>Brazo, cara posterior</title></circle>
+  </g>
+  <line x1="270" y1="176" x2="270" y2="216" stroke="#b08968" stroke-width="1.5" stroke-dasharray="3 3" />
+  <line x1="240" y1="196" x2="300" y2="196" stroke="#b08968" stroke-width="1.5" stroke-dasharray="3 3" />
+</svg>
+    <p class="referencias">
+      <span class="punto im" aria-hidden="true"></span> Intramuscular
+      <span class="punto sc" aria-hidden="true"></span> Subcutánea
+    </p>
+  }
+  @case ('angulos') {
+    <svg viewBox="0 0 400 260" role="img" aria-label="Ángulos de la aguja: intradérmica 10 a 15 grados en la dermis, endovenosa unos 25 grados en la vena, subcutánea 45 grados en la hipodermis, intramuscular 90 grados en el músculo" class="dibujo">
+  <rect x="0" y="110" width="400" height="8" fill="#f2c6a4" /><rect x="0" y="118" width="400" height="22" fill="#e3a084" /><rect x="0" y="140" width="400" height="50" fill="#f4e19c" /><rect x="0" y="190" width="400" height="70" fill="#c0544b" />
+  <ellipse cx="251" cy="150" rx="20" ry="9" fill="#5c6bc0" stroke="#283593" stroke-width="1.5" />
+  <text x="251" y="172" text-anchor="middle" font-size="10" fill="#1a237e">vena</text>
+  <text x="4" y="118.0" font-size="11" fill="#3e2723">Epidermis</text><text x="4" y="133.0" font-size="11" fill="#3e2723">Dermis</text><text x="4" y="169.0" font-size="11" fill="#3e2723">Hipodermis</text><text x="4" y="229.0" font-size="11" fill="#3e2723">Músculo</text>
+  <g class="aguja"><line x1="26.2" y1="98.6" x2="80.0" y2="110" stroke="#90a4ae" stroke-width="8" stroke-linecap="round" /><line x1="80.0" y1="110" x2="119.1" y2="118.3" stroke="#37474f" stroke-width="2.5" stroke-linecap="round" /><text x="26.2" y="74.6" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">ID</text><text x="26.2" y="87.6" text-anchor="middle" font-size="11" fill="#455a64">10-15°</text></g>
+  <g class="aguja"><line x1="115.2" y1="86.8" x2="165.0" y2="110" stroke="#90a4ae" stroke-width="8" stroke-linecap="round" /><line x1="165.0" y1="110" x2="251.1" y2="150.1" stroke="#37474f" stroke-width="2.5" stroke-linecap="round" /><text x="115.2" y="62.8" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">EV</text><text x="115.2" y="75.8" text-anchor="middle" font-size="11" fill="#455a64">25°</text></g>
+  <g class="aguja"><line x1="246.1" y1="71.1" x2="285.0" y2="110" stroke="#90a4ae" stroke-width="8" stroke-linecap="round" /><line x1="285.0" y1="110" x2="326.0" y2="151.0" stroke="#37474f" stroke-width="2.5" stroke-linecap="round" /><text x="246.1" y="47.1" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">SC</text><text x="246.1" y="60.1" text-anchor="middle" font-size="11" fill="#455a64">45°</text></g>
+  <g class="aguja"><line x1="350.0" y1="55.0" x2="350.0" y2="110" stroke="#90a4ae" stroke-width="8" stroke-linecap="round" /><line x1="350.0" y1="110" x2="350.0" y2="230.0" stroke="#37474f" stroke-width="2.5" stroke-linecap="round" /><text x="350.0" y="31.0" text-anchor="middle" font-size="12" font-weight="700" fill="#263238">IM</text><text x="350.0" y="44.0" text-anchor="middle" font-size="11" fill="#455a64">90°</text></g>
+</svg>
+  }
+}

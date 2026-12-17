@@ -1,0 +1,131 @@
+{
+  "titulo": "Estadios de las lesiones por presión",
+  "descripcion": "Cómo reconocer cada estadio. Se clasifica por el tejido más profundo que se ve; el número no indica que la lesión pase de un estadio al otro en orden.",
+  "estadios": [
+    {
+      "id": "estadio-1",
+      "titulo": "Estadio 1",
+      "resumen": "Piel intacta con enrojecimiento que no blanquea",
+      "dibujo": "estadio-1",
+      "aspecto": [
+        "La piel está sana pero roja en una zona, y al presionarla con el dedo no se pone blanca.",
+        "Antes del enrojecimiento puede haber cambios de temperatura, consistencia o dolor en la zona.",
+        "En pieles oscuras el enrojecimiento cuesta verlo: buscar cambios de color, calor, dureza o dolor.",
+        "Si el color es púrpura o marrón, no es estadio 1: pensar en lesión de tejidos profundos."
+      ],
+      "cuidados": [
+        "Sacar la presión de la zona: cambios de posición y superficie adecuada.",
+        "No masajear la zona enrojecida.",
+        "Mantener la piel limpia, seca e hidratada.",
+        "Registrar y reevaluar en cada turno."
+      ]
+    },
+    {
+      "id": "estadio-2",
+      "titulo": "Estadio 2",
+      "resumen": "Pérdida de parte del espesor de la piel, con la dermis expuesta",
+      "dibujo": "estadio-2",
+      "aspecto": [
+        "Herida superficial con lecho rosado o rojo y húmedo, o ampolla con líquido claro, intacta o rota.",
+        "No se ve grasa ni tejidos más profundos, y no hay esfacelo ni escara.",
+        "No incluye la dermatitis por humedad o incontinencia, las lesiones por adhesivos ni las heridas traumáticas."
+      ],
+      "cuidados": [
+        "Seguir aliviando la presión.",
+        "Limpiar y cubrir con el apósito que indique el protocolo, manteniendo el lecho húmedo.",
+        "Proteger la piel de alrededor.",
+        "Medir y registrar la lesión en cada curación."
+      ]
+    },
+    {
+      "id": "estadio-3",
+      "titulo": "Estadio 3",
+      "resumen": "Pérdida total del espesor de la piel",
+      "dibujo": "estadio-3",
+      "aspecto": [
+        "Se ve la grasa debajo de la piel; puede haber tejido de granulación y bordes engrosados.",
+        "Puede haber esfacelo o escara, pero sin tapar la profundidad.",
+        "Puede tener túneles o cavidades por debajo de los bordes.",
+        "No se ve músculo, tendón, ligamento, cartílago ni hueso."
+      ],
+      "cuidados": [
+        "Curación según el protocolo del servicio o el equipo de heridas.",
+        "Valorar túneles, exudado, olor y signos de infección.",
+        "Cuidar la nutrición y la hidratación junto con el equipo.",
+        "Avisar si empeora."
+      ]
+    },
+    {
+      "id": "estadio-4",
+      "titulo": "Estadio 4",
+      "resumen": "Pérdida total de piel y tejidos",
+      "dibujo": "estadio-4",
+      "aspecto": [
+        "Se ve o se palpa músculo, tendón, ligamento, cartílago o hueso.",
+        "Puede haber esfacelo, escara, túneles y cavidades.",
+        "La profundidad depende de la zona del cuerpo."
+      ],
+      "cuidados": [
+        "Manejo con el equipo médico y de heridas.",
+        "Vigilar signos de infección local y general (fiebre, dolor, mal olor).",
+        "Aliviar la presión de forma estricta.",
+        "Registrar con detalle en cada curación."
+      ]
+    },
+    {
+      "id": "no-estadificable",
+      "titulo": "No estadificable",
+      "resumen": "Pérdida total de piel y tejidos tapada por esfacelo o escara",
+      "dibujo": "no-estadificable",
+      "aspecto": [
+        "El lecho está cubierto por esfacelo (amarillento) o escara (negra o marrón) y no se puede ver cuán profunda es.",
+        "Cuando se retira ese tejido, aparece un estadio 3 o 4.",
+        "Una escara seca, adherida y sin signos de infección en talón o miembro isquémico no se debe sacar."
+      ],
+      "cuidados": [
+        "No intentar estadificarla hasta que se vea el lecho.",
+        "El desbridamiento lo decide el equipo médico o de heridas.",
+        "Vigilar signos de infección.",
+        "Registrar como no estadificable."
+      ]
+    },
+    {
+      "id": "tejidos-profundos",
+      "titulo": "Lesión de tejidos profundos",
+      "resumen": "Zona púrpura, marrón o granate que no blanquea",
+      "dibujo": "tejidos-profundos",
+      "aspecto": [
+        "Piel intacta o no, con una zona de color rojo oscuro, granate, púrpura o marrón que no blanquea, o una ampolla con sangre.",
+        "Suele doler y notarse distinta al tacto (más dura, blanda o caliente).",
+        "Puede evolucionar rápido y mostrar la profundidad real, o resolverse sin perder tejido."
+      ],
+      "cuidados": [
+        "Aliviar la presión de inmediato.",
+        "No masajear ni pinchar las ampollas.",
+        "Vigilar la evolución en cada turno y avisar.",
+        "No usar este término para lesiones vasculares, traumáticas o neuropáticas."
+      ]
+    }
+  ],
+  "otras": [
+    {
+      "titulo": "Lesión relacionada con dispositivos",
+      "texto": "Aparece donde apoya un dispositivo médico (sonda, máscara, férula, sujeción) y suele tener su forma. Se clasifica con los mismos estadios."
+    },
+    {
+      "titulo": "Lesión en mucosas",
+      "texto": "Lesión en una mucosa por un dispositivo (por ejemplo, tubo o sonda en la boca o la nariz). No se clasifica con estadios."
+    }
+  ],
+  "avisos": [
+    {
+      "nivel": "info",
+      "texto": "Los dibujos son esquemas propios para orientarse: no reemplazan la valoración ni el protocolo de heridas de tu institución."
+    }
+  ],
+  "fuente": "Edsberg L. E. y col., Revised National Pressure Ulcer Advisory Panel Pressure Injury Staging System, J Wound Ostomy Continence Nurs, 2016 — https://pmc.ncbi.nlm.nih.gov/articles/PMC5098472; Manual MSD (versión para profesionales), Lesiones por presión — https://www.msdmanuals.com/es/professional/trastornos-dermatol%C3%B3gicos/lesi%C3%B3n-por-presi%C3%B3n/lesiones-por-presi%C3%B3n; EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP)",
+  "autor": "Equipo Ambo",
+  "revisor": null,
+  "fecha": "2026-12-16",
+  "version": 1
+}

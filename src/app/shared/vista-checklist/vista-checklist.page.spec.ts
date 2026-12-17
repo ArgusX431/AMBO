@@ -15,6 +15,12 @@ describe('VistaChecklistPage', () => {
         notas: ['Nota de uso'], fuente: 'Fuente de prueba', autor: 'Test', revisor: null,
         fecha: '2026-12-01', version: 1,
       },
+      {
+        id: 'proc', titulo: 'Procedimiento', modulo: 'procedimientos', descripcion: 'Paso a paso', pasoAPaso: true,
+        bandeja: 'canalizacion',
+        secciones: [{ titulo: 'Pasos', items: [{ id: 'p1', texto: 'Paso 1' }] }],
+        notas: [], fuente: 'Fuente', autor: 'Test', revisor: null, fecha: '2026-12-17', version: 1,
+      },
     ],
   };
 
@@ -52,5 +58,14 @@ describe('VistaChecklistPage', () => {
 
   it('las listas sin vencimientos no muestran esa sección', () => {
     expect(abrir('prueba').querySelector('app-vencimientos')).toBeNull();
+  });
+
+  it('un procedimiento con bandeja enlaza a ella (AMBO-150)', () => {
+    const pantalla = abrir('proc');
+    expect(pantalla.querySelector('.ir-bandeja')?.textContent).toContain('Ver la bandeja');
+  });
+
+  it('una lista sin bandeja no muestra el enlace', () => {
+    expect(abrir('prueba').querySelector('.ir-bandeja')).toBeNull();
   });
 });

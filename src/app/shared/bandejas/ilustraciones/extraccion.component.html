@@ -1,0 +1,134 @@
+<svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="ilustracion" role="group" aria-label="Dibujo de la bandeja de extracción sanguínea">
+  <!-- bandeja -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'bandeja'" role="button" tabindex="0" [attr.aria-label]="etiqueta('bandeja')" [attr.aria-pressed]="resaltado() === 'bandeja'" (click)="elegir.emit('bandeja')" (keydown.enter)="tecla($event, 'bandeja')" (keydown.space)="tecla($event, 'bandeja')">
+    <rect x="30" y="40" width="590" height="430" rx="34" fill="#d2d7da" stroke="#8a99a6" stroke-width="4" />
+    <rect x="52" y="62" width="546" height="386" rx="22" fill="#e8ecee" stroke="#b3c0ca" stroke-width="2" />
+  </g>
+  <!-- torniquete -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'torniquete'" role="button" tabindex="0" [attr.aria-label]="etiqueta('torniquete')" [attr.aria-pressed]="resaltado() === 'torniquete'" (click)="elegir.emit('torniquete')" (keydown.enter)="tecla($event, 'torniquete')" (keydown.space)="tecla($event, 'torniquete')">
+    <rect class="zona" x="66" y="72" width="250" height="66" />
+    <path d="M78 108 C 130 84, 220 84, 300 104" fill="none" stroke="#1e88e5" stroke-width="16" stroke-linecap="round" />
+    <path d="M78 108 C 130 84, 220 84, 300 104" fill="none" stroke="#64b5f6" stroke-width="4" stroke-dasharray="10 8" />
+    <rect x="176" y="80" width="36" height="24" rx="5" fill="#263238" stroke="#000000" stroke-width="1.5" />
+    <rect x="184" y="86" width="20" height="12" rx="2" fill="#546e7a" />
+  </g>
+  <!-- camisa o portatubos -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'camisa'" role="button" tabindex="0" [attr.aria-label]="etiqueta('camisa')" [attr.aria-pressed]="resaltado() === 'camisa'" (click)="elegir.emit('camisa')" (keydown.enter)="tecla($event, 'camisa')" (keydown.space)="tecla($event, 'camisa')">
+    <rect class="zona" x="326" y="74" width="106" height="70" />
+    <path d="M340 92 h70 v34 h-70 z" fill="#ffffff" fill-opacity="0.7" stroke="#78909c" stroke-width="3" />
+    <rect x="334" y="86" width="10" height="46" rx="3" fill="#cfd8dc" stroke="#78909c" stroke-width="2" />
+    <path d="M410 100 h14 v18 h-14 z" fill="#eceff1" stroke="#78909c" stroke-width="2" />
+    <line x1="350" y1="100" x2="404" y2="100" stroke="#b0bec5" stroke-width="1.5" />
+  </g>
+  <!-- aguja de doble punta -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'aguja'" role="button" tabindex="0" [attr.aria-label]="etiqueta('aguja')" [attr.aria-pressed]="resaltado() === 'aguja'" (click)="elegir.emit('aguja')" (keydown.enter)="tecla($event, 'aguja')" (keydown.space)="tecla($event, 'aguja')">
+    <rect class="zona" x="440" y="74" width="162" height="70" />
+    <rect x="452" y="98" width="54" height="22" rx="5" fill="#ffffff" stroke="#78909c" stroke-width="2" />
+    <rect x="506" y="102" width="16" height="14" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5" />
+    <rect x="522" y="98" width="62" height="22" rx="5" fill="#43a047" stroke="#2e7d32" stroke-width="2" />
+    <g stroke="#ffffff" stroke-width="1.5"><line x1="530" y1="104" x2="576" y2="104" /><line x1="530" y1="114" x2="576" y2="114" /></g>
+    <text x="479" y="114" font-size="10" text-anchor="middle" fill="#78909c">21 G</text>
+  </g>
+  <!-- mariposa -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'mariposa'" role="button" tabindex="0" [attr.aria-label]="etiqueta('mariposa')" [attr.aria-pressed]="resaltado() === 'mariposa'" (click)="elegir.emit('mariposa')" (keydown.enter)="tecla($event, 'mariposa')" (keydown.space)="tecla($event, 'mariposa')">
+    <rect class="zona" x="66" y="146" width="250" height="110" />
+    <path d="M90 196 l26 -36 l14 30 z" fill="#43a047" stroke="#2e7d32" stroke-width="2" />
+    <path d="M90 196 l26 36 l14 -30 z" fill="#43a047" stroke="#2e7d32" stroke-width="2" />
+    <rect x="112" y="188" width="34" height="16" rx="5" fill="#a5d6a7" stroke="#2e7d32" stroke-width="2" />
+    <line x1="74" y1="196" x2="112" y2="196" stroke="#9e9e9e" stroke-width="3" stroke-linecap="round" />
+    <path d="M146 196 C 190 196, 200 160, 240 172 S 280 230, 300 210" fill="none" stroke="#cfd8dc" stroke-width="6" stroke-linecap="round" />
+    <path d="M146 196 C 190 196, 200 160, 240 172 S 280 230, 300 210" fill="none" stroke="#eceff1" stroke-width="2" stroke-linecap="round" />
+    <rect x="294" y="198" width="16" height="22" rx="3" fill="#eceff1" stroke="#78909c" stroke-width="2" />
+  </g>
+  <!-- tubos en la gradilla -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'tubos'" role="button" tabindex="0" [attr.aria-label]="etiqueta('tubos')" [attr.aria-pressed]="resaltado() === 'tubos'" (click)="elegir.emit('tubos')" (keydown.enter)="tecla($event, 'tubos')" (keydown.space)="tecla($event, 'tubos')">
+    <rect class="zona" x="326" y="150" width="276" height="128" />
+    <rect x="336" y="214" width="256" height="44" rx="5" fill="#90a4ae" stroke="#546e7a" stroke-width="2.5" />
+    <rect x="336" y="258" width="256" height="12" rx="3" fill="#78909c" />
+    <g stroke="#9e9e9e" stroke-width="1.5">
+      <rect x="352" y="168" width="22" height="88" rx="9" fill="#f5f5f5" /><rect x="392" y="168" width="22" height="88" rx="9" fill="#f5f5f5" />
+      <rect x="432" y="168" width="22" height="88" rx="9" fill="#f5f5f5" /><rect x="472" y="168" width="22" height="88" rx="9" fill="#f5f5f5" />
+      <rect x="512" y="168" width="22" height="88" rx="9" fill="#f5f5f5" /><rect x="552" y="168" width="22" height="88" rx="9" fill="#f5f5f5" />
+    </g>
+    <g stroke="rgba(0,0,0,0.25)" stroke-width="1">
+      <rect x="349" y="156" width="28" height="16" rx="4" fill="#4FC3F7" /><rect x="389" y="156" width="28" height="16" rx="4" fill="#D32F2F" />
+      <rect x="429" y="156" width="28" height="16" rx="4" fill="#F9A825" /><rect x="469" y="156" width="28" height="16" rx="4" fill="#2E7D32" />
+      <rect x="509" y="156" width="28" height="16" rx="4" fill="#9575CD" /><rect x="549" y="156" width="28" height="16" rx="4" fill="#9E9E9E" />
+    </g>
+  </g>
+  <!-- jeringa -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'jeringa'" role="button" tabindex="0" [attr.aria-label]="etiqueta('jeringa')" [attr.aria-pressed]="resaltado() === 'jeringa'" (click)="elegir.emit('jeringa')" (keydown.enter)="tecla($event, 'jeringa')" (keydown.space)="tecla($event, 'jeringa')">
+    <rect class="zona" x="66" y="264" width="250" height="56" />
+    <rect x="76" y="285" width="26" height="14" rx="3" fill="#b4bcc0" stroke="#607d8b" stroke-width="2" />
+    <rect x="100" y="288" width="36" height="8" fill="#d1d6d8" stroke="#607d8b" stroke-width="1.5" />
+    <rect x="134" y="276" width="130" height="32" rx="4" fill="#ffffff" stroke="#78909c" stroke-width="3" />
+    <rect x="134" y="276" width="16" height="32" fill="#4b575c" />
+    <g stroke="#78909c" stroke-width="1.5"><line x1="170" y1="276" x2="170" y2="286" /><line x1="190" y1="276" x2="190" y2="284" /><line x1="210" y1="276" x2="210" y2="286" /><line x1="230" y1="276" x2="230" y2="284" /></g>
+    <path d="M264 284 h14 v16 h-14 z" fill="#eceeef" stroke="#78909c" stroke-width="2" />
+    <line x1="278" y1="292" x2="306" y2="292" stroke="#9e9e9e" stroke-width="2.5" stroke-linecap="round" />
+  </g>
+  <!-- alcohol / antiséptico -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'antiseptico'" role="button" tabindex="0" [attr.aria-label]="etiqueta('antiseptico')" [attr.aria-pressed]="resaltado() === 'antiseptico'" (click)="elegir.emit('antiseptico')" (keydown.enter)="tecla($event, 'antiseptico')" (keydown.space)="tecla($event, 'antiseptico')">
+    <rect class="zona" x="66" y="326" width="96" height="116" />
+    <rect x="100" y="332" width="20" height="14" rx="3" fill="#ffffff" stroke="#78909c" stroke-width="2" />
+    <path d="M90 346 h40 l8 10 v72 a6 6 0 0 1 -6 6 h-44 a6 6 0 0 1 -6 -6 v-72 z" fill="#ffffff" stroke="#78909c" stroke-width="3" />
+    <rect x="88" y="372" width="44" height="40" rx="3" fill="#29b6f6" opacity="0.85" />
+    <text x="110" y="391" font-size="8" font-weight="700" text-anchor="middle" fill="#ffffff">ALCOHOL</text>
+    <text x="110" y="404" font-size="10" text-anchor="middle" fill="#ffffff">70 %</text>
+  </g>
+  <!-- algodón o gasa -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'algodon'" role="button" tabindex="0" [attr.aria-label]="etiqueta('algodon')" [attr.aria-pressed]="resaltado() === 'algodon'" (click)="elegir.emit('algodon')" (keydown.enter)="tecla($event, 'algodon')" (keydown.space)="tecla($event, 'algodon')">
+    <rect class="zona" x="172" y="330" width="144" height="112" />
+    <g fill="#ffffff" stroke="#cfd8dc" stroke-width="2">
+      <circle cx="210" cy="386" r="22" /><circle cx="244" cy="372" r="22" /><circle cx="276" cy="392" r="22" />
+      <circle cx="232" cy="410" r="20" /><circle cx="266" cy="420" r="18" />
+    </g>
+  </g>
+  <!-- apósito adhesivo -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'curita'" role="button" tabindex="0" [attr.aria-label]="etiqueta('curita')" [attr.aria-pressed]="resaltado() === 'curita'" (click)="elegir.emit('curita')" (keydown.enter)="tecla($event, 'curita')" (keydown.space)="tecla($event, 'curita')">
+    <rect class="zona" x="326" y="286" width="104" height="62" />
+    <rect x="336" y="300" width="86" height="32" rx="14" fill="#f3d2b3" stroke="#c49a7a" stroke-width="2" transform="rotate(-8 379 316)" />
+    <rect x="364" y="304" width="30" height="24" rx="3" fill="#fbe9e7" stroke="#c49a7a" stroke-width="1.5" transform="rotate(-8 379 316)" />
+  </g>
+  <!-- etiquetas -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'rotulos'" role="button" tabindex="0" [attr.aria-label]="etiqueta('rotulos')" [attr.aria-pressed]="resaltado() === 'rotulos'" (click)="elegir.emit('rotulos')" (keydown.enter)="tecla($event, 'rotulos')" (keydown.space)="tecla($event, 'rotulos')">
+    <rect class="zona" x="438" y="284" width="164" height="70" />
+    <rect x="448" y="292" width="144" height="56" rx="4" fill="#ffffff" stroke="#b0bec5" stroke-width="2" />
+    <g fill="#fff8e1" stroke="#ffcc80" stroke-width="1.5">
+      <rect x="456" y="298" width="62" height="20" rx="3" /><rect x="524" y="298" width="62" height="20" rx="3" />
+      <rect x="456" y="322" width="62" height="20" rx="3" /><rect x="524" y="322" width="62" height="20" rx="3" />
+    </g>
+    <g stroke="#bdbdbd" stroke-width="1.5"><line x1="462" y1="308" x2="508" y2="308" /><line x1="530" y1="308" x2="576" y2="308" /></g>
+  </g>
+  <!-- guantes de procedimiento -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'guantes'" role="button" tabindex="0" [attr.aria-label]="etiqueta('guantes')" [attr.aria-pressed]="resaltado() === 'guantes'" (click)="elegir.emit('guantes')" (keydown.enter)="tecla($event, 'guantes')" (keydown.space)="tecla($event, 'guantes')">
+    <rect class="zona" x="436" y="356" width="164" height="90" />
+    <g transform="translate(250 20) scale(0.82) translate(0 90)">
+      <path d="M260 398 v-46 c0 -8 12 -8 12 0 v-24 c0 -8 12 -8 12 0 v-6 c0 -8 12 -8 12 0 v6 c0 -8 12 -8 12 0 v28 l10 -12 c6 -6 15 2 10 9 l-22 34 c-6 10 -12 14 -24 14 h-6 c-10 0 -18 -2 -18 -3 z" fill="#a4c4de" stroke="#1e6fb8" stroke-width="3" stroke-linejoin="round" />
+      <path d="M286 404 v-40 c0 -8 12 -8 12 0 v-22 c0 -8 12 -8 12 0 v-6 c0 -8 12 -8 12 0 v6 c0 -8 12 -8 12 0 v26 l10 -12 c6 -6 15 2 10 9 l-22 34 c-6 10 -12 14 -24 14 z" fill="#c7daea" stroke="#1e6fb8" stroke-width="2.5" stroke-linejoin="round" opacity="0.9" />
+    </g>
+  </g>
+  <!-- descartador de cortopunzantes (fuera de la bandeja) -->
+  <g class="elemento" [class.resaltado]="resaltado() === 'descartador'" role="button" tabindex="0" [attr.aria-label]="etiqueta('descartador')" [attr.aria-pressed]="resaltado() === 'descartador'" (click)="elegir.emit('descartador')" (keydown.enter)="tecla($event, 'descartador')" (keydown.space)="tecla($event, 'descartador')">
+    <rect class="zona" x="636" y="40" width="150" height="300" />
+    <path d="M660 110 h116 l-8 210 a10 10 0 0 1 -10 9 h-80 a10 10 0 0 1 -10 -9 z" fill="#fdd835" stroke="#f9a825" stroke-width="3" />
+    <rect x="652" y="82" width="132" height="32" rx="6" fill="#e53935" stroke="#b71c1c" stroke-width="3" />
+    <rect x="696" y="90" width="44" height="12" rx="3" fill="#7f0000" />
+    <rect x="676" y="180" width="84" height="56" rx="4" fill="#ffffff" stroke="#f9a825" stroke-width="2" />
+    <text x="718" y="204" font-size="11" font-weight="700" text-anchor="middle" fill="#b71c1c">CORTO-</text>
+    <text x="718" y="220" font-size="11" font-weight="700" text-anchor="middle" fill="#b71c1c">PUNZANTES</text>
+  </g>
+  <!-- Números de referencia (estilo lámina). Se prenden y apagan desde la pantalla. -->
+  @if (mostrarNumeros()) {
+    <g class="numeros" aria-hidden="true">
+      @for (p of posiciones; track p.id) {
+        @if (numeros()[p.id]; as n) {
+          <g class="numero" [class.resaltado]="resaltado() === p.id">
+            <circle [attr.cx]="p.x" [attr.cy]="p.y" r="15" />
+            <text [attr.x]="p.x" [attr.y]="p.y + 5" text-anchor="middle">{{ n }}</text>
+          </g>
+        }
+      }
+    </g>
+  }
+</svg>

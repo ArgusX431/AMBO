@@ -1,0 +1,336 @@
+{
+  "modulo": "laboratorio",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "muestra-venopuncion",
+      "modulo": "laboratorio",
+      "titulo": "Extracción de sangre venosa",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "venopunción",
+        "extracción",
+        "sangre venosa",
+        "análisis de sangre"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define sus frascos, volúmenes y horarios de envío: seguí siempre sus indicaciones."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes",
+          "puntos": [
+            "Identificar al paciente con dos datos y confirmar qué estudios se piden.",
+            "Preguntar si necesita ayuno o si toma medicación que el laboratorio deba saber.",
+            "Preparar los tubos en el orden de extracción y el material."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Higiene de manos y guantes.",
+            "Colocar el torniquete por encima del sitio y no dejarlo más de un minuto.",
+            "Elegir la vena (en general, del pliegue del codo) y desinfectar; dejar secar sin volver a tocar.",
+            "Punzar con el bisel hacia arriba y llenar los tubos en orden, hasta la marca.",
+            "Soltar el torniquete antes de retirar la aguja y comprimir el sitio.",
+            "Invertir suavemente los tubos con aditivo las veces que indique el fabricante; no agitar."
+          ]
+        },
+        {
+          "titulo": "Evitar errores",
+          "puntos": [
+            "No extraer del brazo donde pasa una infusión.",
+            "Un torniquete largo o hacer abrir y cerrar la mano altera algunos resultados (por ejemplo, el potasio).",
+            "No pasar sangre de un tubo a otro.",
+            "Descartar la aguja enseguida en el descartador, sin recapuchar."
+          ]
+        },
+        {
+          "titulo": "Rotulado y envío",
+          "puntos": [
+            "Rotular junto al paciente, después de tomar la muestra, con los datos que pida el laboratorio.",
+            "Enviar en el tiempo y a la temperatura que pida el laboratorio."
+          ]
+        }
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía, 2010; CLSI GP41, Collection of Diagnostic Venous Blood Specimens, 7.ª ed., 2017",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "muestra-hemocultivos",
+      "modulo": "laboratorio",
+      "titulo": "Hemocultivos",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "hemocultivo",
+        "cultivo de sangre",
+        "bacteriemia",
+        "frascos aerobio anaerobio"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define sus frascos, volúmenes y horarios de envío: seguí siempre sus indicaciones."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Según indicación médica: fiebre, escalofríos o sospecha de infección grave.",
+            "Idealmente antes de empezar o cambiar antibióticos; no retrasar el antibiótico en un paciente grave para esperar la muestra."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Higiene de manos y guantes; antisepsia amplia de la piel (por ejemplo, clorhexidina alcohólica) y dejar secar.",
+            "Desinfectar el tapón de cada frasco y dejar secar.",
+            "Cada set es un par de frascos (aerobio y anaerobio) de una punción distinta; la cantidad de sets la indica el médico.",
+            "Llenar cada frasco con el volumen que marca el fabricante: poca sangre baja la posibilidad de encontrar la bacteria.",
+            "Si se usa jeringa, inocular primero el anaerobio; con sistema de vacío, primero el aerobio.",
+            "Si hay que sacar otros tubos en la misma punción, los frascos van primero."
+          ]
+        },
+        {
+          "titulo": "Evitar errores",
+          "puntos": [
+            "No tocar la zona después de desinfectarla.",
+            "No extraer de un catéter ya colocado salvo que se pida (por ejemplo, para comparar con sangre periférica); en ese caso, rotular de dónde salió cada frasco.",
+            "No refrigerar los frascos."
+          ]
+        },
+        {
+          "titulo": "Rotulado y envío",
+          "puntos": [
+            "Rotular junto al paciente, después de tomar la muestra, con los datos que pida el laboratorio.",
+            "Indicar en cada frasco el sitio de extracción y la hora.",
+            "Enviar cuanto antes al laboratorio."
+          ]
+        }
+      ],
+      "fuente": "SEIMC, Procedimientos en Microbiología Clínica n.º 3a: Hemocultivos, 2017; OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía, 2010",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "muestra-urocultivo",
+      "modulo": "laboratorio",
+      "titulo": "Urocultivo",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "urocultivo",
+        "cultivo de orina",
+        "chorro medio",
+        "orina por sonda"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define sus frascos, volúmenes y horarios de envío: seguí siempre sus indicaciones."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes",
+          "puntos": [
+            "Preferir la primera orina de la mañana o, si no, que haya pasado un tiempo sin orinar.",
+            "Explicarle al paciente cómo juntarla si la toma él.",
+            "Frasco estéril, sin tocar su interior ni la tapa por dentro."
+          ]
+        },
+        {
+          "titulo": "Chorro medio",
+          "puntos": [
+            "Higiene de manos y de la zona genital con agua y jabón (sin antisépticos), y secar.",
+            "Separar los labios o retraer el prepucio.",
+            "Descartar el primer chorro, juntar el del medio en el frasco y terminar de orinar fuera.",
+            "Cerrar bien el frasco."
+          ]
+        },
+        {
+          "titulo": "Con sonda vesical",
+          "puntos": [
+            "Nunca tomar la muestra de la bolsa colectora.",
+            "Pinzar la tubuladura un rato si hace falta, desinfectar el puerto de muestras y aspirar con jeringa estéril.",
+            "Si la sonda lleva mucho tiempo colocada, consultar si hay que cambiarla antes de tomar la muestra."
+          ]
+        },
+        {
+          "titulo": "Rotulado y envío",
+          "puntos": [
+            "Rotular junto al paciente, después de tomar la muestra, con los datos que pida el laboratorio.",
+            "Enviar enseguida; si se demora, refrigerar según lo que indique el laboratorio."
+          ]
+        }
+      ],
+      "fuente": "SEIMC, Procedimientos en Microbiología Clínica n.º 14a: Diagnóstico microbiológico de las infecciones del tracto urinario, 2019; SEIMC, Procedimientos en Microbiología Clínica n.º 1a: Recogida, transporte y procesamiento general de las muestras, 2017",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "muestra-glucemia-capilar",
+      "modulo": "laboratorio",
+      "titulo": "Glucemia capilar",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "HGT",
+        "hemoglucotest",
+        "glucosa capilar",
+        "dextro",
+        "control de glucemia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define sus frascos, volúmenes y horarios de envío: seguí siempre sus indicaciones."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes",
+          "puntos": [
+            "Verificar que el glucómetro esté calibrado y las tiras sean las correctas y no estén vencidas.",
+            "Lavar o hacer lavar las manos del paciente con agua tibia y secar bien: los restos de azúcar alteran el resultado."
+          ]
+        },
+        {
+          "titulo": "Técnica",
+          "puntos": [
+            "Punzar el costado de la yema del dedo (no el centro), rotando los dedos.",
+            "Si se usa alcohol, dejarlo secar antes de punzar.",
+            "Descartar la primera gota si lo indica el protocolo y no apretar fuerte el dedo.",
+            "Aplicar la gota en la tira como indica el fabricante y esperar el resultado."
+          ]
+        },
+        {
+          "titulo": "Evitar errores",
+          "puntos": [
+            "Las manos frías, la mala perfusión o el shock pueden dar valores poco confiables: avisar y pedir glucemia en sangre venosa si hay dudas.",
+            "No usar el mismo punzador en otro paciente.",
+            "Ante un valor muy alto o muy bajo, repetir y avisar según el protocolo."
+          ]
+        },
+        {
+          "titulo": "Registro",
+          "puntos": [
+            "Valor, hora y relación con las comidas o la insulina.",
+            "Lo que se hizo con el resultado, según indicación."
+          ]
+        }
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía, 2010",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "muestra-orina-24h",
+      "modulo": "laboratorio",
+      "titulo": "Orina de 24 horas",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "orina de 24 h",
+        "diuresis de 24 horas",
+        "clearance",
+        "proteinuria de 24 horas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define sus frascos, volúmenes y horarios de envío: seguí siempre sus indicaciones."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo se junta",
+          "puntos": [
+            "Al empezar, el paciente orina y esa orina se descarta; se anota la hora.",
+            "Desde ahí se junta toda la orina en el recipiente, durante 24 horas.",
+            "A la misma hora del día siguiente, orina por última vez y esa sí se guarda."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Mantener el recipiente fresco o refrigerado si el laboratorio lo pide, y con el conservante que indique.",
+            "Si se pierde una micción, avisar: hay que empezar de nuevo.",
+            "Explicarlo bien al paciente y al resto del equipo para que nadie la tire."
+          ]
+        },
+        {
+          "titulo": "Rotulado y envío",
+          "puntos": [
+            "Rotular junto al paciente, después de tomar la muestra, con los datos que pida el laboratorio.",
+            "Anotar la hora de inicio y de fin, y la cantidad total si se mide en la sala."
+          ]
+        }
+      ],
+      "fuente": "SEIMC, Procedimientos en Microbiología Clínica n.º 1a: Recogida, transporte y procesamiento general de las muestras, 2017",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    },
+    {
+      "id": "muestra-heces",
+      "modulo": "laboratorio",
+      "titulo": "Coprocultivo y otras muestras de materia fecal",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "coprocultivo",
+        "materia fecal",
+        "heces",
+        "parasitológico",
+        "sangre oculta"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define sus frascos, volúmenes y horarios de envío: seguí siempre sus indicaciones."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Toma",
+          "puntos": [
+            "Juntar la deposición en un recipiente limpio, sin orina ni agua del inodoro.",
+            "Con la paleta del frasco, tomar la parte con moco, sangre o líquida, si hay.",
+            "Para coprocultivo, preferir antes de empezar antibióticos."
+          ]
+        },
+        {
+          "titulo": "Según el estudio",
+          "puntos": [
+            "Coprocultivo: frasco estéril o con medio de transporte, según el laboratorio.",
+            "Parasitológico seriado: varias muestras de días distintos en el frasco con conservante.",
+            "Sangre oculta: seguir las indicaciones del kit y de dieta si las hay."
+          ]
+        },
+        {
+          "titulo": "Rotulado y envío",
+          "puntos": [
+            "Rotular junto al paciente, después de tomar la muestra, con los datos que pida el laboratorio.",
+            "Enviar cuanto antes; si no se puede, conservar como indique el laboratorio."
+          ]
+        }
+      ],
+      "fuente": "SEIMC, Procedimientos en Microbiología Clínica n.º 1a: Recogida, transporte y procesamiento general de las muestras, 2017",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-16",
+      "version": 1
+    }
+  ]
+}

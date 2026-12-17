@@ -3,8 +3,9 @@ import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { provideRouter } from '@angular/router';
-import { VistaBandejaPage } from './vista-bandeja.page';
+import { BANDEJAS_DIBUJADAS, VistaBandejaPage } from './vista-bandeja.page';
 import bandejas from '../../../assets/bandejas/bandejas.json';
+import checklists from '../../../assets/checklists/checklists.json';
 
 describe('VistaBandejaPage', () => {
   let servidorFalso: HttpTestingController;
@@ -24,6 +25,7 @@ describe('VistaBandejaPage', () => {
     fixture.componentRef.setInput('id', id);
     fixture.detectChanges();
     servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(checklists);
     fixture.detectChanges();
     return fixture;
   }
@@ -64,6 +66,28 @@ describe('VistaBandejaPage', () => {
     expect(fixture.nativeElement.querySelector('.ficha-elemento')).toBeNull();
   });
 
+  it('con ?ver= abre la ficha de ese elemento (AMBO-164)', () => {
+    const fixture = TestBed.createComponent(VistaBandejaPage);
+    fixture.componentRef.setInput('id', 'curaciones');
+    fixture.componentRef.setInput('ver', 'aposito');
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(checklists);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.ficha-elemento h2')?.textContent).toContain('Apósito');
+  });
+
+  it('con ?ver= de un elemento que no existe no abre nada', () => {
+    const fixture = TestBed.createComponent(VistaBandejaPage);
+    fixture.componentRef.setInput('id', 'curaciones');
+    fixture.componentRef.setInput('ver', 'otro');
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(checklists);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.ficha-elemento')).toBeNull();
+  });
+
   it('avisa si la bandeja no existe', () => {
     expect(abrir('otra').nativeElement.textContent).toContain('No se encontró la bandeja.');
   });
@@ -78,5 +102,77 @@ describe('VistaBandejaPage', () => {
     expect(pantalla.querySelectorAll('.numero').length).toBe(0);
     expect(pantalla.querySelector('.numero-lista')).toBeNull();
     expect(pantalla.querySelector('.alternar-numeros')?.textContent).toContain('Mostrar números');
+  });
+
+  it('la bandeja de sondaje vesical tiene su dibujo con números (AMBO-337)', () => {
+    const pantalla = abrir('sondaje-vesical').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-sondaje-vesical')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(11);
+    expect(pantalla.querySelector('.alternar-numeros')).not.toBeNull();
+  });
+
+  it('la bandeja de sonda nasogástrica tiene su dibujo con números (AMBO-338)', () => {
+    const pantalla = abrir('sng').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-sng')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(12);
+  });
+
+  it('la bandeja de curaciones tiene su dibujo con números (AMBO-339)', () => {
+    const pantalla = abrir('curaciones').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-curaciones')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(12);
+  });
+
+  it('la bandeja de extracción tiene su dibujo con números (AMBO-340)', () => {
+    const pantalla = abrir('extraccion').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-extraccion')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(13);
+  });
+
+  it('la bandeja de canalización tiene su dibujo con números (AMBO-341)', () => {
+    const pantalla = abrir('canalizacion').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-canalizacion')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(13);
+  });
+
+  it('las 6 bandejas ya tienen su dibujo (AMBO-341)', () => {
+    expect([...BANDEJAS_DIBUJADAS].sort()).toEqual(bandejas.bandejas.map((b) => b.id).sort());
+    expect(bandejas.bandejas.every((b) => b.disponible)).toBe(true);
+  });
+
+  it('enlaza al paso a paso que usa la bandeja (AMBO-150)', () => {
+    const pantalla = abrir('canalizacion').nativeElement as HTMLElement;
+    const enlace = pantalla.querySelector('.ir-procedimiento') as HTMLElement;
+    expect(enlace.textContent).toContain('Canalización venosa periférica');
+  });
+
+  it('modo práctica: pide un elemento, marca acierto o error y muestra el puntaje (AMBO-83)', () => {
+    const fixture = abrir('nebulizacion');
+    const pagina = fixture.componentInstance;
+    const pantalla = fixture.nativeElement as HTMLElement;
+    pagina.azar = () => 0.999;
+    (pantalla.querySelector('.practicar') as HTMLElement).click();
+    fixture.detectChanges();
+    const ids = bandejas.bandejas.find((b) => b.id === 'nebulizacion')!.elementos.map((e) => e.id);
+    expect(pantalla.querySelector('.pedido')?.textContent).toContain('Bandeja o riñonera');
+    expect(pantalla.querySelectorAll('.numero').length).toBe(0);
+    expect(pantalla.querySelector('.lista-elementos')).toBeNull();
+    pagina.tocarDibujo(ids[0]);
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.resultado.acierto')).not.toBeNull();
+    pagina.tocarDibujo(ids[0]);
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.resultado.error')?.textContent).toContain('resaltado');
+    for (const id of ids.slice(2)) pagina.tocarDibujo(id);
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.puntaje')?.textContent).toContain(`${ids.length - 1} de ${ids.length}`);
+    (pantalla.querySelector('.salir-practica') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.lista-elementos')).not.toBeNull();
   });
 });
