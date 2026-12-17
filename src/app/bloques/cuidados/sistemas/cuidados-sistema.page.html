@@ -1,0 +1,15 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuidados" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Cuidados por sistema</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="ion-padding-horizontal ion-padding-top">
+    <app-aviso nivel="info">Cuidados de enfermería frecuentes, agrupados por sistema. Para valorar a la persona, mirá Valoración por sistemas en el bloque de Valoración.</app-aviso>
+  </div>
+  <app-lista-fichas paquete="cuidados-sistema" [categorias]="sistemas"></app-lista-fichas>
+</ion-content>

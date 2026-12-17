@@ -13,6 +13,8 @@ import vias from '../../../assets/contenido/vias.json';
 import ostomias from '../../../assets/contenido/ostomias.json';
 import heridas from '../../../assets/contenido/heridas.json';
 import patologias from '../../../assets/contenido/patologias.json';
+import cuidadosSistema from '../../../assets/contenido/cuidados-sistema.json';
+import { SISTEMAS_CUIDADOS } from './cuidados-sistema';
 import { SERVICIOS_PATOLOGIAS } from './patologias';
 import escalas from '../../../assets/escalas/escalas.json';
 import checklists from '../../../assets/checklists/checklists.json';
@@ -46,6 +48,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   ostomias: ostomias as unknown as PaqueteContenido,
   heridas: heridas as unknown as PaqueteContenido,
   patologias: patologias as unknown as PaqueteContenido,
+  'cuidados-sistema': cuidadosSistema as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -579,7 +582,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1199,5 +1202,14 @@ describe('Patologías: oncología y paliativos (AMBO-191)', () => {
 
   it('ahora los 8 servicios tienen fichas', () => {
     for (const s of SERVICIOS_PATOLOGIAS) expect(fichas.some((f) => f.categoria === s), s).toBe(true);
+  });
+});
+
+describe('Cuidados por sistema (AMBO-196)', () => {
+  const fichas = (cuidadosSistema as unknown as PaqueteContenido).fichas;
+
+  it('es un paquete del módulo Cuidados y cada ficha está en uno de los 6 sistemas', () => {
+    expect((cuidadosSistema as unknown as PaqueteContenido).modulo).toBe('cuidados');
+    expect(fichas.filter((f) => !SISTEMAS_CUIDADOS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
