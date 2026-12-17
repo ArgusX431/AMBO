@@ -6,6 +6,7 @@ import { listOutline } from 'ionicons/icons';
 import { catchError, of } from 'rxjs';
 import { Checklist } from '../../core/modelos/checklist.model';
 import { ChecklistsService } from '../../core/servicios/checklists.service';
+import { EstadoPractica, iniciarPractica, pedidoActual, responder, terminada } from '../../core/utilidades/practica-bandeja';
 import { Bandeja } from '../../core/modelos/bandeja.model';
 import { BandejasService } from '../../core/servicios/bandejas.service';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
@@ -76,6 +77,42 @@ export class VistaBandejaPage implements OnInit {
       },
       error: () => this.cargando.set(false),
     });
+  }
+
+  /** Modo práctica (AMBO-83): null si no se está practicando. */
+  readonly practica = signal<EstadoPractica | null>(null);
+  /** Fuente de azar para mezclar; se puede cambiar en los tests. */
+  azar: () => number = Math.random;
+  protected readonly pedido = computed(() => {
+    const p = this.practica();
+    return p ? pedidoActual(p) : null;
+  });
+  protected readonly terminoPractica = computed(() => {
+    const p = this.practica();
+    return p ? terminada(p) : false;
+  });
+  /** Qué se resalta en el dibujo: en práctica, el correcto de la última respuesta. */
+  protected readonly resaltadoDibujo = computed(() => {
+    const p = this.practica();
+    return p ? (p.ultima?.pedido ?? null) : this.elegido();
+  });
+
+  practicar(): void {
+    this.elegido.set(null);
+    this.practica.set(iniciarPractica((this.bandeja()?.elementos ?? []).map((e) => e.id), this.azar));
+  }
+
+  salirPractica(): void {
+    this.practica.set(null);
+  }
+
+  tocarDibujo(id: string): void {
+    const p = this.practica();
+    if (p) {
+      if (!terminada(p)) this.practica.set(responder(p, id));
+    } else {
+      this.elegir(id);
+    }
   }
 
   elegir(id: string): void {

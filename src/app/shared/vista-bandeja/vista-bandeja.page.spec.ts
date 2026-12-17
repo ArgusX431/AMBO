@@ -128,4 +128,29 @@ describe('VistaBandejaPage', () => {
     const enlace = pantalla.querySelector('.ir-procedimiento') as HTMLElement;
     expect(enlace.textContent).toContain('Canalización venosa periférica');
   });
+
+  it('modo práctica: pide un elemento, marca acierto o error y muestra el puntaje (AMBO-83)', () => {
+    const fixture = abrir('nebulizacion');
+    const pagina = fixture.componentInstance;
+    const pantalla = fixture.nativeElement as HTMLElement;
+    pagina.azar = () => 0.999;
+    (pantalla.querySelector('.practicar') as HTMLElement).click();
+    fixture.detectChanges();
+    const ids = bandejas.bandejas.find((b) => b.id === 'nebulizacion')!.elementos.map((e) => e.id);
+    expect(pantalla.querySelector('.pedido')?.textContent).toContain('Bandeja o riñonera');
+    expect(pantalla.querySelectorAll('.numero').length).toBe(0);
+    expect(pantalla.querySelector('.lista-elementos')).toBeNull();
+    pagina.tocarDibujo(ids[0]);
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.resultado.acierto')).not.toBeNull();
+    pagina.tocarDibujo(ids[0]);
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.resultado.error')?.textContent).toContain('resaltado');
+    for (const id of ids.slice(2)) pagina.tocarDibujo(id);
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.puntaje')?.textContent).toContain(`${ids.length - 1} de ${ids.length}`);
+    (pantalla.querySelector('.salir-practica') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(pantalla.querySelector('.lista-elementos')).not.toBeNull();
+  });
 });

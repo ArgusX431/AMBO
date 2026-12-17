@@ -17,41 +17,65 @@
     <p class="descripcion">{{ b.descripcion }} Tocá un elemento del dibujo o de la lista.</p>
 
     @if (tieneDibujo(b.id)) {
-      <button type="button" class="alternar-numeros" [attr.aria-pressed]="mostrarNumeros()" (click)="alternarNumeros()">
-        {{ mostrarNumeros() ? 'Ocultar números' : 'Mostrar números' }}
-      </button>
+      @if (practica(); as p) {
+        <section class="practica" aria-live="polite">
+          @if (terminoPractica()) {
+            <p class="puntaje">Puntaje: <strong>{{ p.aciertos }} de {{ p.orden.length }}</strong></p>
+            <div class="botones-practica">
+              <button type="button" class="otra-vez" (click)="practicar()">Otra vez</button>
+              <button type="button" class="salir-practica" (click)="salirPractica()">Salir</button>
+            </div>
+          } @else {
+            <p class="avance-practica">{{ p.indice + 1 }} de {{ p.orden.length }} · Aciertos: {{ p.aciertos }}</p>
+            <p class="pedido">Tocá: <strong>{{ nombres()[pedido() ?? ''] }}</strong></p>
+            <button type="button" class="salir-practica" (click)="salirPractica()">Salir de la práctica</button>
+          }
+          @if (p.ultima; as u) {
+            <p class="resultado" [class.acierto]="u.acierto" [class.error]="!u.acierto">
+              {{ u.acierto ? '¡Bien! Era ' + nombres()[u.pedido] + '.' : 'No: ' + nombres()[u.pedido] + ' es el que está resaltado.' }}
+            </p>
+          }
+        </section>
+      } @else {
+        <div class="botones-bandeja">
+          <button type="button" class="alternar-numeros" [attr.aria-pressed]="mostrarNumeros()" (click)="alternarNumeros()">
+            {{ mostrarNumeros() ? 'Ocultar números' : 'Mostrar números' }}
+          </button>
+          <button type="button" class="practicar" (click)="practicar()">Practicar</button>
+        </div>
+      }
     }
     @switch (b.id) {
       @case ('nebulizacion') {
-        <app-ilustracion-nebulizacion [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
-          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-nebulizacion>
+        <app-ilustracion-nebulizacion [resaltado]="resaltadoDibujo()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros() && !practica()" (elegir)="tocarDibujo($event)"></app-ilustracion-nebulizacion>
       }
       @case ('sondaje-vesical') {
-        <app-ilustracion-sondaje-vesical [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
-          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-sondaje-vesical>
+        <app-ilustracion-sondaje-vesical [resaltado]="resaltadoDibujo()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros() && !practica()" (elegir)="tocarDibujo($event)"></app-ilustracion-sondaje-vesical>
       }
       @case ('sng') {
-        <app-ilustracion-sng [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
-          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-sng>
+        <app-ilustracion-sng [resaltado]="resaltadoDibujo()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros() && !practica()" (elegir)="tocarDibujo($event)"></app-ilustracion-sng>
       }
       @case ('curaciones') {
-        <app-ilustracion-curaciones [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
-          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-curaciones>
+        <app-ilustracion-curaciones [resaltado]="resaltadoDibujo()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros() && !practica()" (elegir)="tocarDibujo($event)"></app-ilustracion-curaciones>
       }
       @case ('extraccion') {
-        <app-ilustracion-extraccion [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
-          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-extraccion>
+        <app-ilustracion-extraccion [resaltado]="resaltadoDibujo()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros() && !practica()" (elegir)="tocarDibujo($event)"></app-ilustracion-extraccion>
       }
       @case ('canalizacion') {
-        <app-ilustracion-canalizacion [resaltado]="elegido()" [nombres]="nombres()" [numeros]="numeros()"
-          [mostrarNumeros]="mostrarNumeros()" (elegir)="elegir($event)"></app-ilustracion-canalizacion>
+        <app-ilustracion-canalizacion [resaltado]="resaltadoDibujo()" [nombres]="nombres()" [numeros]="numeros()"
+          [mostrarNumeros]="mostrarNumeros() && !practica()" (elegir)="tocarDibujo($event)"></app-ilustracion-canalizacion>
       }
       @default {
         <p class="sin-dibujo">El dibujo de esta bandeja todavía no está.</p>
       }
     }
 
-    @if (elemento(); as e) {
+    @if (!practica() && elemento(); as e) {
       <section class="ficha-elemento" aria-live="polite" aria-labelledby="titulo-elemento">
         <div class="foto">
           @if (e.foto) {
@@ -78,6 +102,7 @@
       </section>
     }
 
+@if (!practica()) {
     <section class="lista-elementos" aria-labelledby="titulo-lista">
       <h2 id="titulo-lista">{{ mostrarNumeros() ? 'Referencias' : 'Elementos de la bandeja' }}</h2>
       <ul>
@@ -94,6 +119,7 @@
         }
       </ul>
     </section>
+    }
 
     @if (procedimientos().length) {
       <section class="procedimientos-bandeja">
