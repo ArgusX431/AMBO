@@ -3469,6 +3469,244 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-neutropenia-febril",
+      "modulo": "patologias",
+      "titulo": "Neutropenia febril",
+      "categoria": "Oncología y paliativos",
+      "sinonimos": [
+        "neutropenia febril",
+        "neutropenia",
+        "fiebre en paciente oncológico",
+        "inmunosupresión",
+        "aplasia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo de oncología o de cuidados paliativos según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "La fiebre en una persona con neutropenia es una urgencia: avisar enseguida, tomar los cultivos indicados y no demorar el antibiótico."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Fiebre en una persona con muy pocos neutrófilos, casi siempre después de la quimioterapia.",
+            "Sin defensas, una infección puede volverse grave en pocas horas y dar pocos signos."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Fiebre, a veces como único signo; escalofríos.",
+            "Pocos signos de infección local (casi sin pus ni enrojecimiento) por la falta de defensas.",
+            "Signos de sepsis: taquicardia, hipotensión, respiración rápida, confusión."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la temperatura sin usar la vía rectal; evitar supositorios, enemas y procedimientos invasivos innecesarios.",
+            "Tomar hemocultivos (incluido del catéter si tiene) y cultivos indicados, y administrar el antibiótico en tiempo.",
+            "Aislamiento protector según el protocolo; higiene de manos estricta.",
+            "Cuidar catéteres y mucosas (higiene bucal suave); revisar piel y sitio de catéter.",
+            "Controlar signos vitales y diuresis con frecuencia.",
+            "Educar al paciente para que consulte enseguida ante fiebre en su casa."
+          ],
+          "irA": [
+            {
+              "texto": "Hemocultivos",
+              "ruta": "/ficha/laboratorio/muestra-hemocultivos"
+            },
+            {
+              "texto": "Sepsis y shock séptico",
+              "ruta": "/ficha/patologias/pat-sepsis"
+            },
+            {
+              "texto": "Puerto implantable",
+              "ruta": "/ficha/medicacion/av-implantable"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Fiebre o temperatura baja.",
+            "Hipotensión, taquicardia o confusión.",
+            "Dolor, enrojecimiento o secreción en el sitio del catéter."
+          ]
+        }
+      ],
+      "fuente": "Instituto Nacional del Cáncer (Argentina), Manual de enfermería oncológica (2014); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-citostaticos",
+      "modulo": "patologias",
+      "titulo": "Citostáticos: manejo seguro y extravasación",
+      "categoria": "Oncología y paliativos",
+      "sinonimos": [
+        "citostáticos",
+        "quimioterapia",
+        "antineoplásicos",
+        "extravasación",
+        "medicamentos peligrosos",
+        "derrame de citostáticos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo de oncología o de cuidados paliativos según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Extravasación: detener la infusión enseguida, no retirar el catéter todavía, avisar y seguir el protocolo de extravasación de tu institución según el fármaco."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Medicamentos que destruyen células que se dividen rápido; se usan en el tratamiento del cáncer.",
+            "Son medicamentos peligrosos también para quien los manipula: requieren protección del personal y manejo seguro de los residuos.",
+            "Algunos dañan mucho los tejidos si salen de la vena (vesicantes); la extravasación es una urgencia."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Efectos adversos frecuentes: náuseas y vómitos, mucositis, caída del pelo, cansancio, baja de defensas, plaquetas y glóbulos rojos.",
+            "Extravasación: dolor, ardor, hinchazón o enrojecimiento en el sitio de la vía; el goteo se enlentece o no hay retorno venoso."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar la indicación con doble chequeo (paciente, fármaco, dosis, vía, velocidad, fecha).",
+            "Usar el equipo de protección indicado (guantes, camisolín y lo que indique el protocolo) para preparar, administrar y manipular excretas.",
+            "Comprobar el retorno venoso antes y durante la infusión; preferir accesos seguros y controlar el sitio con frecuencia.",
+            "Tener a mano el kit de extravasación y el de derrames.",
+            "Descartar los residuos como residuos peligrosos, según la normativa.",
+            "Controlar y tratar los efectos adversos indicados; educar al paciente."
+          ],
+          "irA": [
+            {
+              "texto": "Medicamentos de alto riesgo",
+              "ruta": "/ficha/medicacion/seg-alto-riesgo"
+            },
+            {
+              "texto": "Doble chequeo",
+              "ruta": "/ficha/medicacion/seg-doble-chequeo"
+            },
+            {
+              "texto": "Catéter PICC",
+              "ruta": "/ficha/medicacion/av-picc"
+            },
+            {
+              "texto": "Ondansetrón",
+              "ruta": "/ficha/vademecum/vad-ondansetron"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor, ardor o hinchazón en el sitio de la infusión.",
+            "Reacción durante la infusión: falta de aire, picazón, enrojecimiento, hipotensión.",
+            "Derrame o contacto del medicamento con la piel o los ojos (propio o del paciente)."
+          ]
+        }
+      ],
+      "fuente": "Instituto Nacional del Cáncer (Argentina), Manual de enfermería oncológica (2014); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-paliativos-sintomas",
+      "modulo": "patologias",
+      "titulo": "Cuidados paliativos: control de síntomas",
+      "categoria": "Oncología y paliativos",
+      "sinonimos": [
+        "cuidados paliativos",
+        "paliativos",
+        "control de síntomas",
+        "final de vida",
+        "dolor oncológico",
+        "disnea",
+        "agonía"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo de oncología o de cuidados paliativos según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Atención que busca la mejor calidad de vida posible para la persona con una enfermedad que amenaza la vida, y para su familia.",
+            "No es solo para el final: puede empezar desde el diagnóstico, junto con otros tratamientos.",
+            "Cuida lo físico, lo emocional, lo social y lo espiritual."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Síntomas frecuentes: dolor, falta de aire, náuseas y vómitos, constipación, cansancio, falta de apetito, insomnio, ansiedad, confusión.",
+            "En los últimos días: más somnolencia, menos ingesta, cambios en la respiración y en la piel."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Valorar cada síntoma con escala y en cada turno; preguntar qué es lo que más le molesta.",
+            "Administrar la medicación indicada (también la de rescate) en horario y reevaluar el efecto.",
+            "Prevenir la constipación si recibe opioides, según indicación.",
+            "Cuidado de la boca, la piel y el confort; cambios de posición según tolerancia.",
+            "Escuchar, informar con honestidad y acompañar a la familia; respetar las decisiones de la persona.",
+            "En la agonía: priorizar el confort, retirar lo que no suma y facilitar la presencia de la familia."
+          ],
+          "irA": [
+            {
+              "texto": "Escala del dolor (EVA)",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Morfina",
+              "ruta": "/ficha/vademecum/vad-morfina"
+            },
+            {
+              "texto": "Ondansetrón",
+              "ruta": "/ficha/vademecum/vad-ondansetron"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Síntoma que no se controla con lo indicado.",
+            "Somnolencia excesiva o respiración lenta con opioides.",
+            "Confusión o agitación nuevas.",
+            "Sufrimiento de la familia que necesita más apoyo."
+          ]
+        }
+      ],
+      "fuente": "Instituto Nacional del Cáncer (Argentina), Manual de enfermería oncológica (2014); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
