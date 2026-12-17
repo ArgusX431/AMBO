@@ -1064,3 +1064,24 @@ describe('Patologías: clínica médica parte 2 (AMBO-184)', () => {
     }
   });
 });
+
+describe('Patologías: infectología (AMBO-185)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-dengue', 'pat-tbc', 'pat-vih', 'pat-sifilis', 'pat-chagas', 'pat-hepatitis', 'pat-influenza', 'pat-covid'];
+  const infecto = () => fichas.filter((x) => ids.includes(x.id));
+
+  it('trae dengue, TBC, VIH, sífilis, Chagas, hepatitis, influenza y COVID-19 en Infectología', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Infectología');
+  });
+
+  it('cada una tiene las cuatro secciones y recuerda la notificación obligatoria', () => {
+    for (const f of infecto()) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+      expect(JSON.stringify(f), f.id).toContain('notificación obligatoria');
+    }
+  });
+
+  it('dice qué precauciones o aislamiento lleva cada una', () => {
+    for (const f of infecto()) expect(JSON.stringify(f), f.id).toMatch(/precauciones|aislamiento|mosquitero/i);
+  });
+});
