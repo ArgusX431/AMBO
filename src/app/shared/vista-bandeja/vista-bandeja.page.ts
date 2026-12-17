@@ -38,6 +38,8 @@ export class VistaBandejaPage implements OnInit {
 
   /** Llega desde la ruta. */
   readonly id = input.required<string>();
+  /** Elemento que se abre al entrar (?ver=), por ejemplo desde Tipos de apósito (AMBO-164). */
+  readonly ver = input<string | undefined>(undefined);
 
   protected readonly bandeja = signal<Bandeja | undefined>(undefined);
   protected readonly cargando = signal(true);
@@ -73,6 +75,8 @@ export class VistaBandejaPage implements OnInit {
     this.bandejas.obtenerBandeja(this.id()).subscribe({
       next: (b) => {
         this.bandeja.set(b);
+        const ver = this.ver();
+        if (ver && b?.elementos.some((e) => e.id === ver)) this.elegido.set(ver);
         this.cargando.set(false);
       },
       error: () => this.cargando.set(false),

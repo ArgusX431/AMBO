@@ -24,6 +24,7 @@ export const routes: Routes = [
   { path: 'patologias', loadComponent: () => import('./bloques/patologias/patologias.page').then((m) => m.PatologiasPage) },
   { path: 'cuidados', loadComponent: () => import('./bloques/cuidados/cuidados.page').then((m) => m.CuidadosPage) },
   { path: 'cuidados/estadios-lpp', loadComponent: () => import('./bloques/cuidados/estadios-lpp/estadios-lpp.page').then((m) => m.EstadiosLppPage) },
+  { path: 'cuidados/apositos', loadComponent: () => import('./bloques/cuidados/apositos/apositos.page').then((m) => m.ApositosPage) },
   { path: 'cuidados/ostomias', loadComponent: () => import('./bloques/cuidados/ostomias/ostomias.page').then((m) => m.OstomiasPage) },
   { path: 'emergencias', loadComponent: () => import('./bloques/emergencias/emergencias.page').then((m) => m.EmergenciasPage) },
   { path: 'bioseguridad', loadComponent: () => import('./bloques/bioseguridad/bioseguridad.page').then((m) => m.BioseguridadPage) },

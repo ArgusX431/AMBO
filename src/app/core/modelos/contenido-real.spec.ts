@@ -23,7 +23,9 @@ import bandejas from '../../../assets/bandejas/bandejas.json';
 import { PaqueteBandejas } from './bandeja.model';
 import { PaqueteTablas } from './tabla.model';
 import estadiosLpp from '../../../assets/heridas/estadios-lpp.json';
+import apositos from '../../../assets/heridas/apositos.json';
 import { PaqueteEstadiosLpp } from './estadio-lpp.model';
+import { PaqueteApositos } from './aposito.model';
 
 /**
  * Revisa los JSON de contenido reales (no datos de prueba).
@@ -553,7 +555,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, estadiosLpp, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -903,5 +905,31 @@ describe('Ostomías y traqueostomía: contenido (AMBO-159)', () => {
     const tqt = fichas.find((f) => f.id === 'ost-traqueostomia')!;
     expect(tqt.avisos.some((a) => a.nivel === 'critico')).toBe(true);
     expect(JSON.stringify(tqt)).toContain('cánula de repuesto');
+  });
+});
+
+describe('Tipos de apósito (AMBO-164)', () => {
+  const d = apositos as unknown as PaqueteApositos;
+  const curaciones = (bandejas as unknown as { bandejas: { id: string; elementos: { id: string }[] }[] }).bandejas.find((b) => b.id === d.bandeja);
+
+  it('cada apósito tiene id único, para qué sirve y qué tener en cuenta', () => {
+    expect(d.apositos.length).toBeGreaterThanOrEqual(6);
+    expect(new Set(d.apositos.map((a) => a.id)).size).toBe(d.apositos.length);
+    for (const a of d.apositos) {
+      expect(a.sirvePara.length).toBeGreaterThan(0);
+      expect(a.cuidado.length).toBeGreaterThan(0);
+    }
+  });
+
+  it('enlaza a un elemento que existe en la bandeja de curaciones', () => {
+    expect(d.bandeja).toBe('curaciones');
+    expect(curaciones?.elementos.map((e) => e.id)).toContain(d.elementoBandeja);
+  });
+
+  it('cita la fuente, el autor es el equipo, queda sin revisar y no trae marcas', () => {
+    expect(d.fuente).toContain('WUWHS');
+    expect(d.autor).toBe('Equipo Ambo');
+    expect(d.revisor).toBeNull();
+    expect(JSON.stringify(d)).not.toMatch(/®|™/);
   });
 });

@@ -1,0 +1,127 @@
+{
+  "titulo": "Tipos de apósito",
+  "descripcion": "Para qué sirve cada familia de apósitos y en qué heridas se usa más. Los nombres comerciales cambian: acá van por tipo.",
+  "comoElegir": [
+    "Primero se valora la herida: tejido del lecho, cantidad de exudado, profundidad, signos de infección y estado de la piel de alrededor.",
+    "Lecho seco: buscar un apósito que aporte o conserve la humedad.",
+    "Mucho exudado: buscar uno que absorba y proteja la piel de alrededor de la maceración.",
+    "Herida profunda o con cavidad: rellenar el espacio sin apretar, y cubrir con un apósito secundario.",
+    "Al cambiarlo, revisar si sigue siendo el adecuado: la herida cambia y el apósito también."
+  ],
+  "apositos": [
+    {
+      "id": "gasa",
+      "nombre": "Gasa",
+      "otrosNombres": ["apósito de gasa", "apósito tradicional", "apósito pasivo"],
+      "resumen": "Cubre y absorbe, pero no mantiene la humedad: al secarse se pega al lecho.",
+      "sirvePara": [
+        "Heridas quirúrgicas limpias y cerradas.",
+        "Como apósito secundario, encima de otro que va en contacto con la herida."
+      ],
+      "cuidado": [
+        "Al retirarla seca puede arrancar tejido nuevo y doler: humedecerla con solución fisiológica antes.",
+        "Necesita cambios más seguidos que los apósitos de cura húmeda."
+      ]
+    },
+    {
+      "id": "film",
+      "nombre": "Film transparente",
+      "otrosNombres": ["film de poliuretano", "apósito transparente", "película adhesiva"],
+      "resumen": "Lámina fina y adhesiva que deja ver la piel y la protege del roce y del agua, sin absorber.",
+      "sirvePara": [
+        "Proteger piel intacta en zonas de roce o de riesgo de lesión por presión.",
+        "Lesiones superficiales sin exudado.",
+        "Cubrir y fijar sitios de inserción de catéteres."
+      ],
+      "cuidado": [
+        "No sirve si la herida drena: el líquido queda debajo y macera la piel.",
+        "Retirarlo estirándolo en paralelo a la piel, no tirando hacia arriba."
+      ]
+    },
+    {
+      "id": "hidrocoloide",
+      "nombre": "Hidrocoloide",
+      "otrosNombres": ["placa hidrocoloide", "apósito hidrocoloide"],
+      "resumen": "Con el exudado forma un gel que mantiene el lecho húmedo y ayuda a ablandar el tejido muerto.",
+      "sirvePara": [
+        "Heridas superficiales con exudado escaso a moderado.",
+        "Lesiones por presión de estadio 2 sin infección."
+      ],
+      "cuidado": [
+        "No usarlo si hay signos de infección o mucho exudado.",
+        "Al retirarlo, el gel puede verse amarillento y tener olor: no confundirlo con pus; limpiar y valorar el lecho.",
+        "Puede dañar la piel frágil al despegarlo."
+      ]
+    },
+    {
+      "id": "espuma",
+      "nombre": "Espuma",
+      "otrosNombres": ["foam", "espuma de poliuretano", "apósito hidrocelular"],
+      "resumen": "Absorbe bastante exudado, mantiene la humedad y amortigua la presión.",
+      "sirvePara": [
+        "Heridas con exudado moderado a abundante.",
+        "Lesiones sobre prominencias óseas, por el acolchado.",
+        "Como protección preventiva en zonas de apoyo, según el protocolo."
+      ],
+      "cuidado": [
+        "En heridas secas no aporta: puede resecar el lecho.",
+        "Las que tienen borde adhesivo no necesitan tela; las que no, sí."
+      ]
+    },
+    {
+      "id": "alginato",
+      "nombre": "Alginato",
+      "otrosNombres": ["alginato de calcio", "apósito de algas"],
+      "resumen": "Fibra que se transforma en gel al absorber; retiene mucho exudado y ayuda a frenar sangrados leves.",
+      "sirvePara": [
+        "Heridas con exudado abundante.",
+        "Cavidades y tunelizaciones, para rellenar el espacio.",
+        "Heridas con sangrado leve."
+      ],
+      "cuidado": [
+        "Necesita un apósito secundario encima.",
+        "No usarlo en heridas secas o con costra: se pega y reseca."
+      ]
+    },
+    {
+      "id": "hidrogel",
+      "nombre": "Hidrogel",
+      "otrosNombres": ["gel hidratante", "gel de cura húmeda"],
+      "resumen": "Aporta agua al lecho; hidrata y ayuda a ablandar el tejido muerto seco.",
+      "sirvePara": [
+        "Heridas secas o con poco exudado.",
+        "Lechos con esfacelo o necrosis seca, para el desbridamiento que haga el propio cuerpo, si el equipo lo indica."
+      ],
+      "cuidado": [
+        "Necesita un apósito secundario.",
+        "En heridas con mucho exudado macera la piel de alrededor: protegerla."
+      ]
+    },
+    {
+      "id": "antimicrobiano",
+      "nombre": "Apósito antimicrobiano",
+      "otrosNombres": ["apósito con plata", "apósito de plata", "apósito con antiséptico"],
+      "resumen": "Lleva una sustancia que baja la carga de microorganismos en el lecho (por ejemplo, plata).",
+      "sirvePara": [
+        "Heridas con signos de infección local o mucha colonización, cuando el equipo lo indica."
+      ],
+      "cuidado": [
+        "No es de uso rutinario: se usa por un tiempo y se revalora.",
+        "No reemplaza el tratamiento de una infección que se extiende: avisar al médico."
+      ]
+    }
+  ],
+  "bandeja": "curaciones",
+  "elementoBandeja": "aposito",
+  "avisos": [
+    {
+      "nivel": "info",
+      "texto": "Orientativo. El apósito lo define la valoración de la herida y el protocolo o el equipo de heridas de tu institución."
+    }
+  ],
+  "fuente": "World Union of Wound Healing Societies (WUWHS), Principios de las mejores prácticas: Exudado de las heridas y la utilidad de los apósitos. Documento de consenso, 2007; EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP)",
+  "autor": "Equipo Ambo",
+  "revisor": null,
+  "fecha": "2026-12-17",
+  "version": 1
+}

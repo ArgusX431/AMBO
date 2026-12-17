@@ -32,5 +32,6 @@ describe('CuidadosPage', () => {
     const fixture = TestBed.createComponent(CuidadosPage);
     fixture.detectChanges();
     expect((fixture.nativeElement.querySelector('#item-ostomias') as HTMLElement).textContent).toContain('Ostomías');
+    expect((fixture.nativeElement.querySelector('#item-apositos') as HTMLElement).textContent).toContain('apósito');
   });
 });

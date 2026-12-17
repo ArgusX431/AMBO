@@ -66,6 +66,28 @@ describe('VistaBandejaPage', () => {
     expect(fixture.nativeElement.querySelector('.ficha-elemento')).toBeNull();
   });
 
+  it('con ?ver= abre la ficha de ese elemento (AMBO-164)', () => {
+    const fixture = TestBed.createComponent(VistaBandejaPage);
+    fixture.componentRef.setInput('id', 'curaciones');
+    fixture.componentRef.setInput('ver', 'aposito');
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(checklists);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.ficha-elemento h2')?.textContent).toContain('Apósito');
+  });
+
+  it('con ?ver= de un elemento que no existe no abre nada', () => {
+    const fixture = TestBed.createComponent(VistaBandejaPage);
+    fixture.componentRef.setInput('id', 'curaciones');
+    fixture.componentRef.setInput('ver', 'otro');
+    fixture.detectChanges();
+    servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(checklists);
+    fixture.detectChanges();
+    expect(fixture.nativeElement.querySelector('.ficha-elemento')).toBeNull();
+  });
+
   it('avisa si la bandeja no existe', () => {
     expect(abrir('otra').nativeElement.textContent).toContain('No se encontró la bandeja.');
   });
