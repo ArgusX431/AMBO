@@ -3,7 +3,7 @@ import { TestBed } from '@angular/core/testing';
 import { provideHttpClient } from '@angular/common/http';
 import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { provideRouter } from '@angular/router';
-import { VistaBandejaPage } from './vista-bandeja.page';
+import { BANDEJAS_DIBUJADAS, VistaBandejaPage } from './vista-bandeja.page';
 import bandejas from '../../../assets/bandejas/bandejas.json';
 
 describe('VistaBandejaPage', () => {
@@ -107,5 +107,17 @@ describe('VistaBandejaPage', () => {
     expect(pantalla.querySelector('app-ilustracion-extraccion')).not.toBeNull();
     expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
     expect(pantalla.querySelectorAll('.numero').length).toBe(13);
+  });
+
+  it('la bandeja de canalización tiene su dibujo con números (AMBO-341)', () => {
+    const pantalla = abrir('canalizacion').nativeElement as HTMLElement;
+    expect(pantalla.querySelector('app-ilustracion-canalizacion')).not.toBeNull();
+    expect(pantalla.querySelector('.sin-dibujo')).toBeNull();
+    expect(pantalla.querySelectorAll('.numero').length).toBe(13);
+  });
+
+  it('las 6 bandejas ya tienen su dibujo (AMBO-341)', () => {
+    expect([...BANDEJAS_DIBUJADAS].sort()).toEqual(bandejas.bandejas.map((b) => b.id).sort());
+    expect(bandejas.bandejas.every((b) => b.disponible)).toBe(true);
   });
 });

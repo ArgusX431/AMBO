@@ -813,14 +813,183 @@
     {
       "id": "canalizacion",
       "titulo": "Bandeja de canalización periférica",
-      "disponible": false,
-      "descripcion": "Próximamente.",
-      "elementos": [],
-      "notas": [],
-      "fuente": "",
-      "autor": "",
+      "disponible": true,
+      "descripcion": "Lo necesario para colocar un catéter venoso periférico.",
+      "elementos": [
+        {
+          "id": "bandeja",
+          "nombre": "Bandeja o riñonera",
+          "otrosNombres": [
+            "riñonera",
+            "chata de procedimientos"
+          ],
+          "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
+          "calibres": "",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "guantes",
+          "nombre": "Guantes de procedimiento",
+          "otrosNombres": [
+            "guantes descartables",
+            "guantes de examen"
+          ],
+          "funcion": "Protección durante la punción. Después de desinfectar la piel, no se vuelve a tocar el sitio.",
+          "calibres": "Talles S, M y L.",
+          "guardado": "Junto a la entrada de la habitación o en el carro.",
+          "foto": null
+        },
+        {
+          "id": "torniquete",
+          "nombre": "Torniquete",
+          "otrosNombres": [
+            "lazo",
+            "ligadura",
+            "compresor"
+          ],
+          "funcion": "Se ajusta por encima del sitio para que la vena se llene. Se suelta en cuanto refluye sangre en el catéter.",
+          "calibres": "Elástico con traba o de goma; idealmente de un solo uso o que se pueda limpiar entre pacientes.",
+          "guardado": "Carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "antiseptico",
+          "nombre": "Antiséptico para la piel",
+          "otrosNombres": [
+            "clorhexidina alcohólica",
+            "alcohol al 70 %",
+            "iodopovidona"
+          ],
+          "funcion": "Para desinfectar la piel antes de punzar. Se deja secar por completo antes de colocar el catéter.",
+          "calibres": "El producto lo define el protocolo; la clorhexidina alcohólica es la opción más recomendada si no hay contraindicación.",
+          "guardado": "Office de enfermería o depósito de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "cateteres",
+          "nombre": "Catéteres periféricos",
+          "otrosNombres": [
+            "abbocath (marca usada como nombre)",
+            "angiocath",
+            "teflón",
+            "vía periférica"
+          ],
+          "funcion": "Cánula plástica que queda en la vena, montada sobre una aguja que se retira. El color del cono indica el calibre: cuanto más grande el número G, más fino.",
+          "calibres": "14 G naranja, 16 G gris, 18 G verde, 20 G rosa, 22 G azul, 24 G amarillo (colores habituales según la norma ISO). Se elige el más fino que sirva para la indicación.",
+          "guardado": "Depósito de insumos descartables, por calibre.",
+          "foto": null
+        },
+        {
+          "id": "llave",
+          "nombre": "Llave de tres vías",
+          "otrosNombres": [
+            "llave de 3 vías",
+            "robinete"
+          ],
+          "funcion": "Permite conectar más de una línea y elegir por dónde pasa el líquido girando la manija.",
+          "calibres": "Con o sin prolongador incorporado.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "prolongador",
+          "nombre": "Prolongador",
+          "otrosNombres": [
+            "alargue",
+            "extensión",
+            "tubuladura corta"
+          ],
+          "funcion": "Tubo corto entre el catéter y la llave o el conector; evita mover el catéter al conectar y desconectar.",
+          "calibres": "Distintos largos, con o sin clamp.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "conector",
+          "nombre": "Conector o tapón",
+          "otrosNombres": [
+            "tapón",
+            "obturador",
+            "conector libre de agujas"
+          ],
+          "funcion": "Cierra la vía cuando no se usa. Se desinfecta antes de cada acceso.",
+          "calibres": "Tapón común o conector libre de agujas, según el servicio.",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "jeringa",
+          "nombre": "Jeringa con solución fisiológica",
+          "otrosNombres": [
+            "jeringa de lavado",
+            "flush",
+            "jeringa prellenada"
+          ],
+          "funcion": "Para comprobar que el catéter quedó permeable y lavarlo antes y después de cada uso.",
+          "calibres": "De 10 mL, cargada o prellenada.",
+          "guardado": "Depósito de insumos o de farmacia.",
+          "foto": null
+        },
+        {
+          "id": "aposito",
+          "nombre": "Apósito transparente",
+          "otrosNombres": [
+            "Tegaderm (marca usada como nombre)",
+            "apósito semipermeable",
+            "film"
+          ],
+          "funcion": "Cubre y fija el sitio de inserción y deja verlo sin levantarlo, para controlar flebitis o infiltración.",
+          "calibres": "Con ventana o escotadura para la vía; anotar la fecha de colocación.",
+          "guardado": "Depósito de insumos estériles.",
+          "foto": null
+        },
+        {
+          "id": "gasas",
+          "nombre": "Gasas",
+          "otrosNombres": [
+            "gasas descartables"
+          ],
+          "funcion": "Para comprimir si sangra y secar la zona.",
+          "calibres": "",
+          "guardado": "Depósito de insumos descartables.",
+          "foto": null
+        },
+        {
+          "id": "fijacion",
+          "nombre": "Tela adhesiva",
+          "otrosNombres": [
+            "cinta adhesiva",
+            "cinta hipoalergénica"
+          ],
+          "funcion": "Para fijar el prolongador y evitar tirones, sin tapar el sitio de inserción.",
+          "calibres": "Distintos anchos; preferir la hipoalergénica.",
+          "guardado": "Office de enfermería o carro de procedimientos.",
+          "foto": null
+        },
+        {
+          "id": "descartador",
+          "nombre": "Descartador de cortopunzantes",
+          "otrosNombres": [
+            "descartador",
+            "caja de cortopunzantes",
+            "guardián"
+          ],
+          "funcion": "Para descartar enseguida la aguja del catéter, sin recapucharla.",
+          "calibres": "Distintos tamaños.",
+          "guardado": "En el carro o al alcance de la mano durante el procedimiento.",
+          "foto": null
+        }
+      ],
+      "notas": [
+        "Cada servicio arma la bandeja a su manera: esta es una versión típica para revisar.",
+        "Rotular el apósito con la fecha y el calibre, y valorar el sitio en cada turno.",
+        "Si no se logra en dos intentos, pedir ayuda a alguien con más experiencia."
+      ],
+      "fuente": "Gorski LA y col., Infusion Therapy Standards of Practice, 9.ª ed., Infusion Nurses Society (2024); CDC/HICPAC, Guidelines for the Prevention of Intravascular Catheter-Related Infections (2011, actualizada 2017); ISO 10555-5, catéteres periféricos con aguja interna (código de colores).",
+      "autor": "Equipo Ambo",
       "revisor": null,
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-17",
       "version": 1
     }
   ]
