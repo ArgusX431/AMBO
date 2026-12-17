@@ -1182,3 +1182,22 @@ describe('Patologías: salud mental (AMBO-190)', () => {
     }
   });
 });
+
+describe('Patologías: oncología y paliativos (AMBO-191)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-neutropenia-febril', 'pat-citostaticos', 'pat-paliativos-sintomas'];
+
+  it('trae neutropenia febril, citostáticos y control de síntomas en Oncología y paliativos', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Oncología y paliativos');
+  });
+
+  it('neutropenia febril y citostáticos (extravasación) tienen aviso crítico', () => {
+    for (const id of ['pat-neutropenia-febril', 'pat-citostaticos']) {
+      expect(fichas.find((f) => f.id === id)!.avisos.some((a) => a.nivel === 'critico'), id).toBe(true);
+    }
+  });
+
+  it('ahora los 8 servicios tienen fichas', () => {
+    for (const s of SERVICIOS_PATOLOGIAS) expect(fichas.some((f) => f.categoria === s), s).toBe(true);
+  });
+});
