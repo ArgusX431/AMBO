@@ -2390,6 +2390,316 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-preeclampsia",
+      "modulo": "patologias",
+      "titulo": "Preeclampsia y eclampsia",
+      "categoria": "Obstetricia",
+      "sinonimos": [
+        "preeclampsia",
+        "eclampsia",
+        "hipertensión en el embarazo",
+        "trastornos hipertensivos del embarazo",
+        "THE",
+        "toxemia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y obstétrico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Eclampsia (convulsión en una gestante o puérpera con hipertensión): proteger, de costado, pedir ayuda, oxígeno y seguir el protocolo de emergencia obstétrica. No dejarla sola."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Preeclampsia: hipertensión que aparece después de las 20 semanas de embarazo con daño de algún órgano (proteínas en orina, riñón, hígado, plaquetas, cerebro o placenta). También puede aparecer en el puerperio.",
+            "Eclampsia: convulsiones en una persona con preeclampsia.",
+            "Es una de las principales causas de muerte materna, y se puede prevenir y tratar a tiempo."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Presión alta en controles repetidos; a veces sin síntomas.",
+            "Signos de gravedad: dolor de cabeza intenso, visión borrosa o lucecitas, dolor en la boca del estómago o debajo de las costillas derechas, náuseas, falta de aire, hinchazón brusca de cara y manos.",
+            "Eclampsia: convulsión, a veces precedida por los síntomas anteriores."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Tomar la presión con la técnica correcta y repetirla según indicación; registrar.",
+            "Preguntar por los síntomas de gravedad en cada control.",
+            "Control de diuresis y balance; proteinuria indicada.",
+            "Si se indica sulfato de magnesio: bomba de infusión, controlar reflejos, frecuencia respiratoria, diuresis y conciencia; tener a mano el antídoto indicado por el protocolo.",
+            "Ambiente tranquilo, con poca luz y ruido; barandas y medidas contra caídas.",
+            "Controlar los latidos fetales y avisar cambios."
+          ],
+          "irA": [
+            {
+              "texto": "Sulfato de magnesio",
+              "ruta": "/ficha/medicacion/elec-sulfato-magnesio"
+            },
+            {
+              "texto": "Gluconato de calcio",
+              "ruta": "/ficha/medicacion/elec-gluconato-calcio"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Presión muy alta o síntomas de gravedad.",
+            "Convulsión.",
+            "Reflejos ausentes, respiración lenta o diuresis escasa con el sulfato de magnesio.",
+            "Cambios en los latidos fetales o sangrado vaginal."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Dirección Nacional de Maternidad e Infancia, Guía para el diagnóstico y tratamiento de la hipertensión en el embarazo (2010); Organización Panamericana de la Salud, Recomendaciones para la atención de las principales emergencias obstétricas (2024); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-hellp",
+      "modulo": "patologias",
+      "titulo": "Síndrome HELLP",
+      "categoria": "Obstetricia",
+      "sinonimos": [
+        "HELLP",
+        "hemólisis",
+        "enzimas hepáticas elevadas",
+        "plaquetopenia",
+        "plaquetas bajas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y obstétrico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "El HELLP puede empeorar en horas: ante dolor en la boca del estómago o debajo de las costillas derechas en una gestante, avisar enseguida aunque la presión no esté muy alta."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Complicación grave de los trastornos hipertensivos del embarazo: destrucción de glóbulos rojos (hemólisis), enzimas del hígado altas y plaquetas bajas.",
+            "Puede aparecer en el embarazo o después del parto, y no siempre con presión muy alta."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Dolor en la boca del estómago o debajo de las costillas derechas, náuseas, vómitos, malestar general.",
+            "Puede haber hipertensión, cefalea o alteraciones visuales.",
+            "Sangrados, hematomas, orina oscura.",
+            "El diagnóstico se confirma con el laboratorio."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar presión, signos vitales y síntomas; avisar cambios.",
+            "Tomar las muestras de laboratorio indicadas y avisar los resultados críticos.",
+            "Vigilar sangrados (encías, sitios de punción, orina) y la diuresis.",
+            "Preparar para una posible transfusión y para la finalización del embarazo según indique el equipo.",
+            "Cuidados del sulfato de magnesio si está indicado."
+          ],
+          "irA": [
+            {
+              "texto": "Componentes sanguíneos",
+              "ruta": "/ficha/medicacion/hem-componentes"
+            },
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            },
+            {
+              "texto": "Sulfato de magnesio",
+              "ruta": "/ficha/medicacion/elec-sulfato-magnesio"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor abdominal que aumenta, sangrado o hipotensión.",
+            "Convulsión o alteración de la conciencia.",
+            "Diuresis que cae."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Dirección Nacional de Maternidad e Infancia, Guía para el diagnóstico y tratamiento de la hipertensión en el embarazo (2010); Organización Panamericana de la Salud, Recomendaciones para la atención de las principales emergencias obstétricas (2024); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-hpp",
+      "modulo": "patologias",
+      "titulo": "Hemorragia posparto (HPP)",
+      "categoria": "Obstetricia",
+      "sinonimos": [
+        "hemorragia posparto",
+        "HPP",
+        "atonía uterina",
+        "sangrado posparto",
+        "4 T"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y obstétrico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "La hemorragia posparto es una emergencia: pedir ayuda, activar el protocolo de tu institución y no esperar a que caiga la presión para actuar."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Sangrado excesivo después del parto o la cesárea, con signos de pérdida de sangre.",
+            "Las causas se recuerdan como las \"4 T\": tono (útero que no se contrae, la más frecuente), trauma (desgarros), tejido (restos de placenta) y trombina (problemas de coagulación).",
+            "Es una de las principales causas de muerte materna y en gran parte se puede prevenir."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Sangrado vaginal abundante o que no cede; útero blando y por encima del ombligo en la atonía.",
+            "Signos de pérdida de sangre: taquicardia, palidez, sudor frío, mareo, ansiedad o confusión; la presión puede caer tarde.",
+            "Puede ser oculto (hematoma) y mostrarse solo con dolor y signos de shock."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Prevención: manejo activo del alumbramiento según protocolo y control del tono uterino y el sangrado en el puerperio inmediato.",
+            "Ante HPP: pedir ayuda, masaje uterino, vaciar la vejiga (sonda si se indica).",
+            "Dos accesos venosos de buen calibre, muestras indicadas (grupo y factor, hemograma, coagulación) y líquidos y uterotónicos indicados.",
+            "Cuantificar el sangrado (pesar apósitos y compresas) y registrar.",
+            "Controlar signos vitales, conciencia, diuresis y temperatura; abrigar.",
+            "Preparar la transfusión indicada."
+          ],
+          "irA": [
+            {
+              "texto": "Calibres de catéteres",
+              "ruta": "/tabla/calibres-cateteres"
+            },
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            },
+            {
+              "texto": "Sondaje vesical (paso a paso)",
+              "ruta": "/checklist/proc-sondaje-vesical"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Sangrado que no cede o útero que no se contrae.",
+            "Taquicardia, hipotensión, palidez o confusión.",
+            "Diuresis que cae."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Dirección Nacional de Maternidad e Infancia, Guía para la prevención, diagnóstico y tratamiento de la hemorragia posparto (2008); Organización Panamericana de la Salud, Recomendaciones para la atención de las principales emergencias obstétricas (2024); Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-dbt-gestacional",
+      "modulo": "patologias",
+      "titulo": "Diabetes gestacional",
+      "categoria": "Obstetricia",
+      "sinonimos": [
+        "diabetes gestacional",
+        "DMG",
+        "diabetes en el embarazo",
+        "glucemia en el embarazo",
+        "PTOG"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el equipo médico y obstétrico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Aumento de la glucosa en sangre que se diagnostica por primera vez durante el embarazo.",
+            "Se busca con análisis de sangre en el control prenatal, en los momentos que indica el protocolo nacional.",
+            "Si no se controla, aumenta el riesgo de bebé grande, parto complicado, hipoglucemia del recién nacido y diabetes tipo 2 en el futuro."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "En general no da síntomas: por eso se busca con análisis.",
+            "A veces sed, orinar mucho o infecciones urinarias a repetición."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Enseñar el automonitoreo de glucemia y el registro, según la indicación.",
+            "Acompañar el plan de alimentación y la actividad física indicados.",
+            "Si se indica insulina, enseñar la técnica y los signos de hipoglucemia.",
+            "Coordinar los controles del bebé después del nacimiento (glucemia neonatal) y la reevaluación de la madre después del parto."
+          ],
+          "irA": [
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Técnica de insulina",
+              "ruta": "/ficha/medicacion/ins-tecnica"
+            },
+            {
+              "texto": "Hipoglucemia neonatal",
+              "ruta": "/ficha/patologias/pat-hipoglucemia-neonatal"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Glucemias fuera de los objetivos indicados.",
+            "Hipoglucemia con insulina.",
+            "Disminución de los movimientos fetales."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Diagnóstico de diabetes gestacional. Puntos de corte. Protocolo nacional basado en evidencia; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
