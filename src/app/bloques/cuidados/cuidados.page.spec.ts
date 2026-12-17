@@ -46,4 +46,10 @@ describe('CuidadosPage', () => {
     fixture.detectChanges();
     expect((fixture.nativeElement.querySelector('#item-cuidados-sistema') as HTMLElement).textContent).toContain('Cuidados por sistema');
   });
+
+  it('tiene el acceso a dietas (AMBO-199)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-dietas') as HTMLElement).textContent).toContain('Dietas');
+  });
 });

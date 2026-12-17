@@ -14,6 +14,8 @@ import ostomias from '../../../assets/contenido/ostomias.json';
 import heridas from '../../../assets/contenido/heridas.json';
 import patologias from '../../../assets/contenido/patologias.json';
 import cuidadosSistema from '../../../assets/contenido/cuidados-sistema.json';
+import dietas from '../../../assets/contenido/dietas.json';
+import { GRUPOS_DIETAS } from './dietas';
 import { SISTEMAS_CUIDADOS } from './cuidados-sistema';
 import { SERVICIOS_PATOLOGIAS } from './patologias';
 import escalas from '../../../assets/escalas/escalas.json';
@@ -49,6 +51,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   heridas: heridas as unknown as PaqueteContenido,
   patologias: patologias as unknown as PaqueteContenido,
   'cuidados-sistema': cuidadosSistema as unknown as PaqueteContenido,
+  dietas: dietas as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -582,7 +585,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1226,5 +1229,12 @@ describe('Cuidados por sistema: contenido (AMBO-197)', () => {
       expect(f.cuerpo[f.cuerpo.length - 1].titulo, f.id).toBe('Avisar si aparece');
       expect(f.cuerpo.some((s) => (s.irA ?? []).length > 0), f.id).toBe(true);
     }
+  });
+});
+
+describe('Dietas (AMBO-199)', () => {
+  it('cada ficha está en uno de los 3 grupos del filtro', () => {
+    const fichas = (dietas as unknown as PaqueteContenido).fichas;
+    expect(fichas.filter((f) => !GRUPOS_DIETAS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });

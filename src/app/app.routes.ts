@@ -1,4 +1,5 @@
 import type { Routes } from '@angular/router';
+import { GRUPOS_DIETAS } from './core/modelos/dietas';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -25,6 +26,17 @@ export const routes: Routes = [
   { path: 'cuidados', loadComponent: () => import('./bloques/cuidados/cuidados.page').then((m) => m.CuidadosPage) },
   { path: 'cuidados/estadios-lpp', loadComponent: () => import('./bloques/cuidados/estadios-lpp/estadios-lpp.page').then((m) => m.EstadiosLppPage) },
   { path: 'cuidados/sistemas', loadComponent: () => import('./bloques/cuidados/sistemas/cuidados-sistema.page').then((m) => m.CuidadosSistemaPage) },
+  {
+    path: 'cuidados/dietas',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Dietas',
+      paquete: 'dietas',
+      volverA: '/cuidados',
+      categorias: GRUPOS_DIETAS,
+      aviso: 'Qué incluye cada dieta y qué cuidar. La dieta la indica el médico o el equipo de nutrición de tu institución.',
+    },
+  },
   { path: 'cuidados/heridas', loadComponent: () => import('./bloques/cuidados/heridas/heridas.page').then((m) => m.HeridasPage) },
   { path: 'cuidados/apositos', loadComponent: () => import('./bloques/cuidados/apositos/apositos.page').then((m) => m.ApositosPage) },
   { path: 'cuidados/ostomias', loadComponent: () => import('./bloques/cuidados/ostomias/ostomias.page').then((m) => m.OstomiasPage) },
