@@ -1142,3 +1142,25 @@ describe('Patologías: obstetricia (AMBO-188)', () => {
     }
   });
 });
+
+describe('Patologías: cirugía y trauma (AMBO-189)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-abdomen-agudo', 'pat-posoperatorio', 'pat-fx-cadera', 'pat-politrauma', 'pat-tec', 'pat-quemados'];
+
+  it('trae abdomen agudo, posoperatorio, fractura de cadera, politrauma, TEC y quemados en Cirugía y trauma', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Cirugía y trauma');
+  });
+
+  it('cada una tiene las cuatro secciones', () => {
+    for (const f of fichas.filter((x) => ids.includes(x.id))) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+    }
+  });
+
+  it('politrauma y TEC tienen aviso crítico y el politrauma sigue el ABCDE', () => {
+    for (const id of ['pat-politrauma', 'pat-tec']) {
+      expect(fichas.find((f) => f.id === id)!.avisos.some((a) => a.nivel === 'critico'), id).toBe(true);
+    }
+    expect(JSON.stringify(fichas.find((f) => f.id === 'pat-politrauma'))).toContain('ABCDE');
+  });
+});
