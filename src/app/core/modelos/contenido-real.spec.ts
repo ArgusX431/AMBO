@@ -1042,3 +1042,25 @@ describe('Patologías: clínica médica parte 1 (AMBO-183)', () => {
     expect(fichas.find((f) => f.id === 'pat-sca')!.avisos.some((a) => a.nivel === 'critico')).toBe(true);
   });
 });
+
+describe('Patologías: clínica médica parte 2 (AMBO-184)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const ids = ['pat-acv', 'pat-tvp-tep', 'pat-ir', 'pat-cirrosis', 'pat-hda', 'pat-sepsis', 'pat-pie-diabetico'];
+
+  it('trae ACV, TVP/TEP, insuficiencia renal, cirrosis, hemorragia digestiva, sepsis y pie diabético', () => {
+    for (const id of ids) expect(fichas.find((x) => x.id === id)?.categoria, id).toBe('Clínica médica');
+  });
+
+  it('cada una tiene las cuatro secciones y fuente', () => {
+    for (const f of fichas.filter((x) => ids.includes(x.id))) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cómo se presenta', 'Cuidados de enfermería', 'Avisar si aparece']);
+      expect(f.fuente.trim()).not.toBe('');
+    }
+  });
+
+  it('ACV, TEP, hemorragia digestiva y sepsis tienen aviso crítico', () => {
+    for (const id of ['pat-acv', 'pat-tvp-tep', 'pat-hda', 'pat-sepsis']) {
+      expect(fichas.find((f) => f.id === id)!.avisos.some((a) => a.nivel === 'critico'), id).toBe(true);
+    }
+  });
+});

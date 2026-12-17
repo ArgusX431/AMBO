@@ -528,6 +528,522 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "pat-acv",
+      "modulo": "patologias",
+      "titulo": "Accidente cerebrovascular (ACV)",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "ACV",
+        "stroke",
+        "ictus",
+        "derrame cerebral",
+        "ACV isquémico",
+        "ACV hemorrágico",
+        "AIT"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Ante signos de ACV, avisar enseguida y anotar la hora en que se vio al paciente bien por última vez: el tratamiento depende del tiempo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Daño de una parte del cerebro por falta de sangre (isquémico, el más frecuente) o por sangrado (hemorrágico).",
+            "El AIT es un episodio igual pero que se resuelve solo; avisa que puede venir un ACV."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Aparición brusca de: cara caída de un lado, debilidad o adormecimiento de un brazo o pierna, dificultad para hablar o entender.",
+            "También: pérdida de visión, mareo con inestabilidad, dolor de cabeza muy fuerte y repentino (más en el hemorrágico), confusión."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Avisar y registrar la hora de inicio o de la última vez visto bien.",
+            "Controlar conciencia (Glasgow), pupilas, fuerza y lenguaje, y repetir en los horarios indicados.",
+            "Glucemia capilar: una hipoglucemia puede imitar un ACV.",
+            "Nada por boca hasta evaluar la deglución, para evitar la aspiración.",
+            "Cabecera según indicación, vía aérea permeable, saturación y presión arterial controladas.",
+            "Prevenir lesiones por presión, caídas y complicaciones de la inmovilidad; cuidar el miembro débil."
+          ],
+          "irA": [
+            {
+              "texto": "Signos de ACV (evaluación neurológica)",
+              "ruta": "/ficha/neurologica/neuro-acv"
+            },
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquier signo nuevo o que empeora.",
+            "Baja de la conciencia, cambio de pupilas, vómitos o convulsión.",
+            "Tos o ahogo al tragar."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-tvp-tep",
+      "modulo": "patologias",
+      "titulo": "Trombosis venosa profunda y tromboembolismo pulmonar (TVP/TEP)",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "TVP",
+        "TEP",
+        "trombosis venosa profunda",
+        "embolia pulmonar",
+        "tromboembolismo",
+        "ETV"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Falta de aire o dolor de pecho repentinos en un paciente con riesgo de trombosis: avisar enseguida."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "TVP: un coágulo en una vena profunda, casi siempre de las piernas.",
+            "TEP: el coágulo (o parte) viaja al pulmón y bloquea una arteria. Puede ser grave.",
+            "Riesgo mayor con: reposo prolongado, cirugía reciente, cáncer, embarazo o puerperio, anticonceptivos, trombosis previa, obesidad."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "TVP: pierna hinchada, dolorosa, caliente o enrojecida, generalmente de un solo lado.",
+            "TEP: falta de aire de golpe, dolor de pecho al respirar, taquicardia, tos (a veces con sangre), saturación baja, desmayo."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Prevención: movilización precoz, ejercicios de piernas, hidratación y las medidas indicadas (medias, compresión, anticoagulación).",
+            "Ante sospecha de TVP: reposo del miembro y avisar; no masajear la pierna.",
+            "Controlar los signos de sangrado si recibe anticoagulantes (encías, orina, materia fecal, hematomas).",
+            "En el TEP: posición semisentada, oxígeno según indicación, monitoreo y acceso venoso."
+          ],
+          "irA": [
+            {
+              "texto": "Heparina sódica",
+              "ruta": "/ficha/vademecum/vad-heparina-sodica"
+            },
+            {
+              "texto": "Enoxaparina",
+              "ruta": "/ficha/vademecum/vad-enoxaparina"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Falta de aire, dolor de pecho o desmayo repentinos.",
+            "Pierna que se hincha o duele de un lado.",
+            "Sangrado en un paciente anticoagulado."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-ir",
+      "modulo": "patologias",
+      "titulo": "Insuficiencia renal",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "IR",
+        "insuficiencia renal",
+        "falla renal",
+        "lesión renal aguda",
+        "IRA",
+        "enfermedad renal crónica",
+        "ERC",
+        "diálisis"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Los riñones dejan de filtrar bien la sangre y de regular líquidos y electrolitos.",
+            "Aguda: aparece en horas o días (deshidratación, sepsis, medicamentos, obstrucción). Muchas veces es reversible.",
+            "Crónica: pérdida lenta y progresiva; en etapas avanzadas puede requerir diálisis."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Orina que disminuye (a veces es normal o aumentada).",
+            "Hinchazón, aumento de peso, falta de aire por líquido.",
+            "Cansancio, náuseas, picazón, confusión.",
+            "En el laboratorio: urea y creatinina altas, potasio alterado."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Balance hídrico estricto y diuresis horaria si está indicada; peso diario.",
+            "Controlar signos vitales y signos de sobrecarga de líquidos.",
+            "Revisar con el equipo los medicamentos que dañan el riñón o que deben ajustarse.",
+            "Cuidar el acceso de diálisis: en la fístula no tomar presión ni pinchar; controlar el frémito.",
+            "Dieta y restricción de líquidos indicadas."
+          ],
+          "irA": [
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Diuresis que cae mucho o se corta.",
+            "Falta de aire, edema que aumenta o aumento de peso rápido.",
+            "Palpitaciones o debilidad muscular (posible potasio alto).",
+            "Fístula sin frémito."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-cirrosis",
+      "modulo": "patologias",
+      "titulo": "Cirrosis y sus complicaciones",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "cirrosis",
+        "hepatopatía crónica",
+        "ascitis",
+        "encefalopatía hepática",
+        "várices esofágicas",
+        "paracentesis"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Daño crónico del hígado que lo endurece y le hace perder función.",
+            "Causas frecuentes: alcohol, hepatitis B y C, hígado graso.",
+            "Complicaciones: ascitis, sangrado de várices, encefalopatía, infecciones."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Cansancio, falta de apetito, ictericia (piel y ojos amarillos).",
+            "Abdomen agrandado por ascitis, edemas.",
+            "Hematomas o sangrados fáciles.",
+            "Encefalopatía: confusión, somnolencia, inversión del sueño, temblor de manos (asterixis)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Peso diario y perímetro abdominal en el mismo lugar; balance hídrico.",
+            "Controlar la conciencia y la orientación en cada turno.",
+            "Vigilar sangrados y la materia fecal (negra = posible sangrado digestivo).",
+            "Asistir en la paracentesis y controlar presión y el sitio de punción después.",
+            "Cuidar la piel (picazón, edemas) y la dieta indicada.",
+            "Acompañar si hay consumo de alcohol, sin juzgar."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Vómito con sangre o materia fecal negra.",
+            "Confusión nueva o somnolencia.",
+            "Fiebre o dolor abdominal (posible infección de la ascitis).",
+            "Diuresis que cae."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-hda",
+      "modulo": "patologias",
+      "titulo": "Hemorragia digestiva",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "HDA",
+        "HDB",
+        "hemorragia digestiva alta",
+        "hemorragia digestiva baja",
+        "hematemesis",
+        "melena",
+        "proctorragia",
+        "sangrado digestivo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "Sangrado digestivo con mareo, palidez, taquicardia o hipotensión: avisar enseguida y asegurar acceso venoso."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Sangrado en cualquier parte del tubo digestivo.",
+            "Alta (esófago, estómago, duodeno): úlceras, várices, gastritis. Baja (intestino, colon, recto): divertículos, pólipos, hemorroides, tumores."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Hematemesis: vómito con sangre roja o como borra de café.",
+            "Melena: materia fecal negra, pegajosa y con olor fuerte.",
+            "Proctorragia: sangre roja por el recto.",
+            "Signos de pérdida de sangre: palidez, sudor frío, mareo al pararse, taquicardia, hipotensión."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Reposo, nada por boca hasta indicación, cabecera elevada o de costado si vomita (evitar aspiración).",
+            "Dos accesos venosos de buen calibre y muestras indicadas (grupo y factor, hemograma).",
+            "Controlar signos vitales con frecuencia y registrar cantidad y aspecto de lo perdido.",
+            "Preparar para la endoscopía y la transfusión indicadas.",
+            "Tranquilizar al paciente."
+          ],
+          "irA": [
+            {
+              "texto": "Calibres de catéteres",
+              "ruta": "/tabla/calibres-cateteres"
+            },
+            {
+              "texto": "Hemoderivados: grupos",
+              "ruta": "/ficha/medicacion/hem-grupos"
+            },
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Nuevo vómito con sangre o melena.",
+            "Presión que baja, pulso que sube o mareo al sentarse.",
+            "Confusión o diuresis que disminuye."
+          ]
+        }
+      ],
+      "fuente": "Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-sepsis",
+      "modulo": "patologias",
+      "titulo": "Sepsis y shock séptico",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "sepsis",
+        "shock séptico",
+        "choque séptico",
+        "infección grave",
+        "SIRS"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "La sepsis es una urgencia: cada hora cuenta. Ante sospecha, avisar enseguida."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Respuesta del cuerpo a una infección que termina dañando sus propios órganos.",
+            "Shock séptico: la sepsis con presión baja que no mejora con líquidos y alteración de la perfusión.",
+            "Cualquier infección puede llevar a sepsis; más riesgo en personas mayores, inmunosuprimidas o con dispositivos invasivos."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Fiebre o temperatura baja, escalofríos.",
+            "Respiración rápida, taquicardia, presión baja.",
+            "Confusión o somnolencia nueva.",
+            "Piel fría, moteada o con relleno capilar lento; orina escasa."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Reconocer temprano: controlar signos vitales y conciencia y avisar ante cambios.",
+            "Tomar hemocultivos y los cultivos indicados antes del antibiótico si no lo demora, y administrar el antibiótico en tiempo.",
+            "Acceso venoso, líquidos indicados y control estricto de la diuresis.",
+            "Monitorear presión, saturación y relleno capilar; preparar para traslado a unidad cerrada si corresponde.",
+            "Revisar y cuidar catéteres, sondas y heridas como posibles focos."
+          ],
+          "irA": [
+            {
+              "texto": "Hemocultivos",
+              "ruta": "/ficha/laboratorio/muestra-hemocultivos"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Presión baja, respiración rápida o confusión nueva.",
+            "Diuresis que cae.",
+            "Piel moteada o fría."
+          ]
+        }
+      ],
+      "fuente": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pat-pie-diabetico",
+      "modulo": "patologias",
+      "titulo": "Pie diabético",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "pie diabético",
+        "úlcera de pie diabético",
+        "neuropatía diabética",
+        "amputación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. El tratamiento lo indica el médico según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Lesiones del pie en personas con diabetes, por la falta de sensibilidad (neuropatía), la mala circulación o ambas.",
+            "Una herida pequeña puede infectarse y avanzar rápido, y es una causa frecuente de amputación."
+          ]
+        },
+        {
+          "titulo": "Cómo se presenta",
+          "puntos": [
+            "Úlcera en zonas de apoyo (planta, dedos, talón), a veces sin dolor.",
+            "Callos, deformidades, piel seca y agrietada, uñas engrosadas.",
+            "Pie frío y pálido si hay mala circulación.",
+            "Infección: enrojecimiento, calor, secreción, mal olor; a veces fiebre o glucemias que se descontrolan."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Examinar los pies en cada turno: entre los dedos, la planta y el talón.",
+            "Higiene con agua tibia (probar la temperatura con el codo), secar bien entre los dedos, hidratar sin poner crema entre los dedos.",
+            "Descargar la zona de apoyo y no caminar sobre la herida según indicación.",
+            "Curar con técnica aséptica según el protocolo y registrar la evolución.",
+            "Controlar la glucemia y educar: no andar descalzo, calzado adecuado, revisar los pies todos los días."
+          ],
+          "irA": [
+            {
+              "texto": "Heridas: tipos, valoración y prevención",
+              "ruta": "/cuidados/heridas"
+            },
+            {
+              "texto": "Tipos de apósito",
+              "ruta": "/cuidados/apositos"
+            },
+            {
+              "texto": "Curación de una herida (paso a paso)",
+              "ruta": "/checklist/proc-curacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Herida nueva, cambio de color del pie o dedos negros.",
+            "Signos de infección o fiebre.",
+            "Dolor nuevo o pie frío."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Vía clínica de examen de los pies en personas con diabetes mellitus; Manual MSD (versión para profesionales); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
