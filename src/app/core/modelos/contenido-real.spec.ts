@@ -732,3 +732,22 @@ describe('Procedimientos enlazados con su bandeja (AMBO-150)', () => {
     for (const l of conBandeja) expect(ids.has(l.bandeja!), l.id).toBe(true);
   });
 });
+
+describe('Procedimientos: lavado de manos, EPP y curaciones (AMBO-151)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists;
+
+  it('están los tres, paso a paso y con fuente', () => {
+    for (const id of ['proc-lavado-manos', 'proc-epp', 'proc-curacion']) {
+      const p = lista.find((l) => l.id === id)!;
+      expect(p, id).toBeDefined();
+      expect(p.pasoAPaso).toBe(true);
+      expect(p.fuente.trim()).not.toBe('');
+    }
+  });
+
+  it('la higiene de manos trae los 5 momentos y la curación enlaza su bandeja', () => {
+    const manos = lista.find((l) => l.id === 'proc-lavado-manos')!;
+    expect(manos.secciones[0].items.length).toBe(5);
+    expect(lista.find((l) => l.id === 'proc-curacion')!.bandeja).toBe('curaciones');
+  });
+});

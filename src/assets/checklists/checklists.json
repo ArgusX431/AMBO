@@ -898,6 +898,280 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "proc-lavado-manos",
+      "titulo": "Higiene de manos",
+      "modulo": "procedimientos",
+      "descripcion": "Los 5 momentos y la técnica con agua y jabón o con solución alcohólica. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Los 5 momentos",
+          "items": [
+            {
+              "id": "hm-m1",
+              "texto": "1. Antes de tocar al paciente"
+            },
+            {
+              "id": "hm-m2",
+              "texto": "2. Antes de una tarea limpia o aséptica"
+            },
+            {
+              "id": "hm-m3",
+              "texto": "3. Después del riesgo de exposición a líquidos corporales"
+            },
+            {
+              "id": "hm-m4",
+              "texto": "4. Después de tocar al paciente"
+            },
+            {
+              "id": "hm-m5",
+              "texto": "5. Después de tocar el entorno del paciente"
+            }
+          ]
+        },
+        {
+          "titulo": "Con solución alcohólica (20 a 30 segundos)",
+          "items": [
+            {
+              "id": "hm-a-cargar",
+              "texto": "Cargar la palma con producto suficiente para cubrir toda la mano"
+            },
+            {
+              "id": "hm-a-palmas",
+              "texto": "Frotar palma con palma"
+            },
+            {
+              "id": "hm-a-dorsos",
+              "texto": "Palma derecha sobre dorso izquierdo con los dedos entrelazados, y al revés"
+            },
+            {
+              "id": "hm-a-entre",
+              "texto": "Palma con palma con los dedos entrelazados"
+            },
+            {
+              "id": "hm-a-dedos",
+              "texto": "Dorso de los dedos contra la palma opuesta, con los dedos trabados"
+            },
+            {
+              "id": "hm-a-pulgar",
+              "texto": "Frotar cada pulgar con rotación dentro de la otra mano"
+            },
+            {
+              "id": "hm-a-yemas",
+              "texto": "Frotar las yemas contra la palma opuesta, con movimiento circular"
+            },
+            {
+              "id": "hm-a-secar",
+              "texto": "Dejar que se seque solo"
+            }
+          ]
+        },
+        {
+          "titulo": "Con agua y jabón (40 a 60 segundos)",
+          "items": [
+            {
+              "id": "hm-j-mojar",
+              "texto": "Mojar las manos y aplicar jabón"
+            },
+            {
+              "id": "hm-j-frotar",
+              "texto": "Frotar con los mismos movimientos que con la solución alcohólica"
+            },
+            {
+              "id": "hm-j-enjuagar",
+              "texto": "Enjuagar bien"
+            },
+            {
+              "id": "hm-j-secar",
+              "texto": "Secar con toalla descartable"
+            },
+            {
+              "id": "hm-j-canilla",
+              "texto": "Cerrar la canilla con la toalla"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Con las manos visiblemente sucias, después de ir al baño o ante gérmenes que forman esporas (por ejemplo, Clostridioides difficile), usar agua y jabón.",
+        "Uñas cortas, sin anillos ni reloj; los guantes no reemplazan la higiene de manos."
+      ],
+      "fuente": "OMS, Guía de la OMS sobre higiene de manos en la atención de la salud (2009) y material de la campaña \"Salve vidas: límpiese las manos\"; OMS, Mis 5 momentos para la higiene de las manos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-epp",
+      "titulo": "Colocación y retiro del EPP",
+      "modulo": "procedimientos",
+      "descripcion": "Orden para ponerse y sacarse el equipo de protección personal (camisolín, barbijo, protección ocular y guantes). Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "secciones": [
+        {
+          "titulo": "Colocación",
+          "items": [
+            {
+              "id": "epp-manos1",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "epp-camisolin",
+              "texto": "Camisolín: cubrir del cuello a las rodillas y atarlo atrás"
+            },
+            {
+              "id": "epp-barbijo",
+              "texto": "Barbijo o respirador: ajustar a la nariz y debajo del mentón; si es respirador, hacer la prueba de ajuste",
+              "ayuda": "El tipo de barbijo depende del aislamiento (gotas o aéreo)."
+            },
+            {
+              "id": "epp-ocular",
+              "texto": "Antiparras o máscara facial"
+            },
+            {
+              "id": "epp-guantes",
+              "texto": "Guantes: que cubran el puño del camisolín"
+            }
+          ]
+        },
+        {
+          "titulo": "Retiro (lo más contaminado primero)",
+          "items": [
+            {
+              "id": "epp-r-guantes",
+              "texto": "Guantes: sacar uno tomándolo por fuera y el otro por dentro, sin tocar la piel"
+            },
+            {
+              "id": "epp-r-manos1",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "epp-r-ocular",
+              "texto": "Antiparras o máscara: tomar por las patillas o la banda de atrás"
+            },
+            {
+              "id": "epp-r-camisolin",
+              "texto": "Camisolín: desatar y sacarlo hacia adelante enrollándolo con lo de afuera hacia adentro"
+            },
+            {
+              "id": "epp-r-manos2",
+              "texto": "Higiene de manos"
+            },
+            {
+              "id": "epp-r-barbijo",
+              "texto": "Barbijo: sacar por los elásticos, sin tocar el frente, fuera de la habitación si es respirador"
+            },
+            {
+              "id": "epp-r-manos3",
+              "texto": "Higiene de manos al terminar"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "El orden de retiro puede variar según el protocolo de la institución (por ejemplo, guantes y camisolín juntos): lo importante es no tocar lo de afuera con las manos limpias.",
+        "Descartar todo en el lugar indicado y no salir con el EPP puesto a los pasillos."
+      ],
+      "fuente": "CDC, Sequence for Putting On and Removing Personal Protective Equipment (PPE); OMS, Cómo ponerse y quitarse el equipo de protección personal (2020).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "proc-curacion",
+      "titulo": "Curación de una herida",
+      "modulo": "procedimientos",
+      "descripcion": "Paso a paso para curar una herida con técnica aséptica. Se tilda cada paso; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "bandeja": "curaciones",
+      "secciones": [
+        {
+          "titulo": "Preparación",
+          "items": [
+            {
+              "id": "cur-indicacion",
+              "texto": "Revisar la indicación y la última curación (tipo de apósito, frecuencia)"
+            },
+            {
+              "id": "cur-identificar",
+              "texto": "Identificar al paciente, explicarle y valorar el dolor",
+              "ayuda": "Si hace falta, analgesia antes de empezar."
+            },
+            {
+              "id": "cur-manos",
+              "texto": "Higiene de manos y preparar la bandeja",
+              "ayuda": "Ver la bandeja de curaciones."
+            },
+            {
+              "id": "cur-posicion",
+              "texto": "Ubicar al paciente con la herida accesible y cuidando su privacidad"
+            }
+          ]
+        },
+        {
+          "titulo": "Curación",
+          "items": [
+            {
+              "id": "cur-retirar",
+              "texto": "Con guantes de procedimiento, retirar el apósito y mirar qué absorbió"
+            },
+            {
+              "id": "cur-descartar",
+              "texto": "Descartar el apósito y los guantes, y higiene de manos"
+            },
+            {
+              "id": "cur-campo",
+              "texto": "Abrir el material estéril y ponerse guantes estériles (o técnica sin tocar, según el protocolo)"
+            },
+            {
+              "id": "cur-valorar",
+              "texto": "Valorar la herida: tamaño, lecho, exudado, bordes y piel alrededor",
+              "ayuda": "Usá la lista de valoración de heridas de Cuidados generales."
+            },
+            {
+              "id": "cur-limpiar",
+              "texto": "Limpiar de lo más limpio a lo más sucio con solución fisiológica, sin volver a pasar la misma gasa"
+            },
+            {
+              "id": "cur-secar",
+              "texto": "Secar la piel de alrededor sin frotar el lecho"
+            },
+            {
+              "id": "cur-aposito",
+              "texto": "Aplicar el apósito indicado"
+            }
+          ]
+        },
+        {
+          "titulo": "Al terminar",
+          "items": [
+            {
+              "id": "cur-rotular",
+              "texto": "Rotular el apósito con la fecha"
+            },
+            {
+              "id": "cur-residuos",
+              "texto": "Descartar los residuos en la bolsa roja y lavarse las manos"
+            },
+            {
+              "id": "cur-registro",
+              "texto": "Registrar lo valorado y la curación hecha, y avisar si empeoró"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "El tipo de apósito y la frecuencia los indica el protocolo o el equipo de heridas."
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); WUWHS, Principios de las mejores prácticas: la infección de las heridas en la práctica clínica (2008).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
