@@ -723,3 +723,12 @@ describe('Procedimientos paso a paso (AMBO-149)', () => {
     }
   });
 });
+
+describe('Procedimientos enlazados con su bandeja (AMBO-150)', () => {
+  it('cada bandeja que nombra un procedimiento existe', () => {
+    const ids = new Set((bandejas as unknown as PaqueteBandejas).bandejas.map((b) => b.id));
+    const conBandeja = (checklists as unknown as PaqueteChecklists).checklists.filter((l) => l.bandeja);
+    expect(conBandeja.length).toBeGreaterThanOrEqual(3);
+    for (const l of conBandeja) expect(ids.has(l.bandeja!), l.id).toBe(true);
+  });
+});

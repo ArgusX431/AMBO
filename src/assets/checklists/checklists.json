@@ -634,6 +634,7 @@
       "modulo": "procedimientos",
       "descripcion": "Paso a paso para colocar un catéter venoso periférico. Se tilda cada paso; no se guardan datos del paciente.",
       "pasoAPaso": true,
+      "bandeja": "canalizacion",
       "secciones": [
         {
           "titulo": "Preparación",
@@ -728,6 +729,7 @@
       "modulo": "procedimientos",
       "descripcion": "Paso a paso para una extracción con sistema de vacío. Se tilda cada paso; no se guardan datos del paciente.",
       "pasoAPaso": true,
+      "bandeja": "extraccion",
       "secciones": [
         {
           "titulo": "Preparación",
@@ -817,6 +819,7 @@
       "modulo": "procedimientos",
       "descripcion": "Paso a paso para administrar una nebulización con máscara. Se tilda cada paso; no se guardan datos del paciente.",
       "pasoAPaso": true,
+      "bandeja": "nebulizacion",
       "secciones": [
         {
           "titulo": "Preparación",

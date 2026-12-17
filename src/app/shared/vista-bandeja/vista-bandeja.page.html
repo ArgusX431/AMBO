@@ -95,6 +95,18 @@
       </ul>
     </section>
 
+    @if (procedimientos().length) {
+      <section class="procedimientos-bandeja">
+        <h2>Paso a paso</h2>
+        @for (p of procedimientos(); track p.id) {
+          <ion-item button detail lines="none" [routerLink]="['/checklist', p.id]" class="ir-procedimiento">
+            <ion-icon slot="start" name="list-outline" aria-hidden="true"></ion-icon>
+            <ion-label>{{ p.titulo }}</ion-label>
+          </ion-item>
+        }
+      </section>
+    }
+
     @if (b.notas.length) {
       <section class="notas">
         <h2>Para tener en cuenta</h2>

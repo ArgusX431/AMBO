@@ -5,6 +5,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { provideRouter } from '@angular/router';
 import { BANDEJAS_DIBUJADAS, VistaBandejaPage } from './vista-bandeja.page';
 import bandejas from '../../../assets/bandejas/bandejas.json';
+import checklists from '../../../assets/checklists/checklists.json';
 
 describe('VistaBandejaPage', () => {
   let servidorFalso: HttpTestingController;
@@ -24,6 +25,7 @@ describe('VistaBandejaPage', () => {
     fixture.componentRef.setInput('id', id);
     fixture.detectChanges();
     servidorFalso.expectOne('assets/bandejas/bandejas.json').flush(bandejas);
+    servidorFalso.expectOne('assets/checklists/checklists.json').flush(checklists);
     fixture.detectChanges();
     return fixture;
   }
@@ -119,5 +121,11 @@ describe('VistaBandejaPage', () => {
   it('las 6 bandejas ya tienen su dibujo (AMBO-341)', () => {
     expect([...BANDEJAS_DIBUJADAS].sort()).toEqual(bandejas.bandejas.map((b) => b.id).sort());
     expect(bandejas.bandejas.every((b) => b.disponible)).toBe(true);
+  });
+
+  it('enlaza al paso a paso que usa la bandeja (AMBO-150)', () => {
+    const pantalla = abrir('canalizacion').nativeElement as HTMLElement;
+    const enlace = pantalla.querySelector('.ir-procedimiento') as HTMLElement;
+    expect(enlace.textContent).toContain('Canalización venosa periférica');
   });
 });

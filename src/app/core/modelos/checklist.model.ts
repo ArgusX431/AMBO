@@ -23,6 +23,8 @@ export interface Checklist {
   conVencimientos?: boolean;
   /** Procedimiento paso a paso (AMBO-149): los ítems se numeran en orden. */
   pasoAPaso?: boolean;
+  /** Bandeja que se usa en este procedimiento (id de bandejas.json, AMBO-150). */
+  bandeja?: string;
   notas: string[];
   fuente: string;
   autor: string;

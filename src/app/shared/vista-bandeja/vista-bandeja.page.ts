@@ -1,5 +1,11 @@
 import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
-import { IonBackButton, IonButtons, IonContent, IonHeader, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular';
+import { RouterLink } from '@angular/router';
+import { IonBackButton, IonButtons, IonContent, IonHeader, IonIcon, IonItem, IonLabel, IonRouterLink, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular';
+import { addIcons } from 'ionicons';
+import { listOutline } from 'ionicons/icons';
+import { catchError, of } from 'rxjs';
+import { Checklist } from '../../core/modelos/checklist.model';
+import { ChecklistsService } from '../../core/servicios/checklists.service';
 import { Bandeja } from '../../core/modelos/bandeja.model';
 import { BandejasService } from '../../core/servicios/bandejas.service';
 import { formatearFecha } from '../../core/utilidades/formatear-fecha';
@@ -21,10 +27,13 @@ export const BANDEJAS_DIBUJADAS: readonly string[] = ['nebulizacion', 'sondaje-v
   selector: 'app-vista-bandeja',
   templateUrl: './vista-bandeja.page.html',
   styleUrls: ['../vista-escala/vista-escala.page.scss', './vista-bandeja.page.scss'],
-  imports: [IlustracionNebulizacionComponent, IlustracionSondajeVesicalComponent, IlustracionSngComponent, IlustracionCuracionesComponent, IlustracionExtraccionComponent, IlustracionCanalizacionComponent, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
+  imports: [IlustracionNebulizacionComponent, IlustracionSondajeVesicalComponent, IlustracionSngComponent, IlustracionCuracionesComponent, IlustracionExtraccionComponent, IlustracionCanalizacionComponent, RouterLink, IonRouterLink, IonItem, IonIcon, IonLabel, IonHeader, IonToolbar, IonButtons, IonBackButton, IonTitle, IonContent, IonSpinner],
 })
 export class VistaBandejaPage implements OnInit {
   private readonly bandejas = inject(BandejasService);
+  private readonly checklists = inject(ChecklistsService);
+  /** Procedimientos paso a paso que usan esta bandeja (AMBO-150). */
+  protected readonly procedimientos = signal<Checklist[]>([]);
 
   /** Llega desde la ruta. */
   readonly id = input.required<string>();
@@ -51,7 +60,15 @@ export class VistaBandejaPage implements OnInit {
     this.mostrarNumeros.set(!this.mostrarNumeros());
   }
 
+  constructor() {
+    addIcons({ listOutline });
+  }
+
   ngOnInit(): void {
+    this.checklists
+      .obtenerChecklists()
+      .pipe(catchError(() => of([] as Checklist[])))
+      .subscribe((listas) => this.procedimientos.set(listas.filter((l) => l.bandeja === this.id())));
     this.bandejas.obtenerBandeja(this.id()).subscribe({
       next: (b) => {
         this.bandeja.set(b);
