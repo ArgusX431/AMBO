@@ -1,0 +1,55 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/bioseguridad" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Calendario de vacunación</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="version" role="note">
+    <strong>{{ calendario.nombre }}</strong>
+    <p>{{ calendario.version }}</p>
+    <p class="revisado">Revisado en Ambo: {{ calendario.revisado }}</p>
+  </div>
+
+  <p class="aviso-parcial">
+    Acá están solo los hitos que pudimos verificar en la fuente oficial. Para el esquema completo y las dosis por edad, consultá siempre el calendario oficial.
+  </p>
+
+  <div class="filtro-edad" role="group" aria-label="Filtrar por edad o grupo">
+    <ion-chip class="edad-chip" [outline]="grupoElegido() !== null" (click)="elegir(null)">Todos</ion-chip>
+    @for (g of calendario.grupos; track g.id) {
+      <ion-chip class="edad-chip" [outline]="grupoElegido() !== g.id" (click)="elegir(g.id)">{{ g.nombre }}</ion-chip>
+    }
+  </div>
+
+  @for (g of grupos(); track g.id) {
+    <ion-list class="grupo-calendario" [attr.data-grupo]="g.id">
+      <ion-list-header><ion-label>{{ g.nombre }}</ion-label></ion-list-header>
+      @for (h of g.hitos; track h.vacuna + h.cuando) {
+        <ion-item class="hito">
+          <ion-label class="ion-text-wrap">
+            <h3>{{ h.vacuna }}</h3>
+            <p>{{ h.cuando }}</p>
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <ion-item class="sin-hitos" lines="none">
+          <ion-note class="ion-text-wrap">Ver el esquema en el calendario oficial.</ion-note>
+        </ion-item>
+      }
+    </ion-list>
+  }
+
+  <ion-list class="oficial">
+    <ion-list-header><ion-label>Consulta oficial</ion-label></ion-list-header>
+    @for (e of calendario.enlaces; track e.url) {
+      <ion-item [href]="e.url" target="_blank" rel="noopener noreferrer" detail class="enlace-oficial">
+        <ion-label class="ion-text-wrap">{{ e.texto }}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+  <p class="fuente">Fuente: {{ calendario.fuente }}</p>
+</ion-content>

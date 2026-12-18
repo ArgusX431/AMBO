@@ -83,6 +83,7 @@ export const routes: Routes = [
     },
   },
   { path: 'bioseguridad/cortopunzante', loadComponent: () => import('./bloques/bioseguridad/cortopunzante/cortopunzante.page').then((m) => m.CortopunzantePage) },
+  { path: 'bioseguridad/vacunacion', loadComponent: () => import('./bloques/bioseguridad/vacunacion/vacunacion.page').then((m) => m.VacunacionPage) },
   { path: 'bioseguridad/epp', loadComponent: () => import('./bloques/bioseguridad/epp/epp.page').then((m) => m.EppPage) },
   {
     path: 'bioseguridad/residuos',
