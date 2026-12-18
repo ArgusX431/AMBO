@@ -1,5 +1,262 @@
 {
   "modulo": "legislacion",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "leg-24004",
+      "modulo": "legislacion",
+      "titulo": "Ley 24.004: ejercicio de la enfermería",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "24.004",
+        "ley de enfermería",
+        "ejercicio profesional",
+        "Decreto 2497/93",
+        "matrícula"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o a tu colegio o asociación profesional."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula el ejercicio de la enfermería, libre o en relación de dependencia, en el ámbito de la jurisdicción nacional; varias provincias adhirieron o tomaron esta ley como base.",
+            "Reconoce dos niveles: el profesional (licenciatura y enfermería) y el auxiliar, cada uno con sus incumbencias, que fija el Decreto 2497/93.",
+            "Pide título habilitante y matrícula para ejercer, y establece derechos, obligaciones y un régimen disciplinario.",
+            "La autoridad de aplicación es el Ministerio de Salud de la Nación."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Hacé solo lo que corresponde a tu nivel y a tu título.",
+            "Tené la matrícula vigente en la jurisdicción donde trabajás.",
+            "El ejercicio autónomo (por ejemplo, la atención domiciliaria por cuenta propia) está reservado al nivel profesional.",
+            "Registrá lo que hacés: es parte de tus obligaciones y te respalda."
+          ]
+        },
+        {
+          "titulo": "Normas relacionadas",
+          "puntos": [
+            "Decreto 2497/93: la reglamenta y detalla las incumbencias de cada nivel.",
+            "Ley 27.712: promoción de la formación y el desarrollo de la enfermería."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 24.004 (texto en argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24004-1991-403/texto"
+        },
+        {
+          "texto": "Decreto 2497/93 (reglamentación)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-2497-1993-8989/texto"
+        }
+      ],
+      "fuente": "Ley nacional 24.004 (sancionada el 26/09/1991, publicada el 28/10/1991); Decreto 2497/93 (09/12/1993).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-27712",
+      "modulo": "legislacion",
+      "titulo": "Ley 27.712: formación y desarrollo de la enfermería",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "27.712",
+        "profesionalización",
+        "formación en enfermería",
+        "becas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o a tu colegio o asociación profesional."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Declara de interés público nacional la promoción de la formación y el desarrollo de la enfermería.",
+            "Busca ordenar y mejorar la formación técnica superior, de grado, de posgrado y la continua, en concordancia con la Ley 24.004.",
+            "Crea la Comisión Nacional de Formación y Desarrollo de Enfermería; la autoridad de aplicación es el Ministerio de Educación."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Es la base de programas de formación y profesionalización (por ejemplo, de auxiliares a nivel profesional).",
+            "Consultá en tu institución o jurisdicción qué programas o becas están vigentes."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 27.712 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27712-383039"
+        }
+      ],
+      "fuente": "Ley nacional 27.712 de Promoción de la Formación y del Desarrollo de la Enfermería.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-caba-298",
+      "modulo": "legislacion",
+      "titulo": "Ley 298: ejercicio de la enfermería en la Ciudad",
+      "categoria": "Ciudad de Buenos Aires",
+      "sinonimos": [
+        "298",
+        "ley de enfermería CABA",
+        "Decreto 1060/04",
+        "matrícula"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o a tu colegio o asociación profesional."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula el ejercicio de la enfermería en la Ciudad de Buenos Aires, en todos los ámbitos y subsectores del sistema de salud.",
+            "Busca garantizar cuidados de enfermería integrales, continuos, éticos y calificados.",
+            "Reconoce el nivel profesional (licenciatura y enfermería) y el auxiliar, con las incumbencias del Decreto 2497/93, que la reglamentación puede ampliar.",
+            "Establece registro y matrícula, autoridad de aplicación y régimen disciplinario; la reglamenta el Decreto 1060/04."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Si trabajás en la Ciudad, esta ley y su reglamentación son tu marco.",
+            "Las incumbencias de cada nivel se toman del decreto nacional, con lo que agregue la Ciudad.",
+            "La Ley 1199 creó el programa de profesionalización de auxiliares de enfermería en la Ciudad."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 298 (Boletín Oficial de la Ciudad, texto actualizado)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/6301"
+        },
+        {
+          "texto": "Decreto 1060/04 (reglamentación)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/57894"
+        }
+      ],
+      "fuente": "Ley 298 de la Ciudad de Buenos Aires (sancionada el 25/11/1999, publicada el 10/03/2000; texto actualizado por el Digesto); Decreto 1060/04.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-caba-6767",
+      "modulo": "legislacion",
+      "titulo": "Ley 6767: enfermería profesional del sistema público de la Ciudad",
+      "categoria": "Ciudad de Buenos Aires",
+      "sinonimos": [
+        "6767",
+        "carrera de enfermería",
+        "empleo público",
+        "CABA"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o a tu colegio o asociación profesional."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Establece el régimen de empleo público para el personal de enfermería de planta permanente del sistema público de salud de la Ciudad.",
+            "Fija las fuentes que regulan esa relación de empleo (entre ellas, la Ley Básica de Salud 153 y los convenios colectivos) y principios como la idoneidad sujeta a capacitación continua.",
+            "La autoridad de aplicación es el Ministerio de Salud de la Ciudad."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Si sos planta permanente en un hospital o centro de salud público de la Ciudad, esta ley regula tu carrera.",
+            "Para los detalles de ingreso, promoción y escalafón, consultá el texto y su reglamentación."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 6767 (Boletín Oficial de la Ciudad)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/767873"
+        }
+      ],
+      "fuente": "Ley 6767 de la Ciudad de Buenos Aires (28/11/2024, publicada el 11/12/2024).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-pba-12245",
+      "modulo": "legislacion",
+      "titulo": "Ley 12.245: ejercicio de la enfermería en la Provincia",
+      "categoria": "Provincia de Buenos Aires",
+      "sinonimos": [
+        "12.245",
+        "ley de enfermería provincia",
+        "Decreto 2225/01",
+        "matrícula"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o a tu colegio o asociación profesional."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula el ejercicio de la enfermería, libre o en relación de dependencia, en la Provincia de Buenos Aires.",
+            "Se basó en la Ley nacional 24.004 para cubrir el vacío de una norma provincial integral.",
+            "Comprende la promoción, recuperación y rehabilitación de la salud y la prevención, además de la docencia, la investigación y la gestión.",
+            "La reglamenta el Decreto 2225/01."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Si trabajás en la Provincia, esta ley y su reglamentación son tu marco.",
+            "Tené la matrícula provincial vigente y respetá las incumbencias de tu nivel."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 12.245 (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/documentos/VmRmvUl0.html"
+        },
+        {
+          "texto": "Decreto 2225/01 (reglamentación)",
+          "url": "https://normas.gba.gob.ar/documentos/0XqbDiax.html"
+        }
+      ],
+      "fuente": "Ley 12.245 de la Provincia de Buenos Aires; Decreto 2225/01.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    }
+  ]
 }
