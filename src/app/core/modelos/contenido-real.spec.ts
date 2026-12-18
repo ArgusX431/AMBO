@@ -1560,3 +1560,17 @@ describe('Legislación: ejercicio profesional (AMBO-240)', () => {
     for (const j of ['Nacional', 'Ciudad de Buenos Aires', 'Provincia de Buenos Aires']) expect(fichas.some((f) => f.categoria === j), j).toBe(true);
   });
 });
+
+describe('Legislación: derechos del paciente y datos (AMBO-241)', () => {
+  const fichas = (legislacion as unknown as PaqueteContenido).fichas;
+
+  it('trae derechos del paciente (26.529) y datos personales (25.326), y la Ley Básica de Salud de la Ciudad', () => {
+    expect(fichas.find((f) => f.id === 'leg-26529')!.fuente).toContain('26.742');
+    expect(fichas.find((f) => f.id === 'leg-25326')!.fuente).toContain('25.326');
+    expect(fichas.find((f) => f.id === 'leg-caba-153')!.fuente).toContain('Ley 153');
+  });
+
+  it('la ficha de datos personales recuerda que Ambo no guarda datos de pacientes', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'leg-25326'))).toContain('Ambo no guarda datos de pacientes');
+  });
+});
