@@ -41,8 +41,8 @@ describe('VacunacionPage (AMBO-234/235)', () => {
 
   it('enlaza al calendario oficial del Ministerio y no trae cantidades', () => {
     const el = abrir().nativeElement as HTMLElement;
-    const urls = Array.from(el.querySelectorAll('.enlace-oficial')).map((a) => a.getAttribute('href') ?? '');
-    expect(urls.some((u) => u.startsWith('https://www.argentina.gob.ar/'))).toBe(true);
+    expect(el.querySelectorAll('.enlace-oficial').length).toBe(CALENDARIO_VACUNACION.enlaces.length);
+    expect(CALENDARIO_VACUNACION.enlaces.every((e) => e.url.startsWith('https://www.argentina.gob.ar/'))).toBe(true);
     expect(el.textContent).not.toMatch(/\d+[.,]?\d*\s*(ml|mL|mg|UI)\b/);
   });
 });
