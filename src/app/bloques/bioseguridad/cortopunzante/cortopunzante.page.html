@@ -1,0 +1,26 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="danger">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/bioseguridad" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Me pinché o me salpiqué</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <p class="intro">Qué hacer ahora, en orden. Es una urgencia: no lo dejes para el final del turno.</p>
+
+  <ol class="pasos-inmediatos">
+    @for (p of pasos; track p.titulo; let i = $index) {
+      <li class="paso-inmediato">
+        <span class="numero" aria-hidden="true">{{ i + 1 }}</span>
+        <div>
+          <strong>{{ p.titulo }}</strong>
+          <p>{{ p.detalle }}</p>
+        </div>
+      </li>
+    }
+  </ol>
+
+  <p class="fuente">Fuente: CDC/NIOSH, Bloodborne Infectious Disease Risk Factors; Ministerio de Salud de la Nación, Normas de notificación y atención de accidente laboral del personal de la salud con riesgo de infección por patógenos sanguíneos (Res. 19/1998).</p>
+</ion-content>

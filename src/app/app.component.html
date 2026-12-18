@@ -21,6 +21,13 @@
             </ion-item>
           </ion-menu-toggle>
 
+          <ion-menu-toggle [autoHide]="false">
+            <ion-item id="item-cortopunzante" routerDirection="root" [routerLink]="['/bioseguridad/cortopunzante']" lines="none" detail="false" routerLinkActive="selected">
+              <ion-icon aria-hidden="true" slot="start" name="alert-circle-outline" color="danger"></ion-icon>
+              <ion-label>Me pinché o me salpiqué</ion-label>
+            </ion-item>
+          </ion-menu-toggle>
+
           @for (p of appPages; track p.url) {
             <ion-menu-toggle class="bloque" [autoHide]="false">
               <ion-item routerDirection="root" [routerLink]="[p.url]" lines="none" detail="false" routerLinkActive="selected">

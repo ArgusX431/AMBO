@@ -36,7 +36,7 @@ describe('AppComponent', () => {
     const enlaces = fixture.debugElement.queryAll(By.directive(RouterLink));
     const urls = enlaces
       .map((e) => router.serializeUrl(e.injector.get(RouterLink).urlTree!))
-      .filter((url) => url !== '/buscar' && url !== '/favoritos');
+      .filter((url) => url !== '/buscar' && url !== '/favoritos' && url !== '/bioseguridad/cortopunzante');
     expect(urls.length).toBe(14);
     expect(urls[0]).toBe('/calculos');
     expect(urls[9]).toBe('/mi-guardia');
@@ -57,6 +57,15 @@ describe('AppComponent', () => {
     const router = TestBed.inject(Router);
     const segundo = fixture.debugElement.queryAll(By.directive(RouterLink))[1];
     expect(router.serializeUrl(segundo.injector.get(RouterLink).urlTree!)).toBe('/favoritos');
+  });
+
+  it('el menú tiene el acceso de un toque a "Me pinché o me salpiqué", después de favoritos (AMBO-228)', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const router = TestBed.inject(Router);
+    const tercero = fixture.debugElement.queryAll(By.directive(RouterLink))[2];
+    expect(router.serializeUrl(tercero.injector.get(RouterLink).urlTree!)).toBe('/bioseguridad/cortopunzante');
+    expect((fixture.nativeElement as HTMLElement).querySelector('#item-cortopunzante')?.textContent).toContain('Me pinché');
   });
 
   it('el menú tiene el selector de tamaño de letra con tres niveles', () => {
