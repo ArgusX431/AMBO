@@ -74,6 +74,9 @@ describe('VistaChecklistPage', () => {
     const enlaces = abrir('proc').querySelectorAll('.ir-a-enlace');
     expect(enlaces.length).toBe(1);
     expect(enlaces[0].textContent).toContain('Escala de Apgar');
+  });
+
+  it('una lista sin enlaces no los muestra', () => {
     expect(abrir('prueba').querySelector('.ir-a-enlace')).toBeNull();
   });
 });
