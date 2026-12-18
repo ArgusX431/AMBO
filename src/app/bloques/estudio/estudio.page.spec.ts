@@ -11,6 +11,7 @@ describe('EstudioPage', () => {
     const el: HTMLElement = fixture.nativeElement;
     expect(el.querySelector('#item-ecg')?.textContent).toContain('ECG');
     expect(el.querySelector('#item-ecg-guia')?.textContent).toContain('paso a paso');
+    expect(el.querySelector('#item-practicas')?.textContent).toContain('Guía de prácticas');
     expect(el.textContent).not.toContain('Próximamente');
   });
 });
