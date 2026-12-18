@@ -1,5 +1,335 @@
 {
   "modulo": "bioseguridad",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "res-comunes",
+      "modulo": "bioseguridad",
+      "titulo": "Residuos comunes",
+      "categoria": "Qué va en cada recipiente",
+      "sinonimos": [
+        "bolsa negra",
+        "residuos domiciliarios",
+        "asimilables",
+        "tipo A"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué va",
+          "puntos": [
+            "Lo que no tuvo contacto con sangre ni fluidos: papeles, envoltorios, cajas, restos de comida, flores.",
+            "Envases vacíos de sueros y medicamentos que no estuvieron en contacto con el paciente."
+          ]
+        },
+        {
+          "titulo": "Dónde",
+          "puntos": [
+            "Bolsa negra (en la Provincia de Buenos Aires se los llama residuos tipo A)."
+          ]
+        },
+        {
+          "titulo": "Ojo",
+          "puntos": [
+            "No tirar acá nada con sangre o fluidos, ni agujas: un error pone en riesgo a quienes recolectan."
+          ]
+        }
+      ],
+      "fuente": "Ciudad de Buenos Aires: Ley 154 de Residuos Patogénicos y Decretos 1886/01 y 706/05; Provincia de Buenos Aires: Ley 11.347 y Decreto 450/94 (modificado por el 403/97).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "res-patogenicos",
+      "modulo": "bioseguridad",
+      "titulo": "Residuos patogénicos",
+      "categoria": "Qué va en cada recipiente",
+      "sinonimos": [
+        "bolsa roja",
+        "biopatogénicos",
+        "tipo B",
+        "riesgo biológico"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué va",
+          "puntos": [
+            "Lo que estuvo en contacto con sangre, secreciones o fluidos: gasas, apósitos, algodones, guantes, sondas, tubuladuras.",
+            "Restos de sangre y derivados, y material de laboratorio con cultivos.",
+            "Restos orgánicos de quirófano y anatomía patológica, según el circuito de la institución.",
+            "Lo que sale de las habitaciones de aislamiento, según indique el comité de infecciones."
+          ]
+        },
+        {
+          "titulo": "Dónde",
+          "puntos": [
+            "Bolsa roja de polietileno, en un recipiente con tapa, lo más cerca posible de donde se genera."
+          ]
+        },
+        {
+          "titulo": "Ojo",
+          "puntos": [
+            "Las agujas y los cortopunzantes no van en la bolsa: van al descartador."
+          ],
+          "irA": [
+            {
+              "texto": "Cortopunzantes",
+              "ruta": "/ficha/residuos/res-cortopunzantes"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ciudad de Buenos Aires: Ley 154 de Residuos Patogénicos y Decretos 1886/01 y 706/05; Provincia de Buenos Aires: Ley 11.347 y Decreto 450/94 (modificado por el 403/97); APRA (Ciudad de Buenos Aires), indicaciones para la gestión de residuos patogénicos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "res-cortopunzantes",
+      "modulo": "bioseguridad",
+      "titulo": "Cortopunzantes",
+      "categoria": "Qué va en cada recipiente",
+      "sinonimos": [
+        "descartador",
+        "agujas",
+        "bisturí",
+        "punzantes"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué va",
+          "puntos": [
+            "Agujas, bisturíes, lancetas, ampollas rotas y todo lo que corta o pincha."
+          ]
+        },
+        {
+          "titulo": "Dónde",
+          "puntos": [
+            "Descartador rígido, que no se pueda perforar, con tapa.",
+            "Cerca de donde hacés el procedimiento."
+          ]
+        },
+        {
+          "titulo": "Cómo",
+          "puntos": [
+            "Descartar enseguida y sin reencapuchar.",
+            "No llenarlo más allá de la línea marcada; cerrarlo y desecharlo como residuo patogénico."
+          ],
+          "irA": [
+            {
+              "texto": "Cómo prevenir pinchazos y cortes",
+              "ruta": "/ficha/cortopunzante/cp-prevencion"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ciudad de Buenos Aires: Ley 154 de Residuos Patogénicos y Decretos 1886/01 y 706/05; Provincia de Buenos Aires: Ley 11.347 y Decreto 450/94 (modificado por el 403/97); CDC/NIOSH, Bloodborne Infectious Disease Risk Factors.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "res-especiales",
+      "modulo": "bioseguridad",
+      "titulo": "Residuos químicos y especiales",
+      "categoria": "Qué va en cada recipiente",
+      "sinonimos": [
+        "residuos peligrosos",
+        "citostáticos",
+        "químicos",
+        "medicamentos vencidos",
+        "tipo C",
+        "radiactivos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué va",
+          "puntos": [
+            "Restos de medicamentos citostáticos y el material que estuvo en contacto con ellos.",
+            "Medicamentos vencidos, reactivos y otros productos químicos.",
+            "Residuos radiactivos (en la Provincia de Buenos Aires, tipo C): tienen su propio circuito."
+          ]
+        },
+        {
+          "titulo": "Dónde",
+          "puntos": [
+            "En los recipientes y el circuito que indique la institución para residuos especiales o peligrosos; no mezclarlos con los patogénicos ni con los comunes."
+          ],
+          "irA": [
+            {
+              "texto": "Citostáticos: manejo seguro",
+              "ruta": "/ficha/patologias/pat-citostaticos"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ley nacional 24.051 de Residuos Peligrosos; Provincia de Buenos Aires: Ley 11.720 de Residuos Especiales y Decreto 450/94; Ciudad de Buenos Aires: Ley 2.214 de Residuos Peligrosos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "res-manejo",
+      "modulo": "bioseguridad",
+      "titulo": "Cómo cerrar, rotular y trasladar",
+      "categoria": "Qué va en cada recipiente",
+      "sinonimos": [
+        "precinto",
+        "rotular",
+        "bolsa",
+        "almacenamiento"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cerrar",
+          "puntos": [
+            "Llenar la bolsa hasta las tres cuartas partes y cerrarla con precinto.",
+            "No comprimirla con las manos ni trasvasar de una bolsa a otra."
+          ]
+        },
+        {
+          "titulo": "Rotular",
+          "puntos": [
+            "Con los datos que pida la institución (servicio, fecha) y según la normativa de la jurisdicción."
+          ]
+        },
+        {
+          "titulo": "Trasladar",
+          "puntos": [
+            "En el carro destinado, sin arrastrar las bolsas y con guantes.",
+            "Hasta el lugar de acopio de la institución, que debe estar señalizado y separado."
+          ]
+        }
+      ],
+      "fuente": "Ciudad de Buenos Aires: Ley 154 de Residuos Patogénicos y Decretos 1886/01 y 706/05; Provincia de Buenos Aires: Ley 11.347 y Decreto 450/94 (modificado por el 403/97); APRA (Ciudad de Buenos Aires), indicaciones para la gestión de residuos patogénicos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "res-caba",
+      "modulo": "bioseguridad",
+      "titulo": "Ciudad de Buenos Aires: Ley 154",
+      "categoria": "Normativa",
+      "sinonimos": [
+        "Ley 154",
+        "CABA",
+        "Capital"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué regula",
+          "puntos": [
+            "La generación, manipulación, almacenamiento, recolección, transporte, tratamiento y disposición final de los residuos patogénicos.",
+            "Está reglamentada por los Decretos 1886/01 y 706/05."
+          ]
+        },
+        {
+          "titulo": "Para el personal",
+          "puntos": [
+            "Los establecimientos generadores tienen que estar inscriptos en un registro y dar al personal capacitación y elementos de protección.",
+            "Se consideran pequeños generadores los que producen menos de 10 kg por día."
+          ]
+        }
+      ],
+      "fuente": "Ciudad de Buenos Aires: Ley 154 (1999), Decretos 1886/01 y 706/05; Gobierno de la Ciudad, Registro de generadores, operadores y transportistas de residuos patogénicos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Ley 154 (Boletín Oficial de la Ciudad)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/3633"
+        }
+      ]
+    },
+    {
+      "id": "res-pba",
+      "modulo": "bioseguridad",
+      "titulo": "Provincia de Buenos Aires: Ley 11.347",
+      "categoria": "Normativa",
+      "sinonimos": [
+        "Ley 11.347",
+        "PBA",
+        "provincia",
+        "Decreto 450/94"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Los colores y recipientes pueden variar según la institución y la jurisdicción: seguí el plan de gestión de residuos de tu lugar de trabajo."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué regula",
+          "puntos": [
+            "El tratamiento, manipuleo, transporte y disposición final de los residuos patogénicos.",
+            "Está reglamentada por el Decreto 450/94, modificado por el 403/97."
+          ]
+        },
+        {
+          "titulo": "Cómo los clasifica",
+          "puntos": [
+            "Tipo A: residuos comunes, asimilables a los domiciliarios.",
+            "Tipo B: los que tienen riesgo biológico (los patogénicos propiamente dichos).",
+            "Tipo C: residuos radiactivos, con su propia normativa."
+          ]
+        }
+      ],
+      "fuente": "Provincia de Buenos Aires: Ley 11.347 (1992), Decreto 450/94 y Decreto 403/97; Ministerio de Ambiente de la Provincia de Buenos Aires, Plan de gestión de residuos patogénicos, especiales y RAEE. Guía práctica (2022).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Decreto 450/94 (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/ar-b/decreto/1994/450/85546"
+        }
+      ]
+    }
+  ]
 }
