@@ -1398,3 +1398,13 @@ describe('Neonatología: contenido (AMBO-218)', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'neo-mediciones'))).not.toMatch(/percentil|\d+\s*(g|cm|kg)\b/);
   });
 });
+
+describe('Cirugía segura (AMBO-220)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'cirugia-segura')!;
+
+  it('tiene las tres fases de la OMS y se controla por fases', () => {
+    expect(lista.porFases).toBe(true);
+    expect(lista.secciones.map((s) => s.titulo.split(':')[0])).toEqual(['Entrada', 'Pausa quirúrgica', 'Salida']);
+    expect(lista.fuente).toContain('OMS');
+  });
+});

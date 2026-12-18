@@ -1765,6 +1765,115 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "cirugia-segura",
+      "titulo": "Cirugía segura (lista OMS)",
+      "modulo": "emergencias",
+      "descripcion": "Verificación en voz alta, en equipo, en tres momentos de la cirugía. Cada fase se tilda y se reinicia por separado; no se guardan datos del paciente.",
+      "porFases": true,
+      "secciones": [
+        {
+          "titulo": "Entrada: antes de la anestesia",
+          "items": [
+            {
+              "id": "cs-e-identidad",
+              "texto": "La persona confirmó su identidad, el sitio, el procedimiento y su consentimiento"
+            },
+            {
+              "id": "cs-e-sitio",
+              "texto": "El sitio está marcado (o no corresponde marcarlo)"
+            },
+            {
+              "id": "cs-e-anestesia",
+              "texto": "Se completó el control de seguridad de la anestesia (equipo y medicación)"
+            },
+            {
+              "id": "cs-e-oximetro",
+              "texto": "El oxímetro de pulso está colocado y funciona"
+            },
+            {
+              "id": "cs-e-alergias",
+              "texto": "Se preguntó por alergias conocidas"
+            },
+            {
+              "id": "cs-e-via-aerea",
+              "texto": "Se evaluó si hay vía aérea difícil o riesgo de aspiración, y está disponible lo necesario"
+            },
+            {
+              "id": "cs-e-sangrado",
+              "texto": "Se evaluó el riesgo de sangrado importante y hay accesos venosos y sangre o líquidos previstos"
+            }
+          ]
+        },
+        {
+          "titulo": "Pausa quirúrgica: antes de la incisión",
+          "items": [
+            {
+              "id": "cs-p-presentacion",
+              "texto": "Todo el equipo se presentó por nombre y función"
+            },
+            {
+              "id": "cs-p-confirmacion",
+              "texto": "Se confirmó en voz alta la identidad, el sitio y el procedimiento"
+            },
+            {
+              "id": "cs-p-antibiotico",
+              "texto": "Se confirmó si se administró la profilaxis antibiótica indicada en el tiempo previsto, o si no corresponde"
+            },
+            {
+              "id": "cs-p-cirujano",
+              "texto": "El cirujano repasó los pasos críticos o imprevistos, la duración y la pérdida de sangre prevista"
+            },
+            {
+              "id": "cs-p-anestesia",
+              "texto": "El equipo de anestesia repasó si hay algún problema específico del paciente"
+            },
+            {
+              "id": "cs-p-enfermeria",
+              "texto": "Enfermería confirmó la esterilidad del material (con sus indicadores) y si hay dudas o problemas con el equipo"
+            },
+            {
+              "id": "cs-p-imagenes",
+              "texto": "Están a la vista las imágenes diagnósticas necesarias, o no corresponde"
+            }
+          ]
+        },
+        {
+          "titulo": "Salida: antes de que salga del quirófano",
+          "items": [
+            {
+              "id": "cs-s-procedimiento",
+              "texto": "Se confirmó en voz alta el nombre del procedimiento realizado"
+            },
+            {
+              "id": "cs-s-recuento",
+              "texto": "El recuento de instrumental, gasas y agujas está completo y coincide"
+            },
+            {
+              "id": "cs-s-muestras",
+              "texto": "Las muestras están rotuladas con los datos del paciente"
+            },
+            {
+              "id": "cs-s-equipo",
+              "texto": "Se registró cualquier problema con el instrumental o los equipos"
+            },
+            {
+              "id": "cs-s-recuperacion",
+              "texto": "Cirujano, anestesia y enfermería repasaron los aspectos clave para la recuperación del paciente"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "La OMS propone adaptar la lista a cada institución: usá la versión aprobada en tu quirófano.",
+        "Se dice en voz alta y con todo el equipo presente; si un punto no se cumple, no se avanza."
+      ],
+      "fuente": "Organización Mundial de la Salud, Lista OMS de verificación de la seguridad de la cirugía (2009), adaptación propia.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }

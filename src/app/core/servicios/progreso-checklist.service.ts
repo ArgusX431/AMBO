@@ -29,6 +29,13 @@ export class ProgresoChecklistService {
     this.guardar();
   }
 
+  /** Destilda solo estos ítems de la lista (por ejemplo, una fase de cirugía segura, AMBO-220). */
+  desmarcar(lista: string, items: readonly string[]): void {
+    const quitar = new Set(items);
+    this.progreso.set({ ...this.progreso(), [lista]: this.marcados(lista).filter((i) => !quitar.has(i)) });
+    this.guardar();
+  }
+
   reiniciar(lista: string): void {
     const resto = { ...this.progreso() };
     delete resto[lista];
