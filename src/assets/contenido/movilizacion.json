@@ -1,5 +1,501 @@
 {
   "modulo": "cuidados",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "mov-supino",
+      "modulo": "cuidados",
+      "titulo": "Decúbito supino (dorsal)",
+      "categoria": "Posiciones",
+      "sinonimos": [
+        "decúbito supino",
+        "decúbito dorsal",
+        "boca arriba"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo es",
+          "puntos": [
+            "Acostado boca arriba, con la cabeza alineada con el cuerpo y los brazos a los costados."
+          ]
+        },
+        {
+          "titulo": "Cuándo se usa",
+          "puntos": [
+            "Descanso, examen físico, después de algunos procedimientos."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Almohada fina bajo la cabeza; alinear hombros, cadera y piernas.",
+            "Dejar los talones sin apoyo (almohada bajo las pantorrillas) y evitar que los pies caigan hacia afuera.",
+            "Zonas de riesgo: occipital, omóplatos, codos, sacro y talones."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-lateral",
+      "modulo": "cuidados",
+      "titulo": "Decúbito lateral",
+      "categoria": "Posiciones",
+      "sinonimos": [
+        "decúbito lateral",
+        "de costado",
+        "lateral 30 grados"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo es",
+          "puntos": [
+            "Acostado de costado. Para prevenir lesiones por presión se usa la inclinación de 30 grados, apoyando parte de la espalda en una almohada, sin cargar el peso sobre la cadera."
+          ]
+        },
+        {
+          "titulo": "Cuándo se usa",
+          "puntos": [
+            "Cambios de posición, prevención de aspiración en personas con vómitos o somnolientas, higiene y curaciones."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Almohada en la espalda, entre las rodillas y bajo el brazo de arriba.",
+            "Evitar apoyar sobre el trocánter (hueso de la cadera) y la oreja.",
+            "Zonas de riesgo: oreja, hombro, cadera, rodillas y tobillos del lado de apoyo."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            }
+          ]
+        }
+      ],
+      "fuente": "EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-prono",
+      "modulo": "cuidados",
+      "titulo": "Decúbito prono (ventral)",
+      "categoria": "Posiciones",
+      "sinonimos": [
+        "decúbito prono",
+        "decúbito ventral",
+        "boca abajo",
+        "prono"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo es",
+          "puntos": [
+            "Acostado boca abajo, con la cabeza girada hacia un lado."
+          ]
+        },
+        {
+          "titulo": "Cuándo se usa",
+          "puntos": [
+            "Algunas cirugías y curaciones; en terapia intensiva, para mejorar la oxigenación cuando lo indica el equipo."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Girar con suficiente personal y cuidando tubos, drenajes y vías.",
+            "Almohadillar cara, pecho, cadera y rodillas; dejar los pies sin apoyo en la punta.",
+            "Cambiar la posición de la cabeza y los brazos según el protocolo.",
+            "Zonas de riesgo: cara, orejas, pecho, crestas ilíacas, rodillas y dedos de los pies."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-fowler",
+      "modulo": "cuidados",
+      "titulo": "Fowler y semi-Fowler",
+      "categoria": "Posiciones",
+      "sinonimos": [
+        "Fowler",
+        "semi-Fowler",
+        "semisentado",
+        "sentado en cama",
+        "cabecera elevada"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo es",
+          "puntos": [
+            "Cabecera elevada: semi-Fowler alrededor de 30 a 45 grados; Fowler alrededor de 45 a 60 grados; Fowler alto, casi sentado."
+          ]
+        },
+        {
+          "titulo": "Cuándo se usa",
+          "puntos": [
+            "Dificultad respiratoria, alimentación y nutrición enteral, prevención de la aspiración, después de algunas cirugías."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Flexionar un poco las rodillas para que no se deslice hacia abajo (el deslizamiento lastima la piel del sacro).",
+            "Apoyo para los brazos y los pies.",
+            "Revisar el sacro y los talones: son las zonas de más presión en esta posición."
+          ],
+          "irA": [
+            {
+              "texto": "Nutrición enteral por sonda",
+              "ruta": "/ficha/cuidados-sistema/cs-nutricion-enteral"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-trendelenburg",
+      "modulo": "cuidados",
+      "titulo": "Trendelenburg y antitrendelenburg",
+      "categoria": "Posiciones",
+      "sinonimos": [
+        "Trendelenburg",
+        "antitrendelenburg",
+        "pies elevados",
+        "cabeza abajo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo es",
+          "puntos": [
+            "Trendelenburg: la cama inclinada con la cabeza más baja que los pies.",
+            "Antitrendelenburg: la cabeza más alta que los pies, con el cuerpo recto."
+          ]
+        },
+        {
+          "titulo": "Cuándo se usa",
+          "puntos": [
+            "Trendelenburg: algunas cirugías y, por indicación, al colocar una vía venosa central en el cuello.",
+            "Antitrendelenburg: algunas cirugías y para disminuir el reflujo cuando no se puede flexionar la cadera."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Solo con indicación y por el tiempo necesario: el Trendelenburg dificulta la respiración y aumenta la presión en la cabeza.",
+            "Evitar que el paciente se deslice; controlar la respiración."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-sims",
+      "modulo": "cuidados",
+      "titulo": "Posición de Sims",
+      "categoria": "Posiciones",
+      "sinonimos": [
+        "Sims",
+        "semiprono",
+        "lateral de Sims"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo es",
+          "puntos": [
+            "Acostado sobre el lado izquierdo, a medio camino entre de costado y boca abajo, con la pierna de arriba flexionada hacia adelante."
+          ]
+        },
+        {
+          "titulo": "Cuándo se usa",
+          "puntos": [
+            "Enemas y algunos procedimientos o exámenes rectales; también como posición de descanso en algunas personas."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Almohada bajo la pierna flexionada y el brazo de arriba.",
+            "Cuidar la privacidad y explicar el procedimiento."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-cambios-posicion",
+      "modulo": "cuidados",
+      "titulo": "Cambios de posición",
+      "categoria": "Cambios de posición",
+      "sinonimos": [
+        "cambios de posición",
+        "rotación",
+        "rotar al paciente",
+        "movilizar en cama",
+        "decúbitos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Aliviar la presión en las zonas de apoyo, mejorar la respiración y la circulación, y dar confort."
+          ]
+        },
+        {
+          "titulo": "Cómo",
+          "puntos": [
+            "Con la frecuencia que indique el protocolo según el riesgo y la superficie de apoyo; registrar la posición y la hora.",
+            "Alternar supino, lateral derecho e izquierdo a 30 grados; evitar apoyar sobre una lesión.",
+            "Levantar al paciente al moverlo, sin arrastrarlo: usar una sábana de arrastre y pedir ayuda.",
+            "Talones siempre sin apoyo.",
+            "Revisar la piel en cada cambio."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Enrojecimiento que no blanquea o una lesión nueva.",
+            "Dolor intenso al movilizar o cambios en la respiración."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            },
+            {
+              "texto": "Estadios de las lesiones por presión",
+              "ruta": "/cuidados/estadios-lpp"
+            }
+          ]
+        }
+      ],
+      "fuente": "EPUAP/NPIAP/PPPIA, Prevención y tratamiento de las úlceras/lesiones por presión: guía de consulta rápida 2019 (traducción GNEAUPP); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-traslado-silla",
+      "modulo": "cuidados",
+      "titulo": "Traslado de la cama a la silla",
+      "categoria": "Traslados",
+      "sinonimos": [
+        "traslado",
+        "pasar a la silla",
+        "sedestación",
+        "levantar al paciente"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes",
+          "puntos": [
+            "Valorar cuánto puede colaborar, el riesgo de caídas y si tiene indicación de levantarse.",
+            "Silla al lado de la cama, frenada, del lado más fuerte del paciente; cama baja y frenada.",
+            "Calzado antideslizante; ordenar sondas, drenajes y sueros."
+          ]
+        },
+        {
+          "titulo": "Cómo",
+          "puntos": [
+            "Sentarlo al borde de la cama y esperar un momento para evitar el mareo.",
+            "Pararse frente a él, con las piernas separadas y las rodillas flexionadas; que se apoye en vos o en la silla, no del cuello.",
+            "Girar juntos hacia la silla y sentarlo despacio.",
+            "Si no puede sostener su peso, no hacerlo solo: pedir ayuda o usar ayudas mecánicas."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Mareo, palidez o desmayo al sentarse o pararse.",
+            "Dolor nuevo o caída."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de caídas",
+              "ruta": "/ficha/cuidados-sistema/cs-caidas"
+            },
+            {
+              "texto": "Fractura de cadera",
+              "ruta": "/ficha/patologias/pat-fx-cadera"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-traslado-camilla",
+      "modulo": "cuidados",
+      "titulo": "Traslado de la cama a la camilla",
+      "categoria": "Traslados",
+      "sinonimos": [
+        "traslado a camilla",
+        "pasar a camilla",
+        "tabla de transferencia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Respetá las indicaciones de movilidad y las restricciones de cada paciente (cirugías, fracturas, columna, drenajes)."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Cómo",
+          "puntos": [
+            "Siempre entre varias personas, con una que coordine la cuenta.",
+            "Camilla al lado y a la misma altura que la cama, ambas frenadas.",
+            "Usar una sábana de arrastre o una tabla de transferencia, deslizando al paciente sin levantarlo a pulso.",
+            "Cuidar sondas, drenajes, sueros y la alineación de la columna si hay indicación."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dolor, cambios en la respiración o desconexión de un dispositivo durante el traslado."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "mov-mecanica-corporal",
+      "modulo": "cuidados",
+      "titulo": "Mecánica corporal para el equipo de salud",
+      "categoria": "Mecánica corporal y autocuidado",
+      "sinonimos": [
+        "mecánica corporal",
+        "cuidar la espalda",
+        "ergonomía",
+        "lumbalgia",
+        "autocuidado del enfermero"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cuidarte la espalda también es parte del trabajo: en enfermería las lesiones por mover pacientes son muy frecuentes."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Principios",
+          "puntos": [
+            "Base de sustentación amplia: pies separados, uno un poco adelante.",
+            "Hacer fuerza con las piernas, flexionando rodillas y cadera, no con la espalda.",
+            "Trabajar cerca del cuerpo del paciente y a la altura de la cintura: subir la cama.",
+            "Girar con los pies, sin torcer la columna.",
+            "Empujar o deslizar antes que levantar."
+          ]
+        },
+        {
+          "titulo": "Autocuidado",
+          "puntos": [
+            "Pedir ayuda y usar las ayudas disponibles (sábana de arrastre, grúa, tabla): no es falta de fuerza, es prevenir lesiones.",
+            "Planificar el movimiento antes de empezar y explicarle al paciente para que colabore.",
+            "Pausas, estiramientos y calzado cómodo durante el turno.",
+            "Consultar ante dolor de espalda que no mejora."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de caídas",
+              "ruta": "/ficha/cuidados-sistema/cs-caidas"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
 }

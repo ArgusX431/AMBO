@@ -1297,3 +1297,19 @@ describe('Movilización (AMBO-204)', () => {
     expect(fichas.filter((f) => !GRUPOS_MOVILIZACION.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
+
+describe('Movilización: contenido (AMBO-206)', () => {
+  const fichas = (movilizacion as unknown as PaqueteContenido).fichas;
+
+  it('los 4 grupos tienen fichas', () => {
+    for (const g of GRUPOS_MOVILIZACION) expect(fichas.some((f) => f.categoria === g), g).toBe(true);
+  });
+
+  it('trae las seis posiciones básicas', () => {
+    expect(fichas.filter((f) => f.categoria === 'Posiciones').map((f) => f.id)).toEqual(['mov-supino', 'mov-lateral', 'mov-prono', 'mov-fowler', 'mov-trendelenburg', 'mov-sims']);
+  });
+
+  it('incluye el autocuidado del enfermero', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'mov-mecanica-corporal'))).toContain('Autocuidado');
+  });
+});
