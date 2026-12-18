@@ -1,0 +1,119 @@
+@switch (dibujo()) {
+  @case ('supino') {
+    <svg viewBox="10 0 340 210" role="img" aria-label="Decúbito supino: acostado boca arriba con almohada fina en la cabeza y otra bajo las pantorrillas para dejar los talones libres. Zonas de presión: nuca, omóplatos, codos, sacro y talones." class="dibujo">
+    <rect x="10" y="0" width="340" height="210" rx="12" fill="#f7f9fa" />
+    <rect x="30" y="132" width="300" height="20" rx="4" fill="#cfd8dc" stroke="#90a4ae" />
+    <rect x="30" y="152" width="300" height="8" fill="#90a4ae" />
+    <line x1="42" y1="160" x2="42" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <line x1="318" y1="160" x2="318" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <ellipse cx="64" cy="126" rx="26" ry="7" fill="#ffffff" stroke="#b0bec5" />
+    <circle cx="62" cy="108" r="14" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <rect x="76" y="104" width="126" height="26" rx="12" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <rect x="198" y="108" width="62" height="18" rx="8" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <ellipse cx="262" cy="127" rx="20" ry="6" fill="#ffffff" stroke="#b0bec5" />
+    <path d="M258 110 L300 112 L300 122 L258 124 Z" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <rect x="298" y="104" width="8" height="20" rx="3" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <circle cx="56" cy="122" r="5" fill="#e53935" opacity="0.85" /><circle cx="100" cy="130" r="5" fill="#e53935" opacity="0.85" /><circle cx="192" cy="130" r="5" fill="#e53935" opacity="0.85" />
+    <text x="40" y="100" text-anchor="middle" font-size="10" fill="#37474f">nuca</text><text x="100" y="148" text-anchor="middle" font-size="10" fill="#37474f">omóplatos</text><text x="192" y="148" text-anchor="middle" font-size="10" fill="#37474f">sacro</text>
+    <text x="302" y="96" text-anchor="middle" font-size="10" fill="#2e7d32">talón libre</text>
+    <path d="M302 99 L302 104" stroke="#2e7d32" stroke-width="1.5" />
+    </svg>
+  }
+  @case ('prono') {
+    <svg viewBox="10 0 340 210" role="img" aria-label="Decúbito prono: acostado boca abajo con la cabeza girada a un lado y almohadillas en pecho, cadera y piernas; los dedos de los pies quedan sin apoyo. Zonas de presión: cara, pecho, crestas ilíacas y rodillas." class="dibujo">
+    <rect x="10" y="0" width="340" height="210" rx="12" fill="#f7f9fa" />
+    <rect x="30" y="132" width="300" height="20" rx="4" fill="#cfd8dc" stroke="#90a4ae" />
+    <rect x="30" y="152" width="300" height="8" fill="#90a4ae" />
+    <line x1="42" y1="160" x2="42" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <line x1="318" y1="160" x2="318" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <circle cx="62" cy="116" r="14" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <ellipse cx="120" cy="128" rx="24" ry="5" fill="#ffffff" stroke="#b0bec5" />
+    <ellipse cx="190" cy="128" rx="16" ry="5" fill="#ffffff" stroke="#b0bec5" />
+    <rect x="76" y="104" width="126" height="22" rx="11" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <rect x="198" y="106" width="96" height="18" rx="8" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <ellipse cx="270" cy="128" rx="22" ry="5" fill="#ffffff" stroke="#b0bec5" />
+    <rect x="292" y="112" width="8" height="14" rx="3" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <circle cx="56" cy="128" r="5" fill="#e53935" opacity="0.85" /><circle cx="120" cy="126" r="5" fill="#e53935" opacity="0.85" /><circle cx="190" cy="126" r="5" fill="#e53935" opacity="0.85" /><circle cx="250" cy="126" r="5" fill="#e53935" opacity="0.85" />
+    <text x="56" y="98" text-anchor="middle" font-size="10" fill="#37474f">cara</text><text x="120" y="96" text-anchor="middle" font-size="10" fill="#37474f">pecho</text><text x="190" y="96" text-anchor="middle" font-size="10" fill="#37474f">cadera</text><text x="250" y="96" text-anchor="middle" font-size="10" fill="#37474f">rodillas</text>
+    <text x="310" y="100" text-anchor="middle" font-size="10" fill="#2e7d32">pies libres</text>
+    </svg>
+  }
+  @case ('fowler') {
+    <svg viewBox="10 0 340 210" role="img" aria-label="Fowler: cabecera elevada; semi-Fowler alrededor de 30 a 45 grados y Fowler alrededor de 45 a 60. Rodillas levemente flexionadas para que no se deslice. Zonas de presión: sacro y talones." class="dibujo">
+    <rect x="10" y="0" width="340" height="210" rx="12" fill="#f7f9fa" />
+    <path d="M150 132 L60 62 L46 76 L136 152 Z" fill="#cfd8dc" stroke="#90a4ae" />
+    <rect x="148" y="132" width="182" height="20" rx="4" fill="#cfd8dc" stroke="#90a4ae" />
+    <rect x="30" y="152" width="300" height="8" fill="#90a4ae" />
+    <line x1="42" y1="160" x2="42" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <line x1="318" y1="160" x2="318" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <circle cx="86" cy="58" r="14" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <path d="M94 70 L150 116 L140 132 L82 86 Z" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <path d="M150 114 L210 104 L214 120 L148 132 Z" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <path d="M208 104 L268 120 L264 130 L208 120 Z" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <rect x="264" y="112" width="8" height="18" rx="3" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <path d="M60 140 A 40 40 0 0 1 72 108" fill="none" stroke="#1565c0" stroke-width="1.5" />
+    <text x="34" y="132" text-anchor="middle" font-size="10" fill="#1565c0">30-45°</text>
+    <circle cx="146" cy="130" r="5" fill="#e53935" opacity="0.85" /><circle cx="268" cy="130" r="5" fill="#e53935" opacity="0.85" />
+    <text x="146" y="176" text-anchor="middle" font-size="10" fill="#37474f">sacro</text><text x="268" y="176" text-anchor="middle" font-size="10" fill="#37474f">talones</text>
+    <line x1="146" y1="136" x2="146" y2="166" stroke="#e53935" stroke-width="1" stroke-dasharray="2 2" />
+    <line x1="268" y1="136" x2="268" y2="166" stroke="#e53935" stroke-width="1" stroke-dasharray="2 2" />
+    <text x="214" y="96" text-anchor="middle" font-size="10" fill="#37474f">rodillas un poco flexionadas</text>
+    </svg>
+  }
+  @case ('trendelenburg') {
+    <svg viewBox="10 0 340 210" role="img" aria-label="Trendelenburg: toda la cama inclinada con la cabeza más baja que los pies. Se usa solo con indicación y por el tiempo necesario, porque dificulta la respiración." class="dibujo">
+    <rect x="10" y="0" width="340" height="210" rx="12" fill="#f7f9fa" />
+    <g transform="rotate(-10 180 140)">
+      <rect x="30" y="132" width="300" height="20" rx="4" fill="#cfd8dc" stroke="#90a4ae" />
+      <rect x="30" y="152" width="300" height="8" fill="#90a4ae" />
+      <circle cx="62" cy="116" r="14" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+      <rect x="76" y="106" width="126" height="26" rx="12" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+      <rect x="198" y="110" width="96" height="20" rx="8" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+      <rect x="292" y="104" width="8" height="24" rx="3" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    </g>
+    <line x1="60" y1="190" x2="300" y2="190" stroke="#90a4ae" stroke-width="2" />
+    <line x1="74" y1="172" x2="74" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <line x1="290" y1="128" x2="290" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <text x="70" y="94" text-anchor="middle" font-size="10" fill="#c62828">cabeza más baja</text>
+    <path d="M70 98 L70 112 M66 108 L70 113 L74 108" fill="none" stroke="#c62828" stroke-width="1.5" />
+    <text x="280" y="58" text-anchor="middle" font-size="10" fill="#1565c0">pies más altos</text>
+    </svg>
+  }
+  @case ('lateral') {
+    <svg viewBox="10 0 340 210" role="img" aria-label="Decúbito lateral a 30 grados, visto desde los pies de la cama: la persona apoya parte de la espalda en una almohada en cuña y no carga el peso sobre la cadera; otra almohada va entre las rodillas." class="dibujo">
+    <rect x="10" y="0" width="340" height="210" rx="12" fill="#f7f9fa" />
+    <rect x="70" y="150" width="220" height="18" rx="4" fill="#cfd8dc" stroke="#90a4ae" />
+    <rect x="70" y="168" width="220" height="8" fill="#90a4ae" />
+    <line x1="80" y1="176" x2="80" y2="198" stroke="#90a4ae" stroke-width="5" />
+    <line x1="280" y1="176" x2="280" y2="198" stroke="#90a4ae" stroke-width="5" />
+    <path d="M168 150 L262 150 L262 92 Z" fill="#ffffff" stroke="#b0bec5" />
+    <g transform="rotate(-30 180 122)">
+      <ellipse cx="180" cy="122" rx="56" ry="24" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+      <line x1="180" y1="98" x2="180" y2="146" stroke="#9c7a63" stroke-width="1" stroke-dasharray="3 3" />
+    </g>
+    <path d="M120 150 L232 150" stroke="#1565c0" stroke-width="1" stroke-dasharray="3 2" />
+    <path d="M150 150 A 30 30 0 0 0 147 135" fill="none" stroke="#1565c0" stroke-width="1.5" />
+    <text x="128" y="140" text-anchor="middle" font-size="12" fill="#1565c0">30°</text>
+    <text x="300" y="84" text-anchor="middle" font-size="10" fill="#455a64">almohada en cuña</text>
+    <text x="300" y="96" text-anchor="middle" font-size="10" fill="#455a64">en la espalda</text>
+    <text x="180" y="30" text-anchor="middle" font-size="10" fill="#455a64">corte del tronco, visto desde los pies</text>
+    <text x="180" y="200" text-anchor="middle" font-size="10" fill="#2e7d32">el peso no queda sobre la cadera</text>
+    </svg>
+  }
+  @case ('sims') {
+    <svg viewBox="10 0 340 210" role="img" aria-label="Posición de Sims: sobre el lado izquierdo, a medio camino entre de costado y boca abajo, con la pierna de arriba flexionada hacia adelante sobre una almohada." class="dibujo">
+    <rect x="10" y="0" width="340" height="210" rx="12" fill="#f7f9fa" />
+    <rect x="30" y="132" width="300" height="20" rx="4" fill="#cfd8dc" stroke="#90a4ae" />
+    <rect x="30" y="152" width="300" height="8" fill="#90a4ae" />
+    <line x1="42" y1="160" x2="42" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <line x1="318" y1="160" x2="318" y2="190" stroke="#90a4ae" stroke-width="5" />
+    <circle cx="62" cy="112" r="14" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <rect x="76" y="104" width="120" height="26" rx="12" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <path d="M196 110 L292 116 L292 128 L196 130 Z" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <ellipse cx="240" cy="124" rx="30" ry="7" fill="#ffffff" stroke="#b0bec5" />
+    <path d="M196 108 L246 92 L268 96 L266 104 L244 102 L200 120 Z" fill="#f3d9c6" stroke="#9c7a63" stroke-width="1.5" />
+    <text x="240" y="78" text-anchor="middle" font-size="10" fill="#455a64">pierna de arriba flexionada</text>
+    <text x="130" y="92" text-anchor="middle" font-size="10" fill="#455a64">lado izquierdo abajo</text>
+    </svg>
+  }
+}

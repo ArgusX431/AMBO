@@ -38,6 +38,7 @@ export const routes: Routes = [
       aviso: 'Qué incluye cada dieta y qué cuidar. La dieta la indica el médico o el equipo de nutrición de tu institución.',
     },
   },
+  { path: 'cuidados/movilizacion/posiciones', loadComponent: () => import('./bloques/cuidados/movilizacion/posiciones.page').then((m) => m.PosicionesPage) },
   {
     path: 'cuidados/movilizacion',
     loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
