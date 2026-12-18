@@ -1238,3 +1238,17 @@ describe('Dietas (AMBO-199)', () => {
     expect(fichas.filter((f) => !GRUPOS_DIETAS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
+
+describe('Dietas por consistencia (AMBO-200)', () => {
+  const fichas = (dietas as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Por consistencia');
+
+  it('trae ayuno, hídrica, líquida, textura modificada, blanda, liviana y general', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['die-npo', 'die-hidrica', 'die-liquida', 'die-textura-modificada', 'die-blanda', 'die-liviana', 'die-general']);
+  });
+
+  it('cada una dice qué es, cuándo se indica, qué incluye y los cuidados de enfermería', () => {
+    for (const f of fichas) {
+      expect(f.cuerpo.map((s) => s.titulo)).toEqual(['Qué es', 'Cuándo se indica', 'Qué incluye y qué no', 'Cuidados de enfermería']);
+    }
+  });
+});

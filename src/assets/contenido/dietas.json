@@ -1,5 +1,397 @@
 {
   "modulo": "cuidados",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "die-npo",
+      "modulo": "cuidados",
+      "titulo": "Ayuno (nada por boca, NPO)",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "ayuno",
+        "NPO",
+        "nada por boca",
+        "dieta absoluta",
+        "cero"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "No recibir alimentos ni líquidos por boca."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Antes de cirugías, estudios o procedimientos con sedación.",
+            "Vómitos, abdomen agudo, hemorragia digestiva, alteración de la conciencia o de la deglución."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "No se da nada por boca, salvo lo que el equipo autorice (por ejemplo, la medicación con un sorbo de agua, si lo indican)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Señalizar el ayuno según el protocolo y avisar a la familia para que no traiga comida.",
+            "Higiene y humectación de la boca y los labios.",
+            "Controlar la hidratación y la glucemia en personas con diabetes; verificar el plan de hidratación indicado.",
+            "Preguntar si sigue indicado: un ayuno prolongado sin motivo perjudica."
+          ],
+          "irA": [
+            {
+              "texto": "Náuseas y vómitos",
+              "ruta": "/ficha/cuidados-sistema/cs-nauseas-vomitos"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-hidrica",
+      "modulo": "cuidados",
+      "titulo": "Dieta hídrica",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "hídrica",
+        "líquidos claros",
+        "dieta de líquidos claros"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Solo líquidos claros, que dejan poco residuo: agua, caldos colados, infusiones, jugos colados, gelatina."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Para reiniciar la alimentación después de un ayuno, una cirugía o vómitos.",
+            "Antes de algunos estudios del intestino."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "No incluye leche, jugos con pulpa ni alimentos sólidos.",
+            "Aporta poca energía: se usa por poco tiempo."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Ofrecer en pequeñas cantidades y controlar la tolerancia (náuseas, vómitos, distensión).",
+            "Registrar lo ingerido en el balance.",
+            "Avisar si la tolera para que el equipo progrese la dieta."
+          ],
+          "irA": [
+            {
+              "texto": "Náuseas y vómitos",
+              "ruta": "/ficha/cuidados-sistema/cs-nauseas-vomitos"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-liquida",
+      "modulo": "cuidados",
+      "titulo": "Dieta líquida",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "líquida",
+        "dieta líquida completa"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Alimentos líquidos o que se vuelven líquidos a temperatura ambiente: además de los claros, leche, yogur bebible, licuados, sopas licuadas, helado."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Como paso entre la hídrica y la blanda.",
+            "Cuando no puede masticar pero sí tragar líquidos sin dificultad."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "No incluye alimentos que haya que masticar."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la tolerancia y la ingesta real.",
+            "Si tiene problemas para tragar, no usar líquidos finos sin evaluación: ver textura modificada."
+          ],
+          "irA": [
+            {
+              "texto": "Náuseas y vómitos",
+              "ruta": "/ficha/cuidados-sistema/cs-nauseas-vomitos"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-textura-modificada",
+      "modulo": "cuidados",
+      "titulo": "Textura modificada (disfagia)",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "textura modificada",
+        "disfagia",
+        "puré",
+        "papilla",
+        "blanda mecánica",
+        "espesantes",
+        "IDDSI"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "En una persona con disfagia, dar una textura que no le indicaron puede provocar una aspiración. Ante tos o ahogo al comer, suspender y avisar."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Alimentos y líquidos con la textura adaptada (picados, triturados, en puré, líquidos espesados) para tragar con seguridad.",
+            "Se suelen describir con los niveles de IDDSI, del líquido fino al sólido normal."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Disfagia por ACV, enfermedades neurológicas, edad avanzada, cirugía de cabeza y cuello, debilidad."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "La textura exacta (y el espesor de los líquidos) la define la evaluación de la deglución.",
+            "Evitar texturas mixtas (sopa con trozos) y alimentos que se desarman (galletitas secas, arroz suelto) si no están autorizados."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Sentar a la persona derecha durante la comida y un rato después.",
+            "Bocados chicos, sin apurar, verificando que tragó antes del siguiente.",
+            "Supervisar la comida y la higiene bucal (los restos en la boca se pueden aspirar).",
+            "Respetar el espesor indicado también para el agua y la medicación.",
+            "Observar tos, ahogo, voz \"mojada\" o comida que queda en la boca."
+          ],
+          "irA": [
+            {
+              "texto": "ACV",
+              "ruta": "/ficha/patologias/pat-acv"
+            }
+          ]
+        }
+      ],
+      "fuente": "International Dysphagia Diet Standardisation Initiative (IDDSI), marco de niveles de textura de alimentos y líquidos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-blanda",
+      "modulo": "cuidados",
+      "titulo": "Dieta blanda (gástrica)",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "blanda",
+        "gástrica",
+        "dieta blanda gástrica",
+        "hiporresidual"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Alimentos tiernos, cocidos de forma simple (hervidos, al horno), poco condimentados y fáciles de digerir."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Paso entre la dieta líquida y la general.",
+            "Molestias digestivas, posoperatorios, personas con dificultad para masticar alimentos duros."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Evita frituras, condimentos fuertes, alimentos muy fibrosos o flatulentos y muy grasos."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la tolerancia y lo que efectivamente come.",
+            "Avisar si come poco para que el equipo de nutrición lo revise."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-liviana",
+      "modulo": "cuidados",
+      "titulo": "Dieta liviana",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "liviana",
+        "hipograsa liviana"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta de consistencia normal pero con preparaciones simples y poca grasa, más fácil de digerir que la general."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Personas internadas que ya toleran sólidos pero todavía con poco apetito o digestión lenta."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Evita frituras, embutidos, salsas y condimentos fuertes."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar la tolerancia y la ingesta.",
+            "Respetar preferencias y costumbres dentro de lo indicado."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-general",
+      "modulo": "cuidados",
+      "titulo": "Dieta general",
+      "categoria": "Por consistencia",
+      "sinonimos": [
+        "general",
+        "normal",
+        "libre",
+        "dieta común"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta la indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Alimentación habitual, variada, sin restricciones especiales."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Cuando la persona no necesita modificaciones por su enfermedad."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Sigue los criterios de una alimentación saludable: variedad, frutas y verduras, poca sal, agua segura."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar que coma: muchas personas internadas comen poco aunque tengan dieta general.",
+            "Ayudar a quien lo necesite (abrir envases, cortar, acomodarse).",
+            "Registrar y avisar si la ingesta es baja varios días."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guías Alimentarias para la Población Argentina; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
 }
