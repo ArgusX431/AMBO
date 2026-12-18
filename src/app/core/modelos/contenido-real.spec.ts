@@ -1641,3 +1641,11 @@ describe('Guía de prácticas: servicios 1 a 5 (AMBO-298)', () => {
     expect(JSON.stringify(fichas)).not.toMatch(/\b\d+([.,]\d+)?\s*(mg|mcg|ml|ui|g)\b/i);
   });
 });
+
+describe('Guía de prácticas: servicios 6 a 10 (AMBO-299)', () => {
+  const fichas = (practicas as unknown as PaqueteContenido).fichas;
+
+  it('cada servicio del filtro tiene su ficha', () => {
+    for (const s of SERVICIOS_PRACTICA) expect(fichas.some((f) => f.categoria === s), s).toBe(true);
+  });
+});
