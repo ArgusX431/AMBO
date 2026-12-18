@@ -107,7 +107,7 @@ export const RITMOS_ECG: RitmoEcg[] = [
     regularidad: 'Regular, en general',
     ondaP: 'Ondas F en serrucho, varias por cada QRS',
     qrs: 'Angosto, en general',
-    claves: ['Línea de base en serrucho', 'Relación fija entre ondas F y QRS (por ejemplo 2:1)'],
+    claves: ['Línea de base en serrucho', 'Relación fija entre ondas F y QRS (por ejemplo 2:1 o 4:1; en el dibujo, 4:1)'],
     urgente: false,
     trazado: { frecuencia: 75, irregularidad: 0, ondaP: 'aleteo', qrsAncho: false, pr: 0.16 },
   },
@@ -310,7 +310,7 @@ export function generarTrazado(p: ParametrosTrazado, semilla: string, segundos =
     } else if (p.patron === 'extrasistoles' && k % 4 === 3) {
       const tE = tq - rr * 0.4;
       sumar((tt) => latido(tt, tE, true, false, 0));
-      tq += rr * 1.4; // pausa
+      tq += rr; // pausa compensadora: el siguiente latido normal llega a tiempo
     } else {
       const t0 = tq;
       sumar((tt) => latido(tt, t0, p.qrsAncho, conP, p.pr));
@@ -319,4 +319,12 @@ export function generarTrazado(p: ParametrosTrazado, semilla: string, segundos =
     k++;
   }
   return y;
+}
+
+/** Momento (en segundos) del primer latido en el que se rotulan P, QRS y T. Solo para ritmos con P normal y sin patrón especial. */
+export function marcasPrimerLatido(p: ParametrosTrazado): { p: number; qrs: number; t: number } | null {
+  if (p.patron || p.ondaP !== 'normal') return null;
+  const t0 = 0.4;
+  const w = p.qrsAncho ? 0.035 : 0.012;
+  return { p: t0 - p.pr, qrs: t0 + w * 1.6, t: t0 + (p.qrsAncho ? 0.34 : 0.3) };
 }
