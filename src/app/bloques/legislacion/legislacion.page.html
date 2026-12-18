@@ -7,6 +7,9 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <div class="ion-padding-horizontal ion-padding-top">
+    <app-aviso nivel="info">Resúmenes propios para orientarte, no asesoramiento legal. Cada ficha enlaza al texto oficial vigente.</app-aviso>
+  </div>
+  <app-lista-fichas paquete="legislacion" [categorias]="jurisdicciones"></app-lista-fichas>
 </ion-content>
