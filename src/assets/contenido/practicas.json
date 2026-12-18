@@ -82,6 +82,438 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "prac-clinica-medica",
+      "modulo": "estudio",
+      "titulo": "Clínica médica",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "internación",
+        "sala general",
+        "medicina interna"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Patologías frecuentes: hipertensión, diabetes, insuficiencia cardíaca, EPOC y neumonía.",
+            "Valoración por sistemas y signos de alarma.",
+            "Prevención de caídas y de lesiones por presión.",
+            "Cálculo de goteo y balance hídrico."
+          ],
+          "irA": [
+            {
+              "texto": "Hipertensión arterial",
+              "ruta": "/ficha/patologias/pat-hta"
+            },
+            {
+              "texto": "Diabetes",
+              "ruta": "/ficha/patologias/pat-diabetes"
+            },
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            },
+            {
+              "texto": "Riesgo de caídas",
+              "ruta": "/ficha/cuidados-sistema/cs-caidas"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Una hoja para anotar los pacientes asignados (sin datos que los identifiquen fuera del servicio)."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Control de signos vitales y glucemia capilar.",
+            "Colocación y cuidado de vía periférica.",
+            "Administración de medicación por distintas vías.",
+            "Cambios de posición y movilización.",
+            "Balance de ingresos y egresos."
+          ],
+          "irA": [
+            {
+              "texto": "Canalización periférica",
+              "ruta": "/checklist/proc-canalizacion"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Vías de administración",
+              "ruta": "/medicacion/vias"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            },
+            {
+              "texto": "Cambios de posición",
+              "ruta": "/ficha/movilizacion/mov-cambios-posicion"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-cirugia",
+      "modulo": "estudio",
+      "titulo": "Cirugía",
+      "categoria": "Cirugía",
+      "sinonimos": [
+        "sala de cirugía",
+        "posoperatorio",
+        "prequirúrgico"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Preparación prequirúrgica y lista de cirugía segura.",
+            "Cuidados posoperatorios y signos de alarma.",
+            "Valoración del dolor.",
+            "Tipos de heridas y cicatrización."
+          ],
+          "irA": [
+            {
+              "texto": "Paciente posoperatorio",
+              "ruta": "/ficha/patologias/pat-posoperatorio"
+            },
+            {
+              "texto": "Herida quirúrgica",
+              "ruta": "/ficha/heridas/her-quirurgica"
+            },
+            {
+              "texto": "Escala de dolor",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Preparación prequirúrgica",
+              "ruta": "/ficha/quirofano/qx-preparacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Guantes de tu talle si tu institución no los provee."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Curación de heridas quirúrgicas.",
+            "Control y registro de drenajes.",
+            "Sondaje vesical y nasogástrico.",
+            "Control del dolor y de signos vitales en el posoperatorio.",
+            "Movilización temprana."
+          ],
+          "irA": [
+            {
+              "texto": "Curación",
+              "ruta": "/checklist/proc-curacion"
+            },
+            {
+              "texto": "Drenajes",
+              "ruta": "/checklist/proc-drenajes"
+            },
+            {
+              "texto": "Sondaje vesical",
+              "ruta": "/checklist/proc-sondaje-vesical"
+            },
+            {
+              "texto": "Sonda nasogástrica",
+              "ruta": "/checklist/proc-sng"
+            },
+            {
+              "texto": "Cirugía segura",
+              "ruta": "/checklist/cirugia-segura"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-pediatria",
+      "modulo": "estudio",
+      "titulo": "Pediatría",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "niños",
+        "internación pediátrica",
+        "pediatría"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Valores normales de signos vitales según la edad.",
+            "Bronquiolitis, deshidratación y convulsión febril.",
+            "Derechos de niñas, niños y adolescentes.",
+            "Reanimación pediátrica."
+          ],
+          "irA": [
+            {
+              "texto": "Frecuencias normales por edad",
+              "ruta": "/valoracion/frecuencias"
+            },
+            {
+              "texto": "Bronquiolitis",
+              "ruta": "/ficha/patologias/pat-bronquiolitis"
+            },
+            {
+              "texto": "Deshidratación",
+              "ruta": "/ficha/patologias/pat-deshidratacion"
+            },
+            {
+              "texto": "Ley 26.061",
+              "ruta": "/ficha/legislacion/leg-26061"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Algo para distraer o explicar con juegos (por ejemplo, un títere o stickers), si el servicio lo permite."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Control de signos vitales adaptado a la edad.",
+            "Nebulizaciones y oxigenoterapia.",
+            "Aspiración de secreciones.",
+            "Control de ingresos y egresos (pañal pesado).",
+            "Contención del niño y de su familia durante los procedimientos."
+          ],
+          "irA": [
+            {
+              "texto": "Nebulización",
+              "ruta": "/checklist/proc-nebulizacion"
+            },
+            {
+              "texto": "Oxigenoterapia",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Aspiración de secreciones",
+              "ruta": "/checklist/proc-aspiracion"
+            },
+            {
+              "texto": "RCP pediátrica",
+              "ruta": "/ficha/emergencias/algoritmo-svb-pediatrico"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-neonatologia",
+      "modulo": "estudio",
+      "titulo": "Neonatología",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "neo",
+        "recién nacido",
+        "UCIN"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Recepción del recién nacido y puntaje de Apgar.",
+            "Termorregulación.",
+            "Ictericia, hipoglucemia y signos de sepsis neonatal.",
+            "Lactancia y cuidado de la piel."
+          ],
+          "irA": [
+            {
+              "texto": "Recepción del recién nacido",
+              "ruta": "/ficha/neonatologia/neo-recepcion"
+            },
+            {
+              "texto": "Termorregulación",
+              "ruta": "/ficha/neonatologia/neo-termorregulacion"
+            },
+            {
+              "texto": "Ictericia neonatal",
+              "ruta": "/ficha/patologias/pat-ictericia-neonatal"
+            },
+            {
+              "texto": "Signos de alarma",
+              "ruta": "/ficha/neonatologia/neo-alarma"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Uñas muy cortas y nada en manos ni muñecas: el lavado de manos es más estricto."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Recepción y valoración del recién nacido.",
+            "Control de temperatura y de mediciones (peso, talla, perímetro cefálico).",
+            "Acompañamiento de la lactancia.",
+            "Reanimación neonatal (observar y repasar el algoritmo)."
+          ],
+          "irA": [
+            {
+              "texto": "Recepción del recién nacido",
+              "ruta": "/checklist/recepcion-rn"
+            },
+            {
+              "texto": "Puntaje de Apgar",
+              "ruta": "/escala/apgar"
+            },
+            {
+              "texto": "Mediciones",
+              "ruta": "/ficha/neonatologia/neo-mediciones"
+            },
+            {
+              "texto": "Reanimación neonatal",
+              "ruta": "/ficha/emergencias/algoritmo-reanimacion-neonatal"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-maternidad",
+      "modulo": "estudio",
+      "titulo": "Maternidad",
+      "categoria": "Maternidad",
+      "sinonimos": [
+        "obstetricia",
+        "puerperio",
+        "sala de partos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Parto respetado: derechos de la persona gestante y del recién nacido.",
+            "Puerperio normal y sus signos de alarma.",
+            "Preeclampsia, hemorragia posparto y diabetes gestacional.",
+            "Lactancia."
+          ],
+          "irA": [
+            {
+              "texto": "Ley de parto respetado",
+              "ruta": "/ficha/legislacion/leg-25929"
+            },
+            {
+              "texto": "Preeclampsia",
+              "ruta": "/ficha/patologias/pat-preeclampsia"
+            },
+            {
+              "texto": "Hemorragia posparto",
+              "ruta": "/ficha/patologias/pat-hpp"
+            },
+            {
+              "texto": "Diabetes gestacional",
+              "ruta": "/ficha/patologias/pat-dbt-gestacional"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Una cinta métrica, si tu docente te lo pide."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Control de signos vitales en el puerperio.",
+            "Control del sangrado y de la involución uterina, según el protocolo.",
+            "Acompañamiento de la lactancia y del contacto piel a piel.",
+            "Recepción del recién nacido junto a la madre."
+          ],
+          "irA": [
+            {
+              "texto": "Recepción del recién nacido",
+              "ruta": "/checklist/recepcion-rn"
+            },
+            {
+              "texto": "Piel y lactancia",
+              "ruta": "/ficha/neonatologia/neo-piel-lactancia"
+            },
+            {
+              "texto": "Frecuencias normales",
+              "ruta": "/valoracion/frecuencias"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }

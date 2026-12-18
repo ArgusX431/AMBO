@@ -1627,3 +1627,17 @@ describe('Guía de prácticas: módulo (AMBO-297)', () => {
     }
   });
 });
+
+describe('Guía de prácticas: servicios 1 a 5 (AMBO-298)', () => {
+  const fichas = (practicas as unknown as PaqueteContenido).fichas;
+
+  it('trae clínica médica, cirugía, pediatría, neonatología y maternidad', () => {
+    for (const s of ['Clínica médica', 'Cirugía', 'Pediatría', 'Neonatología', 'Maternidad']) {
+      expect(fichas.some((f) => f.categoria === s), s).toBe(true);
+    }
+  });
+
+  it('sin dosis', () => {
+    expect(JSON.stringify(fichas)).not.toMatch(/\b\d+([.,]\d+)?\s*(mg|mcg|ml|ui|g)\b/i);
+  });
+});
