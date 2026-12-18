@@ -1,5 +1,153 @@
 {
   "modulo": "cuidados",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "pm-cuidados-cuerpo",
+      "modulo": "cuidados",
+      "titulo": "Cuidados del cuerpo",
+      "sinonimos": [
+        "post mortem",
+        "cuidados post mortem",
+        "amortajamiento",
+        "preparación del cuerpo",
+        "fallecimiento"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Seguí el protocolo de tu institución y respetá las creencias, la cultura y los deseos de la persona y de su familia."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes de empezar",
+          "puntos": [
+            "El fallecimiento lo constata el médico.",
+            "Consultar si hay intervención judicial (muerte violenta, dudosa o reciente a una cirugía, según el protocolo) o posible donación: en esos casos no se retiran dispositivos ni se higieniza hasta que lo indiquen.",
+            "Preguntar a la familia si desea participar o tiene pedidos según sus creencias."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Usar el equipo de protección habitual (precauciones estándar).",
+            "Retirar sondas, catéteres y drenajes cuando esté indicado; cubrir los sitios con apósitos.",
+            "Higiene del cuerpo con respeto, cuidando la intimidad como en vida.",
+            "Colocar en decúbito supino, alineado, con la cabeza levemente elevada; cerrar los ojos y la boca con suavidad; colocar las prótesis dentales si el protocolo lo indica.",
+            "Identificar el cuerpo según el protocolo (pulsera o tarjeta) y cubrirlo.",
+            "Inventariar las pertenencias y entregarlas a la familia con registro."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pm-familia",
+      "modulo": "cuidados",
+      "titulo": "Acompañamiento a la familia",
+      "sinonimos": [
+        "duelo",
+        "familia",
+        "acompañamiento",
+        "comunicar un fallecimiento",
+        "despedida"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Seguí el protocolo de tu institución y respetá las creencias, la cultura y los deseos de la persona y de su familia."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Comunicación",
+          "puntos": [
+            "La noticia la da el médico; enfermería acompaña y responde lo que puede.",
+            "Lenguaje claro y simple, sin eufemismos confusos; escuchar más que hablar.",
+            "Un lugar tranquilo y privado."
+          ]
+        },
+        {
+          "titulo": "Despedida",
+          "puntos": [
+            "Dar tiempo para despedirse antes del traslado, si el protocolo lo permite.",
+            "Preparar la habitación y el cuerpo para que la despedida sea en un ambiente digno.",
+            "Respetar ritos, oraciones y costumbres; facilitar la presencia de un referente religioso o espiritual si lo piden."
+          ]
+        },
+        {
+          "titulo": "Duelo",
+          "puntos": [
+            "Las reacciones son muy distintas: llanto, silencio, enojo, negación. Todas pueden ser esperables.",
+            "Informar los pasos siguientes (trámites, retiro del cuerpo, pertenencias).",
+            "El equipo también se ve afectado: hablarlo y pedir apoyo es parte del autocuidado."
+          ],
+          "irA": [
+            {
+              "texto": "Cuidados paliativos: control de síntomas",
+              "ruta": "/ficha/patologias/pat-paliativos-sintomas"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "pm-circuito",
+      "modulo": "cuidados",
+      "titulo": "Circuito institucional y registros",
+      "sinonimos": [
+        "certificado de defunción",
+        "registros",
+        "morgue",
+        "donación de órganos",
+        "INCUCAI",
+        "CUCAIBA",
+        "intervención judicial"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Seguí el protocolo de tu institución y respetá las creencias, la cultura y los deseos de la persona y de su familia."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Registros de enfermería",
+          "puntos": [
+            "Hora del fallecimiento constatada por el médico, quiénes estaban presentes, cuidados realizados, dispositivos retirados o dejados, pertenencias entregadas y a quién, aviso a la familia."
+          ]
+        },
+        {
+          "titulo": "Documentación",
+          "puntos": [
+            "El certificado de defunción lo confecciona y firma el médico.",
+            "Seguir el circuito de la institución para el traslado a la morgue y la entrega del cuerpo."
+          ]
+        },
+        {
+          "titulo": "Situaciones especiales",
+          "puntos": [
+            "Intervención judicial: no modificar el cuerpo ni retirar dispositivos; avisar según el protocolo.",
+            "Donación de órganos y tejidos: avisar al equipo de procuración de la institución o al organismo de la jurisdicción (INCUCAI o, en la provincia de Buenos Aires, CUCAIBA) según el protocolo. Por ley toda persona mayor de 18 años es donante salvo que haya expresado lo contrario.",
+            "Enfermedades infecciosas: seguir las precauciones indicadas también después del fallecimiento."
+          ]
+        }
+      ],
+      "fuente": "Ley 27.447 de trasplante de órganos, tejidos y células; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
 }

@@ -1315,3 +1315,18 @@ describe('Movilización: contenido (AMBO-206)', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'mov-mecanica-corporal'))).toContain('Autocuidado');
   });
 });
+
+describe('Post mortem: contenido (AMBO-214)', () => {
+  const fichas = (postMortem as unknown as PaqueteContenido).fichas;
+
+  it('trae cuidados del cuerpo, acompañamiento a la familia y circuito institucional', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['pm-cuidados-cuerpo', 'pm-familia', 'pm-circuito']);
+  });
+
+  it('recuerda la intervención judicial y la donación de órganos', () => {
+    const texto = JSON.stringify(fichas);
+    expect(texto).toContain('intervención judicial');
+    expect(texto).toContain('INCUCAI');
+    expect(fichas.find((f) => f.id === 'pm-circuito')!.fuente).toContain('27.447');
+  });
+});
