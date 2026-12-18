@@ -599,6 +599,517 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "leg-26657",
+      "modulo": "legislacion",
+      "titulo": "Ley 26.657: salud mental",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "26.657",
+        "salud mental",
+        "internación involuntaria",
+        "Decreto 603/2013"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Asegura el derecho a la protección de la salud mental de todas las personas y los derechos humanos de quienes tienen un padecimiento mental; incluye los consumos problemáticos.",
+            "Promueve la atención interdisciplinaria y comunitaria, y la internación como último recurso y por el menor tiempo posible.",
+            "Regula la internación involuntaria solo ante riesgo cierto e inminente, con controles.",
+            "La reglamenta el Decreto 603/2013, que pide exhibir un cartel sobre los derechos de los usuarios."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Trato digno y sin estigmas: el diagnóstico no se basa en la condición social, la identidad sexual ni en antecedentes de internación.",
+            "La persona tiene derecho a recibir información y a dar su consentimiento.",
+            "Cualquier restricción (como limitar la salida) solo se justifica ante un riesgo cierto y cercano, y se registra."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 26.657 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26657-175977/texto"
+        },
+        {
+          "texto": "Decreto 603/2013 (reglamentación)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/215485/texto"
+        }
+      ],
+      "fuente": "Ley nacional 26.657 (sancionada el 25/11/2010, publicada el 03/12/2010); Decreto 603/2013.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-25929",
+      "modulo": "legislacion",
+      "titulo": "Ley 25.929: parto respetado",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "25.929",
+        "parto humanizado",
+        "parto respetado",
+        "violencia obstétrica",
+        "Decreto 2035/2015"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Reconoce los derechos de la persona gestante, de su pareja o familia y de la persona recién nacida durante el embarazo, el trabajo de parto, el parto y el puerperio.",
+            "Incluye recibir información, trato digno, respetuoso e individual, intimidad, elegir a quién la acompaña y evitar intervenciones innecesarias.",
+            "Lo cubren las obras sociales y prepagas; la reglamenta el Decreto 2035/2015."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Informá cada intervención y pedí permiso antes de hacerla.",
+            "Respetá el acompañamiento elegido y la intimidad.",
+            "Favorecé el contacto piel a piel y no separes al bebé sin una razón clínica."
+          ],
+          "irA": [
+            {
+              "texto": "Recepción del recién nacido",
+              "ruta": "/checklist/recepcion-rn"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 25.929 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/98805/texto"
+        },
+        {
+          "texto": "Decreto 2035/2015 (reglamentación)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-2035-2015-252755/texto"
+        }
+      ],
+      "fuente": "Ley nacional 25.929 (2004); Decreto 2035/2015.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-26061",
+      "modulo": "legislacion",
+      "titulo": "Ley 26.061: protección integral de niñas, niños y adolescentes",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "26.061",
+        "niñez",
+        "adolescencia",
+        "interés superior",
+        "maltrato infantil"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Protege integralmente los derechos de niñas, niños y adolescentes hasta los 18 años en todo el país.",
+            "Se basa en el interés superior del niño, su condición de sujeto de derecho y su derecho a ser oído.",
+            "Quien conozca una vulneración de derechos debe comunicarla a la autoridad local de protección."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Escuchá al niño, niña o adolescente y tené en cuenta su opinión según su edad y madurez.",
+            "Si sospechás maltrato o abuso, seguí el protocolo de tu institución y comunicalo: es una obligación."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 26.061 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/110778/texto"
+        }
+      ],
+      "fuente": "Ley nacional 26.061 (sancionada el 28/09/2005, publicada el 26/10/2005).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-26743",
+      "modulo": "legislacion",
+      "titulo": "Ley 26.743: identidad de género",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "26.743",
+        "identidad de género",
+        "nombre elegido",
+        "trato digno"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Reconoce el derecho de toda persona a su identidad de género, a desarrollarse libremente según ella y a ser tratada de acuerdo con ella.",
+            "Permite rectificar el sexo y el nombre en los registros sin trámite judicial.",
+            "Garantiza el acceso a la salud integral, incluidos tratamientos hormonales e intervenciones, con consentimiento informado."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Llamá a la persona por el nombre elegido, también en público, aunque el documento diga otro.",
+            "Registrá el nombre elegido según el procedimiento de tu institución.",
+            "Toda norma o procedimiento tiene que respetar este derecho."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 26.743 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/197860/texto"
+        }
+      ],
+      "fuente": "Ley nacional 26.743 (sancionada el 09/05/2012, publicada el 24/05/2012).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-17132",
+      "modulo": "legislacion",
+      "titulo": "Ley 17.132: ejercicio de la medicina y actividades de colaboración",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "17.132",
+        "arte de curar",
+        "actividades de colaboración",
+        "Decreto 6216/67"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Fija las reglas para el ejercicio de la medicina, la odontología y las actividades de colaboración en la jurisdicción nacional.",
+            "Exige título y matrícula, y define qué actividades de colaboración se reconocen.",
+            "La reglamenta el Decreto 6216/67; la enfermería tiene su propia ley, la 24.004."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Es el marco general del equipo de salud; para tus incumbencias, la referencia es la ley de enfermería de tu jurisdicción."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 17.132 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-19429/texto"
+        }
+      ],
+      "fuente": "Ley nacional 17.132 (24/01/1967); Decreto 6216/67.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-19587",
+      "modulo": "legislacion",
+      "titulo": "Ley 19.587: higiene y seguridad en el trabajo",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "19.587",
+        "higiene y seguridad",
+        "Decreto 351/79",
+        "medicina del trabajo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Fija las condiciones de higiene y seguridad que debe cumplir cualquier actividad en todo el país.",
+            "Prevé servicios de higiene y seguridad y de medicina del trabajo, capacitación del personal en los riesgos de sus tareas y la denuncia de accidentes y enfermedades del trabajo.",
+            "La reglamenta el Decreto 351/79."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Tu empleador tiene que darte los elementos de protección y capacitarte; vos, usarlos.",
+            "Avisá los riesgos que veas (por ejemplo, un descartador lleno o falta de guantes)."
+          ],
+          "irA": [
+            {
+              "texto": "Me pinché o me salpiqué",
+              "ruta": "/bioseguridad/cortopunzante"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 19.587 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/17612/texto"
+        }
+      ],
+      "fuente": "Ley nacional 19.587 (21/04/1972, publicada el 28/04/1972); Decreto 351/79.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-24557",
+      "modulo": "legislacion",
+      "titulo": "Ley 24.557: riesgos del trabajo",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "24.557",
+        "ART",
+        "riesgos del trabajo",
+        "accidente de trabajo",
+        "enfermedad profesional"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula la prevención de los riesgos del trabajo y la reparación de los daños por accidentes de trabajo y enfermedades profesionales.",
+            "Los empleadores deben estar afiliados a una Aseguradora de Riesgos del Trabajo (ART) o autoasegurarse.",
+            "La ART brinda atención médica, prestaciones y rehabilitación."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Un pinchazo o una salpicadura en el trabajo es un accidente de trabajo: hay que denunciarlo.",
+            "Guardá el número de siniestro y atendete donde indique la ART."
+          ],
+          "irA": [
+            {
+              "texto": "Denuncia a la ART",
+              "ruta": "/ficha/cortopunzante/cp-art"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 24.557 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-27971/texto"
+        }
+      ],
+      "fuente": "Ley nacional 24.557 de Riesgos del Trabajo (sancionada el 13/09/1995).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-22990",
+      "modulo": "legislacion",
+      "titulo": "Ley 22.990: ley de sangre",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "22.990",
+        "sangre",
+        "hemoterapia",
+        "transfusión",
+        "donación de sangre",
+        "Decreto 1338/2004"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula en todo el país las actividades relacionadas con la sangre humana, sus componentes y derivados.",
+            "Crea el Sistema Nacional de Sangre y regula la donación y los servicios de hemoterapia.",
+            "La reglamenta el Decreto 1338/2004."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Las transfusiones se hacen con indicación y bajo el control del servicio de hemoterapia, según sus normas técnicas.",
+            "Verificá la identidad del paciente y del componente antes de transfundir, como indique tu institución."
+          ],
+          "irA": [
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 22.990 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-49103/texto"
+        },
+        {
+          "texto": "Decreto 1338/2004 (reglamentación)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-99261/texto"
+        }
+      ],
+      "fuente": "Ley nacional 22.990 (28/11/1983, publicada el 02/12/1983); Decreto 1338/2004.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-caba-154",
+      "modulo": "legislacion",
+      "titulo": "Ley 154: residuos patogénicos en la Ciudad",
+      "categoria": "Ciudad de Buenos Aires",
+      "sinonimos": [
+        "154",
+        "residuos patogénicos",
+        "CABA"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula la generación, manipulación, almacenamiento, recolección, transporte, tratamiento y disposición final de los residuos patogénicos en la Ciudad.",
+            "La reglamentan los Decretos 1886/01 y 706/05."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Separá los residuos en el recipiente que corresponde desde donde se generan."
+          ],
+          "irA": [
+            {
+              "texto": "Residuos patogénicos (qué va en cada recipiente)",
+              "ruta": "/bioseguridad/residuos"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 154 (Boletín Oficial de la Ciudad)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/3633"
+        }
+      ],
+      "fuente": "Ley 154 de la Ciudad de Buenos Aires (1999); Decretos 1886/01 y 706/05.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-pba-11347",
+      "modulo": "legislacion",
+      "titulo": "Ley 11.347: residuos patogénicos en la Provincia",
+      "categoria": "Provincia de Buenos Aires",
+      "sinonimos": [
+        "11.347",
+        "residuos patogénicos",
+        "Decreto 450/94",
+        "PBA"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula el tratamiento, manipuleo, transporte y disposición final de los residuos patogénicos en la Provincia.",
+            "Su reglamentación (Decreto 450/94, modificado por el 403/97) los clasifica en tipos A, B y C."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Separá los residuos en el recipiente que corresponde desde donde se generan."
+          ],
+          "irA": [
+            {
+              "texto": "Residuos patogénicos (qué va en cada recipiente)",
+              "ruta": "/bioseguridad/residuos"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Decreto 450/94 (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/ar-b/decreto/1994/450/85546"
+        }
+      ],
+      "fuente": "Ley 11.347 de la Provincia de Buenos Aires; Decreto 450/94 y 403/97.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }

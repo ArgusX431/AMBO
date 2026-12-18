@@ -1574,3 +1574,15 @@ describe('Legislación: derechos del paciente y datos (AMBO-241)', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'leg-25326'))).toContain('Ambo no guarda datos de pacientes');
   });
 });
+
+describe('Legislación: otras leyes (AMBO-242)', () => {
+  const fichas = (legislacion as unknown as PaqueteContenido).fichas;
+
+  it('trae las leyes de la tarjeta, cada una con su enlace oficial', () => {
+    for (const n of ['26.657', '25.929', '26.061', '26.743', '17.132', '19.587', '24.557', '22.990', 'Ley 154', '11.347']) {
+      const ficha = fichas.find((f) => f.fuente.includes(n));
+      expect(ficha, n).toBeDefined();
+      expect(ficha!.enlaces?.length, n).toBeGreaterThan(0);
+    }
+  });
+});
