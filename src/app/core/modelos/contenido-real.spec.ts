@@ -1545,3 +1545,18 @@ describe('Legislación: ficha de ley (AMBO-238/239)', () => {
     }
   });
 });
+
+describe('Legislación: ejercicio profesional (AMBO-240)', () => {
+  const fichas = (legislacion as unknown as PaqueteContenido).fichas;
+
+  it('trae la ley nacional 24.004 y las de la Ciudad (298) y la Provincia (12.245)', () => {
+    const fuentes = (id: string) => fichas.find((f) => f.id === id)?.fuente ?? '';
+    expect(fuentes('leg-24004')).toContain('24.004');
+    expect(fuentes('leg-caba-298')).toContain('Ley 298');
+    expect(fuentes('leg-pba-12245')).toContain('12.245');
+  });
+
+  it('cada jurisdicción tiene al menos una ley de ejercicio', () => {
+    for (const j of ['Nacional', 'Ciudad de Buenos Aires', 'Provincia de Buenos Aires']) expect(fichas.some((f) => f.categoria === j), j).toBe(true);
+  });
+});
