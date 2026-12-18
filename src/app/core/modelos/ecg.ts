@@ -16,7 +16,7 @@ export interface ParametrosTrazado {
   qrsAncho: boolean;
   /** Intervalo PR en segundos. */
   pr: number;
-  patron?: 'fv' | 'asistolia' | 'mobitz1' | 'mobitz2' | 'bav3' | 'extrasistoles';
+  patron?: 'fv' | 'asistolia' | 'mobitz1' | 'mobitz2' | 'bav3' | 'extrasistoles' | 'arritmia-sinusal';
 }
 
 export interface RitmoEcg {
@@ -34,6 +34,15 @@ export interface RitmoEcg {
   /** Si es un ritmo que requiere avisar de inmediato. */
   urgente: boolean;
   trazado: ParametrosTrazado;
+  /** Página de la fuente para este ritmo. Si no hay una propia, el índice de diagnósticos. */
+  fuente?: { texto: string; url: string };
+}
+
+const INDICE_LITFL = { texto: 'LITFL, índice de diagnósticos', url: 'https://litfl.com/ecg-library/diagnosis/' };
+
+/** Fuente de un ritmo: la propia si existe, si no el índice de diagnósticos. */
+export function fuenteDe(r: RitmoEcg): { texto: string; url: string } {
+  return r.fuente ?? INDICE_LITFL;
 }
 
 export const FUENTE_ECG = {
@@ -86,6 +95,20 @@ export const RITMOS_ECG: RitmoEcg[] = [
     trazado: { frecuencia: 120, irregularidad: 0, ondaP: 'normal', qrsAncho: false, pr: 0.14 },
   },
   {
+    id: 'arritmia-sinusal',
+    nombre: 'Arritmia sinusal',
+    grupo: 'Sinusales',
+    resumen: 'Ritmo sinusal cuya frecuencia sube y baja con la respiración. Suele ser normal, sobre todo en gente joven.',
+    frecuencia: 'En general entre 60 y 100 por minuto, variando',
+    regularidad: 'Irregular, pero de forma cíclica: se acelera y se enlentece',
+    ondaP: 'Normal y siempre igual, antes de cada QRS',
+    qrs: 'Angosto',
+    claves: ['La distancia entre P varía más de 3 cuadraditos', 'El PR no cambia', 'El cambio acompaña la respiración'],
+    urgente: false,
+    trazado: { frecuencia: 72, irregularidad: 0, ondaP: 'normal', qrsAncho: false, pr: 0.16, patron: 'arritmia-sinusal' },
+    fuente: { texto: 'LITFL, Sinus Arrhythmia', url: 'https://litfl.com/sinus-arrhythmia-ecg-library/' },
+  },
+  {
     id: 'fibrilacion-auricular',
     nombre: 'Fibrilación auricular',
     grupo: 'Auriculares',
@@ -125,6 +148,20 @@ export const RITMOS_ECG: RitmoEcg[] = [
     trazado: { frecuencia: 180, irregularidad: 0, ondaP: 'ausente', qrsAncho: false, pr: 0.12 },
   },
   {
+    id: 'ritmo-union',
+    nombre: 'Ritmo de escape de la unión',
+    grupo: 'Auriculares',
+    resumen: 'Cuando el nódulo sinusal falla o sus impulsos no llegan, el nódulo AV toma el mando con un ritmo lento.',
+    frecuencia: 'Entre 40 y 60 por minuto',
+    regularidad: 'Regular',
+    ondaP: 'No hay P antes del QRS, o no tienen relación con él',
+    qrs: 'Angosto, en general',
+    claves: ['QRS angostos, lentos y parejos', 'Sin P delante de cada QRS'],
+    urgente: false,
+    trazado: { frecuencia: 50, irregularidad: 0, ondaP: 'ausente', qrsAncho: false, pr: 0.16 },
+    fuente: { texto: 'LITFL, Junctional Escape Rhythm', url: 'https://litfl.com/junctional-escape-rhythm-ecg-library/' },
+  },
+  {
     id: 'extrasistoles-ventriculares',
     nombre: 'Extrasístoles ventriculares',
     grupo: 'Ventriculares',
@@ -162,6 +199,7 @@ export const RITMOS_ECG: RitmoEcg[] = [
     claves: ['Ondas desordenadas de distinto tamaño', 'La persona no tiene pulso: activar el código de paro'],
     urgente: true,
     trazado: { frecuencia: 0, irregularidad: 0, ondaP: 'ausente', qrsAncho: true, pr: 0, patron: 'fv' },
+    fuente: { texto: 'LITFL, Ventricular Fibrillation (VF)', url: 'https://litfl.com/ventricular-fibrillation-vf-ecg-library/' },
   },
   {
     id: 'asistolia',
@@ -201,6 +239,7 @@ export const RITMOS_ECG: RitmoEcg[] = [
     claves: ['PR cada vez más largo', 'Una P sola sin QRS cierra el grupo'],
     urgente: false,
     trazado: { frecuencia: 75, irregularidad: 0, ondaP: 'normal', qrsAncho: false, pr: 0.16, patron: 'mobitz1' },
+    fuente: { texto: 'LITFL, AV Block: 2nd degree, Mobitz I', url: 'https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/' },
   },
   {
     id: 'bav-2-mobitz-2',
@@ -307,6 +346,11 @@ export function generarTrazado(p: ParametrosTrazado, semilla: string, segundos =
       if (k % 3 === 2) sumar((tt) => gauss(tt, tP, 0.035, 0.15));
       else sumar((tt) => latido(tt, tP + p.pr, p.qrsAncho, true, p.pr));
       tq += rr;
+    } else if (p.patron === 'arritmia-sinusal') {
+      const t0 = tq;
+      sumar((tt) => latido(tt, t0, p.qrsAncho, true, p.pr));
+      // Variación cíclica con la respiración (un ciclo cada 4 segundos).
+      tq += rr * (1 + 0.28 * Math.sin((2 * Math.PI * tq) / 4));
     } else if (p.patron === 'extrasistoles' && k % 4 === 3) {
       const tE = tq - rr * 0.4;
       sumar((tt) => latido(tt, tE, true, false, 0));

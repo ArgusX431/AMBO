@@ -46,6 +46,10 @@
           <li><strong>Onda P:</strong> {{ ritmo().ondaP }}</li>
         </ul>
         <p><strong>Qué hacer primero:</strong> {{ caso().primerPaso }}</p>
+        <p class="fuente-caso">
+          Fuente: <a class="fuente-ritmo" [href]="fuenteDe(ritmo()).url" target="_blank" rel="noopener">{{ fuenteDe(ritmo()).texto }}</a>.
+          Caso inventado por el Equipo Ambo, pendiente de revisión profesional.
+        </p>
       </div>
     }
   }

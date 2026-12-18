@@ -33,4 +33,11 @@ describe('EcgPage (AMBO-290)', () => {
     expect(el.querySelectorAll('.ritmo').length).toBe(2);
     expect(el.querySelectorAll('.urgente').length).toBe(2);
   });
+
+  it('cada ritmo indica su fuente', () => {
+    const el: HTMLElement = abrir().nativeElement;
+    const links = Array.from(el.querySelectorAll<HTMLAnchorElement>('.fuente-ritmo'));
+    expect(links.length).toBe(RITMOS_ECG.length);
+    expect(links.every((a) => a.getAttribute('href')?.startsWith('https://litfl.com/'))).toBe(true);
+  });
 });
