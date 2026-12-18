@@ -43,4 +43,13 @@ describe('EppPage (AMBO-224)', () => {
     expect(el.querySelector('.segun-aislamiento')?.textContent).toContain('N95');
     expect(el.querySelector('.ir-checklist')).not.toBeNull();
   });
+
+  it('cada paso tiene su dibujo con descripción para lectores de pantalla (AMBO-225)', () => {
+    const svgs = Array.from((abrir().nativeElement as HTMLElement).querySelectorAll('.paso-epp app-ilustracion-epp svg'));
+    expect(svgs.length).toBe(PASOS_EPP.colocacion.length);
+    for (const svg of svgs) {
+      expect(svg.getAttribute('role')).toBe('img');
+      expect((svg.getAttribute('aria-label') ?? '').length).toBeGreaterThan(30);
+    }
+  });
 });
