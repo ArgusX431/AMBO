@@ -1522,6 +1522,6 @@ describe('Vacunas: fichas (AMBO-236)', () => {
   });
 
   it('no trae volúmenes, cantidades ni medidas de aguja', () => {
-    for (const f of fichas) expect(JSON.stringify(f), f.id).not.toMatch(/\d+[.,]?\d*\s*(ml|mL|mg|UI)\b|\d+G\b|["”]/);
+    for (const f of fichas) expect(JSON.stringify(f), f.id).not.toMatch(/\d+[.,]?\d*\s*(ml|mL|mg|UI)\b|\d+G\b|\d+\s*”/);
   });
 });
