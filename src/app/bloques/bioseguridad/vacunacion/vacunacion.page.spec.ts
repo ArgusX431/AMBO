@@ -45,4 +45,8 @@ describe('VacunacionPage (AMBO-234/235)', () => {
     expect(CALENDARIO_VACUNACION.enlaces.every((e) => e.url.startsWith('https://www.argentina.gob.ar/'))).toBe(true);
     expect(el.textContent).not.toMatch(/\d+[.,]?\d*\s*(ml|mL|mg|UI)\b/);
   });
+
+  it('enlaza a las fichas de cada vacuna (AMBO-236)', () => {
+    expect((abrir().nativeElement as HTMLElement).querySelector('.ir-fichas-vacunas')).not.toBeNull();
+  });
 });
