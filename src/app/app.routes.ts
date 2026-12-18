@@ -5,6 +5,7 @@ import { GRUPOS_AISLAMIENTOS } from './core/modelos/aislamientos';
 import { GRUPOS_RESIDUOS } from './core/modelos/residuos';
 import { GRUPOS_VACUNAS } from './core/modelos/vacunas';
 import { SERVICIOS_PRACTICA } from './core/modelos/practicas';
+import { SERVICIOS_CASOS } from './core/modelos/casos';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -137,6 +138,17 @@ export const routes: Routes = [
       volverA: '/estudio',
       categorias: SERVICIOS_PRACTICA,
       aviso: 'Qué repasar, qué llevar y procedimientos frecuentes de cada servicio. Seguí siempre el reglamento de tu institución.',
+    },
+  },
+  {
+    path: 'estudio/casos',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Casos ficticios',
+      paquete: 'casos',
+      volverA: '/estudio',
+      categorias: SERVICIOS_CASOS,
+      aviso: 'Casos inventados para estudiar: situación, qué valorar, problemas, intervenciones y preguntas para pensar.',
     },
   },
   { path: 'estudio/ecg/casos', loadComponent: () => import('./bloques/estudio/ecg/casos/casos-ecg.page').then((m) => m.CasosEcgPage) },

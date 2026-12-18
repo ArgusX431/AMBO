@@ -12,6 +12,7 @@ describe('EstudioPage', () => {
     expect(el.querySelector('#item-ecg')?.textContent).toContain('ECG');
     expect(el.querySelector('#item-ecg-guia')?.textContent).toContain('paso a paso');
     expect(el.querySelector('#item-practicas')?.textContent).toContain('Guía de prácticas');
+    expect(el.querySelector('#item-casos')?.textContent).toContain('Casos ficticios');
     expect(el.textContent).not.toContain('Próximamente');
   });
 });
