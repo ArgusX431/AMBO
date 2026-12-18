@@ -34,4 +34,8 @@ describe('BioseguridadPage (AMBO-223)', () => {
   it('tiene el acceso al calendario de vacunación (AMBO-234)', () => {
     expect(abrir().querySelector('#item-vacunacion')?.textContent).toContain('Calendario de vacunación');
   });
+
+  it('tiene el acceso a las fichas de vacunas (AMBO-236)', () => {
+    expect(abrir().querySelector('#item-vacunas')?.textContent).toContain('Cadena de frío');
+  });
 });

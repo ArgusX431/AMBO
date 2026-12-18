@@ -22,6 +22,8 @@ import quirofano from '../../../assets/contenido/quirofano.json';
 import aislamientos from '../../../assets/contenido/aislamientos.json';
 import cortopunzante from '../../../assets/contenido/cortopunzante.json';
 import residuos from '../../../assets/contenido/residuos.json';
+import vacunas from '../../../assets/contenido/vacunas.json';
+import { GRUPOS_VACUNAS } from './vacunas';
 import { GRUPOS_RESIDUOS } from './residuos';
 import { GRUPOS_AISLAMIENTOS } from './aislamientos';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
@@ -69,6 +71,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   aislamientos: aislamientos as unknown as PaqueteContenido,
   cortopunzante: cortopunzante as unknown as PaqueteContenido,
   residuos: residuos as unknown as PaqueteContenido,
+  vacunas: vacunas as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -607,7 +610,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1503,5 +1506,22 @@ describe('Residuos patogénicos: contenido (AMBO-232)', () => {
 
   it('los cortopunzantes van al descartador, no a la bolsa', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'res-cortopunzantes'))).toContain('Descartador');
+  });
+});
+
+describe('Vacunas: fichas (AMBO-236)', () => {
+  const fichas = (vacunas as unknown as PaqueteContenido).fichas;
+
+  it('los dos grupos tienen fichas y cada vacuna dice su vía', () => {
+    for (const g of GRUPOS_VACUNAS) expect(fichas.filter((f) => f.categoria === g).length, g).toBeGreaterThan(0);
+    for (const f of fichas.filter((x) => x.categoria === 'Vacunas')) expect(f.cuerpo.map((c) => c.titulo), f.id).toContain('Vía');
+  });
+
+  it('trae cadena de frío, técnica y las vacunas del calendario cargado', () => {
+    expect(fichas.map((f) => f.id)).toEqual(expect.arrayContaining(['vac-cadena-frio', 'vac-tecnica', 'vac-bcg', 'vac-hepatitis-b', 'vac-triple-viral', 'vac-dtpa', 'vac-doble-bacteriana', 'vac-antigripal', 'vac-vsr']));
+  });
+
+  it('no trae volúmenes, cantidades ni medidas de aguja', () => {
+    for (const f of fichas) expect(JSON.stringify(f), f.id).not.toMatch(/\d+[.,]?\d*\s*(ml|mL|mg|UI)\b|\d+G\b|\d+\s*”/);
   });
 });

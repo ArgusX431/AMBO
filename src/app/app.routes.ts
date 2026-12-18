@@ -3,6 +3,7 @@ import { GRUPOS_DIETAS } from './core/modelos/dietas';
 import { GRUPOS_MOVILIZACION } from './core/modelos/movilizacion';
 import { GRUPOS_AISLAMIENTOS } from './core/modelos/aislamientos';
 import { GRUPOS_RESIDUOS } from './core/modelos/residuos';
+import { GRUPOS_VACUNAS } from './core/modelos/vacunas';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -85,6 +86,17 @@ export const routes: Routes = [
   { path: 'bioseguridad/cortopunzante', loadComponent: () => import('./bloques/bioseguridad/cortopunzante/cortopunzante.page').then((m) => m.CortopunzantePage) },
   { path: 'bioseguridad/vacunacion', loadComponent: () => import('./bloques/bioseguridad/vacunacion/vacunacion.page').then((m) => m.VacunacionPage) },
   { path: 'bioseguridad/epp', loadComponent: () => import('./bloques/bioseguridad/epp/epp.page').then((m) => m.EppPage) },
+  {
+    path: 'bioseguridad/vacunas',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Vacunas',
+      paquete: 'vacunas',
+      volverA: '/bioseguridad',
+      categorias: GRUPOS_VACUNAS,
+      aviso: 'Cadena de frío, técnica, vía y sitio de cada vacuna. Sin dosis: seguí el lineamiento técnico vigente.',
+    },
+  },
   {
     path: 'bioseguridad/residuos',
     loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),

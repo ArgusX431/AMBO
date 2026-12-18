@@ -1,0 +1,621 @@
+{
+  "modulo": "bioseguridad",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "vac-cadena-frio",
+      "modulo": "bioseguridad",
+      "titulo": "Cadena de frío",
+      "categoria": "Cadena de frío y técnica",
+      "sinonimos": [
+        "heladera",
+        "temperatura",
+        "conservación",
+        "corte de luz"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "La heladera",
+          "puntos": [
+            "De uso exclusivo para vacunas, entre 2 y 8 °C.",
+            "Termómetro que registre la máxima y la mínima.",
+            "Registrar la temperatura cada 12 horas en la planilla que va en la puerta de la heladera."
+          ]
+        },
+        {
+          "titulo": "Buenas prácticas",
+          "puntos": [
+            "Abrir la heladera lo menos posible.",
+            "No guardar alimentos ni otros productos.",
+            "Respetar la fecha de vencimiento y usar primero lo que vence antes."
+          ]
+        },
+        {
+          "titulo": "Si se corta la luz o falla la heladera",
+          "puntos": [
+            "Anotar la hora de inicio y la duración del corte.",
+            "Registrar la temperatura sin abrir la heladera (si el termómetro es de lectura externa).",
+            "Seguir el plan de contingencia del vacunatorio: pasar las vacunas a la conservadora si hace falta.",
+            "Avisar a la persona responsable e informar la ruptura de la cadena de frío antes de usar esas vacunas."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Resolución 2077/2015 (requisitos de los vacunatorios); Ministerio de Salud de la Nación, Plan de contingencia de la cadena de frío; OPS, Cadena de frío. Guía para el vacunador.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Plan de contingencia de la cadena de frío (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/rr_plan_de_contingencia_cadena_de_frio.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-tecnica",
+      "modulo": "bioseguridad",
+      "titulo": "Vías y sitios de aplicación",
+      "categoria": "Cadena de frío y técnica",
+      "sinonimos": [
+        "técnica",
+        "intramuscular",
+        "subcutánea",
+        "intradérmica",
+        "oral",
+        "deltoides",
+        "vasto externo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes de aplicar",
+          "puntos": [
+            "Revisar el carnet y el calendario.",
+            "Controlar la vacuna, el vencimiento y la cadena de frío.",
+            "Higiene de manos."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            },
+            {
+              "texto": "Higiene de manos",
+              "ruta": "/checklist/proc-lavado-manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Intramuscular (90°)",
+          "puntos": [
+            "Recién nacidos y bebés de bajo peso: región anterolateral del muslo, según la vacuna.",
+            "Niños, adolescentes y adultos: región del deltoides.",
+            "Por ejemplo: antigripal, hepatitis B, doble bacteriana, triple bacteriana acelular."
+          ]
+        },
+        {
+          "titulo": "Subcutánea (45°)",
+          "puntos": [
+            "Por ejemplo: triple viral y varicela."
+          ]
+        },
+        {
+          "titulo": "Intradérmica (15°)",
+          "puntos": [
+            "BCG."
+          ]
+        },
+        {
+          "titulo": "Oral",
+          "puntos": [
+            "Rotavirus: el bebé recostado y algo incorporado; el líquido se da hacia los costados de la boca."
+          ]
+        },
+        {
+          "titulo": "Después",
+          "puntos": [
+            "Descartar la jeringa con la aguja en el descartador, sin reencapuchar.",
+            "Registrar en el carnet y en el sistema de registro.",
+            "Observar un rato a la persona vacunada."
+          ],
+          "irA": [
+            {
+              "texto": "Cortopunzantes",
+              "ruta": "/ficha/residuos/res-cortopunzantes"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-bcg",
+      "modulo": "bioseguridad",
+      "titulo": "BCG",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "BCG",
+        "tuberculosis"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Previene las formas graves de tuberculosis."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Al nacer, antes del alta."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Intradérmica estricta."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Es la única vacuna intradérmica del calendario: la técnica es distinta."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-hepatitis-b",
+      "modulo": "bioseguridad",
+      "titulo": "Hepatitis B",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "hepatitis B",
+        "HB"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Previene la hepatitis B."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Al nacer, en las primeras 12 horas de vida.",
+            "Personal de salud: esquema completo y control de anticuerpos."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Intramuscular."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "En el personal de salud, saber si quedaste protegido sirve si tenés un accidente cortopunzante."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-triple-viral",
+      "modulo": "bioseguridad",
+      "titulo": "Triple viral",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "triple viral",
+        "SRP",
+        "sarampión",
+        "rubéola",
+        "paperas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Previene sarampión, rubéola y paperas."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Primera dosis a los 12 meses.",
+            "Segunda dosis entre los 15 y los 18 meses (nacidos desde el 1/7/2024); los nacidos entre 2021 y el 30/6/2024, a los 5 años."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Subcutánea."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Es una vacuna a virus vivos atenuados: consultar el lineamiento en embarazo e inmunocompromiso."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-dtpa",
+      "modulo": "bioseguridad",
+      "titulo": "Triple bacteriana acelular (dTpa)",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "dTpa",
+        "triple bacteriana acelular",
+        "tos convulsa",
+        "coqueluche"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Previene difteria, tétanos y tos convulsa (coqueluche)."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "En cada embarazo, desde la semana 20: protege al bebé en los primeros meses."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Intramuscular."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Consultar el calendario para el resto de las edades."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-doble-bacteriana",
+      "modulo": "bioseguridad",
+      "titulo": "Doble bacteriana (dT)",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "doble bacteriana",
+        "dT",
+        "antitetánica",
+        "difteria",
+        "tétanos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Previene difteria y tétanos."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Adultos: refuerzo cada 10 años."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Intramuscular."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Ante una herida, revisar si el esquema está al día."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-antigripal",
+      "modulo": "bioseguridad",
+      "titulo": "Antigripal",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "antigripal",
+        "influenza",
+        "gripe"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Previene las formas graves de la gripe."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Todos los años: personal de salud, personas desde los 65 años, grupos de riesgo y en cada embarazo (o en el puerperio si no se dio)."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Intramuscular."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Conviene aplicarla antes del invierno."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "vac-vsr",
+      "modulo": "bioseguridad",
+      "titulo": "Virus sincicial respiratorio (VSR)",
+      "categoria": "Vacunas",
+      "sinonimos": [
+        "VSR",
+        "virus sincicial",
+        "bronquiolitis"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo, sin dosis ni cantidades. Seguí el lineamiento técnico vigente de cada vacuna y el calendario oficial."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Vacunando a la persona gestante, protege al bebé de la bronquiolitis y la neumonía por VSR en sus primeros meses."
+          ]
+        },
+        {
+          "titulo": "Cuándo",
+          "puntos": [
+            "Entre las semanas 32 y 36 de gestación."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Vía",
+          "puntos": [
+            "Según el lineamiento técnico vigente de la vacuna."
+          ],
+          "irA": [
+            {
+              "texto": "Vías y sitios de aplicación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            }
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Consultar el lineamiento del Ministerio para los demás grupos."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Vía de administración segura de vacunas (2024); Ministerio de Salud de la Nación, Calendario Nacional de Vacunación 2026.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "Vía de administración segura de vacunas (Ministerio de Salud)",
+          "url": "https://argentina.gob.ar/sites/default/files/2023/07/via-administracion-segura-de-vacunas-2024.pdf"
+        }
+      ]
+    }
+  ]
+}
