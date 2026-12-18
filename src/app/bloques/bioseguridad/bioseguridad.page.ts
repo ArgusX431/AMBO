@@ -15,7 +15,7 @@ import {
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { handLeftOutline, shieldHalfOutline, shirtOutline } from 'ionicons/icons';
+import { alertCircleOutline, handLeftOutline, shieldHalfOutline, shirtOutline } from 'ionicons/icons';
 
 /** Bloque 9: bioseguridad y prevención (AMBO-223). Índice de los módulos del bloque. */
 @Component({
@@ -40,6 +40,6 @@ import { handLeftOutline, shieldHalfOutline, shirtOutline } from 'ionicons/icons
 })
 export class BioseguridadPage {
   constructor() {
-    addIcons({ shieldHalfOutline, handLeftOutline, shirtOutline });
+    addIcons({ alertCircleOutline, shieldHalfOutline, handLeftOutline, shirtOutline });
   }
 }

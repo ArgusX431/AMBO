@@ -22,4 +22,8 @@ describe('BioseguridadPage (AMBO-223)', () => {
     expect(el.querySelector('#item-lavado-manos')?.textContent).toContain('Higiene de manos');
     expect(el.querySelector('#item-epp')?.textContent).toContain('protección personal');
   });
+
+  it('arranca con el acceso a "Me pinché o me salpiqué" (AMBO-228)', () => {
+    expect(abrir().querySelector('#item-cortopunzante')?.textContent).toContain('Me pinché');
+  });
 });
