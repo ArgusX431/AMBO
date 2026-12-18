@@ -1352,3 +1352,11 @@ describe('Comunicación: frases (AMBO-211)', () => {
     for (const f of todas) for (const c of Object.keys(f.traducciones)) expect(codigos, f.id).toContain(c);
   });
 });
+
+describe('Comunicación: traducciones (AMBO-210)', () => {
+  const todas = (frases as unknown as PaqueteFrases).temas.flatMap((t) => t.frases);
+
+  it('todas las frases tienen el borrador en portugués', () => {
+    for (const f of todas) expect((f.traducciones.pt ?? '').trim(), f.id).not.toBe('');
+  });
+});

@@ -70,4 +70,10 @@ describe('CuidadosPage', () => {
     fixture.detectChanges();
     expect((fixture.nativeElement.querySelector('#item-post-mortem') as HTMLElement).textContent).toContain('post mortem');
   });
+
+  it('tiene el acceso a las frases en otros idiomas (AMBO-210)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-frases') as HTMLElement).textContent).toContain('idiomas');
+  });
 });

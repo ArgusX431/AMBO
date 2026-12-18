@@ -22,7 +22,7 @@
           "id": "saludo-1",
           "es": "Buenos días.",
           "traducciones": {
-            "pt": null,
+            "pt": "Bom dia.",
             "gn": null,
             "qu": null
           }
@@ -31,7 +31,7 @@
           "id": "saludo-2",
           "es": "Buenas tardes.",
           "traducciones": {
-            "pt": null,
+            "pt": "Boa tarde.",
             "gn": null,
             "qu": null
           }
@@ -40,7 +40,7 @@
           "id": "saludo-3",
           "es": "Buenas noches.",
           "traducciones": {
-            "pt": null,
+            "pt": "Boa noite.",
             "gn": null,
             "qu": null
           }
@@ -49,7 +49,7 @@
           "id": "saludo-4",
           "es": "Soy enfermero.",
           "traducciones": {
-            "pt": null,
+            "pt": "Sou enfermeiro.",
             "gn": null,
             "qu": null
           }
@@ -58,7 +58,7 @@
           "id": "saludo-5",
           "es": "Soy enfermera.",
           "traducciones": {
-            "pt": null,
+            "pt": "Sou enfermeira.",
             "gn": null,
             "qu": null
           }
@@ -67,7 +67,7 @@
           "id": "saludo-6",
           "es": "¿Cómo se llama?",
           "traducciones": {
-            "pt": null,
+            "pt": "Como o senhor se chama? / Como a senhora se chama?",
             "gn": null,
             "qu": null
           }
@@ -76,7 +76,7 @@
           "id": "saludo-7",
           "es": "Lo voy a cuidar durante este turno.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou cuidar do senhor / da senhora durante este turno.",
             "gn": null,
             "qu": null
           }
@@ -85,7 +85,7 @@
           "id": "saludo-8",
           "es": "¿Habla español?",
           "traducciones": {
-            "pt": null,
+            "pt": "O senhor / A senhora fala espanhol?",
             "gn": null,
             "qu": null
           }
@@ -94,7 +94,7 @@
           "id": "saludo-9",
           "es": "Vamos a usar este teléfono para entendernos.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vamos usar este celular para nos entendermos.",
             "gn": null,
             "qu": null
           }
@@ -109,7 +109,7 @@
           "id": "dolor-1",
           "es": "¿Le duele?",
           "traducciones": {
-            "pt": null,
+            "pt": "Está doendo?",
             "gn": null,
             "qu": null
           }
@@ -118,7 +118,7 @@
           "id": "dolor-2",
           "es": "¿Dónde le duele?",
           "traducciones": {
-            "pt": null,
+            "pt": "Onde dói?",
             "gn": null,
             "qu": null
           }
@@ -127,7 +127,7 @@
           "id": "dolor-3",
           "es": "Señale con el dedo dónde le duele.",
           "traducciones": {
-            "pt": null,
+            "pt": "Aponte com o dedo onde dói.",
             "gn": null,
             "qu": null
           }
@@ -136,7 +136,7 @@
           "id": "dolor-4",
           "es": "Del 0 al 10, ¿cuánto le duele? 0 es nada y 10 es el peor dolor.",
           "traducciones": {
-            "pt": null,
+            "pt": "De 0 a 10, quanto dói? 0 é nada e 10 é a pior dor.",
             "gn": null,
             "qu": null
           }
@@ -145,7 +145,7 @@
           "id": "dolor-5",
           "es": "¿Desde cuándo le duele?",
           "traducciones": {
-            "pt": null,
+            "pt": "Desde quando está doendo?",
             "gn": null,
             "qu": null
           }
@@ -154,7 +154,7 @@
           "id": "dolor-6",
           "es": "¿El dolor es fuerte?",
           "traducciones": {
-            "pt": null,
+            "pt": "A dor é forte?",
             "gn": null,
             "qu": null
           }
@@ -163,7 +163,7 @@
           "id": "dolor-7",
           "es": "¿Es un dolor que aprieta, que quema o que pincha?",
           "traducciones": {
-            "pt": null,
+            "pt": "É uma dor que aperta, que queima ou que pica (fisgada)?",
             "gn": null,
             "qu": null
           }
@@ -172,7 +172,7 @@
           "id": "dolor-8",
           "es": "Le voy a dar un remedio para el dolor.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou lhe dar um remédio para a dor.",
             "gn": null,
             "qu": null
           }
@@ -181,7 +181,7 @@
           "id": "dolor-9",
           "es": "¿Le duele menos ahora?",
           "traducciones": {
-            "pt": null,
+            "pt": "Está doendo menos agora?",
             "gn": null,
             "qu": null
           }
@@ -196,7 +196,7 @@
           "id": "alergias-1",
           "es": "¿Es alérgico a algún remedio?",
           "traducciones": {
-            "pt": null,
+            "pt": "Tem alergia a algum remédio?",
             "gn": null,
             "qu": null
           }
@@ -205,7 +205,7 @@
           "id": "alergias-2",
           "es": "¿Es alérgico a algún alimento?",
           "traducciones": {
-            "pt": null,
+            "pt": "Tem alergia a algum alimento?",
             "gn": null,
             "qu": null
           }
@@ -214,7 +214,7 @@
           "id": "alergias-3",
           "es": "¿Es alérgico al látex?",
           "traducciones": {
-            "pt": null,
+            "pt": "Tem alergia a látex?",
             "gn": null,
             "qu": null
           }
@@ -223,7 +223,7 @@
           "id": "alergias-4",
           "es": "¿Qué le pasó cuando tuvo la alergia?",
           "traducciones": {
-            "pt": null,
+            "pt": "O que aconteceu quando teve a alergia?",
             "gn": null,
             "qu": null
           }
@@ -232,7 +232,7 @@
           "id": "alergias-5",
           "es": "Avíseme si le pica la piel o le cuesta respirar.",
           "traducciones": {
-            "pt": null,
+            "pt": "Me avise se a pele coçar ou se tiver dificuldade para respirar.",
             "gn": null,
             "qu": null
           }
@@ -247,7 +247,7 @@
           "id": "necesidades-1",
           "es": "¿Tiene sed?",
           "traducciones": {
-            "pt": null,
+            "pt": "Está com sede?",
             "gn": null,
             "qu": null
           }
@@ -256,7 +256,7 @@
           "id": "necesidades-2",
           "es": "¿Tiene hambre?",
           "traducciones": {
-            "pt": null,
+            "pt": "Está com fome?",
             "gn": null,
             "qu": null
           }
@@ -265,7 +265,7 @@
           "id": "necesidades-3",
           "es": "¿Necesita ir al baño?",
           "traducciones": {
-            "pt": null,
+            "pt": "Precisa ir ao banheiro?",
             "gn": null,
             "qu": null
           }
@@ -274,7 +274,7 @@
           "id": "necesidades-4",
           "es": "¿Necesita orinar?",
           "traducciones": {
-            "pt": null,
+            "pt": "Precisa urinar?",
             "gn": null,
             "qu": null
           }
@@ -283,7 +283,7 @@
           "id": "necesidades-5",
           "es": "¿Tiene frío?",
           "traducciones": {
-            "pt": null,
+            "pt": "Está com frio?",
             "gn": null,
             "qu": null
           }
@@ -292,7 +292,7 @@
           "id": "necesidades-6",
           "es": "¿Tiene calor?",
           "traducciones": {
-            "pt": null,
+            "pt": "Está com calor?",
             "gn": null,
             "qu": null
           }
@@ -301,7 +301,7 @@
           "id": "necesidades-7",
           "es": "¿Pudo dormir?",
           "traducciones": {
-            "pt": null,
+            "pt": "Conseguiu dormir?",
             "gn": null,
             "qu": null
           }
@@ -310,7 +310,7 @@
           "id": "necesidades-8",
           "es": "¿Quiere que llame a un familiar?",
           "traducciones": {
-            "pt": null,
+            "pt": "Quer que eu chame alguém da família?",
             "gn": null,
             "qu": null
           }
@@ -319,7 +319,7 @@
           "id": "necesidades-9",
           "es": "Toque este timbre si necesita algo.",
           "traducciones": {
-            "pt": null,
+            "pt": "Aperte esta campainha se precisar de alguma coisa.",
             "gn": null,
             "qu": null
           }
@@ -334,7 +334,7 @@
           "id": "procedimientos-1",
           "es": "Le voy a tomar la presión.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou medir sua pressão.",
             "gn": null,
             "qu": null
           }
@@ -343,7 +343,7 @@
           "id": "procedimientos-2",
           "es": "Le voy a tomar la temperatura.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou medir sua temperatura.",
             "gn": null,
             "qu": null
           }
@@ -352,7 +352,7 @@
           "id": "procedimientos-3",
           "es": "Le voy a medir el azúcar con un pinchazo en el dedo.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou medir o açúcar com uma picadinha no dedo.",
             "gn": null,
             "qu": null
           }
@@ -361,7 +361,7 @@
           "id": "procedimientos-4",
           "es": "Le voy a sacar sangre.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou tirar sangue.",
             "gn": null,
             "qu": null
           }
@@ -370,7 +370,7 @@
           "id": "procedimientos-5",
           "es": "Le voy a poner una inyección.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou lhe dar uma injeção.",
             "gn": null,
             "qu": null
           }
@@ -379,7 +379,7 @@
           "id": "procedimientos-6",
           "es": "Le voy a poner suero en la vena.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou colocar soro na veia.",
             "gn": null,
             "qu": null
           }
@@ -388,7 +388,7 @@
           "id": "procedimientos-7",
           "es": "Le voy a cambiar la curación.",
           "traducciones": {
-            "pt": null,
+            "pt": "Vou trocar o curativo.",
             "gn": null,
             "qu": null
           }
@@ -397,7 +397,7 @@
           "id": "procedimientos-8",
           "es": "Necesito que se dé vuelta.",
           "traducciones": {
-            "pt": null,
+            "pt": "Preciso que o senhor / a senhora se vire.",
             "gn": null,
             "qu": null
           }
@@ -406,7 +406,7 @@
           "id": "procedimientos-9",
           "es": "Respire hondo.",
           "traducciones": {
-            "pt": null,
+            "pt": "Respire fundo.",
             "gn": null,
             "qu": null
           }
@@ -415,7 +415,7 @@
           "id": "procedimientos-10",
           "es": "No coma ni tome nada hasta que le avise.",
           "traducciones": {
-            "pt": null,
+            "pt": "Não coma nem beba nada até eu avisar.",
             "gn": null,
             "qu": null
           }
@@ -430,7 +430,7 @@
           "id": "respuestas-1",
           "es": "Sí.",
           "traducciones": {
-            "pt": null,
+            "pt": "Sim.",
             "gn": null,
             "qu": null
           }
@@ -439,7 +439,7 @@
           "id": "respuestas-2",
           "es": "No.",
           "traducciones": {
-            "pt": null,
+            "pt": "Não.",
             "gn": null,
             "qu": null
           }
@@ -448,7 +448,7 @@
           "id": "respuestas-3",
           "es": "No entiendo.",
           "traducciones": {
-            "pt": null,
+            "pt": "Não entendo.",
             "gn": null,
             "qu": null
           }
@@ -457,7 +457,7 @@
           "id": "respuestas-4",
           "es": "¿Puede repetir, por favor?",
           "traducciones": {
-            "pt": null,
+            "pt": "Pode repetir, por favor?",
             "gn": null,
             "qu": null
           }
@@ -466,7 +466,7 @@
           "id": "respuestas-5",
           "es": "Más despacio, por favor.",
           "traducciones": {
-            "pt": null,
+            "pt": "Mais devagar, por favor.",
             "gn": null,
             "qu": null
           }
@@ -475,7 +475,7 @@
           "id": "respuestas-6",
           "es": "Gracias.",
           "traducciones": {
-            "pt": null,
+            "pt": "Obrigado. / Obrigada.",
             "gn": null,
             "qu": null
           }
@@ -484,7 +484,7 @@
           "id": "respuestas-7",
           "es": "Espere un momento, por favor.",
           "traducciones": {
-            "pt": null,
+            "pt": "Espere um momento, por favor.",
             "gn": null,
             "qu": null
           }
@@ -492,7 +492,7 @@
       ]
     }
   ],
-  "fuente": "Frases redactadas por el equipo; traducciones pendientes de validación por hablantes nativos (AMBO-212).",
+  "fuente": "Frases redactadas por el equipo. Portugués (de Brasil): borrador del equipo. Guaraní y quechua: pendientes. Todas las traducciones deben validarlas hablantes nativos (AMBO-212).",
   "autor": "Equipo Ambo",
   "revisor": null,
   "fecha": "2026-12-17",
