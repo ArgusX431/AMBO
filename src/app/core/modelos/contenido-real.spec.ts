@@ -25,6 +25,8 @@ import residuos from '../../../assets/contenido/residuos.json';
 import vacunas from '../../../assets/contenido/vacunas.json';
 import legislacion from '../../../assets/contenido/legislacion.json';
 import practicas from '../../../assets/contenido/practicas.json';
+import casos from '../../../assets/contenido/casos.json';
+import { AVISO_CASO, SECCIONES_CASO, SERVICIOS_CASOS } from './casos';
 import { SECCIONES_PRACTICA, SERVICIOS_PRACTICA } from './practicas';
 import { JURISDICCIONES, SECCIONES_LEY, SITIOS_OFICIALES } from './legislacion';
 import { GRUPOS_VACUNAS } from './vacunas';
@@ -78,6 +80,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   vacunas: vacunas as unknown as PaqueteContenido,
   legislacion: legislacion as unknown as PaqueteContenido,
   practicas: practicas as unknown as PaqueteContenido,
+  casos: casos as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -616,7 +619,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, legislacion, practicas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, legislacion, practicas, casos, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1647,5 +1650,24 @@ describe('Guía de prácticas: servicios 6 a 10 (AMBO-299)', () => {
 
   it('cada servicio del filtro tiene su ficha', () => {
     for (const s of SERVICIOS_PRACTICA) expect(fichas.some((f) => f.categoria === s), s).toBe(true);
+  });
+});
+
+describe('Casos ficticios: módulo (AMBO-304)', () => {
+  const fichas = (casos as unknown as PaqueteContenido).fichas;
+
+  it('cada caso es de un servicio del filtro, tiene todas las secciones en orden y avisa que es inventado', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(SERVICIOS_CASOS, f.id).toContain(f.categoria);
+      expect(f.cuerpo.map((c) => c.titulo), f.id).toEqual([...SECCIONES_CASO]);
+      expect(f.avisos?.some((a) => a.texto === AVISO_CASO), f.id).toBe(true);
+    }
+  });
+
+  it('sin dosis ni datos que identifiquen a una persona', () => {
+    const texto = JSON.stringify(fichas);
+    expect(texto).not.toMatch(/\b\d+([.,]\d+)?\s*(mg|mcg|ml|ui|g)\b/i);
+    expect(texto).not.toMatch(/\b(DNI|historia clínica n|HC n|cama \d)/i);
   });
 });

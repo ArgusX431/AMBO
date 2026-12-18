@@ -1,0 +1,74 @@
+{
+  "modulo": "estudio",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "caso-como-usarlos",
+      "modulo": "estudio",
+      "titulo": "Cómo usar los casos",
+      "categoria": "Cómo usarlos",
+      "sinonimos": [
+        "casos clínicos",
+        "casos ficticios",
+        "práctica",
+        "PAE"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Cada caso cuenta una situación inventada de un servicio, sin nombres ni datos que identifiquen a nadie."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Antes de leer el resto, anotá qué datos te faltan y qué valorarías primero."
+          ],
+          "irA": [
+            {
+              "texto": "Valoración por sistemas",
+              "ruta": "/checklist/valoracion-por-sistemas"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Pensá los problemas con el formato del PAE: el problema, con qué se relaciona y cómo se manifiesta."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Ordená las intervenciones por prioridad y fijate qué podés hacer vos y qué necesita indicación."
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "Cada caso termina con preguntas abiertas: no hay una única respuesta.",
+            "Comparalo con lo que viste en tus prácticas y consultalo con tu docente."
+          ]
+        }
+      ],
+      "fuente": "Casos inventados por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    }
+  ]
+}
