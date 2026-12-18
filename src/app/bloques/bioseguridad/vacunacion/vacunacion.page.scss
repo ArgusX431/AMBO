@@ -1,0 +1,25 @@
+.version {
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--ion-color-light);
+
+  p {
+    margin: 4px 0 0;
+  }
+}
+
+.revisado,
+.fuente {
+  font-size: 0.85em;
+  color: var(--ion-color-medium);
+}
+
+.aviso-parcial {
+  font-weight: 600;
+}
+
+.filtro-edad {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}

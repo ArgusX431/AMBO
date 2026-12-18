@@ -30,4 +30,8 @@ describe('BioseguridadPage (AMBO-223)', () => {
   it('tiene el acceso a residuos patogénicos (AMBO-231)', () => {
     expect(abrir().querySelector('#item-residuos')?.textContent).toContain('Residuos patogénicos');
   });
+
+  it('tiene el acceso al calendario de vacunación (AMBO-234)', () => {
+    expect(abrir().querySelector('#item-vacunacion')?.textContent).toContain('Calendario de vacunación');
+  });
 });
