@@ -1,0 +1,58 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>ECG: ritmos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-aviso nivel="info">
+    Material de estudio. Los trazados son dibujos esquemáticos, no registros reales, y la app no interpreta ECG de pacientes.
+  </app-aviso>
+
+  <div class="filtros" role="group" aria-label="Filtrar por grupo">
+    <ion-chip class="grupo-chip" [outline]="grupo() !== null" (click)="elegir(null)">Todos</ion-chip>
+    @for (g of grupos; track g) {
+      <ion-chip class="grupo-chip" [outline]="grupo() !== g" (click)="elegir(g)">{{ g }}</ion-chip>
+    }
+  </div>
+
+  @for (r of ritmos(); track r.id) {
+    <ion-card class="ritmo" [id]="'ritmo-' + r.id">
+      <ion-card-header>
+        <ion-card-subtitle>{{ r.grupo }}</ion-card-subtitle>
+        <ion-card-title>
+          {{ r.nombre }}
+          @if (r.urgente) {
+            <ion-badge color="danger" class="urgente">Avisar ya</ion-badge>
+          }
+        </ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <app-trazado-ecg [ritmo]="r"></app-trazado-ecg>
+        <p class="resumen">{{ r.resumen }}</p>
+        <dl>
+          <dt>Frecuencia</dt><dd>{{ r.frecuencia }}</dd>
+          <dt>Regularidad</dt><dd>{{ r.regularidad }}</dd>
+          <dt>Onda P</dt><dd>{{ r.ondaP }}</dd>
+          <dt>QRS</dt><dd>{{ r.qrs }}</dd>
+        </dl>
+        <ul class="claves">
+          @for (c of r.claves; track c) {
+            <li>{{ c }}</li>
+          }
+        </ul>
+      </ion-card-content>
+    </ion-card>
+  }
+
+  <p class="fuente">
+    Fuente: {{ fuente.texto }}.
+    @for (e of fuente.enlaces; track e.url) {
+      <a [href]="e.url" target="_blank" rel="noopener" class="enlace-fuente">{{ e.texto }}</a>
+    }
+    Revisado: {{ fuente.revisado }}. Autor: Equipo Ambo. Pendiente de revisión profesional.
+  </p>
+</ion-content>
