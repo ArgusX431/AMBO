@@ -1586,3 +1586,11 @@ describe('Legislación: otras leyes (AMBO-242)', () => {
     }
   });
 });
+
+describe('Legislación: código de ética del CIE (AMBO-243)', () => {
+  it('tiene la ficha internacional con enlace al sitio del CIE', () => {
+    const ficha = (legislacion as unknown as PaqueteContenido).fichas.find((f) => f.id === 'leg-cie-etica');
+    expect(ficha?.categoria).toBe('Internacional');
+    expect(ficha?.enlaces?.[0].url.startsWith('https://www.icn.ch/')).toBe(true);
+  });
+});
