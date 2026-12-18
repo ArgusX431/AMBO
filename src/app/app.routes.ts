@@ -50,6 +50,7 @@ export const routes: Routes = [
       aviso: 'Posiciones, cambios de posición y traslados, y cómo cuidarte la espalda al hacerlos. Respetá las indicaciones de movilidad de cada paciente.',
     },
   },
+  { path: 'cuidados/frases', loadComponent: () => import('./bloques/cuidados/comunicacion/frases.page').then((m) => m.FrasesPage) },
   {
     path: 'cuidados/post-mortem',
     loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),

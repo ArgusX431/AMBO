@@ -1,0 +1,40 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuidados" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Frases en otros idiomas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <app-aviso nivel="precaucion">Traducciones en borrador: validalas con hablantes nativos antes de usarlas en la práctica. Ante dudas importantes (consentimiento, alergias graves), pedí un intérprete.</app-aviso>
+
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding"><ion-spinner></ion-spinner></div>
+  } @else if (error() || !datos()) {
+    <p class="error">No se pudieron cargar las frases.</p>
+  } @else {
+    @let d = datos()!;
+    <ion-segment class="idiomas" [value]="idioma()" (ionChange)="elegirIdioma($event)" aria-label="Idioma">
+      @for (i of d.idiomas; track i.codigo) {
+        <ion-segment-button [value]="i.codigo"><ion-label>{{ i.nombre }}</ion-label></ion-segment-button>
+      }
+    </ion-segment>
+
+    @for (t of d.temas; track t.id) {
+      <h2 class="tema">{{ t.titulo }}</h2>
+      @for (f of t.frases; track f.id) {
+        <div class="frase" [id]="'frase-' + f.id">
+          <p class="es">{{ f.es }}</p>
+          @if (f.traducciones[idioma()]; as tr) {
+            <p class="traduccion" [attr.lang]="idioma()">{{ tr }}</p>
+          } @else {
+            <p class="pendiente">Traducción al {{ nombreIdioma().toLowerCase() }} pendiente</p>
+          }
+        </div>
+      }
+    }
+    <p class="fuente">{{ d.fuente }}</p>
+  }
+</ion-content>
