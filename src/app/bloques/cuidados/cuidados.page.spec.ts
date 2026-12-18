@@ -71,9 +71,11 @@ describe('CuidadosPage', () => {
     expect((fixture.nativeElement.querySelector('#item-post-mortem') as HTMLElement).textContent).toContain('post mortem');
   });
 
-  it('tiene el acceso a las frases en otros idiomas (AMBO-210)', () => {
+  it('ya no tiene el acceso a las frases en otros idiomas (AMBO-343)', () => {
     const fixture = TestBed.createComponent(CuidadosPage);
     fixture.detectChanges();
-    expect((fixture.nativeElement.querySelector('#item-frases') as HTMLElement).textContent).toContain('idiomas');
+    const el = fixture.nativeElement as HTMLElement;
+    expect(el.querySelector('#item-frases')).toBeNull();
+    expect(el.textContent).not.toContain('Comunicación con el paciente');
   });
 });
