@@ -125,6 +125,7 @@ export const routes: Routes = [
   { path: 'emergencias', loadComponent: () => import('./bloques/emergencias/emergencias.page').then((m) => m.EmergenciasPage) },
   { path: 'bioseguridad', loadComponent: () => import('./bloques/bioseguridad/bioseguridad.page').then((m) => m.BioseguridadPage) },
   { path: 'mi-guardia', loadComponent: () => import('./bloques/mi-guardia/mi-guardia.page').then((m) => m.MiGuardiaPage) },
+  { path: 'pae/lenguaje', loadComponent: () => import('./bloques/pae/lenguaje/buscador-lenguaje.page').then((m) => m.BuscadorLenguajePage) },
   { path: 'pae', loadComponent: () => import('./bloques/pae/pae.page').then((m) => m.PaePage) },
   { path: 'estudio', loadComponent: () => import('./bloques/estudio/estudio.page').then((m) => m.EstudioPage) },
   { path: 'legislacion', loadComponent: () => import('./bloques/legislacion/legislacion.page').then((m) => m.LegislacionPage) },
