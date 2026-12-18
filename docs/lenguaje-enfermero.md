@@ -25,6 +25,10 @@ El título se guarda sin prefijo; el prefijo lo pone el enunciado.
 
 `problemasDeDiagnostico()`, `problemasDeEscala()` y `problemasDePlan()` devuelven la lista de problemas de forma (vacía si está todo bien). Los tests de contenido los usan para que ningún JSON entre incompleto.
 
+## Sistema Omaha
+
+`src/app/core/modelos/omaha.ts` trae la traducción propia de los 4 dominios (ambiental, psicosocial, fisiológico y conductas relacionadas con la salud), los 42 problemas y los dos juegos de modificadores: tipo (promoción de la salud, potencial y real, que coinciden con `TipoDiagnostico`) y alcance (individual, familiar y comunitario). Cada problema guarda su nombre original en inglés. Fuente: https://www.omahasystem.org/problemclassificationscheme
+
 ## Derechos de autor
 
 Los títulos, definiciones y actividades se escriben con palabras propias. No se copian etiquetas, definiciones ni códigos de NANDA-I, NOC o NIC. Del sistema Omaha se usa la estructura (problemas, escala de 1 a 5 e intervenciones por categoría), siempre redactada por el equipo.
