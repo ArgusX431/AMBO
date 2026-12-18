@@ -4,9 +4,10 @@
  * modificadores. Se guarda el nombre original en inglés para poder buscarlo
  * en la fuente: https://www.omahasystem.org/problemclassificationscheme
  * Intervenciones: https://www.omahasystem.org/interventionscheme
+ * Escala: https://www.omahasystem.org/problemratingscaleforoutcomes
  */
 
-import { CategoriaIntervencion } from './lenguaje-enfermero.model';
+import { CategoriaIntervencion, NivelResultado } from './lenguaje-enfermero.model';
 
 export const DOMINIOS_OMAHA = [
   { id: 'ambiental', nombre: 'Ambiental', original: 'Environmental', descripcion: 'Recursos materiales y entorno físico de la persona, el hogar y la comunidad.' },
@@ -183,4 +184,75 @@ export const OBJETIVOS_OMAHA: ObjetivoOmaha[] = [
   { id: 'obj-transportation', nombre: 'Transporte', original: 'transportation' },
   { id: 'obj-wellness', nombre: 'Bienestar', original: 'wellness' },
   { id: 'obj-other', nombre: 'Otro', original: 'other' },
+];
+
+export type ConceptoEscalaOmaha = 'conocimiento' | 'conducta' | 'estado';
+
+export interface EscalaOmaha {
+  concepto: ConceptoEscalaOmaha;
+  nombre: string;
+  original: string;
+  /** Qué mide, con palabras propias. */
+  mide: string;
+  niveles: NivelResultado[];
+  /** Anclas originales en inglés, del 1 al 5. */
+  originales: string[];
+}
+
+/** Escala de resultados (Conocimiento, Conducta y Estado), de 1 (peor) a 5 (mejor). */
+export const ESCALA_CCE: EscalaOmaha[] = [
+  {
+    concepto: 'conocimiento',
+    nombre: 'Conocimiento',
+    original: 'Knowledge',
+    mide: 'Lo que la persona sabe y entiende sobre el problema.',
+    niveles: [
+      { valor: 1, texto: 'Sin conocimiento' },
+      { valor: 2, texto: 'Conocimiento mínimo' },
+      { valor: 3, texto: 'Conocimiento básico' },
+      { valor: 4, texto: 'Conocimiento adecuado' },
+      { valor: 5, texto: 'Conocimiento superior' },
+    ],
+    originales: ['No knowledge', 'Minimal knowledge', 'Basic knowledge', 'Adequate knowledge', 'Superior knowledge'],
+  },
+  {
+    concepto: 'conducta',
+    nombre: 'Conducta',
+    original: 'Behavior',
+    mide: 'Lo que la persona hace: si sus acciones son las adecuadas para la situación.',
+    niveles: [
+      { valor: 1, texto: 'Conducta no adecuada' },
+      { valor: 2, texto: 'Conducta rara vez adecuada' },
+      { valor: 3, texto: 'Conducta a veces adecuada' },
+      { valor: 4, texto: 'Conducta casi siempre adecuada' },
+      { valor: 5, texto: 'Conducta siempre adecuada' },
+    ],
+    originales: [
+      'Not appropriate behavior',
+      'Rarely appropriate behavior',
+      'Inconsistently appropriate behavior',
+      'Usually appropriate behavior',
+      'Consistently appropriate behavior',
+    ],
+  },
+  {
+    concepto: 'estado',
+    nombre: 'Estado',
+    original: 'Status',
+    mide: 'Cómo está la persona según los signos y síntomas del problema.',
+    niveles: [
+      { valor: 1, texto: 'Signos y síntomas extremos' },
+      { valor: 2, texto: 'Signos y síntomas graves' },
+      { valor: 3, texto: 'Signos y síntomas moderados' },
+      { valor: 4, texto: 'Signos y síntomas mínimos' },
+      { valor: 5, texto: 'Sin signos ni síntomas' },
+    ],
+    originales: [
+      'Extreme signs/symptoms',
+      'Severe signs/symptoms',
+      'Moderate signs/symptoms',
+      'Minimal signs/symptoms',
+      'No signs/symptoms',
+    ],
+  },
 ];

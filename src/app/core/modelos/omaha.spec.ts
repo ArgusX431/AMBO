@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { CATEGORIAS_OMAHA, OBJETIVOS_OMAHA, DOMINIOS_OMAHA, MODIFICADORES_ALCANCE, MODIFICADORES_TIPO, PROBLEMAS_OMAHA } from './omaha';
-import { CATEGORIAS_INTERVENCION, TipoDiagnostico } from './lenguaje-enfermero.model';
+import { ESCALA_CCE, CATEGORIAS_OMAHA, OBJETIVOS_OMAHA, DOMINIOS_OMAHA, MODIFICADORES_ALCANCE, MODIFICADORES_TIPO, PROBLEMAS_OMAHA } from './omaha';
+import { CATEGORIAS_INTERVENCION, TipoDiagnostico, problemasDeEscala } from './lenguaje-enfermero.model';
 
 describe('Omaha: 42 problemas (AMBO-270)', () => {
   it('trae los 42 problemas en los 4 dominios', () => {
@@ -37,5 +37,16 @@ describe('Omaha: categorías y objetivos de intervención (AMBO-271)', () => {
     expect(new Set(OBJETIVOS_OMAHA.map((o) => o.id)).size).toBe(76);
     expect(new Set(OBJETIVOS_OMAHA.map((o) => o.nombre)).size).toBe(76);
     for (const o of OBJETIVOS_OMAHA) expect(o.nombre.trim(), o.id).not.toBe('');
+  });
+});
+
+describe('Omaha: escala Conocimiento, Conducta y Estado (AMBO-272)', () => {
+  it('trae los 3 conceptos, cada uno del 1 al 5 con su original', () => {
+    expect(ESCALA_CCE.map((e) => e.concepto)).toEqual(['conocimiento', 'conducta', 'estado']);
+    for (const e of ESCALA_CCE) {
+      expect(problemasDeEscala(e.niveles), e.concepto).toEqual([]);
+      expect(e.originales.length, e.concepto).toBe(5);
+      expect(new Set(e.niveles.map((n) => n.texto)).size, e.concepto).toBe(5);
+    }
   });
 });
