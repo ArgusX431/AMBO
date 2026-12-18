@@ -69,6 +69,726 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "caso-clinica-ic",
+      "modulo": "estudio",
+      "titulo": "Falta de aire al acostarse",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "insuficiencia cardíaca",
+        "disnea",
+        "edemas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona adulta mayor internada por insuficiencia cardíaca cuenta que de noche se despierta con falta de aire y que duerme con varias almohadas.",
+            "Tiene los tobillos hinchados y al levantarse se cansa enseguida."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Respiración: frecuencia, trabajo respiratorio, saturación y ruidos agregados.",
+            "Edemas: dónde están y si dejan fóvea.",
+            "Balance de ingresos y egresos y peso diario.",
+            "Cómo tolera la actividad."
+          ],
+          "irA": [
+            {
+              "texto": "Insuficiencia cardíaca",
+              "ruta": "/ficha/patologias/pat-ic"
+            },
+            {
+              "texto": "Edemas",
+              "ruta": "/ficha/cuidados-sistema/cs-edemas"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Dificultad para respirar relacionada con la acumulación de líquido, manifestada por falta de aire al acostarse.",
+            "Exceso de líquido en el cuerpo, manifestado por edemas en los tobillos.",
+            "Poca tolerancia a la actividad, manifestada por cansancio al levantarse."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Elevar la cabecera (posición semisentada) y controlar la respiración.",
+            "Registrar balance y peso a la misma hora cada día.",
+            "Planificar la actividad con descansos.",
+            "Avisar si aumenta la falta de aire o baja la saturación."
+          ],
+          "irA": [
+            {
+              "texto": "Posición de Fowler",
+              "ruta": "/ficha/movilizacion/mov-fowler"
+            },
+            {
+              "texto": "Oxigenoterapia",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué conviene pesar siempre a la misma hora y con la misma balanza?",
+            "¿Qué cambio en la respiración te haría avisar enseguida?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-clinica-dbt",
+      "modulo": "estudio",
+      "titulo": "Sudor frío antes del almuerzo",
+      "categoria": "Clínica médica",
+      "sinonimos": [
+        "hipoglucemia",
+        "diabetes",
+        "insulina"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona con diabetes que recibe insulina está transpirada, temblorosa y algo confundida antes del almuerzo.",
+            "Dice que casi no desayunó porque tenía náuseas."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Glucemia capilar en ese momento.",
+            "Estado de conciencia y si puede tragar sin riesgo.",
+            "Qué comió y cuándo recibió la insulina."
+          ],
+          "irA": [
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Hipoglucemia",
+              "ruta": "/ficha/medicacion/ins-hipoglucemia"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de glucemia inestable relacionado con la poca ingesta y el tratamiento con insulina.",
+            "Riesgo de caídas relacionado con el temblor y la confusión."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Medir la glucemia y seguir el protocolo de hipoglucemia del servicio.",
+            "Avisar al médico y no dejar sola a la persona.",
+            "Volver a controlar la glucemia según el protocolo.",
+            "Revisar con el equipo la indicación de insulina si no está comiendo."
+          ],
+          "irA": [
+            {
+              "texto": "Riesgo de caídas",
+              "ruta": "/ficha/cuidados-sistema/cs-caidas"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Qué harías distinto si la persona no pudiera tragar?",
+            "¿Cómo lo registrarías y a quién se lo comunicarías?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-cirugia-dolor",
+      "modulo": "estudio",
+      "titulo": "Primer día después de la operación",
+      "categoria": "Cirugía",
+      "sinonimos": [
+        "posoperatorio",
+        "dolor",
+        "herida quirúrgica"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona operada del abdomen el día anterior no quiere levantarse porque le duele mucho al moverse.",
+            "Respira de forma superficial y tiene un drenaje con poco débito."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Dolor con una escala, antes y después de los analgésicos indicados.",
+            "Herida y apósito: sangrado, secreción, bordes.",
+            "Drenaje: cantidad y aspecto.",
+            "Respiración y tos."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de dolor",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Paciente posoperatorio",
+              "ruta": "/ficha/patologias/pat-posoperatorio"
+            },
+            {
+              "texto": "Herida quirúrgica",
+              "ruta": "/ficha/heridas/her-quirurgica"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Dolor agudo relacionado con la herida quirúrgica, manifestado por negarse a moverse.",
+            "Riesgo de complicaciones respiratorias relacionado con la respiración superficial y la inmovilidad."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Valorar y registrar el dolor y comunicar si no cede con lo indicado.",
+            "Enseñar a sostener la herida con una almohada al toser.",
+            "Ayudar a levantarse de a poco, cuando el dolor esté controlado.",
+            "Controlar y registrar el drenaje."
+          ],
+          "irA": [
+            {
+              "texto": "Drenajes",
+              "ruta": "/checklist/proc-drenajes"
+            },
+            {
+              "texto": "Movilización: mecánica corporal",
+              "ruta": "/ficha/movilizacion/mov-mecanica-corporal"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué importa que se movilice temprano?",
+            "¿Qué signo en la herida o el drenaje te haría avisar?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-cirugia-fiebre",
+      "modulo": "estudio",
+      "titulo": "Fiebre en el tercer día",
+      "categoria": "Cirugía",
+      "sinonimos": [
+        "infección del sitio quirúrgico",
+        "fiebre",
+        "herida"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "En el tercer día después de una cirugía, una persona tiene fiebre y la herida está roja y caliente en un extremo.",
+            "Refiere más dolor que el día anterior."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Signos vitales completos.",
+            "Herida: enrojecimiento, calor, secreción, olor.",
+            "Otros posibles focos: vía periférica, sonda, respiración."
+          ],
+          "irA": [
+            {
+              "texto": "Infección de heridas",
+              "ruta": "/ficha/heridas/her-infeccion"
+            },
+            {
+              "texto": "Sepsis",
+              "ruta": "/ficha/patologias/pat-sepsis"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de infección que progresa, relacionado con la herida quirúrgica.",
+            "Temperatura elevada, manifestada por fiebre."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Avisar al médico y describir la herida con precisión.",
+            "Curación con técnica aséptica según la indicación.",
+            "Tomar muestras si se indican.",
+            "Controlar signos de alarma de sepsis."
+          ],
+          "irA": [
+            {
+              "texto": "Curación",
+              "ruta": "/checklist/proc-curacion"
+            },
+            {
+              "texto": "Hemocultivos",
+              "ruta": "/ficha/laboratorio/muestra-hemocultivos"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Qué datos de la herida tenés que registrar para que se pueda comparar después?",
+            "¿Qué te haría pensar que no es solo la herida?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-uti-sepsis",
+      "modulo": "estudio",
+      "titulo": "Cada vez más dormido",
+      "categoria": "Terapia intensiva",
+      "sinonimos": [
+        "sepsis",
+        "deterioro",
+        "UTI"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona internada en terapia por una neumonía está más somnolienta que en el turno anterior.",
+            "Tiene la piel fría y orina poco."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Escala de Glasgow y comparación con el registro anterior.",
+            "Presión arterial, frecuencia cardíaca y respiratoria.",
+            "Diuresis horaria.",
+            "Relleno capilar y temperatura de la piel."
+          ],
+          "irA": [
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Sepsis",
+              "ruta": "/ficha/patologias/pat-sepsis"
+            },
+            {
+              "texto": "Hemodinamia",
+              "ruta": "/ficha/cuidados-sistema/cs-hemodinamia"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de shock relacionado con la infección grave.",
+            "Alteración del estado de conciencia, manifestada por somnolencia creciente."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Avisar de inmediato al médico de guardia.",
+            "Controlar y registrar signos vitales y diuresis con más frecuencia.",
+            "Proteger la vía aérea y prevenir caídas o broncoaspiración.",
+            "Preparar lo que se indique (muestras, accesos)."
+          ],
+          "irA": [
+            {
+              "texto": "Estado de conciencia",
+              "ruta": "/ficha/cuidados-sistema/cs-conciencia"
+            },
+            {
+              "texto": "Carro de paro",
+              "ruta": "/checklist/carro-de-paro"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué es importante comparar con el turno anterior y no solo mirar el valor de ahora?",
+            "¿Qué datos llevarías al avisar?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-uti-via-aerea",
+      "modulo": "estudio",
+      "titulo": "Suena la alarma del respirador",
+      "categoria": "Terapia intensiva",
+      "sinonimos": [
+        "ventilación mecánica",
+        "secreciones",
+        "aspiración"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona con asistencia respiratoria tiene la saturación en baja y se escuchan secreciones.",
+            "El respirador marca presiones altas."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Saturación, frecuencia y trabajo respiratorio.",
+            "Secreciones: cantidad y aspecto.",
+            "Posición del tubo y fijación.",
+            "Si la persona está despierta o agitada."
+          ],
+          "irA": [
+            {
+              "texto": "Vía aérea",
+              "ruta": "/ficha/cuidados-sistema/cs-via-aerea"
+            },
+            {
+              "texto": "Oxigenoterapia",
+              "ruta": "/ficha/cuidados-sistema/cs-oxigenoterapia"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Limpieza ineficaz de la vía aérea relacionada con las secreciones, manifestada por saturación baja y ruidos.",
+            "Riesgo de lesión relacionado con la vía aérea artificial."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Pedir ayuda y avisar: no silenciar la alarma sin ver a la persona.",
+            "Aspirar secreciones con técnica estéril según el protocolo.",
+            "Controlar la fijación del tubo.",
+            "Registrar lo hecho y cómo respondió."
+          ],
+          "irA": [
+            {
+              "texto": "Aspiración de secreciones",
+              "ruta": "/checklist/proc-aspiracion"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Qué otras causas de presión alta en el respirador conocés?",
+            "¿Qué harías si la saturación no mejora después de aspirar?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-guardia-dolor-pecho",
+      "modulo": "estudio",
+      "titulo": "Dolor en el pecho en la sala de espera",
+      "categoria": "Guardia",
+      "sinonimos": [
+        "síndrome coronario",
+        "dolor torácico",
+        "triage"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona adulta llega a la guardia con dolor en el pecho que se le va al brazo, transpirada y pálida."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Signos vitales completos y saturación.",
+            "Características del dolor: inicio, intensidad, irradiación.",
+            "Electrocardiograma lo antes posible, según el protocolo."
+          ],
+          "irA": [
+            {
+              "texto": "Síndrome coronario agudo",
+              "ruta": "/ficha/patologias/pat-sca"
+            },
+            {
+              "texto": "Escala de dolor",
+              "ruta": "/escala/eva-dolor"
+            },
+            {
+              "texto": "Leer un ECG paso a paso",
+              "ruta": "/estudio/ecg/guia"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Dolor agudo relacionado con la falta de oxígeno en el corazón.",
+            "Riesgo de que se altere el ritmo cardíaco."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Priorizar la atención y avisar al médico.",
+            "Dejar a la persona en reposo y monitorizada.",
+            "Colocar una vía periférica y tomar muestras según indicación.",
+            "Tener cerca el carro de paro."
+          ],
+          "irA": [
+            {
+              "texto": "Canalización periférica",
+              "ruta": "/checklist/proc-canalizacion"
+            },
+            {
+              "texto": "Carro de paro",
+              "ruta": "/checklist/carro-de-paro"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué no hay que esperar a que pase el dolor para hacer el ECG?",
+            "¿Qué ritmos de la biblioteca te harían activar el código?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-guardia-acv",
+      "modulo": "estudio",
+      "titulo": "No puede mover un brazo",
+      "categoria": "Guardia",
+      "sinonimos": [
+        "ACV",
+        "déficit neurológico",
+        "código ACV"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona llega con la boca torcida y sin fuerza en un brazo desde hace un rato. La familia no sabe bien a qué hora empezó."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Hora de inicio de los síntomas o la última vez que se la vio bien.",
+            "Valoración neurológica: conciencia, habla, fuerza, pupilas.",
+            "Glucemia capilar.",
+            "Signos vitales."
+          ],
+          "irA": [
+            {
+              "texto": "ACV",
+              "ruta": "/ficha/patologias/pat-acv"
+            },
+            {
+              "texto": "Valoración neurológica",
+              "ruta": "/valoracion/neurologica"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Alteración de la movilidad relacionada con el daño neurológico, manifestada por falta de fuerza en un brazo.",
+            "Riesgo de broncoaspiración relacionado con la dificultad para tragar."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Avisar enseguida y activar el circuito de ACV del hospital, si existe.",
+            "No dar nada por boca hasta que se evalúe la deglución.",
+            "Controlar la evolución neurológica.",
+            "Acompañar y orientar a la familia."
+          ],
+          "irA": [
+            {
+              "texto": "Fuerza muscular",
+              "ruta": "/ficha/neurologica/neuro-fuerza"
+            },
+            {
+              "texto": "Pupilas",
+              "ruta": "/valoracion/pupilas"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué es tan importante la hora de inicio?",
+            "¿Qué preguntarías a la familia?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }
