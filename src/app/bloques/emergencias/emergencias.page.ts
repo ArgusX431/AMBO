@@ -15,7 +15,7 @@ import {
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { checkboxOutline, gitBranchOutline, happyOutline, heartOutline } from 'ionicons/icons';
+import { checkboxOutline, gitBranchOutline, happyOutline, heartOutline, medkitOutline } from 'ionicons/icons';
 
 /** Bloque 8: herramientas de emergencia. */
 @Component({
@@ -47,6 +47,6 @@ export class EmergenciasPage {
   ];
 
   constructor() {
-    addIcons({ heartOutline, checkboxOutline, gitBranchOutline, happyOutline });
+    addIcons({ heartOutline, checkboxOutline, gitBranchOutline, happyOutline, medkitOutline });
   }
 }
