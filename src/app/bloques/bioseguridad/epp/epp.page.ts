@@ -18,12 +18,14 @@ import {
   IonTitle,
   IonToolbar,
 } from '@ionic/angular';
+import { DibujoEpp, IlustracionEppComponent } from './ilustracion-epp.component';
 
 /** Un paso del EPP. `item` es el id del mismo paso en el paso a paso proc-epp (checklists.json). */
 export interface PasoEpp {
   item: string;
   titulo: string;
   detalle: string;
+  dibujo: DibujoEpp;
 }
 
 export type MomentoEpp = 'colocacion' | 'retiro';
@@ -31,20 +33,20 @@ export type MomentoEpp = 'colocacion' | 'retiro';
 /** Orden de colocación y de retiro del EPP (AMBO-224). Mismo orden que el paso a paso proc-epp. */
 export const PASOS_EPP: Readonly<Record<MomentoEpp, readonly PasoEpp[]>> = {
   colocacion: [
-    { item: 'epp-manos1', titulo: 'Higiene de manos', detalle: 'Antes de tocar el equipo.' },
-    { item: 'epp-camisolin', titulo: 'Camisolín', detalle: 'Del cuello a las rodillas, atado atrás.' },
-    { item: 'epp-barbijo', titulo: 'Barbijo o respirador', detalle: 'Ajustado a la nariz y debajo del mentón. Si es N95, prueba de ajuste.' },
-    { item: 'epp-ocular', titulo: 'Antiparras o máscara', detalle: 'Que cubran bien los ojos.' },
-    { item: 'epp-guantes', titulo: 'Guantes', detalle: 'Por encima del puño del camisolín.' },
+    { item: 'epp-manos1', titulo: 'Higiene de manos', detalle: 'Antes de tocar el equipo.', dibujo: 'manos' },
+    { item: 'epp-camisolin', titulo: 'Camisolín', detalle: 'Del cuello a las rodillas, atado atrás.', dibujo: 'camisolin' },
+    { item: 'epp-barbijo', titulo: 'Barbijo o respirador', detalle: 'Ajustado a la nariz y debajo del mentón. Si es N95, prueba de ajuste.', dibujo: 'barbijo' },
+    { item: 'epp-ocular', titulo: 'Antiparras o máscara', detalle: 'Que cubran bien los ojos.', dibujo: 'antiparras' },
+    { item: 'epp-guantes', titulo: 'Guantes', detalle: 'Por encima del puño del camisolín.', dibujo: 'guantes' },
   ],
   retiro: [
-    { item: 'epp-r-guantes', titulo: 'Guantes', detalle: 'Lo más contaminado primero: uno por fuera, el otro por dentro, sin tocar la piel.' },
-    { item: 'epp-r-manos1', titulo: 'Higiene de manos', detalle: 'Antes de seguir.' },
-    { item: 'epp-r-ocular', titulo: 'Antiparras o máscara', detalle: 'Por las patillas o la banda de atrás.' },
-    { item: 'epp-r-camisolin', titulo: 'Camisolín', detalle: 'Desatar y sacar hacia adelante, enrollando lo de afuera hacia adentro.' },
-    { item: 'epp-r-manos2', titulo: 'Higiene de manos', detalle: 'Antes del barbijo.' },
-    { item: 'epp-r-barbijo', titulo: 'Barbijo o respirador', detalle: 'Por los elásticos, sin tocar el frente. El N95, fuera de la habitación.' },
-    { item: 'epp-r-manos3', titulo: 'Higiene de manos', detalle: 'Al terminar.' },
+    { item: 'epp-r-guantes', titulo: 'Guantes', detalle: 'Lo más contaminado primero: uno por fuera, el otro por dentro, sin tocar la piel.', dibujo: 'guantes' },
+    { item: 'epp-r-manos1', titulo: 'Higiene de manos', detalle: 'Antes de seguir.', dibujo: 'manos' },
+    { item: 'epp-r-ocular', titulo: 'Antiparras o máscara', detalle: 'Por las patillas o la banda de atrás.', dibujo: 'antiparras' },
+    { item: 'epp-r-camisolin', titulo: 'Camisolín', detalle: 'Desatar y sacar hacia adelante, enrollando lo de afuera hacia adentro.', dibujo: 'camisolin' },
+    { item: 'epp-r-manos2', titulo: 'Higiene de manos', detalle: 'Antes del barbijo.', dibujo: 'manos' },
+    { item: 'epp-r-barbijo', titulo: 'Barbijo o respirador', detalle: 'Por los elásticos, sin tocar el frente. El N95, fuera de la habitación.', dibujo: 'barbijo' },
+    { item: 'epp-r-manos3', titulo: 'Higiene de manos', detalle: 'Al terminar.', dibujo: 'manos' },
   ],
 };
 
@@ -79,6 +81,7 @@ export const EPP_POR_AISLAMIENTO: readonly { tipo: string; equipo: string; ficha
     IonSegmentButton,
     IonTitle,
     IonToolbar,
+    IlustracionEppComponent,
   ],
 })
 export class EppPage {

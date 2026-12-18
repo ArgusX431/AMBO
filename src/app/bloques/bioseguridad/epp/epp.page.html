@@ -26,6 +26,7 @@
     @for (p of lista; track p.item; let i = $index) {
       <li class="paso-epp" [attr.data-item]="p.item">
         <span class="numero" aria-hidden="true">{{ i + 1 }}</span>
+        <app-ilustracion-epp [dibujo]="p.dibujo" />
         <div>
           <strong>{{ p.titulo }}</strong>
           <p>{{ p.detalle }}</p>
