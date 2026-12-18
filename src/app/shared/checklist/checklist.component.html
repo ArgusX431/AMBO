@@ -10,6 +10,14 @@
     <ion-list-header>
       <ion-label>{{ seccion.titulo }}</ion-label>
     </ion-list-header>
+    @if (checklist().porFases) {
+      <p class="avance-fase" aria-live="polite">
+        {{ marcadosDe(seccion) }} de {{ seccion.items.length }}
+        @if (marcadosDe(seccion) === seccion.items.length) {
+          <span class="completa">· Fase completa</span>
+        }
+      </p>
+    }
     @for (item of seccion.items; track item.id) {
       <ion-item class="item-control">
         <ion-checkbox
@@ -27,6 +35,9 @@
           }
         </ion-checkbox>
       </ion-item>
+    }
+    @if (checklist().porFases) {
+      <ion-button class="reiniciar-fase" fill="clear" size="small" (click)="reiniciarFase(seccion)">Reiniciar esta fase</ion-button>
     }
   </ion-list>
 }

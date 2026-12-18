@@ -25,6 +25,8 @@ export interface Checklist {
   pasoAPaso?: boolean;
   /** Bandeja que se usa en este procedimiento (id de bandejas.json, AMBO-150). */
   bandeja?: string;
+  /** Cada sección es una fase que se controla y se reinicia por separado (cirugía segura, AMBO-220). */
+  porFases?: boolean;
   /** Enlaces a otras pantallas de la app (por ejemplo, la escala de Apgar), AMBO-216. */
   irA?: EnlaceInterno[];
   notas: string[];

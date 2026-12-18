@@ -37,6 +37,19 @@ export class ChecklistComponent {
   });
   protected readonly completa = computed(() => this.total() > 0 && this.marcados().size === this.total());
 
+  /** Cuántos ítems de una sección están tildados (para las listas por fases). */
+  marcadosDe(seccion: { items: { id: string }[] }): number {
+    const m = this.marcados();
+    return seccion.items.filter((i) => m.has(i.id)).length;
+  }
+
+  reiniciarFase(seccion: { items: { id: string }[] }): void {
+    this.progreso.desmarcar(
+      this.checklist().id,
+      seccion.items.map((i) => i.id),
+    );
+  }
+
   alternar(item: string): void {
     this.progreso.alternar(this.checklist().id, item);
   }

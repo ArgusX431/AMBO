@@ -75,4 +75,34 @@ describe('ChecklistComponent', () => {
   it('las listas comunes no llevan número de paso', () => {
     expect(fixture.nativeElement.querySelectorAll('.paso').length).toBe(0);
   });
+
+  describe('por fases (AMBO-220)', () => {
+    beforeEach(() => {
+      fixture.componentRef.setInput('checklist', { ...LISTA, id: 'fases', porFases: true });
+      fixture.detectChanges();
+    });
+
+    it('muestra el avance de cada fase y un botón para reiniciarla', () => {
+      expect(fixture.nativeElement.querySelectorAll('.avance-fase').length).toBe(2);
+      expect(fixture.nativeElement.querySelectorAll('.reiniciar-fase').length).toBe(2);
+    });
+
+    it('reiniciar una fase no toca las otras', () => {
+      componente.alternar('a');
+      componente.alternar('b');
+      componente.alternar('c');
+      fixture.detectChanges();
+      expect((fixture.nativeElement.querySelectorAll('.avance-fase')[0] as HTMLElement).textContent).toContain('Fase completa');
+      componente.reiniciarFase(LISTA.secciones[0]);
+      fixture.detectChanges();
+      const fases = fixture.nativeElement.querySelectorAll('.avance-fase');
+      expect((fases[0] as HTMLElement).textContent).toContain('0 de 2');
+      expect((fases[1] as HTMLElement).textContent).toContain('1 de 1');
+    });
+  });
+
+  it('las listas comunes no muestran el avance por fase', () => {
+    expect(fixture.nativeElement.querySelector('.avance-fase')).toBeNull();
+    expect(fixture.nativeElement.querySelector('.reiniciar-fase')).toBeNull();
+  });
 });
