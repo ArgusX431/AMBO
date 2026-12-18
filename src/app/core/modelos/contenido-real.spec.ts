@@ -1671,3 +1671,19 @@ describe('Casos ficticios: módulo (AMBO-304)', () => {
     expect(texto).not.toMatch(/\b(DNI|historia clínica n|HC n|cama \d)/i);
   });
 });
+
+describe('Casos ficticios: parte 1 (AMBO-305)', () => {
+  const fichas = (casos as unknown as PaqueteContenido).fichas;
+
+  it('hay al menos 2 casos de clínica, cirugía, terapia intensiva y guardia', () => {
+    for (const s of ['Clínica médica', 'Cirugía', 'Terapia intensiva', 'Guardia']) {
+      expect(fichas.filter((f) => f.categoria === s).length, s).toBeGreaterThanOrEqual(2);
+    }
+  });
+
+  it('ningún dato real: sin edades exactas ni nombres propios de personas', () => {
+    const texto = JSON.stringify(fichas);
+    expect(texto).not.toMatch(/\b\d+\s*años\b/i);
+    expect(texto).not.toMatch(/\b(Sr\.|Sra\.|señor [A-Z]|señora [A-Z])/);
+  });
+});
