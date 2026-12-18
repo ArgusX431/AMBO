@@ -1,5 +1,6 @@
 import type { Routes } from '@angular/router';
 import { GRUPOS_DIETAS } from './core/modelos/dietas';
+import { GRUPOS_MOVILIZACION } from './core/modelos/movilizacion';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -35,6 +36,17 @@ export const routes: Routes = [
       volverA: '/cuidados',
       categorias: GRUPOS_DIETAS,
       aviso: 'Qué incluye cada dieta y qué cuidar. La dieta la indica el médico o el equipo de nutrición de tu institución.',
+    },
+  },
+  {
+    path: 'cuidados/movilizacion',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Movilización',
+      paquete: 'movilizacion',
+      volverA: '/cuidados',
+      categorias: GRUPOS_MOVILIZACION,
+      aviso: 'Posiciones, cambios de posición y traslados, y cómo cuidarte la espalda al hacerlos. Respetá las indicaciones de movilidad de cada paciente.',
     },
   },
   { path: 'cuidados/heridas', loadComponent: () => import('./bloques/cuidados/heridas/heridas.page').then((m) => m.HeridasPage) },

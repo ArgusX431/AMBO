@@ -15,6 +15,8 @@ import heridas from '../../../assets/contenido/heridas.json';
 import patologias from '../../../assets/contenido/patologias.json';
 import cuidadosSistema from '../../../assets/contenido/cuidados-sistema.json';
 import dietas from '../../../assets/contenido/dietas.json';
+import movilizacion from '../../../assets/contenido/movilizacion.json';
+import { GRUPOS_MOVILIZACION } from './movilizacion';
 import { GRUPOS_DIETAS } from './dietas';
 import { SISTEMAS_CUIDADOS } from './cuidados-sistema';
 import { SERVICIOS_PATOLOGIAS } from './patologias';
@@ -52,6 +54,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   patologias: patologias as unknown as PaqueteContenido,
   'cuidados-sistema': cuidadosSistema as unknown as PaqueteContenido,
   dietas: dietas as unknown as PaqueteContenido,
+  movilizacion: movilizacion as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -585,7 +588,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1285,5 +1288,12 @@ describe('Dietas: soporte nutricional (AMBO-202)', () => {
 
   it('los 3 grupos de dietas tienen fichas', () => {
     for (const g of GRUPOS_DIETAS) expect(todas.some((f) => f.categoria === g), g).toBe(true);
+  });
+});
+
+describe('Movilización (AMBO-204)', () => {
+  it('cada ficha está en uno de los 4 grupos del filtro', () => {
+    const fichas = (movilizacion as unknown as PaqueteContenido).fichas;
+    expect(fichas.filter((f) => !GRUPOS_MOVILIZACION.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
