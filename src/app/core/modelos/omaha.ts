@@ -256,3 +256,20 @@ export const ESCALA_CCE: EscalaOmaha[] = [
     ],
   },
 ];
+
+/** Forma de assets/lenguaje/omaha.json: los mismos datos de este archivo, para cargarlos en pantalla. */
+export interface PaqueteOmaha {
+  sistema: 'Omaha';
+  version: number;
+  fecha: string;
+  autor: string;
+  fuente: string;
+  enlaces: string[];
+  dominios: { id: DominioOmaha; nombre: string; original: string; descripcion: string }[];
+  modificadoresTipo: { id: string; nombre: string; original: string }[];
+  modificadoresAlcance: { id: string; nombre: string; original: string }[];
+  problemas: ProblemaOmaha[];
+  categorias: { nombre: CategoriaIntervencion; original: string }[];
+  objetivos: ObjetivoOmaha[];
+  escala: EscalaOmaha[];
+}
