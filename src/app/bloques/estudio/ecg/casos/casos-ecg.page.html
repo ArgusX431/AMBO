@@ -1,0 +1,65 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio/ecg" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Casos de ECG</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (terminado()) {
+    <h2 id="resultado-final">Acertaste {{ aciertos() }} de {{ casos.length }}</h2>
+    <p>Repasá la guía paso a paso o la biblioteca de ritmos para los que te costaron.</p>
+    <ion-button id="reiniciar" expand="block" (click)="reiniciar()">Volver a empezar</ion-button>
+  } @else {
+    @if (indice() === 0 && !respondido()) {
+      <app-aviso nivel="info">Casos inventados para practicar. Los trazados son dibujos esquemáticos.</app-aviso>
+    }
+    <p class="numero-caso"><ion-note>Caso {{ indice() + 1 }} de {{ casos.length }}</ion-note></p>
+    <p class="situacion">{{ caso().situacion }}</p>
+    <app-trazado-ecg [ritmo]="ritmo()" [rotulos]="false"></app-trazado-ecg>
+
+    <h3>¿Qué ritmo es?</h3>
+    <div class="opciones" role="group" aria-label="Opciones">
+      @for (o of opciones(); track o.id) {
+        <ion-button
+          class="opcion"
+          [class]="'opcion ' + claseOpcion(o.id)"
+          expand="block"
+          fill="outline"
+          [disabled]="respondido()"
+          (click)="responder(o.id)"
+          >{{ o.nombre }}</ion-button
+        >
+      }
+    </div>
+
+    @if (respondido()) {
+      <div class="explicacion" id="explicacion" role="status">
+        <h3>{{ acerto() ? '¡Bien!' : 'No es ese.' }} Es {{ ritmo().nombre }}.</h3>
+        <p>{{ caso().porQue }}</p>
+        <ul>
+          <li><strong>Frecuencia:</strong> {{ ritmo().frecuencia }}</li>
+          <li><strong>Regularidad:</strong> {{ ritmo().regularidad }}</li>
+          <li><strong>QRS:</strong> {{ ritmo().qrs }}</li>
+          <li><strong>Onda P:</strong> {{ ritmo().ondaP }}</li>
+        </ul>
+        <p><strong>Qué hacer primero:</strong> {{ caso().primerPaso }}</p>
+      </div>
+    }
+  }
+</ion-content>
+
+@if (!terminado()) {
+  <ion-footer>
+    <ion-toolbar>
+      <ion-note slot="start" class="ion-padding-start">Aciertos: {{ aciertos() }}</ion-note>
+      <ion-buttons slot="end">
+        <ion-button id="siguiente-caso" fill="solid" [disabled]="!respondido()" (click)="siguiente()">
+          {{ esUltimo() ? 'Ver resultado' : 'Siguiente' }}
+        </ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-footer>
+}
