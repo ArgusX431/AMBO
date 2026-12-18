@@ -21,6 +21,8 @@ import neonatologia from '../../../assets/contenido/neonatologia.json';
 import quirofano from '../../../assets/contenido/quirofano.json';
 import aislamientos from '../../../assets/contenido/aislamientos.json';
 import cortopunzante from '../../../assets/contenido/cortopunzante.json';
+import residuos from '../../../assets/contenido/residuos.json';
+import { GRUPOS_RESIDUOS } from './residuos';
 import { GRUPOS_AISLAMIENTOS } from './aislamientos';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
 import { GRUPOS_DIETAS } from './dietas';
@@ -66,6 +68,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   quirofano: quirofano as unknown as PaqueteContenido,
   aislamientos: aislamientos as unknown as PaqueteContenido,
   cortopunzante: cortopunzante as unknown as PaqueteContenido,
+  residuos: residuos as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -604,7 +607,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1474,5 +1477,13 @@ describe('Cortopunzante: contenido (AMBO-229)', () => {
       expect(JSON.stringify(f), f.id).not.toMatch(/\d+\s*(mg|ml|mL|UI|comprimidos)\b/);
     }
     expect(fichas.find((f) => f.id === 'cp-art')!.fuente).toContain('24.557');
+  });
+});
+
+describe('Residuos patogénicos (AMBO-231)', () => {
+  it('es del bloque Bioseguridad y cada ficha está en uno de sus grupos', () => {
+    const p = residuos as unknown as PaqueteContenido;
+    expect(p.modulo).toBe('bioseguridad');
+    expect(p.fichas.filter((f) => !GRUPOS_RESIDUOS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
