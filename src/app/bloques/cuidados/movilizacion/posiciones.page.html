@@ -1,0 +1,23 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/cuidados/movilizacion" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Posiciones</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <p>Dibujos esquemáticos. Los puntos rojos marcan las zonas de más presión.</p>
+  @for (p of posiciones; track p.dibujo) {
+    <ion-card class="posicion" [id]="'posicion-' + p.dibujo">
+      <ion-card-header>
+        <ion-card-title>{{ p.nombre }}</ion-card-title>
+      </ion-card-header>
+      <app-ilustracion-posicion [dibujo]="p.dibujo"></app-ilustracion-posicion>
+      <ion-item button detail lines="none" [routerLink]="['/ficha', 'movilizacion', p.ficha]" class="ir-ficha">
+        <ion-label>Ver la ficha</ion-label>
+      </ion-item>
+    </ion-card>
+  }
+</ion-content>

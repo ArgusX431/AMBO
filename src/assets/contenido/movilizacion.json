@@ -23,6 +23,12 @@
           "titulo": "Cómo es",
           "puntos": [
             "Acostado boca arriba, con la cabeza alineada con el cuerpo y los brazos a los costados."
+          ],
+          "irA": [
+            {
+              "texto": "Ver el dibujo de las posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
           ]
         },
         {
@@ -73,6 +79,12 @@
           "titulo": "Cómo es",
           "puntos": [
             "Acostado de costado. Para prevenir lesiones por presión se usa la inclinación de 30 grados, apoyando parte de la espalda en una almohada, sin cargar el peso sobre la cadera."
+          ],
+          "irA": [
+            {
+              "texto": "Ver el dibujo de las posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
           ]
         },
         {
@@ -124,6 +136,12 @@
           "titulo": "Cómo es",
           "puntos": [
             "Acostado boca abajo, con la cabeza girada hacia un lado."
+          ],
+          "irA": [
+            {
+              "texto": "Ver el dibujo de las posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
           ]
         },
         {
@@ -171,6 +189,12 @@
           "titulo": "Cómo es",
           "puntos": [
             "Cabecera elevada: semi-Fowler alrededor de 30 a 45 grados; Fowler alrededor de 45 a 60 grados; Fowler alto, casi sentado."
+          ],
+          "irA": [
+            {
+              "texto": "Ver el dibujo de las posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
           ]
         },
         {
@@ -223,6 +247,12 @@
           "puntos": [
             "Trendelenburg: la cama inclinada con la cabeza más baja que los pies.",
             "Antitrendelenburg: la cabeza más alta que los pies, con el cuerpo recto."
+          ],
+          "irA": [
+            {
+              "texto": "Ver el dibujo de las posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
           ]
         },
         {
@@ -267,6 +297,12 @@
           "titulo": "Cómo es",
           "puntos": [
             "Acostado sobre el lado izquierdo, a medio camino entre de costado y boca abajo, con la pierna de arriba flexionada hacia adelante."
+          ],
+          "irA": [
+            {
+              "texto": "Ver el dibujo de las posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
           ]
         },
         {

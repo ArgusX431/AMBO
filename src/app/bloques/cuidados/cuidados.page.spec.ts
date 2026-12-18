@@ -58,4 +58,10 @@ describe('CuidadosPage', () => {
     fixture.detectChanges();
     expect((fixture.nativeElement.querySelector('#item-movilizacion') as HTMLElement).textContent).toContain('Movilización');
   });
+
+  it('tiene el acceso a los dibujos de posiciones (AMBO-205)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-posiciones') as HTMLElement).textContent).toContain('Posiciones');
+  });
 });
