@@ -392,6 +392,470 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "die-hiposodica",
+      "modulo": "cuidados",
+      "titulo": "Dieta hiposódica",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "hiposódica",
+        "sin sal",
+        "baja en sodio",
+        "dieta sin sal"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta con el sodio reducido: sin sal agregada y con pocos alimentos que la traen escondida."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Hipertensión, insuficiencia cardíaca, enfermedad renal, cirrosis con ascitis, edemas."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Evita: salero, caldos en cubo, fiambres y embutidos, quesos duros, snacks, enlatados y conservas, salsas comerciales, pan y galletitas comunes en exceso.",
+            "Para dar sabor: hierbas, especias, limón, ajo, cebolla."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Explicar el motivo: se cumple mejor cuando se entiende.",
+            "Revisar lo que trae la familia y los \"extras\" de la bandeja.",
+            "Educar a leer etiquetas (sodio) para el alta."
+          ],
+          "irA": [
+            {
+              "texto": "HTA",
+              "ruta": "/ficha/patologias/pat-hta"
+            },
+            {
+              "texto": "Insuficiencia cardíaca",
+              "ruta": "/ficha/patologias/pat-ic"
+            },
+            {
+              "texto": "Cirrosis",
+              "ruta": "/ficha/patologias/pat-cirrosis"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guías Alimentarias para la Población Argentina; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-hipograsa",
+      "modulo": "cuidados",
+      "titulo": "Dieta hipograsa",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "hipograsa",
+        "baja en grasas",
+        "dieta de protección hepatobiliar"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta con poca grasa, sobre todo la de origen animal y las frituras."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Enfermedades de la vesícula y el páncreas, algunas diarreas, dislipemias."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Evita frituras, manteca, crema, fiambres, carnes grasas, quesos grasos, productos de pastelería.",
+            "Prefiere carnes magras, lácteos descremados y cocciones al horno, hervido o a la plancha."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar tolerancia y dolor después de comer.",
+            "Educar en la elección de alimentos y en las formas de cocción."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-diabetes",
+      "modulo": "cuidados",
+      "titulo": "Dieta para diabetes",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "diabetes",
+        "dieta para diabéticos",
+        "hidratos de carbono",
+        "glucemia y alimentación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Plan de alimentación que reparte los hidratos de carbono a lo largo del día para evitar subidas y bajadas de la glucemia.",
+            "No es \"sin azúcar\" solamente: importa la cantidad y la regularidad."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Diabetes tipo 1, tipo 2 y gestacional."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Evita azúcar y bebidas azucaradas; prefiere alimentos integrales, verduras, legumbres y frutas en las porciones indicadas.",
+            "Comidas en horarios regulares, coordinadas con la insulina o la medicación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Coordinar el horario de la comida con la glucemia y la insulina indicadas.",
+            "Si no come o come poco, avisar antes de administrar la insulina.",
+            "Educar en el reconocimiento de la hipoglucemia y en el plan de alimentación para el alta."
+          ],
+          "irA": [
+            {
+              "texto": "Diabetes y descompensaciones",
+              "ruta": "/ficha/patologias/pat-diabetes"
+            },
+            {
+              "texto": "Hipoglucemia: qué hacer",
+              "ruta": "/ficha/medicacion/ins-hipoglucemia"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-renal",
+      "modulo": "cuidados",
+      "titulo": "Dieta para enfermedad renal",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "renal",
+        "dieta renal",
+        "nefropatía",
+        "diálisis",
+        "potasio",
+        "fósforo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta que controla lo que el riñón no puede eliminar bien: líquidos, sodio, potasio, fósforo y, según la etapa, proteínas.",
+            "Cambia mucho según si la persona está en diálisis o no."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Insuficiencia renal aguda o crónica, según indicación del equipo de nefrología y nutrición."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Lo que se restringe y cuánto lo define el equipo según los análisis.",
+            "Suele limitar alimentos ricos en potasio (algunas frutas y verduras) y en fósforo (lácteos, gaseosas tipo cola, productos procesados)."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Respetar la restricción de líquidos y registrarla en el balance.",
+            "Peso diario y control de edemas.",
+            "Educar a la persona y la familia para el alta, junto con nutrición."
+          ],
+          "irA": [
+            {
+              "texto": "Insuficiencia renal",
+              "ruta": "/ficha/patologias/pat-ir"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-sin-tacc",
+      "modulo": "cuidados",
+      "titulo": "Dieta sin TACC (celiaquía)",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "sin TACC",
+        "celiaquía",
+        "celíaco",
+        "sin gluten",
+        "libre de gluten"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta sin trigo, avena, cebada ni centeno (TACC), que contienen gluten.",
+            "Es el único tratamiento de la enfermedad celíaca y es para toda la vida."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Enfermedad celíaca y otras condiciones que indique el equipo."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Solo productos naturalmente sin gluten (carnes, frutas, verduras, legumbres, arroz, maíz, papa) o con el logo oficial \"sin TACC\".",
+            "Evitar la contaminación cruzada: utensilios, tablas, tostadoras y aceites compartidos con alimentos con gluten."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar con la cocina que la bandeja sea sin TACC.",
+            "Revisar también la medicación y suplementos indicados con farmacia si hay dudas.",
+            "Educar sobre la lectura de etiquetas y el logo oficial."
+          ]
+        }
+      ],
+      "fuente": "Ley 26.588 de celiaquía; ANMAT, listado y logo oficial de alimentos libres de gluten; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-hiperproteica",
+      "modulo": "cuidados",
+      "titulo": "Dieta hiperproteica e hipercalórica",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "hiperproteica",
+        "hipercalórica",
+        "desnutrición",
+        "suplementos",
+        "fortificada"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta con más proteínas y energía que la habitual, para cubrir necesidades aumentadas o recuperar peso."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Desnutrición o riesgo, heridas y lesiones por presión, quemados, cáncer, posoperatorios, infecciones prolongadas."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Agrega alimentos con proteínas (carnes, huevo, lácteos, legumbres) y fortifica preparaciones; puede incluir suplementos indicados por nutrición."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Controlar cuánto come realmente y registrar.",
+            "Ofrecer comidas chicas y frecuentes si tiene poco apetito; ayudar a comer.",
+            "Peso según indicación y avisar si baja."
+          ],
+          "irA": [
+            {
+              "texto": "Prevención de lesiones por presión",
+              "ruta": "/ficha/heridas/her-prevencion-lpp"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-baja-fibra",
+      "modulo": "cuidados",
+      "titulo": "Dieta baja en fibra (hiporresidual)",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "baja en fibra",
+        "hiporresidual",
+        "sin residuos",
+        "preparación para colonoscopía"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta con poca fibra para disminuir el volumen de la materia fecal y el trabajo del intestino."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Antes de algunos estudios o cirugías del intestino, en brotes de enfermedad inflamatoria intestinal, algunas diarreas."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Evita cereales integrales, legumbres, verduras crudas, frutas con cáscara o semillas.",
+            "Prefiere arroz blanco, fideos, carnes tiernas, verduras cocidas sin piel ni semillas."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Explicar el motivo y la duración.",
+            "Controlar las deposiciones."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-rica-fibra",
+      "modulo": "cuidados",
+      "titulo": "Dieta rica en fibra",
+      "categoria": "Por composición",
+      "sinonimos": [
+        "rica en fibra",
+        "con fibra",
+        "constipación",
+        "integral"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La dieta y sus cantidades las indica el médico o el equipo de nutrición. Las cocinas de cada institución pueden usar nombres distintos: verificá qué incluye en tu servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Dieta con más fibra para mejorar el tránsito intestinal."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Constipación, prevención en personas inmovilizadas o con medicamentos que constipan, según indicación."
+          ]
+        },
+        {
+          "titulo": "Qué incluye y qué no",
+          "puntos": [
+            "Cereales integrales, legumbres, frutas y verduras (con cáscara cuando se puede), semillas.",
+            "Siempre con buena hidratación si no hay restricción: la fibra sin agua puede empeorar la constipación."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Acompañar con hidratación y movilización según indicación.",
+            "Registrar las deposiciones."
+          ],
+          "irA": [
+            {
+              "texto": "Constipación y diarrea",
+              "ruta": "/ficha/cuidados-sistema/cs-evacuacion"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Guías Alimentarias para la Población Argentina; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }

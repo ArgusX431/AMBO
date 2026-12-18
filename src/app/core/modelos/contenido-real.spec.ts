@@ -1252,3 +1252,19 @@ describe('Dietas por consistencia (AMBO-200)', () => {
     }
   });
 });
+
+describe('Dietas por composición (AMBO-201)', () => {
+  const fichas = (dietas as unknown as PaqueteContenido).fichas.filter((f) => f.categoria === 'Por composición');
+
+  it('trae hiposódica, hipograsa, diabetes, renal, sin TACC, hiperproteica, baja en fibra y rica en fibra', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['die-hiposodica', 'die-hipograsa', 'die-diabetes', 'die-renal', 'die-sin-tacc', 'die-hiperproteica', 'die-baja-fibra', 'die-rica-fibra']);
+  });
+
+  it('no indica gramos ni calorías', () => {
+    for (const f of fichas) expect(JSON.stringify(f), f.id).not.toMatch(/\d+\s*(g|gr|gramos|kcal|calorías|mg)\b/i);
+  });
+
+  it('sin TACC cita la Ley 26.588', () => {
+    expect(fichas.find((f) => f.id === 'die-sin-tacc')!.fuente).toContain('26.588');
+  });
+});
