@@ -1268,3 +1268,22 @@ describe('Dietas por composición (AMBO-201)', () => {
     expect(fichas.find((f) => f.id === 'die-sin-tacc')!.fuente).toContain('26.588');
   });
 });
+
+describe('Dietas: soporte nutricional (AMBO-202)', () => {
+  const todas = (dietas as unknown as PaqueteContenido).fichas;
+  const fichas = todas.filter((f) => f.categoria === 'Soporte nutricional');
+
+  it('trae nutrición enteral, parenteral y síndrome de realimentación', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['die-enteral', 'die-parenteral', 'die-realimentacion']);
+  });
+
+  it('la parenteral tiene aviso crítico y no indica volúmenes ni velocidades', () => {
+    const np = fichas.find((f) => f.id === 'die-parenteral')!;
+    expect(np.avisos.some((a) => a.nivel === 'critico')).toBe(true);
+    for (const f of fichas) expect(JSON.stringify(f), f.id).not.toMatch(/\d+\s*(ml|mL|cc|ml\/h|gotas)/);
+  });
+
+  it('los 3 grupos de dietas tienen fichas', () => {
+    for (const g of GRUPOS_DIETAS) expect(todas.some((f) => f.categoria === g), g).toBe(true);
+  });
+});

@@ -856,6 +856,231 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "die-enteral",
+      "modulo": "cuidados",
+      "titulo": "Nutrición enteral",
+      "categoria": "Soporte nutricional",
+      "sinonimos": [
+        "nutrición enteral",
+        "NE",
+        "alimentación por sonda",
+        "SNG",
+        "SNY",
+        "gastrostomía",
+        "yeyunostomía",
+        "bomba de alimentación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La fórmula, el volumen y la velocidad los indica el médico o el equipo de soporte nutricional según el protocolo de tu institución."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "Por las sondas enterales solo se conectan jeringas y tubuladuras enterales: nunca a una vía venosa."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Aporte de nutrientes con fórmulas especiales por una sonda al estómago o al intestino, cuando la persona no puede comer lo suficiente por boca pero el intestino funciona.",
+            "Vías: sonda nasogástrica o nasoyeyunal (por poco tiempo), gastrostomía o yeyunostomía (por más tiempo).",
+            "Puede ser continua (con bomba) o intermitente (en bolos o tomas)."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Disfagia, alteración de la conciencia, cirugías o enfermedades de cabeza, cuello o esófago, desnutrición con ingesta insuficiente."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Comprobar la ubicación de la sonda según el protocolo antes de usarla y revisar la marca externa.",
+            "Cabecera a 30-45 grados durante la alimentación y un rato después.",
+            "Usar la fórmula y el ritmo indicados; rotular el frasco y la tubuladura con fecha y hora, y respetar el tiempo de colgado del protocolo.",
+            "Lavar la sonda con agua antes y después de cada toma y de cada medicamento; no mezclar medicamentos con la fórmula.",
+            "Controlar tolerancia (náuseas, distensión, diarrea), glucemia y balance.",
+            "Cuidar la piel de la nariz o del estoma."
+          ],
+          "irA": [
+            {
+              "texto": "Nutrición enteral por sonda (cuidados)",
+              "ruta": "/ficha/cuidados-sistema/cs-nutricion-enteral"
+            },
+            {
+              "texto": "Sonda nasogástrica (paso a paso)",
+              "ruta": "/checklist/proc-sng"
+            },
+            {
+              "texto": "Gastrostomía",
+              "ruta": "/ficha/ostomias/ost-gastrostomia"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Tos, ahogo o dificultad para respirar (posible aspiración).",
+            "Vómitos, distensión o diarrea persistente.",
+            "Sonda desplazada, obstruida o salida accidental de la gastrostomía.",
+            "Glucemias alteradas."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-parenteral",
+      "modulo": "cuidados",
+      "titulo": "Nutrición parenteral",
+      "categoria": "Soporte nutricional",
+      "sinonimos": [
+        "nutrición parenteral",
+        "NP",
+        "NPT",
+        "nutrición parenteral total",
+        "nutrición parenteral periférica",
+        "bolsa de nutrición"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La fórmula, el volumen y la velocidad los indica el médico o el equipo de soporte nutricional según el protocolo de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "La nutrición parenteral es de alto riesgo: lumen exclusivo, bomba de infusión, técnica aséptica y doble chequeo de la bolsa con la indicación."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Aporte de nutrientes directamente en la vena, cuando el intestino no se puede usar o no alcanza.",
+            "Central: por un catéter venoso central o PICC, con soluciones concentradas.",
+            "Periférica: por una vía periférica, con soluciones menos concentradas y por poco tiempo."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Intestino que no funciona o necesita reposo (obstrucción, fístulas, íleo prolongado, intestino corto), cuando la nutrición enteral no es posible o no alcanza."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Verificar la bolsa con la indicación (paciente, composición, fecha y vencimiento) y su aspecto antes de colgarla.",
+            "Administrar siempre con bomba de infusión y por un lumen exclusivo; no agregar medicamentos ni usar ese lumen para otra cosa.",
+            "Técnica aséptica estricta en las conexiones y en la curación del catéter.",
+            "Controlar glucemia, balance, peso y signos vitales con la frecuencia indicada.",
+            "No suspender de golpe salvo indicación: pedir instrucciones al equipo si hay que interrumpirla.",
+            "Cambiar tubuladuras según el protocolo."
+          ],
+          "irA": [
+            {
+              "texto": "Catéter venoso central",
+              "ruta": "/ficha/medicacion/av-cvc"
+            },
+            {
+              "texto": "Catéter PICC",
+              "ruta": "/ficha/medicacion/av-picc"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            },
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Fiebre, escalofríos o enrojecimiento en el sitio del catéter (posible infección).",
+            "Glucemias altas o bajas.",
+            "Falta de aire, edemas o aumento de peso rápido.",
+            "Bolsa con cambios de aspecto (separación de fases, partículas)."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "die-realimentacion",
+      "modulo": "cuidados",
+      "titulo": "Síndrome de realimentación",
+      "categoria": "Soporte nutricional",
+      "sinonimos": [
+        "síndrome de realimentación",
+        "realimentación",
+        "refeeding",
+        "desnutrición grave"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "La fórmula, el volumen y la velocidad los indica el médico o el equipo de soporte nutricional según el protocolo de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué es",
+          "puntos": [
+            "Alteraciones de electrolitos (sobre todo fósforo, potasio y magnesio) y de líquidos que pueden aparecer al empezar a alimentar a una persona muy desnutrida o que estuvo mucho tiempo sin comer.",
+            "Puede afectar el corazón, la respiración y el sistema nervioso."
+          ]
+        },
+        {
+          "titulo": "Cuándo se indica",
+          "puntos": [
+            "Es un riesgo a prevenir: personas con desnutrición grave, ayuno prolongado, consumo de alcohol, trastornos de la alimentación o pérdida de peso importante."
+          ]
+        },
+        {
+          "titulo": "Cuidados de enfermería",
+          "puntos": [
+            "Identificar a las personas con riesgo antes de empezar a alimentar y avisar al equipo.",
+            "Respetar el aumento progresivo indicado de la alimentación (oral, enteral o parenteral).",
+            "Tomar los controles de laboratorio indicados en los primeros días.",
+            "Controlar signos vitales, balance, edemas y estado de conciencia."
+          ],
+          "irA": [
+            {
+              "texto": "Balance hídrico",
+              "ruta": "/calculos/balance-hidrico"
+            }
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Debilidad, confusión, convulsiones.",
+            "Arritmias, falta de aire o edemas.",
+            "Resultados de laboratorio alterados."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }
