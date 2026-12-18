@@ -1,6 +1,7 @@
 import type { Routes } from '@angular/router';
 import { GRUPOS_DIETAS } from './core/modelos/dietas';
 import { GRUPOS_MOVILIZACION } from './core/modelos/movilizacion';
+import { GRUPOS_AISLAMIENTOS } from './core/modelos/aislamientos';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -79,6 +80,17 @@ export const routes: Routes = [
       paquete: 'quirofano',
       volverA: '/emergencias',
       aviso: 'Preparación antes de la cirugía, recuperación de la anestesia y cuidados en sala. Seguí el protocolo de tu institución.',
+    },
+  },
+  {
+    path: 'bioseguridad/aislamientos',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Aislamientos',
+      paquete: 'aislamientos',
+      volverA: '/bioseguridad',
+      categorias: GRUPOS_AISLAMIENTOS,
+      aviso: 'Tipos de aislamiento, qué protección usar y gérmenes frecuentes. Seguí las normas del comité de control de infecciones de tu institución.',
     },
   },
   { path: 'cuidados/heridas', loadComponent: () => import('./bloques/cuidados/heridas/heridas.page').then((m) => m.HeridasPage) },

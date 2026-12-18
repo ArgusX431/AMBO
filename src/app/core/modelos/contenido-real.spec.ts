@@ -19,6 +19,8 @@ import movilizacion from '../../../assets/contenido/movilizacion.json';
 import postMortem from '../../../assets/contenido/post-mortem.json';
 import neonatologia from '../../../assets/contenido/neonatologia.json';
 import quirofano from '../../../assets/contenido/quirofano.json';
+import aislamientos from '../../../assets/contenido/aislamientos.json';
+import { GRUPOS_AISLAMIENTOS } from './aislamientos';
 import frases from '../../../assets/comunicacion/frases.json';
 import { PaqueteFrases } from './frase.model';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
@@ -63,6 +65,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   'post-mortem': postMortem as unknown as PaqueteContenido,
   neonatologia: neonatologia as unknown as PaqueteContenido,
   quirofano: quirofano as unknown as PaqueteContenido,
+  aislamientos: aislamientos as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -596,7 +599,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, frases, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, frases, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1422,5 +1425,13 @@ describe('Cuidados pre y posquirúrgicos (AMBO-221)', () => {
     const rutas = (id: string) => fichas.find((f) => f.id === id)!.cuerpo.flatMap((s) => (s.irA ?? []).map((e) => e.ruta));
     expect(rutas('qx-preparacion')).toContain('/checklist/cirugia-segura');
     expect(rutas('qx-sala')).toEqual(expect.arrayContaining(['/ficha/patologias/pat-posoperatorio', '/ficha/heridas/her-quirurgica']));
+  });
+});
+
+describe('Aislamientos (AMBO-223)', () => {
+  it('es del bloque Bioseguridad y cada ficha está en uno de los 3 grupos', () => {
+    const p = aislamientos as unknown as PaqueteContenido;
+    expect(p.modulo).toBe('bioseguridad');
+    expect(p.fichas.filter((f) => !GRUPOS_AISLAMIENTOS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
