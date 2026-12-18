@@ -23,6 +23,13 @@
       </ion-item>
     }
 
+    @for (e of c.irA ?? []; track e.ruta) {
+      <ion-item button detail lines="none" [routerLink]="e.ruta" class="ir-a-enlace">
+        <ion-icon slot="start" name="arrow-forward-circle-outline" aria-hidden="true"></ion-icon>
+        <ion-label>{{ e.texto }}</ion-label>
+      </ion-item>
+    }
+
     <app-checklist [checklist]="c"></app-checklist>
 
     @if (c.conVencimientos) {

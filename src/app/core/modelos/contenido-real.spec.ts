@@ -1006,9 +1006,12 @@ describe('Enlaces internos de las fichas', () => {
     return rutasFijas.includes(ruta);
   }
 
-  const enlaces = Object.values(PAQUETES).flatMap((p) =>
-    p.fichas.flatMap((f) => f.cuerpo.flatMap((s) => (s.irA ?? []).map((e) => ({ ficha: f.id, ruta: e.ruta })))),
-  );
+  const enlaces = [
+    ...Object.values(PAQUETES).flatMap((p) =>
+      p.fichas.flatMap((f) => f.cuerpo.flatMap((s) => (s.irA ?? []).map((e) => ({ ficha: f.id, ruta: e.ruta })))),
+    ),
+    ...(checklists as unknown as PaqueteChecklists).checklists.flatMap((l) => (l.irA ?? []).map((e) => ({ ficha: l.id, ruta: e.ruta }))),
+  ];
 
   it('hay enlaces y todos llevan a una pantalla que existe', () => {
     expect(enlaces.length).toBeGreaterThanOrEqual(6);
@@ -1358,5 +1361,21 @@ describe('Comunicación: traducciones (AMBO-210)', () => {
 
   it('todas las frases tienen el borrador en portugués', () => {
     for (const f of todas) expect((f.traducciones.pt ?? '').trim(), f.id).not.toBe('');
+  });
+});
+
+describe('Recepción del recién nacido (AMBO-216)', () => {
+  const lista = (checklists as unknown as PaqueteChecklists).checklists.find((l) => l.id === 'recepcion-rn')!;
+
+  it('es un paso a paso con enlace a la escala de Apgar', () => {
+    expect(lista).toBeDefined();
+    expect(lista.pasoAPaso).toBe(true);
+    expect((lista.irA ?? []).map((e) => e.ruta)).toContain('/escala/apgar');
+  });
+
+  it('tiene Apgar al minuto y a los 5 minutos, y ningún paso empieza con un número', () => {
+    const items = lista.secciones.flatMap((s) => s.items);
+    expect(items.map((i) => i.id)).toEqual(expect.arrayContaining(['rn-apgar-1', 'rn-apgar-5']));
+    for (const i of items) expect(i.texto, i.id).not.toMatch(/^\d/);
   });
 });

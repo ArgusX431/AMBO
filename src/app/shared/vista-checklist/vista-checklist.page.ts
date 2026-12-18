@@ -1,7 +1,7 @@
 import { Component, OnInit, computed, inject, input, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { addIcons } from 'ionicons';
-import { fileTrayStackedOutline } from 'ionicons/icons';
+import { arrowForwardCircleOutline, fileTrayStackedOutline } from 'ionicons/icons';
 import {
   IonBackButton,
   IonButtons,
@@ -40,7 +40,7 @@ export class VistaChecklistPage implements OnInit {
   protected readonly formatearFecha = formatearFecha;
 
   constructor() {
-    addIcons({ fileTrayStackedOutline });
+    addIcons({ fileTrayStackedOutline, arrowForwardCircleOutline });
   }
 
   ngOnInit(): void {

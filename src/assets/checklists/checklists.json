@@ -1644,6 +1644,127 @@
       "revisor": null,
       "fecha": "2026-12-17",
       "version": 1
+    },
+    {
+      "id": "recepcion-rn",
+      "titulo": "Recepción del recién nacido",
+      "modulo": "emergencias",
+      "descripcion": "Pasos de la recepción del recién nacido en sala de partos. Se tildan en orden; no se guardan datos del paciente.",
+      "pasoAPaso": true,
+      "irA": [
+        {
+          "texto": "Escala de Apgar",
+          "ruta": "/escala/apgar"
+        },
+        {
+          "texto": "Reanimación neonatal (algoritmo)",
+          "ruta": "/ficha/emergencias/algoritmo-reanimacion-neonatal"
+        }
+      ],
+      "secciones": [
+        {
+          "titulo": "Antes del nacimiento",
+          "items": [
+            {
+              "id": "rn-riesgo",
+              "texto": "Conocer los factores de riesgo del embarazo y del parto",
+              "ayuda": "Edad gestacional, líquido meconial, fiebre materna, embarazo múltiple, medicación materna."
+            },
+            {
+              "id": "rn-ambiente",
+              "texto": "Preparar el ambiente térmico: sala templada, servocuna encendida, toallas o campos tibios"
+            },
+            {
+              "id": "rn-equipo",
+              "texto": "Controlar el equipo de reanimación: aspiración, bolsa y máscaras de tamaños adecuados, oxígeno, saturómetro",
+              "ayuda": "Si el recién nacido no está vigoroso, seguir el algoritmo de reanimación neonatal."
+            },
+            {
+              "id": "rn-equipo-humano",
+              "texto": "Confirmar quién está a cargo de la recepción y quién ayuda"
+            }
+          ]
+        },
+        {
+          "titulo": "Primeros segundos",
+          "items": [
+            {
+              "id": "rn-preguntas",
+              "texto": "Valorar: ¿es de término? ¿respira o llora? ¿tiene buen tono?"
+            },
+            {
+              "id": "rn-vigoroso",
+              "texto": "Si está vigoroso: secar, retirar los paños húmedos y colocar piel a piel con la madre",
+              "ayuda": "Mantener la vía aérea despejada y cubrir con un paño seco y un gorro."
+            },
+            {
+              "id": "rn-no-vigoroso",
+              "texto": "Si no está vigoroso: llevar a la servocuna y seguir el algoritmo de reanimación neonatal"
+            },
+            {
+              "id": "rn-cordon",
+              "texto": "Pinzamiento del cordón en el momento que indique el protocolo"
+            }
+          ]
+        },
+        {
+          "titulo": "Valoración",
+          "items": [
+            {
+              "id": "rn-apgar-1",
+              "texto": "Apgar al minuto",
+              "ayuda": "Usá la Escala de Apgar (enlace arriba)."
+            },
+            {
+              "id": "rn-apgar-5",
+              "texto": "Apgar a los 5 minutos (y a los 10 si el de los 5 es bajo, según protocolo)"
+            },
+            {
+              "id": "rn-examen",
+              "texto": "Examen físico rápido: respiración, color, malformaciones visibles, permeabilidad de orificios según protocolo"
+            }
+          ]
+        },
+        {
+          "titulo": "Cuidados inmediatos",
+          "items": [
+            {
+              "id": "rn-identificacion",
+              "texto": "Identificación del recién nacido y de la madre antes de separarlos, según el protocolo"
+            },
+            {
+              "id": "rn-pecho",
+              "texto": "Favorecer la primera puesta al pecho en la primera hora"
+            },
+            {
+              "id": "rn-profilaxis",
+              "texto": "Profilaxis indicadas según el protocolo de tu institución",
+              "ayuda": "Por ejemplo, profilaxis ocular, vitamina K y vacuna contra la hepatitis B: dosis y momento según indicación."
+            },
+            {
+              "id": "rn-medidas",
+              "texto": "Peso, talla y perímetro cefálico"
+            },
+            {
+              "id": "rn-temperatura",
+              "texto": "Controlar la temperatura y mantenerlo abrigado"
+            },
+            {
+              "id": "rn-registro",
+              "texto": "Registrar la recepción, Apgar, cuidados y profilaxis realizadas"
+            }
+          ]
+        }
+      ],
+      "notas": [
+        "Lista orientativa. Seguí el protocolo de recepción de tu institución.",
+        "Ante un recién nacido que no está vigoroso, la prioridad es la reanimación."
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos: recepción, estabilización, traslado y admisión en la Unidad Neonatal; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
     }
   ]
 }

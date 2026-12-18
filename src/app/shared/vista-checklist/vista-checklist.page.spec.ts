@@ -18,6 +18,7 @@ describe('VistaChecklistPage', () => {
       {
         id: 'proc', titulo: 'Procedimiento', modulo: 'procedimientos', descripcion: 'Paso a paso', pasoAPaso: true,
         bandeja: 'canalizacion',
+        irA: [{ texto: 'Escala de Apgar', ruta: '/escala/apgar' }],
         secciones: [{ titulo: 'Pasos', items: [{ id: 'p1', texto: 'Paso 1' }] }],
         notas: [], fuente: 'Fuente', autor: 'Test', revisor: null, fecha: '2026-12-17', version: 1,
       },
@@ -67,5 +68,15 @@ describe('VistaChecklistPage', () => {
 
   it('una lista sin bandeja no muestra el enlace', () => {
     expect(abrir('prueba').querySelector('.ir-bandeja')).toBeNull();
+  });
+
+  it('muestra los enlaces a otras pantallas de la lista (AMBO-216)', () => {
+    const enlaces = abrir('proc').querySelectorAll('.ir-a-enlace');
+    expect(enlaces.length).toBe(1);
+    expect(enlaces[0].textContent).toContain('Escala de Apgar');
+  });
+
+  it('una lista sin enlaces no los muestra', () => {
+    expect(abrir('prueba').querySelector('.ir-a-enlace')).toBeNull();
   });
 });
