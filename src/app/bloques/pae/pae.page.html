@@ -7,6 +7,14 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item button detail routerLink="/pae/lenguaje" class="herramienta" id="item-lenguaje">
+      <ion-icon name="search-outline" slot="start" aria-hidden="true"></ion-icon>
+      <ion-label>
+        <h2>Buscador de lenguaje enfermero</h2>
+        <p>Problemas, objetivos de intervención y escala del sistema Omaha</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>

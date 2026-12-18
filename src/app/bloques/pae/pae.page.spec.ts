@@ -1,17 +1,15 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { describe, it, expect } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { PaePage } from './pae.page';
 
 describe('PaePage', () => {
-  let component: PaePage;
-  let fixture: ComponentFixture<PaePage>;
-
-  beforeEach(() => {
-    fixture = TestBed.createComponent(PaePage);
-    component = fixture.componentInstance;
+  it('lleva al buscador de lenguaje enfermero', () => {
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
+    const fixture = TestBed.createComponent(PaePage);
     fixture.detectChanges();
-  });
-
-  it('should create', () => {
-    expect(component).toBeTruthy();
+    const el: HTMLElement = fixture.nativeElement;
+    expect(el.querySelector('#item-lenguaje')?.textContent).toContain('Buscador de lenguaje enfermero');
+    expect(el.textContent).not.toContain('Próximamente');
   });
 });

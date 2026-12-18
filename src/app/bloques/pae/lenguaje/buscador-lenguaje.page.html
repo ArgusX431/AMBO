@@ -1,0 +1,72 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/pae" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Lenguaje enfermero</ion-title>
+  </ion-toolbar>
+  <ion-toolbar>
+    <ion-searchbar
+      placeholder="Buscar en español o en inglés"
+      [debounce]="200"
+      (ionInput)="buscar($event)"
+      aria-label="Buscar problemas y objetivos"
+    ></ion-searchbar>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (cargando()) {
+    <div class="ion-padding ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p class="ion-padding" id="error-lenguaje">No se pudieron cargar los datos. Probá de nuevo.</p></ion-text>
+  } @else {
+    @let p = paquete()!;
+    <div class="ion-padding-horizontal filtros" role="group" aria-label="Filtrar por dominio">
+      <ion-chip class="dominio-chip" [outline]="dominio() !== null" (click)="elegirDominio(null)">Todos</ion-chip>
+      @for (d of p.dominios; track d.id) {
+        <ion-chip class="dominio-chip" [outline]="dominio() !== d.id" (click)="elegirDominio(d.id)">{{ d.nombre }}</ion-chip>
+      }
+    </div>
+
+    <p class="ion-padding-horizontal" id="cantidad-resultados">
+      <ion-note>{{ resultados().length }} resultados</ion-note>
+    </p>
+
+    <ion-list id="resultados-lenguaje">
+      @for (r of resultados(); track r.id) {
+        <ion-item class="resultado-lenguaje">
+          <ion-label>
+            <h2>{{ r.nombre }}</h2>
+            <p>{{ r.clase }}@if (r.dominioNombre) { · {{ r.dominioNombre }}} · <em>{{ r.original }}</em></p>
+          </ion-label>
+          <ion-badge slot="end" class="sistema" color="medium">{{ r.sistema }}</ion-badge>
+        </ion-item>
+      } @empty {
+        <p class="ion-padding" id="sin-resultados">No hay resultados para esa búsqueda.</p>
+      }
+    </ion-list>
+
+    <ion-list id="escala-cce">
+      <ion-list-header><ion-label>Escala de resultados Omaha (1 a 5)</ion-label></ion-list-header>
+      @for (e of p.escala; track e.concepto) {
+        <ion-item>
+          <ion-label class="ion-text-wrap">
+            <h3>{{ e.nombre }}</h3>
+            <p>{{ e.mide }}</p>
+            @for (n of e.niveles; track n.valor) {
+              <p>{{ n.valor }}. {{ n.texto }}</p>
+            }
+          </ion-label>
+        </ion-item>
+      }
+    </ion-list>
+
+    <p class="ion-padding" id="nota-lenguaje">
+      <ion-note>
+        Traducción propia del sistema Omaha. Tu biblioteca personal de diagnósticos se va a sumar a este buscador cuando la app
+        tenga base de datos.
+      </ion-note>
+    </p>
+  }
+</ion-content>
