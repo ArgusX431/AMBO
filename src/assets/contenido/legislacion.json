@@ -987,6 +987,12 @@
           "puntos": [
             "Las transfusiones se hacen con indicación y bajo el control del servicio de hemoterapia, según sus normas técnicas.",
             "Verificá la identidad del paciente y del componente antes de transfundir, como indique tu institución."
+          ],
+          "irA": [
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            }
           ]
         }
       ],
