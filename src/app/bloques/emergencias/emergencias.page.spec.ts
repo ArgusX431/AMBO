@@ -25,6 +25,11 @@ describe('EmergenciasPage', () => {
     expect(item.textContent).toContain('carro de paro');
   });
 
+  it('tiene un acceso a la recepción del recién nacido (AMBO-216)', () => {
+    const item = fixture.nativeElement.querySelector('#item-recepcion-rn') as HTMLElement;
+    expect(item.textContent).toContain('Recepción del recién nacido');
+  });
+
   it('el botón del menú tiene nombre para el lector de pantalla', () => {
     // Ionic pasa el aria-label al <button> interno y lo quita del host: se lee el atributo del template.
     const boton = fixture.debugElement.query(By.css('ion-menu-button'));
