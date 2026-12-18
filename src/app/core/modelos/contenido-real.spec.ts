@@ -23,6 +23,8 @@ import aislamientos from '../../../assets/contenido/aislamientos.json';
 import cortopunzante from '../../../assets/contenido/cortopunzante.json';
 import residuos from '../../../assets/contenido/residuos.json';
 import vacunas from '../../../assets/contenido/vacunas.json';
+import legislacion from '../../../assets/contenido/legislacion.json';
+import { JURISDICCIONES, SECCIONES_LEY, SITIOS_OFICIALES } from './legislacion';
 import { GRUPOS_VACUNAS } from './vacunas';
 import { GRUPOS_RESIDUOS } from './residuos';
 import { GRUPOS_AISLAMIENTOS } from './aislamientos';
@@ -72,6 +74,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   cortopunzante: cortopunzante as unknown as PaqueteContenido,
   residuos: residuos as unknown as PaqueteContenido,
   vacunas: vacunas as unknown as PaqueteContenido,
+  legislacion: legislacion as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -610,7 +613,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, legislacion, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1523,5 +1526,22 @@ describe('Vacunas: fichas (AMBO-236)', () => {
 
   it('no trae volúmenes, cantidades ni medidas de aguja', () => {
     for (const f of fichas) expect(JSON.stringify(f), f.id).not.toMatch(/\d+[.,]?\d*\s*(ml|mL|mg|UI)\b|\d+G\b|\d+\s*”/);
+  });
+});
+
+describe('Legislación: ficha de ley (AMBO-238/239)', () => {
+  const fichas = (legislacion as unknown as PaqueteContenido).fichas;
+
+  it('cada ley está en una jurisdicción del filtro', () => {
+    expect(fichas.filter((f) => !JURISDICCIONES.includes(f.categoria ?? ''))).toEqual([]);
+  });
+
+  it('cada ley tiene resumen propio, qué significa en la práctica y enlace al texto oficial', () => {
+    for (const f of fichas) {
+      const secciones = f.cuerpo.map((c) => c.titulo);
+      for (const s of SECCIONES_LEY) expect(secciones, f.id).toContain(s);
+      expect(f.enlaces?.length, f.id).toBeGreaterThan(0);
+      for (const e of f.enlaces ?? []) expect(SITIOS_OFICIALES.some((sitio) => e.url.startsWith(sitio)), `${f.id}: ${e.url}`).toBe(true);
+    }
   });
 });
