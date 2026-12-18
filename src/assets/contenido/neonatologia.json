@@ -1,0 +1,289 @@
+{
+  "modulo": "emergencias",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "neo-recepcion",
+      "modulo": "emergencias",
+      "titulo": "Recepción del recién nacido",
+      "sinonimos": [
+        "recepción",
+        "sala de partos",
+        "RN",
+        "recién nacido"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo de neonatología de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "En resumen",
+          "puntos": [
+            "Preparar el ambiente y el equipo antes del nacimiento.",
+            "En los primeros segundos: ¿es de término? ¿respira o llora? ¿tiene buen tono?",
+            "Si está vigoroso: secar, piel a piel con la madre y cuidados de rutina sin separarlos. Si no: reanimación.",
+            "Apgar al minuto y a los 5 minutos."
+          ],
+          "irA": [
+            {
+              "texto": "Recepción del recién nacido (paso a paso)",
+              "ruta": "/checklist/recepcion-rn"
+            },
+            {
+              "texto": "Escala de Apgar",
+              "ruta": "/escala/apgar"
+            },
+            {
+              "texto": "Reanimación neonatal (algoritmo)",
+              "ruta": "/ficha/emergencias/algoritmo-reanimacion-neonatal"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neo-mediciones",
+      "modulo": "emergencias",
+      "titulo": "Mediciones del recién nacido",
+      "sinonimos": [
+        "peso",
+        "talla",
+        "longitud",
+        "perímetro cefálico",
+        "antropometría"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo de neonatología de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Peso",
+          "puntos": [
+            "Balanza pediátrica calibrada y en cero (tarada con el paño o pañal que se use).",
+            "Desnudo, en la misma balanza y en lo posible a la misma hora en los controles.",
+            "Registrar con la fecha y la hora."
+          ]
+        },
+        {
+          "titulo": "Talla (longitud)",
+          "puntos": [
+            "Acostado sobre un pediómetro, con la cabeza contra el tope fijo y una persona que la sostenga.",
+            "Extender las piernas con suavidad y llevar el tope móvil a las plantas de los pies, con los pies a 90 grados."
+          ]
+        },
+        {
+          "titulo": "Perímetro cefálico",
+          "puntos": [
+            "Cinta métrica inextensible por encima de las cejas y las orejas, pasando por la parte más saliente de la nuca.",
+            "Medir dos veces y registrar el mayor."
+          ]
+        },
+        {
+          "titulo": "Para tener en cuenta",
+          "puntos": [
+            "Los valores se comparan con las curvas de referencia de tu servicio según la edad gestacional.",
+            "Avisar si una medida parece muy baja o muy alta para la edad gestacional, o si el peso baja más de lo esperado en los primeros días."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neo-termorregulacion",
+      "modulo": "emergencias",
+      "titulo": "Termorregulación del recién nacido",
+      "sinonimos": [
+        "termorregulación",
+        "hipotermia neonatal",
+        "temperatura del recién nacido",
+        "incubadora",
+        "servocuna"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo de neonatología de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Por qué importa",
+          "puntos": [
+            "El recién nacido pierde calor muy rápido (por la cabeza, la piel húmeda y el contacto con superficies frías).",
+            "El frío aumenta el consumo de oxígeno y de glucosa y puede provocar hipoglucemia y dificultad respiratoria."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Sala templada, sin corrientes de aire; secar enseguida y retirar los paños húmedos.",
+            "Contacto piel a piel, gorro y abrigo; en prematuros o recién nacidos enfermos, servocuna o incubadora según indicación.",
+            "Controlar la temperatura con la frecuencia indicada.",
+            "Pesar y bañar cuando esté estable, en un ambiente cálido."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Temperatura baja o alta.",
+            "Piel fría, moteada, letargo o succión débil."
+          ],
+          "irA": [
+            {
+              "texto": "Hipoglucemia neonatal",
+              "ruta": "/ficha/patologias/pat-hipoglucemia-neonatal"
+            },
+            {
+              "texto": "Sepsis neonatal",
+              "ruta": "/ficha/patologias/pat-sepsis-neonatal"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neo-piel-lactancia",
+      "modulo": "emergencias",
+      "titulo": "Contacto piel a piel, lactancia y alojamiento conjunto",
+      "sinonimos": [
+        "piel a piel",
+        "lactancia",
+        "lactancia materna",
+        "alojamiento conjunto",
+        "vínculo",
+        "apego"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo de neonatología de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Contacto piel a piel",
+          "puntos": [
+            "Si el recién nacido está vigoroso, colocarlo sobre el pecho de la madre enseguida, secado y cubierto.",
+            "Ayuda a mantener la temperatura, la glucemia y el inicio de la lactancia, y favorece el vínculo.",
+            "Controlar que la boca y la nariz estén libres y que el color y la respiración sean normales."
+          ]
+        },
+        {
+          "titulo": "Lactancia",
+          "puntos": [
+            "Favorecer la primera puesta al pecho en la primera hora.",
+            "Acompañar la posición y la prendida: boca bien abierta, labios hacia afuera, mentón tocando el pecho.",
+            "Lactancia a demanda; controlar pañales mojados y deposiciones."
+          ]
+        },
+        {
+          "titulo": "Alojamiento conjunto",
+          "puntos": [
+            "Madre y recién nacido juntos en la misma habitación, salvo indicación médica.",
+            "La persona gestante tiene derecho a estar acompañada y a tener a su hijo a su lado (Ley 25.929 de parto respetado)."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "No se prende o no succiona, o moja pocos pañales.",
+            "Dolor intenso o grietas en el pecho de la madre."
+          ]
+        }
+      ],
+      "fuente": "Ley 25.929 de parto respetado; Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "neo-alarma",
+      "modulo": "emergencias",
+      "titulo": "Signos de alarma en el recién nacido",
+      "sinonimos": [
+        "signos de alarma",
+        "alarma neonatal",
+        "cuándo consultar",
+        "recién nacido enfermo"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo de neonatología de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "En el recién nacido los signos de enfermedad pueden ser sutiles y empeorar rápido: ante cualquier signo de alarma, avisar enseguida."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para enfermería",
+          "puntos": [
+            "Dificultad para respirar: quejido, aleteo, tiraje, pausas respiratorias.",
+            "Color azulado, pálido o gris.",
+            "Temperatura baja o alta.",
+            "Letargo, irritabilidad, hipotonía o convulsiones.",
+            "No quiere comer o vomita todo; vómitos verdes.",
+            "Ictericia en las primeras 24 horas o que avanza rápido.",
+            "Cordón con mal olor, secreción o piel roja alrededor."
+          ],
+          "irA": [
+            {
+              "texto": "Ictericia neonatal",
+              "ruta": "/ficha/patologias/pat-ictericia-neonatal"
+            },
+            {
+              "texto": "Sepsis neonatal",
+              "ruta": "/ficha/patologias/pat-sepsis-neonatal"
+            },
+            {
+              "texto": "Hipoglucemia neonatal",
+              "ruta": "/ficha/patologias/pat-hipoglucemia-neonatal"
+            }
+          ]
+        },
+        {
+          "titulo": "Para enseñar a la familia",
+          "puntos": [
+            "Consultar enseguida si respira con dificultad, se pone azul, tiene fiebre o está frío, no se despierta para comer o está muy amarillo.",
+            "Dormir boca arriba, en su cuna, sin almohadas ni objetos sueltos.",
+            "Lavarse las manos antes de tocarlo."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Cualquiera de los signos de alarma: en el recién nacido los cambios pueden ser rápidos."
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
+}

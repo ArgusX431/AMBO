@@ -17,6 +17,7 @@ import cuidadosSistema from '../../../assets/contenido/cuidados-sistema.json';
 import dietas from '../../../assets/contenido/dietas.json';
 import movilizacion from '../../../assets/contenido/movilizacion.json';
 import postMortem from '../../../assets/contenido/post-mortem.json';
+import neonatologia from '../../../assets/contenido/neonatologia.json';
 import frases from '../../../assets/comunicacion/frases.json';
 import { PaqueteFrases } from './frase.model';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
@@ -59,6 +60,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   dietas: dietas as unknown as PaqueteContenido,
   movilizacion: movilizacion as unknown as PaqueteContenido,
   'post-mortem': postMortem as unknown as PaqueteContenido,
+  neonatologia: neonatologia as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -592,7 +594,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, frases, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, frases, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1377,5 +1379,22 @@ describe('Recepción del recién nacido (AMBO-216)', () => {
     const items = lista.secciones.flatMap((s) => s.items);
     expect(items.map((i) => i.id)).toEqual(expect.arrayContaining(['rn-apgar-1', 'rn-apgar-5']));
     for (const i of items) expect(i.texto, i.id).not.toMatch(/^\d/);
+  });
+});
+
+describe('Neonatología: contenido (AMBO-218)', () => {
+  const fichas = (neonatologia as unknown as PaqueteContenido).fichas;
+
+  it('trae recepción, mediciones, termorregulación, piel a piel y lactancia, y signos de alarma', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['neo-recepcion', 'neo-mediciones', 'neo-termorregulacion', 'neo-piel-lactancia', 'neo-alarma']);
+  });
+
+  it('la recepción enlaza a la lista paso a paso y a la escala de Apgar', () => {
+    const rutas = fichas.find((f) => f.id === 'neo-recepcion')!.cuerpo.flatMap((s) => (s.irA ?? []).map((e) => e.ruta));
+    expect(rutas).toEqual(expect.arrayContaining(['/checklist/recepcion-rn', '/escala/apgar']));
+  });
+
+  it('las mediciones no traen tablas de valores de referencia (AMBO-217 necesita licencia)', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'neo-mediciones'))).not.toMatch(/percentil|\d+\s*(g|cm|kg)\b/);
   });
 });
