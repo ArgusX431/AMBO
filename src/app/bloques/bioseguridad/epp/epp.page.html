@@ -1,0 +1,56 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/bioseguridad" text="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Equipo de protección personal</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-segment [value]="momento()" (ionChange)="elegir($any($event).detail.value)" aria-label="Momento">
+    <ion-segment-button value="colocacion" class="boton-colocacion"><ion-label>Colocación</ion-label></ion-segment-button>
+    <ion-segment-button value="retiro" class="boton-retiro"><ion-label>Retiro</ion-label></ion-segment-button>
+  </ion-segment>
+
+  @let lista = pasos[momento()];
+  <p class="explicacion">
+    @if (momento() === 'colocacion') {
+      Antes de entrar a la habitación.
+    } @else {
+      Lo más contaminado primero. No tocar lo de afuera con las manos limpias.
+    }
+  </p>
+
+  <ol class="pasos-epp" [class.retiro]="momento() === 'retiro'">
+    @for (p of lista; track p.item; let i = $index) {
+      <li class="paso-epp" [attr.data-item]="p.item">
+        <span class="numero" aria-hidden="true">{{ i + 1 }}</span>
+        <div>
+          <strong>{{ p.titulo }}</strong>
+          <p>{{ p.detalle }}</p>
+        </div>
+      </li>
+    }
+  </ol>
+
+  <ion-item button detail routerLink="/checklist/proc-epp" class="ir-checklist" lines="none">
+    <ion-label>Tildar los pasos</ion-label>
+  </ion-item>
+
+  <ion-card class="segun-aislamiento">
+    <ion-card-header><ion-card-title>Qué usar según el aislamiento</ion-card-title></ion-card-header>
+    <ion-card-content>
+      <ion-list lines="full">
+        @for (a of porAislamiento; track a.tipo) {
+          <ion-item button detail [routerLink]="a.ficha" class="aislamiento-epp">
+            <ion-label>
+              <h3>{{ a.tipo }}</h3>
+              <p>{{ a.equipo }}</p>
+            </ion-label>
+          </ion-item>
+        }
+      </ion-list>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

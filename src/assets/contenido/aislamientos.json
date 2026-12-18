@@ -40,8 +40,8 @@
               "ruta": "/checklist/proc-lavado-manos"
             },
             {
-              "texto": "Equipo de protección personal (paso a paso)",
-              "ruta": "/checklist/proc-epp"
+              "texto": "Equipo de protección personal (orden de colocación y retiro)",
+              "ruta": "/bioseguridad/epp"
             }
           ]
         },
@@ -100,8 +100,8 @@
               "ruta": "/checklist/proc-lavado-manos"
             },
             {
-              "texto": "Equipo de protección personal (paso a paso)",
-              "ruta": "/checklist/proc-epp"
+              "texto": "Equipo de protección personal (orden de colocación y retiro)",
+              "ruta": "/bioseguridad/epp"
             }
           ]
         },
@@ -167,8 +167,8 @@
               "ruta": "/checklist/proc-lavado-manos"
             },
             {
-              "texto": "Equipo de protección personal (paso a paso)",
-              "ruta": "/checklist/proc-epp"
+              "texto": "Equipo de protección personal (orden de colocación y retiro)",
+              "ruta": "/bioseguridad/epp"
             }
           ]
         },
@@ -234,8 +234,8 @@
               "ruta": "/checklist/proc-lavado-manos"
             },
             {
-              "texto": "Equipo de protección personal (paso a paso)",
-              "ruta": "/checklist/proc-epp"
+              "texto": "Equipo de protección personal (orden de colocación y retiro)",
+              "ruta": "/bioseguridad/epp"
             }
           ]
         },
@@ -676,8 +676,8 @@
           ],
           "irA": [
             {
-              "texto": "Equipo de protección personal (paso a paso)",
-              "ruta": "/checklist/proc-epp"
+              "texto": "Equipo de protección personal (orden de colocación y retiro)",
+              "ruta": "/bioseguridad/epp"
             }
           ]
         }
