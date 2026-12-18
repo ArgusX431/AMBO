@@ -1,0 +1,30 @@
+# Lenguaje enfermero: modelo de datos común
+
+Modelo en `src/app/core/modelos/lenguaje-enfermero.model.ts`. Lo comparten los módulos de diagnósticos enfermeros y del sistema Omaha. No usa base de datos: los datos vienen de JSON en `src/assets`.
+
+## Piezas
+
+| Pieza | Qué guarda |
+|---|---|
+| `DiagnosticoEnfermero` | Diagnóstico o problema: `sistema` (`NANDA` u `Omaha`), `titulo`, `tipo` (`real`, `riesgo`, `promocion`), `dominio`, `relacionadoCon` (r/c) y `manifestadoPor` (m/p). |
+| `ResultadoEnfermero` | Resultado esperado con sus `indicadores` y una `escala` de 1 (peor) a 5 (mejor). `ESCALA_GENERICA` sirve cuando no hay una propia. |
+| `IntervencionEnfermera` | Intervención con `actividades`. En Omaha lleva `categoria` (enseñanza, orientación y consejo; tratamientos y procedimientos; gestión de casos; vigilancia). |
+| `PlanCuidados` | Junta diagnóstico, resultado con puntaje inicial y meta, e intervenciones. |
+
+## Enunciado
+
+`enunciado()` arma la frase según el tipo:
+
+- **Real:** `<título> r/c <factores relacionados> m/p <características>`
+- **Riesgo:** `Riesgo de <título> r/c <factores de riesgo>` (sin m/p)
+- **Promoción:** `Disposición para mejorar <título> m/p <características>`
+
+El título se guarda sin prefijo; el prefijo lo pone el enunciado.
+
+## Validación
+
+`problemasDeDiagnostico()`, `problemasDeEscala()` y `problemasDePlan()` devuelven la lista de problemas de forma (vacía si está todo bien). Los tests de contenido los usan para que ningún JSON entre incompleto.
+
+## Derechos de autor
+
+Los títulos, definiciones y actividades se escriben con palabras propias. No se copian etiquetas, definiciones ni códigos de NANDA-I, NOC o NIC. Del sistema Omaha se usa la estructura (problemas, escala de 1 a 5 e intervenciones por categoría), siempre redactada por el equipo.
