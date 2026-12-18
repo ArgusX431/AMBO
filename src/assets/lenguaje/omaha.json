@@ -50,21 +50,6 @@
       "id": "real",
       "nombre": "Real",
       "original": "Actual"
-    },
-    {
-      "id": "individual",
-      "nombre": "Individual",
-      "original": "Individual"
-    },
-    {
-      "id": "familiar",
-      "nombre": "Familiar",
-      "original": "Family"
-    },
-    {
-      "id": "comunitario",
-      "nombre": "Comunitario",
-      "original": "Community"
     }
   ],
   "modificadoresAlcance": [
