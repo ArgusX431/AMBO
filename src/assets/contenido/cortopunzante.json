@@ -1,0 +1,229 @@
+{
+  "modulo": "bioseguridad",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "cp-consulta",
+      "modulo": "bioseguridad",
+      "titulo": "Consulta urgente después de la exposición",
+      "sinonimos": [
+        "profilaxis post exposición",
+        "PEP",
+        "PPE",
+        "pinchazo",
+        "accidente laboral"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí el circuito de accidentes laborales de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Por qué es urgente",
+          "puntos": [
+            "La profilaxis para el VIH funciona mejor cuanto antes se empieza: idealmente en las primeras horas.",
+            "No hay que esperar el resultado de los análisis para decidirla."
+          ],
+          "irA": [
+            {
+              "texto": "Qué hacer ahora (pasos inmediatos)",
+              "ruta": "/bioseguridad/cortopunzante"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué evalúa el médico",
+          "puntos": [
+            "El tipo de exposición: pinchazo o corte, salpicadura en mucosa o en piel lesionada.",
+            "El material: aguja hueca con sangre visible, aguja maciza, fluido.",
+            "El paciente fuente: si se conoce su situación para VIH, hepatitis B y C, o si se lo puede estudiar con su consentimiento.",
+            "Tu estado de vacunación para hepatitis B."
+          ]
+        },
+        {
+          "titulo": "Qué puede indicar",
+          "puntos": [
+            "Profilaxis para VIH y para hepatitis B, según el riesgo.",
+            "Análisis tuyos de base y del paciente fuente.",
+            "Medidas de cuidado mientras dura el seguimiento, según lo que te indiquen."
+          ]
+        },
+        {
+          "titulo": "Seguimiento",
+          "puntos": [
+            "Controles de laboratorio en los meses siguientes, según el protocolo.",
+            "Consultar si aparece fiebre, malestar o síntomas durante la profilaxis.",
+            "Pedir apoyo: es normal sentir angustia después de un accidente."
+          ]
+        }
+      ],
+      "fuente": "CDC/NIOSH, Bloodborne Infectious Disease Risk Factors; Ministerio de Salud de la Nación, Profilaxis Post Exposición para el VIH en personas adultas. Recomendaciones abreviadas para el equipo de salud (2019); Secretaría de Programas de Salud, Res. 19/1998, Normas de notificación y atención de accidente laboral del personal de la salud con riesgo de infección por patógenos sanguíneos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1,
+      "enlaces": [
+        {
+          "texto": "CDC/NIOSH: exposición a sangre y fluidos",
+          "url": "https://www.cdc.gov/niosh/healthcare/risk-factors/bloodborne-infectious-diseases.html"
+        }
+      ]
+    },
+    {
+      "id": "cp-art",
+      "modulo": "bioseguridad",
+      "titulo": "Denuncia a la ART",
+      "sinonimos": [
+        "ART",
+        "accidente de trabajo",
+        "riesgos del trabajo",
+        "denuncia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí el circuito de accidentes laborales de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Por qué",
+          "puntos": [
+            "Un pinchazo o una salpicadura en el trabajo es un accidente de trabajo.",
+            "La ART cubre la atención, los estudios y el tratamiento que hagan falta (Ley 24.557 de Riesgos del Trabajo)."
+          ]
+        },
+        {
+          "titulo": "Cómo",
+          "puntos": [
+            "Avisar al empleador o a la jefatura enseguida; la denuncia la hace el empleador ante la ART, y si no la hace, la podés hacer vos.",
+            "Pedir el número de siniestro y guardarlo.",
+            "Atenderte en el prestador que indique la ART; en la urgencia, en la guardia más cercana."
+          ]
+        },
+        {
+          "titulo": "Qué anotar",
+          "puntos": [
+            "Fecha, hora y lugar.",
+            "Qué estabas haciendo y con qué elemento te lastimaste.",
+            "Tipo de exposición y si tenías guantes u otro equipo.",
+            "Datos del paciente fuente que figuren en la historia clínica, para que lo estudien con su consentimiento.",
+            "Nombres de quienes estaban presentes."
+          ]
+        }
+      ],
+      "fuente": "CDC/NIOSH, Bloodborne Infectious Disease Risk Factors; Ministerio de Salud de la Nación, Profilaxis Post Exposición para el VIH en personas adultas. Recomendaciones abreviadas para el equipo de salud (2019); Secretaría de Programas de Salud, Res. 19/1998, Normas de notificación y atención de accidente laboral del personal de la salud con riesgo de infección por patógenos sanguíneos; Ley 24.557 de Riesgos del Trabajo.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "cp-hepatitis-b",
+      "modulo": "bioseguridad",
+      "titulo": "Vacuna de hepatitis B en el personal de salud",
+      "sinonimos": [
+        "hepatitis B",
+        "vacuna",
+        "anti-HBs",
+        "inmunización"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí el circuito de accidentes laborales de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Por qué",
+          "puntos": [
+            "La hepatitis B se transmite por sangre con mucha más facilidad que el VIH.",
+            "El personal vacunado que desarrolló anticuerpos queda protegido."
+          ]
+        },
+        {
+          "titulo": "Qué tener al día",
+          "puntos": [
+            "El esquema completo de vacunación contra la hepatitis B.",
+            "El control de anticuerpos (anti-HBs) después de completar el esquema, para saber si quedaste protegido.",
+            "Si no respondiste, consultar con medicina laboral o infectología qué sigue."
+          ]
+        },
+        {
+          "titulo": "Después de un accidente",
+          "puntos": [
+            "Llevá el carnet o el dato de tu vacunación y del control de anticuerpos: el médico lo usa para decidir la profilaxis."
+          ],
+          "irA": [
+            {
+              "texto": "Consulta urgente",
+              "ruta": "/ficha/cortopunzante/cp-consulta"
+            }
+          ]
+        }
+      ],
+      "fuente": "Ministerio de Salud de la Nación, Calendario Nacional de Vacunación (vacunación del personal de salud); CDC/NIOSH, Bloodborne Infectious Disease Risk Factors.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "cp-prevencion",
+      "modulo": "bioseguridad",
+      "titulo": "Cómo prevenir pinchazos y cortes",
+      "sinonimos": [
+        "prevención",
+        "descartador",
+        "reencapuchar",
+        "dispositivos de seguridad"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí el circuito de accidentes laborales de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Con las agujas",
+          "puntos": [
+            "No reencapuchar las agujas.",
+            "No doblarlas ni romperlas con la mano.",
+            "Usar dispositivos con mecanismo de seguridad cuando haya y activarlo enseguida."
+          ]
+        },
+        {
+          "titulo": "Descartador",
+          "puntos": [
+            "Tenerlo al alcance de la mano, donde hacés el procedimiento.",
+            "Descartar vos mismo lo que usaste, sin pasarlo a otra persona.",
+            "No llenarlo más allá de la línea marcada y cerrarlo bien."
+          ]
+        },
+        {
+          "titulo": "Además",
+          "puntos": [
+            "Guantes cuando haya riesgo de contacto con sangre o fluidos.",
+            "Antiparras o máscara si puede haber salpicaduras.",
+            "Avisar también los casi accidentes: sirven para corregir el riesgo."
+          ],
+          "irA": [
+            {
+              "texto": "Precauciones estándar",
+              "ruta": "/ficha/aislamientos/ais-estandar"
+            }
+          ]
+        }
+      ],
+      "fuente": "CDC/NIOSH, Bloodborne Infectious Disease Risk Factors; CDC/HICPAC, Guideline for Isolation Precautions (2007).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    }
+  ]
+}

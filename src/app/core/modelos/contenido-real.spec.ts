@@ -20,6 +20,7 @@ import postMortem from '../../../assets/contenido/post-mortem.json';
 import neonatologia from '../../../assets/contenido/neonatologia.json';
 import quirofano from '../../../assets/contenido/quirofano.json';
 import aislamientos from '../../../assets/contenido/aislamientos.json';
+import cortopunzante from '../../../assets/contenido/cortopunzante.json';
 import { GRUPOS_AISLAMIENTOS } from './aislamientos';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
 import { GRUPOS_DIETAS } from './dietas';
@@ -64,6 +65,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   neonatologia: neonatologia as unknown as PaqueteContenido,
   quirofano: quirofano as unknown as PaqueteContenido,
   aislamientos: aislamientos as unknown as PaqueteContenido,
+  cortopunzante: cortopunzante as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -602,7 +604,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1456,5 +1458,21 @@ describe('Aislamientos: contenido (AMBO-226)', () => {
 
   it('cita la guía de aislamiento del CDC', () => {
     for (const f of fichas) expect(f.fuente, f.id).toContain('Guideline for Isolation Precautions');
+  });
+});
+
+describe('Cortopunzante: contenido (AMBO-229)', () => {
+  const fichas = (cortopunzante as unknown as PaqueteContenido).fichas;
+
+  it('trae consulta urgente, ART, vacuna de hepatitis B y prevención', () => {
+    expect(fichas.map((f) => f.id)).toEqual(['cp-consulta', 'cp-art', 'cp-hepatitis-b', 'cp-prevencion']);
+  });
+
+  it('indica las fuentes y no trae dosis', () => {
+    for (const f of fichas) {
+      expect(f.fuente.length, f.id).toBeGreaterThan(30);
+      expect(JSON.stringify(f), f.id).not.toMatch(/\d+\s*(mg|ml|mL|UI|comprimidos)\b/);
+    }
+    expect(fichas.find((f) => f.id === 'cp-art')!.fuente).toContain('24.557');
   });
 });

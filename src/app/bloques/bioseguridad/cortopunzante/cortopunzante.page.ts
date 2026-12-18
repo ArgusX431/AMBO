@@ -29,6 +29,14 @@ export const PASOS_INMEDIATOS: readonly PasoInmediato[] = [
   { titulo: 'Hacer la denuncia a la ART', detalle: 'Es un accidente de trabajo. Anotar qué pasó, con qué elemento, la hora y el paciente fuente (para que lo estudien, con su consentimiento).' },
 ];
 
+/** Fichas para saber más (cortopunzante.json, AMBO-229). */
+export const PARA_SABER_MAS: readonly { texto: string; ruta: string }[] = [
+  { texto: 'Consulta urgente después de la exposición', ruta: '/ficha/cortopunzante/cp-consulta' },
+  { texto: 'Denuncia a la ART', ruta: '/ficha/cortopunzante/cp-art' },
+  { texto: 'Vacuna de hepatitis B', ruta: '/ficha/cortopunzante/cp-hepatitis-b' },
+  { texto: 'Cómo prevenir pinchazos y cortes', ruta: '/ficha/cortopunzante/cp-prevencion' },
+];
+
 /** Pantalla de acceso rápido ante un accidente cortopunzante o exposición a fluidos (AMBO-228). */
 @Component({
   selector: 'app-cortopunzante',
@@ -51,4 +59,5 @@ export const PASOS_INMEDIATOS: readonly PasoInmediato[] = [
 })
 export class CortopunzantePage {
   protected readonly pasos = PASOS_INMEDIATOS;
+  protected readonly paraSaberMas = PARA_SABER_MAS;
 }

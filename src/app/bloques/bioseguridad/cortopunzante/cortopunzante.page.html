@@ -22,5 +22,14 @@
     }
   </ol>
 
+  <ion-list class="saber-mas">
+    <ion-list-header><ion-label>Para saber más</ion-label></ion-list-header>
+    @for (e of paraSaberMas; track e.ruta) {
+      <ion-item button detail [routerLink]="e.ruta" class="saber-mas-enlace">
+        <ion-label>{{ e.texto }}</ion-label>
+      </ion-item>
+    }
+  </ion-list>
+
   <p class="fuente">Fuente: CDC/NIOSH, Bloodborne Infectious Disease Risk Factors; Ministerio de Salud de la Nación, Normas de notificación y atención de accidente laboral del personal de la salud con riesgo de infección por patógenos sanguíneos (Res. 19/1998).</p>
 </ion-content>
