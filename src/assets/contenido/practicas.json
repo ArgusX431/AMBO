@@ -514,6 +514,435 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "prac-terapia-intensiva",
+      "modulo": "estudio",
+      "titulo": "Terapia intensiva",
+      "categoria": "Terapia intensiva",
+      "sinonimos": [
+        "UTI",
+        "UCI",
+        "cuidados críticos"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Sepsis y signos de deterioro.",
+            "Escala de Glasgow y valoración neurológica.",
+            "Accesos venosos centrales y su cuidado.",
+            "Medicación de alto riesgo y doble chequeo.",
+            "Ritmos de ECG y RCP."
+          ],
+          "irA": [
+            {
+              "texto": "Sepsis",
+              "ruta": "/ficha/patologias/pat-sepsis"
+            },
+            {
+              "texto": "Escala de Glasgow",
+              "ruta": "/escala/glasgow"
+            },
+            {
+              "texto": "Catéter venoso central",
+              "ruta": "/ficha/medicacion/av-cvc"
+            },
+            {
+              "texto": "Medicación de alto riesgo",
+              "ruta": "/ficha/medicacion/seg-alto-riesgo"
+            },
+            {
+              "texto": "Biblioteca de ritmos de ECG",
+              "ruta": "/estudio/ecg"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Mucha atención a las alarmas: preguntá antes de silenciar cualquiera."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Aspiración de secreciones y cuidado de la vía aérea.",
+            "Control hemodinámico y registro horario.",
+            "Cuidado de accesos centrales y de drenajes.",
+            "Cambios de posición y prevención de lesiones por presión.",
+            "Control del carro de paro."
+          ],
+          "irA": [
+            {
+              "texto": "Aspiración de secreciones",
+              "ruta": "/checklist/proc-aspiracion"
+            },
+            {
+              "texto": "Vía aérea",
+              "ruta": "/ficha/cuidados-sistema/cs-via-aerea"
+            },
+            {
+              "texto": "Hemodinamia",
+              "ruta": "/ficha/cuidados-sistema/cs-hemodinamia"
+            },
+            {
+              "texto": "Drenajes",
+              "ruta": "/checklist/proc-drenajes"
+            },
+            {
+              "texto": "Carro de paro",
+              "ruta": "/checklist/carro-de-paro"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-guardia",
+      "modulo": "estudio",
+      "titulo": "Guardia",
+      "categoria": "Guardia",
+      "sinonimos": [
+        "emergencias",
+        "urgencias",
+        "shock room"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Algoritmos de soporte vital básico.",
+            "Síndrome coronario agudo y ACV.",
+            "Valoración inicial y signos de alarma.",
+            "Qué hacer ante un pinchazo."
+          ],
+          "irA": [
+            {
+              "texto": "RCP del adulto",
+              "ruta": "/ficha/emergencias/algoritmo-svb-adulto"
+            },
+            {
+              "texto": "Síndrome coronario agudo",
+              "ruta": "/ficha/patologias/pat-sca"
+            },
+            {
+              "texto": "ACV",
+              "ruta": "/ficha/patologias/pat-acv"
+            },
+            {
+              "texto": "Me pinché o me salpiqué",
+              "ruta": "/bioseguridad/cortopunzante"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Protección ocular a mano: en guardia hay más riesgo de salpicaduras."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Control de signos vitales y glucemia capilar.",
+            "Colocación de vía periférica y extracción de muestras.",
+            "Electrocardiograma (colocación de electrodos).",
+            "Oxigenoterapia y nebulizaciones.",
+            "RCP (repasar y observar)."
+          ],
+          "irA": [
+            {
+              "texto": "Canalización periférica",
+              "ruta": "/checklist/proc-canalizacion"
+            },
+            {
+              "texto": "Extracción de sangre",
+              "ruta": "/checklist/proc-extraccion"
+            },
+            {
+              "texto": "Oxigenoterapia",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Metrónomo de RCP",
+              "ruta": "/rcp"
+            },
+            {
+              "texto": "Leer un ECG paso a paso",
+              "ruta": "/estudio/ecg/guia"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-quirofano",
+      "modulo": "estudio",
+      "titulo": "Quirófano",
+      "categoria": "Quirófano",
+      "sinonimos": [
+        "centro quirúrgico",
+        "instrumentación",
+        "recuperación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Lista de verificación de cirugía segura.",
+            "Circulación y normas del quirófano (zonas, ropa, asepsia).",
+            "Recuperación anestésica y signos de alarma.",
+            "Posiciones quirúrgicas."
+          ],
+          "irA": [
+            {
+              "texto": "Sala de quirófano",
+              "ruta": "/ficha/quirofano/qx-sala"
+            },
+            {
+              "texto": "Recuperación",
+              "ruta": "/ficha/quirofano/qx-recuperacion"
+            },
+            {
+              "texto": "Posiciones",
+              "ruta": "/cuidados/movilizacion/posiciones"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Sin esmalte, maquillaje ni joyas; pelo totalmente cubierto según la norma del centro."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Preparación del paciente y del quirófano.",
+            "Lavado de manos quirúrgico y colocación del equipo (observar y practicar según indiquen).",
+            "Control en recuperación: conciencia, dolor y sangrado.",
+            "Registro de la lista de cirugía segura."
+          ],
+          "irA": [
+            {
+              "texto": "Cirugía segura",
+              "ruta": "/checklist/cirugia-segura"
+            },
+            {
+              "texto": "Preparación prequirúrgica",
+              "ruta": "/ficha/quirofano/qx-preparacion"
+            },
+            {
+              "texto": "Equipo de protección",
+              "ruta": "/checklist/proc-epp"
+            },
+            {
+              "texto": "Escala de dolor",
+              "ruta": "/escala/eva-dolor"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-salud-mental",
+      "modulo": "estudio",
+      "titulo": "Salud mental",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "psiquiatría",
+        "internación de salud mental",
+        "dispositivos comunitarios"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Ley de salud mental: derechos y consentimiento.",
+            "Comunicación terapéutica y escucha.",
+            "Valoración del estado de conciencia y del riesgo.",
+            "Trabajo con la familia y la red de apoyo."
+          ],
+          "irA": [
+            {
+              "texto": "Ley 26.657",
+              "ruta": "/ficha/legislacion/leg-26657"
+            },
+            {
+              "texto": "Ley 26.529: derechos del paciente",
+              "ruta": "/ficha/legislacion/leg-26529"
+            },
+            {
+              "texto": "Estado de conciencia",
+              "ruta": "/ficha/cuidados-sistema/cs-conciencia"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Nada que pueda usarse para lastimar (lapiceras afiladas, cordones sueltos) a la vista; seguí las normas de seguridad del servicio."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Entrevista y registro de enfermería.",
+            "Control de signos vitales y de la medicación indicada.",
+            "Acompañamiento en actividades grupales.",
+            "Valoración neurológica básica."
+          ],
+          "irA": [
+            {
+              "texto": "Valoración por sistemas",
+              "ruta": "/checklist/valoracion-por-sistemas"
+            },
+            {
+              "texto": "Valoración neurológica",
+              "ruta": "/valoracion/neurologica"
+            },
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "prac-atencion-primaria",
+      "modulo": "estudio",
+      "titulo": "Atención primaria",
+      "categoria": "Atención primaria",
+      "sinonimos": [
+        "APS",
+        "CAPS",
+        "centro de salud",
+        "primer nivel"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Guía orientativa. Seguí las indicaciones de tu docente, el reglamento de prácticas y los protocolos del servicio."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Calendario de vacunación y cadena de frío.",
+            "Control de hipertensión y diabetes.",
+            "Crecimiento y desarrollo infantil.",
+            "Educación para la salud y promoción."
+          ],
+          "irA": [
+            {
+              "texto": "Calendario de vacunación",
+              "ruta": "/bioseguridad/vacunacion"
+            },
+            {
+              "texto": "Cadena de frío",
+              "ruta": "/ficha/vacunas/vac-cadena-frio"
+            },
+            {
+              "texto": "Hipertensión arterial",
+              "ruta": "/ficha/patologias/pat-hta"
+            },
+            {
+              "texto": "Diabetes",
+              "ruta": "/ficha/patologias/pat-diabetes"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Lo de \"Antes de empezar\" (uniforme, credencial, reloj con segundero).",
+            "Material sencillo para charlas de educación para la salud, si te toca darlas."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Vacunación (técnica, vía y registro).",
+            "Control de presión arterial y glucemia capilar.",
+            "Mediciones y control de niño sano.",
+            "Visitas domiciliarias y educación para la salud."
+          ],
+          "irA": [
+            {
+              "texto": "Técnica de vacunación",
+              "ruta": "/ficha/vacunas/vac-tecnica"
+            },
+            {
+              "texto": "Vía intramuscular",
+              "ruta": "/ficha/vias/via-im"
+            },
+            {
+              "texto": "Vía subcutánea",
+              "ruta": "/ficha/vias/via-sc"
+            },
+            {
+              "texto": "Glucemia capilar",
+              "ruta": "/ficha/laboratorio/muestra-glucemia-capilar"
+            }
+          ]
+        }
+      ],
+      "fuente": "Guía propia del Equipo Ambo a partir de los módulos de la app; reglamento de prácticas de cada institución.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }
