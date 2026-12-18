@@ -89,6 +89,11 @@ function problemasDeFicha(ficha: Ficha, moduloDelPaquete: string): string[] {
       if (!e.texto?.trim() || !e.ruta?.startsWith('/')) p.push(`${quien}: enlace interno inválido en "${seccion.titulo}"`);
     }
   }
+  for (const c of ficha.cie11 ?? []) {
+    if (!/^[0-9A-Z]{4}(\.[0-9A-Z]{1,2})?(–[0-9A-Z]{4})?$/.test(c.codigo ?? '')) p.push(`${quien}: código CIE-11 con formato inválido "${c.codigo}"`);
+    if (!/^\d+$/.test(c.id ?? '')) p.push(`${quien}: el id de la entidad CIE-11 tiene que ser numérico`);
+    if (!c.titulo?.trim()) p.push(`${quien}: código CIE-11 sin título`);
+  }
   if (!ficha.fuente?.trim()) p.push(`${quien}: falta la fuente (es obligatoria)`);
   if (!ficha.autor?.trim()) p.push(`${quien}: falta el autor`);
   if (ficha.revisor !== null && !ficha.revisor?.trim()) p.push(`${quien}: revisor tiene que ser un nombre o null`);
@@ -1413,5 +1418,23 @@ describe('Aislamientos (AMBO-223)', () => {
     const p = aislamientos as unknown as PaqueteContenido;
     expect(p.modulo).toBe('bioseguridad');
     expect(p.fichas.filter((f) => !GRUPOS_AISLAMIENTOS.includes(f.categoria ?? ''))).toEqual([]);
+  });
+});
+
+describe('Patologías: códigos CIE-11 (AMBO-182)', () => {
+  const fichas = (patologias as unknown as PaqueteContenido).fichas;
+  const sinCodigo = ['pat-posoperatorio', 'pat-politrauma', 'pat-citostaticos', 'pat-paliativos-sintomas'];
+
+  it('cada patología tiene su código, salvo las fichas que no son una enfermedad puntual', () => {
+    expect(fichas.filter((f) => !f.cie11?.length).map((f) => f.id).sort()).toEqual([...sinCodigo].sort());
+  });
+
+  it('trae los códigos verificados de ejemplo sin modificarlos', () => {
+    const codigos = (id: string) => (fichas.find((f) => f.id === id)!.cie11 ?? []).map((c) => c.codigo);
+    expect(codigos('pat-hta')).toEqual(['BA00']);
+    expect(codigos('pat-sepsis')).toEqual(['1G40', '1G41']);
+    expect(codigos('pat-covid')).toEqual(['RA01']);
+    expect(codigos('pat-chagas')).toEqual(['1F53']);
+    expect(codigos('pat-convulsion-febril')).toEqual(['8A63.0']);
   });
 });

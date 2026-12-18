@@ -64,7 +64,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "BA00",
+          "titulo": "Hipertensión esencial",
+          "id": "761947693"
+        }
+      ]
     },
     {
       "id": "pat-diabetes",
@@ -146,7 +153,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "5A10",
+          "titulo": "Diabetes mellitus tipo 1",
+          "id": "1651053999"
+        },
+        {
+          "codigo": "5A11",
+          "titulo": "Diabetes mellitus tipo 2",
+          "id": "119724091"
+        }
+      ]
     },
     {
       "id": "pat-ic",
@@ -221,7 +240,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "BD10–BD1Z",
+          "titulo": "Insuficiencia cardíaca",
+          "id": "1458683894"
+        }
+      ]
     },
     {
       "id": "pat-epoc",
@@ -302,7 +328,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "CA22",
+          "titulo": "Enfermedad pulmonar obstructiva crónica",
+          "id": "133207228"
+        }
+      ]
     },
     {
       "id": "pat-asma",
@@ -372,7 +405,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "CA23",
+          "titulo": "Asma",
+          "id": "1656445230"
+        }
+      ]
     },
     {
       "id": "pat-neumonia",
@@ -447,7 +487,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "CA40",
+          "titulo": "Neumonía",
+          "id": "142052508"
+        }
+      ]
     },
     {
       "id": "pat-sca",
@@ -527,7 +574,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "BA40",
+          "titulo": "Angina de pecho",
+          "id": "718946808"
+        },
+        {
+          "codigo": "BA41",
+          "titulo": "Infarto agudo de miocardio",
+          "id": "1334938734"
+        }
+      ]
     },
     {
       "id": "pat-acv",
@@ -606,7 +665,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "8B11",
+          "titulo": "Accidente cerebrovascular isquémico",
+          "id": "636274910"
+        },
+        {
+          "codigo": "8B00",
+          "titulo": "Hemorragia intracerebral",
+          "id": "873092535"
+        }
+      ]
     },
     {
       "id": "pat-tvp-tep",
@@ -679,7 +750,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "BD71",
+          "titulo": "Trombosis venosa profunda",
+          "id": "925320484"
+        },
+        {
+          "codigo": "BB00",
+          "titulo": "Tromboembolia pulmonar",
+          "id": "1014964218"
+        }
+      ]
     },
     {
       "id": "pat-ir",
@@ -750,7 +833,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "GB60",
+          "titulo": "Insuficiencia renal aguda",
+          "id": "476391827"
+        },
+        {
+          "codigo": "GB61",
+          "titulo": "Enfermedad renal crónica",
+          "id": "412389819"
+        }
+      ]
     },
     {
       "id": "pat-cirrosis",
@@ -814,7 +909,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "DB93.1",
+          "titulo": "Cirrosis hepática",
+          "id": "1781315693"
+        }
+      ]
     },
     {
       "id": "pat-hda",
@@ -895,7 +997,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "ME24.9",
+          "titulo": "Hemorragia gastrointestinal",
+          "id": "2044414353"
+        }
+      ]
     },
     {
       "id": "pat-sepsis",
@@ -970,7 +1079,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1G40",
+          "titulo": "Sepsis sin choque séptico",
+          "id": "622600769"
+        },
+        {
+          "codigo": "1G41",
+          "titulo": "Sepsis con choque séptico",
+          "id": "1683090852"
+        }
+      ]
     },
     {
       "id": "pat-pie-diabetico",
@@ -1043,7 +1164,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "BD54",
+          "titulo": "Úlcera de pie diabético",
+          "id": "74527684"
+        }
+      ]
     },
     {
       "id": "pat-dengue",
@@ -1115,7 +1243,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1D20–1D2Z",
+          "titulo": "Dengue",
+          "id": "1959883044"
+        }
+      ]
     },
     {
       "id": "pat-tbc",
@@ -1191,7 +1326,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1B10",
+          "titulo": "Tuberculosis del aparato respiratorio",
+          "id": "882244568"
+        }
+      ]
     },
     {
       "id": "pat-vih",
@@ -1265,7 +1407,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1C60–1C62",
+          "titulo": "Enfermedad por el virus de la inmunodeficiencia humana",
+          "id": "1000704511"
+        }
+      ]
     },
     {
       "id": "pat-sifilis",
@@ -1324,7 +1473,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1A60–1A6Z",
+          "titulo": "Sífilis",
+          "id": "455894495"
+        }
+      ]
     },
     {
       "id": "pat-chagas",
@@ -1389,7 +1545,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1F53",
+          "titulo": "Enfermedad de Chagas",
+          "id": "1365585570"
+        }
+      ]
     },
     {
       "id": "pat-hepatitis",
@@ -1461,7 +1624,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1E50",
+          "titulo": "Hepatitis viral aguda",
+          "id": "1154736543"
+        },
+        {
+          "codigo": "1E51",
+          "titulo": "Hepatitis viral crónica",
+          "id": "1469571641"
+        }
+      ]
     },
     {
       "id": "pat-influenza",
@@ -1532,7 +1707,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "1E30–1E32",
+          "titulo": "Influenza",
+          "id": "145723401"
+        }
+      ]
     },
     {
       "id": "pat-covid",
@@ -1604,7 +1786,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "RA01",
+          "titulo": "COVID-19",
+          "id": "1730556128"
+        }
+      ]
     },
     {
       "id": "pat-bronquiolitis",
@@ -1679,7 +1868,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "CA41",
+          "titulo": "Bronquiolitis aguda",
+          "id": "1310075986"
+        }
+      ]
     },
     {
       "id": "pat-suh",
@@ -1752,7 +1948,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "3A21.2",
+          "titulo": "Síndrome urémico hemolítico",
+          "id": "630790515"
+        }
+      ]
     },
     {
       "id": "pat-deshidratacion",
@@ -1825,7 +2028,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "5C70.0",
+          "titulo": "Deshidratación",
+          "id": "578744597"
+        }
+      ]
     },
     {
       "id": "pat-convulsion-febril",
@@ -1897,7 +2107,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "8A63.0",
+          "titulo": "Convulsiones febriles",
+          "id": "1766832202"
+        }
+      ]
     },
     {
       "id": "pat-quemaduras-ped",
@@ -1972,7 +2189,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "ND90–NE2Z",
+          "titulo": "Quemaduras",
+          "id": "163532889"
+        }
+      ]
     },
     {
       "id": "pat-intox-co",
@@ -2047,7 +2271,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "NE61",
+          "titulo": "Efectos nocivos de sustancias no medicinales (incluye el monóxido de carbono)",
+          "id": "1119330136"
+        }
+      ]
     },
     {
       "id": "pat-prematurez",
@@ -2121,7 +2352,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "KA21.4",
+          "titulo": "Recién nacido pretérmino",
+          "id": "1726201225"
+        }
+      ]
     },
     {
       "id": "pat-sdr",
@@ -2192,7 +2430,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "KB23.0",
+          "titulo": "Síndrome de dificultad respiratoria del recién nacido",
+          "id": "343716587"
+        }
+      ]
     },
     {
       "id": "pat-ictericia-neonatal",
@@ -2251,7 +2496,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "KA87",
+          "titulo": "Hiperbilirrubinemia neonatal",
+          "id": "628615515"
+        }
+      ]
     },
     {
       "id": "pat-sepsis-neonatal",
@@ -2325,7 +2577,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "KA60",
+          "titulo": "Sepsis del feto o del recién nacido",
+          "id": "381388700"
+        }
+      ]
     },
     {
       "id": "pat-hipoglucemia-neonatal",
@@ -2389,7 +2648,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "KB60.4",
+          "titulo": "Hipoglucemia neonatal",
+          "id": "769402206"
+        }
+      ]
     },
     {
       "id": "pat-preeclampsia",
@@ -2470,7 +2736,19 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "JA24",
+          "titulo": "Preeclampsia",
+          "id": "229121159"
+        },
+        {
+          "codigo": "JA25",
+          "titulo": "Eclampsia",
+          "id": "1759760659"
+        }
+      ]
     },
     {
       "id": "pat-hellp",
@@ -2548,7 +2826,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "JA24.2",
+          "titulo": "Síndrome HELLP",
+          "id": "1748922908"
+        }
+      ]
     },
     {
       "id": "pat-hpp",
@@ -2627,7 +2912,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "JA43",
+          "titulo": "Hemorragia posparto",
+          "id": "820245648"
+        }
+      ]
     },
     {
       "id": "pat-dbt-gestacional",
@@ -2699,7 +2991,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "JA63.2",
+          "titulo": "Diabetes mellitus que aparece en el embarazo",
+          "id": "1320503631"
+        }
+      ]
     },
     {
       "id": "pat-abdomen-agudo",
@@ -2774,7 +3073,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "MD81.3",
+          "titulo": "Abdomen agudo",
+          "id": "245796173"
+        }
+      ]
     },
     {
       "id": "pat-posoperatorio",
@@ -2926,7 +3232,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "NC72.2",
+          "titulo": "Fractura del cuello del fémur",
+          "id": "398412176"
+        }
+      ]
     },
     {
       "id": "pat-politrauma",
@@ -3083,7 +3396,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "NA07",
+          "titulo": "Lesión intracraneal",
+          "id": "277610609"
+        }
+      ]
     },
     {
       "id": "pat-quemados",
@@ -3165,7 +3485,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "ND90–NE2Z",
+          "titulo": "Quemaduras",
+          "id": "163532889"
+        }
+      ]
     },
     {
       "id": "pat-ansiedad",
@@ -3232,7 +3559,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "MB23.H",
+          "titulo": "Ataque de pánico",
+          "id": "1707067746"
+        }
+      ]
     },
     {
       "id": "pat-abstinencia-oh",
@@ -3311,7 +3645,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "6C40.4",
+          "titulo": "Abstinencia de alcohol",
+          "id": "998231424"
+        }
+      ]
     },
     {
       "id": "pat-delirium",
@@ -3391,7 +3732,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "6D70",
+          "titulo": "Delirium",
+          "id": "897917531"
+        }
+      ]
     },
     {
       "id": "pat-consumo-problematico",
@@ -3468,7 +3816,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "6C40–6C4Z",
+          "titulo": "Trastornos debidos al consumo de sustancias",
+          "id": "590211325"
+        }
+      ]
     },
     {
       "id": "pat-neutropenia-febril",
@@ -3546,7 +3901,14 @@
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 1,
+      "cie11": [
+        {
+          "codigo": "4B00.0",
+          "titulo": "Neutropenia",
+          "id": "926492960"
+        }
+      ]
     },
     {
       "id": "pat-citostaticos",

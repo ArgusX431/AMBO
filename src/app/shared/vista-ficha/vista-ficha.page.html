@@ -100,6 +100,22 @@
       </section>
     }
 
+    @if (f.cie11?.length) {
+      <section class="cie11" aria-labelledby="titulo-cie11">
+        <h2 id="titulo-cie11">Código CIE-11</h2>
+        <ul>
+          @for (c of f.cie11; track c.id) {
+            <li>
+              <a class="enlace-cie11" [href]="urlCie11(c.id)" target="_blank" rel="noopener noreferrer">
+                <strong class="codigo-cie11">{{ c.codigo }}</strong> · {{ c.titulo }}
+              </a>
+            </li>
+          }
+        </ul>
+        <p class="nota-enlace">CIE-11 para estadísticas de mortalidad y morbilidad (OMS), licencia CC BY-ND 3.0 IGO. Se abre en el navegador oficial y necesita internet.</p>
+      </section>
+    }
+
     <section class="respaldo">
       <h2>Respaldo</h2>
       <dl>
