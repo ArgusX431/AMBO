@@ -1487,3 +1487,21 @@ describe('Residuos patogénicos (AMBO-231)', () => {
     expect(p.fichas.filter((f) => !GRUPOS_RESIDUOS.includes(f.categoria ?? ''))).toEqual([]);
   });
 });
+
+describe('Residuos patogénicos: contenido (AMBO-232)', () => {
+  const fichas = (residuos as unknown as PaqueteContenido).fichas;
+
+  it('los dos grupos tienen fichas', () => {
+    for (const g of GRUPOS_RESIDUOS) expect(fichas.filter((f) => f.categoria === g).length, g).toBeGreaterThan(0);
+  });
+
+  it('cita la Ley 154 de la Ciudad y la Ley 11.347 de la Provincia', () => {
+    expect(fichas.find((f) => f.id === 'res-caba')!.fuente).toContain('Ley 154');
+    expect(fichas.find((f) => f.id === 'res-pba')!.fuente).toContain('Ley 11.347');
+    for (const f of fichas) expect(f.fuente.length, f.id).toBeGreaterThan(20);
+  });
+
+  it('los cortopunzantes van al descartador, no a la bolsa', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'res-cortopunzantes'))).toContain('Descartador');
+  });
+});
