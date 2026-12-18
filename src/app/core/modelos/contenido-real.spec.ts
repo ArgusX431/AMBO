@@ -17,6 +17,8 @@ import cuidadosSistema from '../../../assets/contenido/cuidados-sistema.json';
 import dietas from '../../../assets/contenido/dietas.json';
 import movilizacion from '../../../assets/contenido/movilizacion.json';
 import postMortem from '../../../assets/contenido/post-mortem.json';
+import frases from '../../../assets/comunicacion/frases.json';
+import { PaqueteFrases } from './frase.model';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
 import { GRUPOS_DIETAS } from './dietas';
 import { SISTEMAS_CUIDADOS } from './cuidados-sistema';
@@ -590,7 +592,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, frases, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1328,5 +1330,25 @@ describe('Post mortem: contenido (AMBO-214)', () => {
     expect(texto).toContain('intervención judicial');
     expect(texto).toContain('INCUCAI');
     expect(fichas.find((f) => f.id === 'pm-circuito')!.fuente).toContain('27.447');
+  });
+});
+
+describe('Comunicación: frases (AMBO-211)', () => {
+  const d = frases as unknown as PaqueteFrases;
+  const todas = d.temas.flatMap((t) => t.frases);
+
+  it('tiene los temas de saludo, dolor, alergias, necesidades básicas, procedimientos y respuestas, todos con frases', () => {
+    expect(d.temas.map((t) => t.id)).toEqual(['saludo', 'dolor', 'alergias', 'necesidades', 'procedimientos', 'respuestas']);
+    for (const t of d.temas) expect(t.frases.length, t.id).toBeGreaterThan(0);
+  });
+
+  it('cada frase tiene id único y texto en español', () => {
+    expect(new Set(todas.map((f) => f.id)).size).toBe(todas.length);
+    for (const f of todas) expect(f.es.trim(), f.id).not.toBe('');
+  });
+
+  it('las traducciones son de los idiomas declarados', () => {
+    const codigos = d.idiomas.map((i) => i.codigo as string);
+    for (const f of todas) for (const c of Object.keys(f.traducciones)) expect(codigos, f.id).toContain(c);
   });
 });
