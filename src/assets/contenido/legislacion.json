@@ -257,6 +257,348 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "leg-26529",
+      "modulo": "legislacion",
+      "titulo": "Ley 26.529: derechos del paciente, historia clínica y consentimiento informado",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "26.529",
+        "26.742",
+        "derechos del paciente",
+        "consentimiento informado",
+        "historia clínica",
+        "muerte digna",
+        "directivas anticipadas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Regula los derechos del paciente en su relación con los profesionales y las instituciones de salud: autonomía de la voluntad, información y documentación clínica.",
+            "Entre los derechos: asistencia, trato digno, intimidad, confidencialidad, autonomía para aceptar o rechazar tratamientos, información sanitaria e interconsulta.",
+            "Define el consentimiento informado, la historia clínica (de la que el paciente es titular) y las directivas anticipadas.",
+            "La Ley 26.742 (muerte digna) la modificó, y el Decreto 1089/2012 la reglamenta."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Antes de un procedimiento, la persona tiene que recibir información clara y dar su consentimiento; registralo.",
+            "La información de salud solo se da a terceros con autorización del paciente.",
+            "Todo lo que hacés va a la historia clínica: completa, con fecha y firma, sin tachaduras ni espacios en blanco.",
+            "El paciente puede pedir copia de su historia clínica.",
+            "Respetá la decisión de rechazar un tratamiento y dejala asentada."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 26.529 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/160432/texto"
+        },
+        {
+          "texto": "Ley 26.742 (modificación)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-26742-197859/texto"
+        },
+        {
+          "texto": "Decreto 1089/2012 (reglamentación)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/199296/texto"
+        }
+      ],
+      "fuente": "Ley nacional 26.529 (sancionada el 21/10/2009, publicada el 20/11/2009), modificada por la Ley 26.742; Decreto 1089/2012.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-25326",
+      "modulo": "legislacion",
+      "titulo": "Ley 25.326: protección de los datos personales",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "25.326",
+        "hábeas data",
+        "datos personales",
+        "datos sensibles",
+        "confidencialidad"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Protege los datos personales guardados en archivos, registros o bases de datos, públicos o privados.",
+            "La información referida a la salud es un dato sensible: nadie puede ser obligado a darla y se trata con resguardos especiales.",
+            "Los establecimientos y profesionales de salud pueden tratar los datos de salud de sus pacientes, respetando el secreto profesional.",
+            "La reglamenta el Decreto 1558/2001; el organismo de control es la Agencia de Acceso a la Información Pública."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "No compartas datos de pacientes por fuera de lo necesario para la atención (tampoco por chat o redes).",
+            "No saques fotos de pacientes ni de historias clínicas con tu celular.",
+            "Cerrá la sesión de los sistemas y no dejes planillas a la vista.",
+            "Ambo no guarda datos de pacientes: usala sin cargar nombres ni datos que los identifiquen."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 25.326 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/64790/texto"
+        },
+        {
+          "texto": "Datos personales (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/datos-personales"
+        }
+      ],
+      "fuente": "Ley nacional 25.326 de Protección de los Datos Personales (2000); Decreto 1558/2001.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-27706",
+      "modulo": "legislacion",
+      "titulo": "Ley 27.706: historia clínica electrónica",
+      "categoria": "Nacional",
+      "sinonimos": [
+        "27.706",
+        "historia clínica electrónica",
+        "HCE",
+        "registro digital"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Promueve un programa federal de historia clínica electrónica, en conjunto con las provincias y la Ciudad.",
+            "Su implementación debe respetar las leyes 26.529 (derechos del paciente) y 25.326 (datos personales)."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Lo que registrás en un sistema electrónico vale como historia clínica: las mismas reglas de completitud y confidencialidad.",
+            "Usá solo tu usuario y no compartas contraseñas."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 27.706 (argentina.gob.ar)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27706-380710/texto"
+        }
+      ],
+      "fuente": "Ley nacional 27.706.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-caba-153",
+      "modulo": "legislacion",
+      "titulo": "Ley 153: Ley Básica de Salud de la Ciudad",
+      "categoria": "Ciudad de Buenos Aires",
+      "sinonimos": [
+        "153",
+        "Ley Básica de Salud",
+        "derechos de las personas",
+        "consentimiento informado CABA"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Garantiza el derecho a la salud integral en la Ciudad y alcanza a todas las personas, residan o no en ella.",
+            "Enumera los derechos de las personas en su relación con el sistema de salud (respeto a la dignidad e identidad, información, consentimiento, confidencialidad, entre otros) y también sus obligaciones.",
+            "Obliga a los servicios a informar a las personas sus derechos y obligaciones.",
+            "La reglamenta el Decreto 208/01; el Decreto 2316/03 modificó lo referido al consentimiento informado."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Si trabajás en la Ciudad, estos derechos se suman a los de la ley nacional 26.529.",
+            "Atendé a toda persona que lo necesite, sea o no residente."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 153 (Boletín Oficial de la Ciudad, texto consolidado)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/3800"
+        }
+      ],
+      "fuente": "Ley 153 de la Ciudad de Buenos Aires (sancionada el 25/02/1999, publicada el 28/05/1999; texto consolidado); Decretos 208/01 y 2316/03.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-caba-5669",
+      "modulo": "legislacion",
+      "titulo": "Ley 5669: historia clínica electrónica en la Ciudad",
+      "categoria": "Ciudad de Buenos Aires",
+      "sinonimos": [
+        "5669",
+        "historia clínica electrónica CABA",
+        "HCE"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Crea el sistema integrador de historias clínicas electrónicas de la Ciudad.",
+            "Regula sus principios (entre ellos, la confidencialidad y la durabilidad) y garantiza el acceso de las personas a su información sanitaria."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "El registro electrónico tiene las mismas exigencias que el de papel, con firma electrónica o digital según corresponda."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 5669 (Boletín Oficial de la Ciudad)",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/340001"
+        }
+      ],
+      "fuente": "Ley 5669 de la Ciudad de Buenos Aires (sancionada el 27/10/2016, publicada el 02/12/2016).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-pba-14494",
+      "modulo": "legislacion",
+      "titulo": "Ley 14.494: historia clínica electrónica única",
+      "categoria": "Provincia de Buenos Aires",
+      "sinonimos": [
+        "14.494",
+        "historia clínica electrónica provincia",
+        "HCE",
+        "Decreto 1600/2024"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Establece en la Provincia una historia clínica electrónica única para cada persona, desde el nacimiento hasta el fallecimiento.",
+            "La autoridad de aplicación es el Ministerio de Salud de la Provincia; la reglamenta el Decreto 1600/2024."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Lo que registrás forma parte de una historia única que puede seguir a la persona en otros establecimientos: registrá con claridad."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 14.494 (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/documentos/BKaN7fo0.html"
+        },
+        {
+          "texto": "Decreto 1600/2024 (reglamentación)",
+          "url": "https://normas.gba.gob.ar/documentos/Bg7kbNFp.html"
+        }
+      ],
+      "fuente": "Ley 14.494 de la Provincia de Buenos Aires (sancionada el 13/12/2012, publicada el 19/03/2013); Decreto 1600/2024.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "leg-pba-14464",
+      "modulo": "legislacion",
+      "titulo": "Ley 14.464: cartel sobre la historia clínica",
+      "categoria": "Provincia de Buenos Aires",
+      "sinonimos": [
+        "14.464",
+        "14.786",
+        "cartel",
+        "historia clínica"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte, no asesoramiento legal. Ante una duda concreta, consultá el texto oficial o el servicio legal de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "Obliga a los establecimientos y consultorios de salud de la Provincia a exhibir, en un lugar visible para los pacientes, un cartel que informa sobre la historia clínica.",
+            "La Ley 14.786 la modificó para difundir los derechos del paciente."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Si un paciente pregunta, puede pedir su historia clínica: orientalo según el circuito de tu institución."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Ley 14.464, texto actualizado (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/documentos/xqQj9Ipx.html"
+        }
+      ],
+      "fuente": "Ley 14.464 de la Provincia de Buenos Aires, con las modificaciones de la Ley 14.786.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }
