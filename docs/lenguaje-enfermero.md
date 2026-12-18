@@ -33,6 +33,8 @@ El esquema de intervenciones está en el mismo archivo: `CATEGORIAS_OMAHA` (las 
 
 La escala de resultados está en `ESCALA_CCE`: Conocimiento, Conducta y Estado, cada uno del 1 al 5 con `NivelResultado` del modelo común y sus anclas originales. Fuente: https://www.omahasystem.org/problemratingscaleforoutcomes
 
+Los mismos datos están en `src/assets/lenguaje/omaha.json`, que es lo que lee la app con `LenguajeService.cargarOmaha()`. Un test compara el JSON con `omaha.ts`: si se cambia uno, hay que cambiar el otro.
+
 ## Derechos de autor
 
 Los títulos, definiciones y actividades se escriben con palabras propias. No se copian etiquetas, definiciones ni códigos de NANDA-I, NOC o NIC. Del sistema Omaha se usa la estructura (problemas, escala de 1 a 5 e intervenciones por categoría), siempre redactada por el equipo.
