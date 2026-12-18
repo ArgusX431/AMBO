@@ -2,6 +2,7 @@ import type { Routes } from '@angular/router';
 import { GRUPOS_DIETAS } from './core/modelos/dietas';
 import { GRUPOS_MOVILIZACION } from './core/modelos/movilizacion';
 import { GRUPOS_AISLAMIENTOS } from './core/modelos/aislamientos';
+import { GRUPOS_RESIDUOS } from './core/modelos/residuos';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -83,6 +84,17 @@ export const routes: Routes = [
   },
   { path: 'bioseguridad/cortopunzante', loadComponent: () => import('./bloques/bioseguridad/cortopunzante/cortopunzante.page').then((m) => m.CortopunzantePage) },
   { path: 'bioseguridad/epp', loadComponent: () => import('./bloques/bioseguridad/epp/epp.page').then((m) => m.EppPage) },
+  {
+    path: 'bioseguridad/residuos',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Residuos patogénicos',
+      paquete: 'residuos',
+      volverA: '/bioseguridad',
+      categorias: GRUPOS_RESIDUOS,
+      aviso: 'Qué va en cada recipiente y qué dice la normativa. Seguí las indicaciones de tu institución y de tu jurisdicción.',
+    },
+  },
   {
     path: 'bioseguridad/aislamientos',
     loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),

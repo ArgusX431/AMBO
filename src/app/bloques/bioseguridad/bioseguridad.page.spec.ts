@@ -26,4 +26,8 @@ describe('BioseguridadPage (AMBO-223)', () => {
   it('arranca con el acceso a "Me pinché o me salpiqué" (AMBO-228)', () => {
     expect(abrir().querySelector('#item-cortopunzante')?.textContent).toContain('Me pinché');
   });
+
+  it('tiene el acceso a residuos patogénicos (AMBO-231)', () => {
+    expect(abrir().querySelector('#item-residuos')?.textContent).toContain('Residuos patogénicos');
+  });
 });
