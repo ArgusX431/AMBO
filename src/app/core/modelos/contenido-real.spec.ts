@@ -1438,3 +1438,23 @@ describe('Patologías: códigos CIE-11 (AMBO-182)', () => {
     expect(codigos('pat-convulsion-febril')).toEqual(['8A63.0']);
   });
 });
+
+describe('Aislamientos: contenido (AMBO-226)', () => {
+  const fichas = (aislamientos as unknown as PaqueteContenido).fichas;
+
+  it('los tres grupos tienen fichas', () => {
+    for (const g of GRUPOS_AISLAMIENTOS) expect(fichas.filter((f) => f.categoria === g).length, g).toBeGreaterThan(0);
+  });
+
+  it('trae las precauciones estándar y los aislamientos de contacto, gotas, aéreo y protector', () => {
+    expect(fichas.map((f) => f.id)).toEqual(expect.arrayContaining(['ais-estandar', 'ais-contacto', 'ais-gotas', 'ais-aereo', 'ais-protector']));
+  });
+
+  it('C. difficile aclara que el alcohol en gel no alcanza', () => {
+    expect(JSON.stringify(fichas.find((f) => f.id === 'ais-c-difficile'))).toContain('agua y jabón');
+  });
+
+  it('cita la guía de aislamiento del CDC', () => {
+    for (const f of fichas) expect(f.fuente, f.id).toContain('Guideline for Isolation Precautions');
+  });
+});

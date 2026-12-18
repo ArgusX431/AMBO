@@ -1,5 +1,808 @@
 {
   "modulo": "bioseguridad",
   "version": 1,
-  "fichas": []
+  "fichas": [
+    {
+      "id": "ais-estandar",
+      "modulo": "bioseguridad",
+      "titulo": "Precauciones estándar",
+      "categoria": "Tipos de aislamiento",
+      "sinonimos": [
+        "universales",
+        "bioseguridad",
+        "precauciones básicas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Se aplican con todos los pacientes, tengan o no una infección conocida.",
+            "Son la base: los aislamientos se suman a estas precauciones, no las reemplazan."
+          ]
+        },
+        {
+          "titulo": "Qué usar",
+          "puntos": [
+            "Higiene de manos antes y después de tocar al paciente o su entorno, y después de sacarse los guantes.",
+            "Guantes si vas a tocar sangre, fluidos, mucosas o piel lesionada.",
+            "Camisolín, barbijo y antiparras si puede haber salpicaduras.",
+            "Higiene respiratoria: al toser, cubrirse y descartar el pañuelo; ofrecer barbijo al paciente que tose."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Equipo de protección personal (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Además",
+          "puntos": [
+            "Inyecciones seguras: material de un solo uso, sin reencapuchar agujas.",
+            "Descartar los cortopunzantes en el descartador, al lado de donde se usan.",
+            "Limpiar y desinfectar las superficies y el equipo compartido entre pacientes."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-contacto",
+      "modulo": "bioseguridad",
+      "titulo": "Aislamiento de contacto",
+      "categoria": "Tipos de aislamiento",
+      "sinonimos": [
+        "contacto",
+        "precauciones de contacto"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Gérmenes que se pasan por tocar al paciente o su entorno: bacterias multirresistentes, Clostridioides difficile, algunas diarreas infecciosas, sarna."
+          ]
+        },
+        {
+          "titulo": "Qué usar",
+          "puntos": [
+            "Guantes y camisolín al entrar a la habitación, aunque no pienses tocar al paciente.",
+            "Sacarlos antes de salir y hacer higiene de manos."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Equipo de protección personal (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Habitación y traslados",
+          "puntos": [
+            "Habitación individual o compartida con pacientes con el mismo germen (cohorte).",
+            "Equipo propio de la habitación: estetoscopio, termómetro, manguito.",
+            "Trasladar solo si es necesario, con las lesiones cubiertas y avisando al servicio que recibe."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Lo indica el comité de control de infecciones según el germen y los cultivos de control."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-gotas",
+      "modulo": "bioseguridad",
+      "titulo": "Aislamiento por gotas",
+      "categoria": "Tipos de aislamiento",
+      "sinonimos": [
+        "gotas",
+        "precauciones por gotas",
+        "gotitas"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Gérmenes que viajan en gotas grandes al toser, estornudar o hablar y caen a poca distancia: influenza, virus respiratorios, Bordetella pertussis (tos convulsa), meningococo."
+          ]
+        },
+        {
+          "titulo": "Qué usar",
+          "puntos": [
+            "Barbijo quirúrgico al entrar a la habitación.",
+            "Las precauciones estándar siguen igual (guantes y camisolín si hay contacto con secreciones)."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Equipo de protección personal (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Habitación y traslados",
+          "puntos": [
+            "Habitación individual o cohorte; si se comparte, dejar separación entre camas y una cortina.",
+            "Para trasladarlo, el paciente usa barbijo quirúrgico."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Según el germen y lo que indique el comité de control de infecciones."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-aereo",
+      "modulo": "bioseguridad",
+      "titulo": "Aislamiento aéreo (respiratorio)",
+      "categoria": "Tipos de aislamiento",
+      "sinonimos": [
+        "aéreo",
+        "respiratorio",
+        "precauciones aéreas",
+        "N95"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Gérmenes que quedan suspendidos en el aire y viajan lejos: tuberculosis, sarampión, varicela."
+          ]
+        },
+        {
+          "titulo": "Qué usar",
+          "puntos": [
+            "Respirador N95 (o equivalente) bien ajustado, colocado antes de entrar y retirado afuera.",
+            "Hacer la prueba de ajuste cada vez que te lo ponés."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Equipo de protección personal (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        },
+        {
+          "titulo": "Habitación y traslados",
+          "puntos": [
+            "Habitación individual con presión negativa si la hay; si no, habitación individual con la puerta siempre cerrada.",
+            "Para trasladarlo, el paciente usa barbijo quirúrgico (no N95)."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Lo decide el equipo tratante con el comité de control de infecciones (por ejemplo, en TBC según la evolución y los controles)."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-protector",
+      "modulo": "bioseguridad",
+      "titulo": "Aislamiento protector (inverso)",
+      "categoria": "Tipos de aislamiento",
+      "sinonimos": [
+        "protector",
+        "inverso",
+        "neutropénico",
+        "paciente inmunodeprimido"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Para qué",
+          "puntos": [
+            "Proteger al paciente con las defensas muy bajas (por ejemplo, neutropenia grave o trasplante) de los gérmenes de afuera."
+          ]
+        },
+        {
+          "titulo": "Qué usar",
+          "puntos": [
+            "Higiene de manos estricta antes de entrar.",
+            "Barbijo y el resto del equipo según el protocolo del servicio.",
+            "No entrar si estás con síntomas de infección."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Habitación",
+          "puntos": [
+            "Habitación individual, puerta cerrada y la menor cantidad de personas posible.",
+            "Sin plantas ni flores; limpieza diaria de superficies."
+          ],
+          "irA": [
+            {
+              "texto": "Neutropenia febril",
+              "ruta": "/ficha/patologias/pat-neutropenia-febril"
+            }
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Cuando se recuperan las defensas, según el equipo tratante."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-multirresistentes",
+      "modulo": "bioseguridad",
+      "titulo": "Bacterias multirresistentes (KPC, SAMR y otras)",
+      "categoria": "Gérmenes frecuentes",
+      "sinonimos": [
+        "KPC",
+        "SAMR",
+        "MRSA",
+        "multirresistente",
+        "EPC",
+        "ERV"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué aislamiento",
+          "puntos": [
+            "Contacto, además de las precauciones estándar."
+          ],
+          "irA": [
+            {
+              "texto": "Aislamiento de contacto",
+              "ruta": "/ficha/aislamientos/ais-contacto"
+            }
+          ]
+        },
+        {
+          "titulo": "Puntos clave",
+          "puntos": [
+            "La transmisión es sobre todo por las manos del personal y el equipo compartido.",
+            "Equipo de uso exclusivo para ese paciente y limpieza frecuente de lo que se toca.",
+            "Si el paciente se traslada o cambia de servicio, avisar que está colonizado o infectado."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Lo define el comité de control de infecciones con los cultivos de control."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-c-difficile",
+      "modulo": "bioseguridad",
+      "titulo": "Clostridioides difficile",
+      "categoria": "Gérmenes frecuentes",
+      "sinonimos": [
+        "clostridium",
+        "C. difficile",
+        "diarrea por clostridium"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué aislamiento",
+          "puntos": [
+            "Contacto, además de las precauciones estándar."
+          ],
+          "irA": [
+            {
+              "texto": "Aislamiento de contacto",
+              "ruta": "/ficha/aislamientos/ais-contacto"
+            }
+          ]
+        },
+        {
+          "titulo": "Puntos clave",
+          "puntos": [
+            "Lavarse las manos con agua y jabón: el alcohol en gel no elimina sus esporas.",
+            "Limpiar la habitación con el desinfectante que indique la institución para esporas.",
+            "Baño o chata de uso exclusivo."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Según el comité de control de infecciones; en general se mantiene un tiempo después de que paró la diarrea."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-tbc",
+      "modulo": "bioseguridad",
+      "titulo": "Tuberculosis",
+      "categoria": "Gérmenes frecuentes",
+      "sinonimos": [
+        "TBC",
+        "TB",
+        "bacilo de Koch"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué aislamiento",
+          "puntos": [
+            "Aéreo, con respirador N95, ante sospecha o confirmación de TBC pulmonar o laríngea."
+          ],
+          "irA": [
+            {
+              "texto": "Aislamiento aéreo",
+              "ruta": "/ficha/aislamientos/ais-aereo"
+            },
+            {
+              "texto": "Tuberculosis (ficha de patología)",
+              "ruta": "/ficha/patologias/pat-tbc"
+            }
+          ]
+        },
+        {
+          "titulo": "Puntos clave",
+          "puntos": [
+            "Habitación individual con la puerta cerrada.",
+            "Enseñar al paciente a cubrirse al toser y a usar barbijo quirúrgico fuera de la habitación."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Lo decide el equipo tratante según la evolución y los controles de esputo."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-virus-respiratorios",
+      "modulo": "bioseguridad",
+      "titulo": "Virus respiratorios (influenza, VSR, SARS-CoV-2)",
+      "categoria": "Gérmenes frecuentes",
+      "sinonimos": [
+        "gripe",
+        "influenza",
+        "VSR",
+        "bronquiolitis",
+        "COVID-19",
+        "coronavirus"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué aislamiento",
+          "puntos": [
+            "Influenza: gotas.",
+            "VSR: contacto (y gotas según el protocolo del servicio).",
+            "SARS-CoV-2: según el protocolo vigente de la institución."
+          ],
+          "irA": [
+            {
+              "texto": "Aislamiento por gotas",
+              "ruta": "/ficha/aislamientos/ais-gotas"
+            },
+            {
+              "texto": "Influenza (ficha de patología)",
+              "ruta": "/ficha/patologias/pat-influenza"
+            },
+            {
+              "texto": "COVID-19 (ficha de patología)",
+              "ruta": "/ficha/patologias/pat-covid"
+            },
+            {
+              "texto": "Bronquiolitis (ficha de patología)",
+              "ruta": "/ficha/patologias/pat-bronquiolitis"
+            }
+          ]
+        },
+        {
+          "titulo": "Puntos clave",
+          "puntos": [
+            "Higiene de manos e higiene respiratoria, también para visitas y acompañantes.",
+            "En pediatría, agrupar a los chicos con el mismo virus (cohorte) si no hay habitaciones individuales."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Según el germen y lo que indique el comité de control de infecciones."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-sarampion-varicela",
+      "modulo": "bioseguridad",
+      "titulo": "Sarampión y varicela",
+      "categoria": "Gérmenes frecuentes",
+      "sinonimos": [
+        "sarampión",
+        "varicela",
+        "herpes zóster diseminado"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué aislamiento",
+          "puntos": [
+            "Aéreo. En varicela se suma contacto mientras haya lesiones sin costra."
+          ],
+          "irA": [
+            {
+              "texto": "Aislamiento aéreo",
+              "ruta": "/ficha/aislamientos/ais-aereo"
+            }
+          ]
+        },
+        {
+          "titulo": "Puntos clave",
+          "puntos": [
+            "Lo ideal es que atienda personal con inmunidad comprobada (vacunado o que tuvo la enfermedad).",
+            "Avisar al comité de control de infecciones: puede hacer falta estudiar a los contactos."
+          ]
+        },
+        {
+          "titulo": "Cuándo se levanta",
+          "puntos": [
+            "Lo define el comité de control de infecciones (en varicela, cuando todas las lesiones están en costra)."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-cartel-puerta",
+      "modulo": "bioseguridad",
+      "titulo": "Qué poner en la puerta",
+      "categoria": "Cartelería y señalización",
+      "sinonimos": [
+        "cartel",
+        "señalización",
+        "cartelería"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "El cartel",
+          "puntos": [
+            "En la puerta o al lado, visible antes de entrar.",
+            "Tipo de aislamiento con su color o pictograma, según la institución.",
+            "Qué ponerse antes de entrar y dónde está el equipo."
+          ]
+        },
+        {
+          "titulo": "Además",
+          "puntos": [
+            "Carro o estante con el equipo de protección fuera de la habitación.",
+            "Recipiente para descartar el equipo adentro, cerca de la puerta.",
+            "Registrar el aislamiento en la historia clínica y en el pase de guardia."
+          ],
+          "irA": [
+            {
+              "texto": "Equipo de protección personal (paso a paso)",
+              "ruta": "/checklist/proc-epp"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-visitas",
+      "modulo": "bioseguridad",
+      "titulo": "Información a visitas y acompañantes",
+      "categoria": "Cartelería y señalización",
+      "sinonimos": [
+        "visitas",
+        "familia",
+        "acompañantes"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué explicar",
+          "puntos": [
+            "Por qué el paciente está aislado, con palabras simples y sin alarmar.",
+            "Cómo hacer higiene de manos al entrar y al salir.",
+            "Qué equipo tienen que usar y cómo sacárselo."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            }
+          ]
+        },
+        {
+          "titulo": "Pedirles",
+          "puntos": [
+            "Que no vengan si tienen fiebre, tos o diarrea.",
+            "Que no se sienten en otras camas ni compartan objetos con otros pacientes.",
+            "En aislamiento protector, limitar la cantidad de visitas."
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "ais-traslados",
+      "modulo": "bioseguridad",
+      "titulo": "Traslado de pacientes aislados",
+      "categoria": "Cartelería y señalización",
+      "sinonimos": [
+        "traslado",
+        "estudios",
+        "derivación"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo. Seguí las normas del comité de control de infecciones de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes",
+          "puntos": [
+            "Trasladar solo si es necesario.",
+            "Avisar al servicio que lo recibe el tipo de aislamiento."
+          ]
+        },
+        {
+          "titulo": "Durante",
+          "puntos": [
+            "Aéreo o gotas: el paciente con barbijo quirúrgico.",
+            "Contacto: lesiones cubiertas y ropa limpia; el personal con el equipo que corresponda.",
+            "Evitar ascensores llenos y salas de espera."
+          ]
+        },
+        {
+          "titulo": "Después",
+          "puntos": [
+            "Limpiar y desinfectar la camilla o la silla de ruedas.",
+            "Higiene de manos."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos (paso a paso)",
+              "ruta": "/checklist/proc-lavado-manos"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "CDC: Guideline for Isolation Precautions (2007)",
+          "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/index.html"
+        }
+      ],
+      "fuente": "CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007, con actualizaciones); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    }
+  ]
 }
