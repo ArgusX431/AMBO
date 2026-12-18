@@ -24,6 +24,8 @@ import cortopunzante from '../../../assets/contenido/cortopunzante.json';
 import residuos from '../../../assets/contenido/residuos.json';
 import vacunas from '../../../assets/contenido/vacunas.json';
 import legislacion from '../../../assets/contenido/legislacion.json';
+import practicas from '../../../assets/contenido/practicas.json';
+import { SECCIONES_PRACTICA, SERVICIOS_PRACTICA } from './practicas';
 import { JURISDICCIONES, SECCIONES_LEY, SITIOS_OFICIALES } from './legislacion';
 import { GRUPOS_VACUNAS } from './vacunas';
 import { GRUPOS_RESIDUOS } from './residuos';
@@ -75,6 +77,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   residuos: residuos as unknown as PaqueteContenido,
   vacunas: vacunas as unknown as PaqueteContenido,
   legislacion: legislacion as unknown as PaqueteContenido,
+  practicas: practicas as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -613,7 +616,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, legislacion, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, neonatologia, quirofano, aislamientos, cortopunzante, residuos, vacunas, legislacion, practicas, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));
@@ -1601,6 +1604,26 @@ describe('Legislación: enlaces y fechas revisados (AMBO-244)', () => {
       expect(f.fecha, f.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
       expect(Number.isNaN(Date.parse(f.fecha)), f.id).toBe(false);
       expect(f.enlaces?.length ?? 0, f.id).toBeGreaterThan(0);
+    }
+  });
+});
+
+describe('Guía de prácticas: módulo (AMBO-297)', () => {
+  const fichas = (practicas as unknown as PaqueteContenido).fichas;
+
+  it('cada ficha es de un servicio del filtro y tiene qué repasar, qué llevar y procedimientos frecuentes', () => {
+    expect(fichas.length).toBeGreaterThan(0);
+    for (const f of fichas) {
+      expect(SERVICIOS_PRACTICA, f.id).toContain(f.categoria);
+      const secciones = f.cuerpo.map((c) => c.titulo);
+      for (const s of SECCIONES_PRACTICA) expect(secciones, f.id).toContain(s);
+    }
+  });
+
+  it('los procedimientos frecuentes enlazan a los módulos de la app', () => {
+    for (const f of fichas) {
+      const procedimientos = f.cuerpo.find((c) => c.titulo === 'Procedimientos frecuentes');
+      expect(procedimientos?.irA?.length ?? 0, f.id).toBeGreaterThan(0);
     }
   });
 });

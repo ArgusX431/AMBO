@@ -1,0 +1,87 @@
+{
+  "modulo": "estudio",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "prac-antes-de-empezar",
+      "modulo": "estudio",
+      "titulo": "Antes de empezar las prácticas",
+      "categoria": "Antes de empezar",
+      "sinonimos": [
+        "prácticas",
+        "rotación",
+        "primer día",
+        "pasantía"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Recomendaciones generales. Seguí siempre el reglamento de prácticas de tu institución y las indicaciones de tu docente o tutor."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Qué repasar",
+          "puntos": [
+            "Higiene de manos: los cinco momentos y la técnica.",
+            "Precauciones estándar y equipo de protección personal.",
+            "Qué hacer si te pinchás o te salpicás.",
+            "Control de signos vitales y cómo registrarlos.",
+            "Derechos del paciente: información, intimidad y confidencialidad."
+          ],
+          "irA": [
+            {
+              "texto": "Higiene de manos",
+              "ruta": "/checklist/proc-lavado-manos"
+            },
+            {
+              "texto": "Me pinché o me salpiqué",
+              "ruta": "/bioseguridad/cortopunzante"
+            },
+            {
+              "texto": "Ley 26.529: derechos del paciente",
+              "ruta": "/ficha/legislacion/leg-26529"
+            }
+          ]
+        },
+        {
+          "titulo": "Qué llevar",
+          "puntos": [
+            "Uniforme limpio y credencial a la vista.",
+            "Reloj con segundero (sin pulseras ni anillos en las manos).",
+            "Lapicera, anotador y una linterna chica.",
+            "Estetoscopio, si tu institución lo pide.",
+            "Pelo recogido y uñas cortas, sin esmalte."
+          ]
+        },
+        {
+          "titulo": "Procedimientos frecuentes",
+          "puntos": [
+            "Higiene de manos y colocación y retiro del equipo de protección.",
+            "Control de signos vitales y valoración por sistemas.",
+            "Registro en la hoja de enfermería."
+          ],
+          "irA": [
+            {
+              "texto": "Equipo de protección personal",
+              "ruta": "/checklist/proc-epp"
+            },
+            {
+              "texto": "Valoración por sistemas",
+              "ruta": "/checklist/valoracion-por-sistemas"
+            },
+            {
+              "texto": "Frecuencias normales",
+              "ruta": "/valoracion/frecuencias"
+            }
+          ]
+        }
+      ],
+      "fuente": "Recomendaciones generales del Equipo Ambo; reglamento de prácticas de cada institución formadora.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { GRUPOS_MOVILIZACION } from './core/modelos/movilizacion';
 import { GRUPOS_AISLAMIENTOS } from './core/modelos/aislamientos';
 import { GRUPOS_RESIDUOS } from './core/modelos/residuos';
 import { GRUPOS_VACUNAS } from './core/modelos/vacunas';
+import { SERVICIOS_PRACTICA } from './core/modelos/practicas';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'calculos', pathMatch: 'full' },
@@ -127,6 +128,17 @@ export const routes: Routes = [
   { path: 'mi-guardia', loadComponent: () => import('./bloques/mi-guardia/mi-guardia.page').then((m) => m.MiGuardiaPage) },
   { path: 'pae/lenguaje', loadComponent: () => import('./bloques/pae/lenguaje/buscador-lenguaje.page').then((m) => m.BuscadorLenguajePage) },
   { path: 'pae', loadComponent: () => import('./bloques/pae/pae.page').then((m) => m.PaePage) },
+  {
+    path: 'estudio/practicas',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Guía de prácticas',
+      paquete: 'practicas',
+      volverA: '/estudio',
+      categorias: SERVICIOS_PRACTICA,
+      aviso: 'Qué repasar, qué llevar y procedimientos frecuentes de cada servicio. Seguí siempre el reglamento de tu institución.',
+    },
+  },
   { path: 'estudio/ecg/casos', loadComponent: () => import('./bloques/estudio/ecg/casos/casos-ecg.page').then((m) => m.CasosEcgPage) },
   { path: 'estudio/ecg/guia', loadComponent: () => import('./bloques/estudio/ecg/guia/guia-ecg.page').then((m) => m.GuiaEcgPage) },
   { path: 'estudio/ecg', loadComponent: () => import('./bloques/estudio/ecg/ecg.page').then((m) => m.EcgPage) },
