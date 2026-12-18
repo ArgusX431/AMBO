@@ -23,6 +23,7 @@ describe('VistaFichaPage', () => {
         avisos: [{ nivel: 'critico', texto: 'Nunca en bolo.' }],
         datos: [{ etiqueta: 'Presentación', valor: 'Ampollas de 5 mL' }],
         enlaces: [{ texto: 'Buscar en el Vademécum Nacional', url: 'http://anmatvademecum.servicios.pami.org.ar/index.html' }],
+        cie11: [{ codigo: 'BA00', titulo: 'Hipertensión esencial', id: '761947693' }],
         cuerpo: [{ titulo: 'Cuidados de enfermería', puntos: ['Verificar la dilución.'], irA: [{ texto: 'Canalización venosa periférica (paso a paso)', ruta: '/checklist/proc-canalizacion' }] }],
         fuente: 'Guía de prueba',
         autor: 'Agustina',
@@ -191,5 +192,19 @@ describe('VistaFichaPage', () => {
 
   it('sin enlaces internos no muestra el bloque', () => {
     expect(abrir('sf').querySelector('.ir-a')).toBeNull();
+  });
+
+  it('muestra el código CIE-11 con enlace al navegador oficial de la OMS (AMBO-182)', () => {
+    const el = abrir('clk');
+    const enlace = el.querySelector('.cie11 a.enlace-cie11') as HTMLAnchorElement;
+    expect(enlace.textContent).toContain('BA00');
+    expect(enlace.textContent).toContain('Hipertensión esencial');
+    expect(enlace.getAttribute('href')).toBe('https://icd.who.int/browse/latest-release/mms/es#761947693');
+    expect(enlace.getAttribute('target')).toBe('_blank');
+    expect(el.querySelector('.cie11')?.textContent).toContain('CC BY-ND 3.0 IGO');
+  });
+
+  it('sin código CIE-11 no muestra la sección', () => {
+    expect(abrir('sf').querySelector('.cie11')).toBeNull();
   });
 });

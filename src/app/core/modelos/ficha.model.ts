@@ -31,6 +31,21 @@ export interface EnlaceFicha {
   url: string;
 }
 
+/**
+ * Código de la CIE-11 de la OMS (AMBO-182). `codigo` es el de la CIE-11 tal cual (o el rango del
+ * bloque); `id` es el número de la entidad, con el que se arma el enlace al navegador oficial.
+ */
+export interface CodigoCie11 {
+  codigo: string;
+  titulo: string;
+  id: string;
+}
+
+/** Enlace al navegador oficial de la CIE-11 en español para una entidad. */
+export function urlCie11(id: string): string {
+  return `https://icd.who.int/browse/latest-release/mms/es#${id}`;
+}
+
 /** Advertencia que se muestra destacada arriba de la ficha. */
 export interface AvisoFicha {
   nivel: 'critico' | 'precaucion' | 'info';
@@ -55,6 +70,8 @@ export interface Ficha {
   usarEnCalculos?: boolean;
   /** Enlaces a consultas oficiales (AMBO-113). Opcional. */
   enlaces?: EnlaceFicha[];
+  /** Códigos CIE-11 de la OMS (AMBO-182). Opcional. */
+  cie11?: CodigoCie11[];
   fuente: string;
   autor: string;
   /** null mientras la ficha no fue validada por la otra persona. */

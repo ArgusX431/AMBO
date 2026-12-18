@@ -19,7 +19,7 @@ import {
 import { addIcons } from 'ionicons';
 import { arrowForwardCircleOutline, flagOutline, star, starOutline } from 'ionicons/icons';
 import { environment } from '../../../environments/environment';
-import { Ficha } from '../../core/modelos/ficha.model';
+import { Ficha, urlCie11 } from '../../core/modelos/ficha.model';
 import { ContenidoService } from '../../core/servicios/contenido.service';
 import { FavoritosService } from '../../core/servicios/favoritos.service';
 import { armarEnlaceReporte } from '../../core/utilidades/enlace-reporte';
@@ -53,6 +53,7 @@ import { AVISO_ALTO_RIESGO } from '../../core/modelos/alto-riesgo';
 })
 export class VistaFichaPage implements OnInit {
   protected readonly avisoAltoRiesgo = AVISO_ALTO_RIESGO;
+  protected readonly urlCie11 = urlCie11;
 
   /** Volúmenes de frasco para pasar la solución a la calculadora o al balance (AMBO-64). */
   protected readonly volumenes = ['100', '250', '500', '1000'];
