@@ -16,6 +16,7 @@ import patologias from '../../../assets/contenido/patologias.json';
 import cuidadosSistema from '../../../assets/contenido/cuidados-sistema.json';
 import dietas from '../../../assets/contenido/dietas.json';
 import movilizacion from '../../../assets/contenido/movilizacion.json';
+import postMortem from '../../../assets/contenido/post-mortem.json';
 import { GRUPOS_MOVILIZACION } from './movilizacion';
 import { GRUPOS_DIETAS } from './dietas';
 import { SISTEMAS_CUIDADOS } from './cuidados-sistema';
@@ -55,6 +56,7 @@ const PAQUETES: Record<string, PaqueteContenido> = {
   'cuidados-sistema': cuidadosSistema as unknown as PaqueteContenido,
   dietas: dietas as unknown as PaqueteContenido,
   movilizacion: movilizacion as unknown as PaqueteContenido,
+  'post-mortem': postMortem as unknown as PaqueteContenido,
 };
 
 const MODULOS_VALIDOS = MODULOS.map((m) => m.id as string);
@@ -588,7 +590,7 @@ describe('Vademécum completo (AMBO-119)', () => {
 });
 
 describe('Autor de los borradores (AMBO-334)', () => {
-  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
+  const TODOS: unknown[] = [medicacion, emergencias, valoracion, laboratorio, neurologica, vias, ostomias, heridas, patologias, cuidadosSistema, dietas, movilizacion, postMortem, estadiosLpp, apositos, escalas, checklists, tablas, bandejas];
 
   function autores(valor: unknown, encontrados: string[] = []): string[] {
     if (Array.isArray(valor)) valor.forEach((v) => autores(v, encontrados));

@@ -50,6 +50,16 @@ export const routes: Routes = [
       aviso: 'Posiciones, cambios de posición y traslados, y cómo cuidarte la espalda al hacerlos. Respetá las indicaciones de movilidad de cada paciente.',
     },
   },
+  {
+    path: 'cuidados/post-mortem',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Cuidados post mortem',
+      paquete: 'post-mortem',
+      volverA: '/cuidados',
+      aviso: 'Seguí el protocolo de tu institución y respetá las creencias, la cultura y los deseos de la persona y de su familia.',
+    },
+  },
   { path: 'cuidados/heridas', loadComponent: () => import('./bloques/cuidados/heridas/heridas.page').then((m) => m.HeridasPage) },
   { path: 'cuidados/apositos', loadComponent: () => import('./bloques/cuidados/apositos/apositos.page').then((m) => m.ApositosPage) },
   { path: 'cuidados/ostomias', loadComponent: () => import('./bloques/cuidados/ostomias/ostomias.page').then((m) => m.OstomiasPage) },

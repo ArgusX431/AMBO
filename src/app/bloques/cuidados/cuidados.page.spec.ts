@@ -64,4 +64,10 @@ describe('CuidadosPage', () => {
     fixture.detectChanges();
     expect((fixture.nativeElement.querySelector('#item-posiciones') as HTMLElement).textContent).toContain('Posiciones');
   });
+
+  it('tiene el acceso a cuidados post mortem (AMBO-213)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-post-mortem') as HTMLElement).textContent).toContain('post mortem');
+  });
 });
