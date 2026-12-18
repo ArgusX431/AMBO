@@ -1594,3 +1594,13 @@ describe('Legislación: código de ética del CIE (AMBO-243)', () => {
     expect(ficha?.enlaces?.[0].url.startsWith('https://www.icn.ch/')).toBe(true);
   });
 });
+
+describe('Legislación: enlaces y fechas revisados (AMBO-244)', () => {
+  it('cada ley tiene fecha de revisión válida y al menos un enlace oficial', () => {
+    for (const f of (legislacion as unknown as PaqueteContenido).fichas) {
+      expect(f.fecha, f.id).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(Number.isNaN(Date.parse(f.fecha)), f.id).toBe(false);
+      expect(f.enlaces?.length ?? 0, f.id).toBeGreaterThan(0);
+    }
+  });
+});

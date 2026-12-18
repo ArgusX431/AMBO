@@ -103,11 +103,11 @@
           "url": "https://www.argentina.gob.ar/normativa/nacional/ley-27712-383039"
         }
       ],
-      "fuente": "Ley nacional 27.712 de Promoción de la Formación y del Desarrollo de la Enfermería.",
+      "fuente": "Ley nacional 27.712 de Promoción de la Formación y del Desarrollo de la Enfermería (publicada en el Boletín Oficial el 03/05/2023).",
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-18",
-      "version": 1
+      "version": 2
     },
     {
       "id": "leg-caba-298",
@@ -1055,11 +1055,11 @@
           "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/3633"
         }
       ],
-      "fuente": "Ley 154 de la Ciudad de Buenos Aires (1999); Decretos 1886/01 y 706/05.",
+      "fuente": "Ley 154 de la Ciudad de Buenos Aires (sancionada el 18/02/1999, publicada el 17/05/1999; texto consolidado por Ley 6764); Decretos 1886/01 y 706/05.",
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-18",
-      "version": 1
+      "version": 2
     },
     {
       "id": "leg-pba-11347",
@@ -1101,15 +1101,19 @@
       ],
       "enlaces": [
         {
-          "texto": "Decreto 450/94 (Normas de la Provincia)",
-          "url": "https://normas.gba.gob.ar/ar-b/decreto/1994/450/85546"
+          "texto": "Ley 11.347, texto actualizado (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/documentos/Bl7l8HQx.html"
+        },
+        {
+          "texto": "Decreto 450/94, texto actualizado (Normas de la Provincia)",
+          "url": "https://normas.gba.gob.ar/documentos/B3YwMKSj.html"
         }
       ],
-      "fuente": "Ley 11.347 de la Provincia de Buenos Aires; Decreto 450/94 y 403/97.",
+      "fuente": "Ley 11.347 de la Provincia de Buenos Aires (promulgada el 11/11/1992, publicada el 18/11/1992), con las modificaciones de las Leyes 12.019, 14.333 y 15.078; Decreto 450/94, modificado por los Decretos 403/97 y 1027/03.",
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-18",
-      "version": 1
+      "version": 2
     },
     {
       "id": "leg-cie-etica",
