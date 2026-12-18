@@ -789,6 +789,709 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "caso-ped-bronquiolitis",
+      "modulo": "estudio",
+      "titulo": "Le cuesta respirar y no quiere comer",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "bronquiolitis",
+        "lactante",
+        "dificultad respiratoria"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Un lactante internado con bronquiolitis respira rápido, se le marcan las costillas y toma poco el pecho.",
+            "La familia está muy preocupada."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Frecuencia respiratoria según la edad, tiraje y saturación.",
+            "Cómo se alimenta y cuántos pañales moja.",
+            "Temperatura.",
+            "Estado general y si está irritable o muy dormido."
+          ],
+          "irA": [
+            {
+              "texto": "Bronquiolitis",
+              "ruta": "/ficha/patologias/pat-bronquiolitis"
+            },
+            {
+              "texto": "Frecuencias normales por edad",
+              "ruta": "/valoracion/frecuencias"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Patrón respiratorio ineficaz relacionado con la inflamación de la vía aérea, manifestado por respiración rápida y tiraje.",
+            "Riesgo de deshidratación relacionado con la poca ingesta.",
+            "Ansiedad de la familia relacionada con la internación."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Mantener la vía aérea libre de secreciones y la cabecera elevada.",
+            "Controlar la respiración y la saturación con la frecuencia que indique el protocolo.",
+            "Registrar ingresos y pañales.",
+            "Explicar a la familia qué se hace y qué signos avisar."
+          ],
+          "irA": [
+            {
+              "texto": "Aspiración de secreciones",
+              "ruta": "/checklist/proc-aspiracion"
+            },
+            {
+              "texto": "Oxigenoterapia",
+              "ruta": "/checklist/proc-oxigenoterapia"
+            },
+            {
+              "texto": "Deshidratación",
+              "ruta": "/ficha/patologias/pat-deshidratacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Qué signos te harían pensar que el lactante se está cansando?",
+            "¿Cómo incluirías a la familia en los cuidados?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-ped-convulsion",
+      "modulo": "estudio",
+      "titulo": "Convulsión con fiebre",
+      "categoria": "Pediatría",
+      "sinonimos": [
+        "convulsión febril",
+        "fiebre",
+        "niño"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "En la sala de pediatría, un niño pequeño con fiebre empieza a convulsionar frente a su familia."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Cuánto dura la convulsión y cómo es.",
+            "Vía aérea y respiración durante y después.",
+            "Temperatura.",
+            "Estado de conciencia al terminar."
+          ],
+          "irA": [
+            {
+              "texto": "Convulsión febril",
+              "ruta": "/ficha/patologias/pat-convulsion-febril"
+            },
+            {
+              "texto": "Estado de conciencia",
+              "ruta": "/ficha/cuidados-sistema/cs-conciencia"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de lesión relacionado con los movimientos de la convulsión.",
+            "Riesgo de que se obstruya la vía aérea.",
+            "Temor de la familia relacionado con la situación."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Pedir ayuda y avisar al médico.",
+            "Proteger al niño de golpes, ponerlo de costado y no meter nada en la boca.",
+            "Registrar la hora de inicio y de fin.",
+            "Controlar la temperatura y acompañar a la familia."
+          ],
+          "irA": [
+            {
+              "texto": "Posición lateral",
+              "ruta": "/ficha/movilizacion/mov-lateral"
+            },
+            {
+              "texto": "Aspiración de secreciones",
+              "ruta": "/checklist/proc-aspiracion"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué es importante anotar cuánto duró?",
+            "¿Qué le dirías a la familia mientras pasa?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-neo-ictericia",
+      "modulo": "estudio",
+      "titulo": "Amarillo en el segundo día",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "ictericia",
+        "recién nacido",
+        "lactancia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Un recién nacido en el segundo día de vida se ve amarillo en la cara y el pecho. Está algo dormido y toma poco."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Hasta dónde llega el color amarillo y desde cuándo.",
+            "Cómo se alimenta, cuántas veces y cuántos pañales.",
+            "Si está muy dormido o le cuesta despertarse.",
+            "Temperatura."
+          ],
+          "irA": [
+            {
+              "texto": "Ictericia neonatal",
+              "ruta": "/ficha/patologias/pat-ictericia-neonatal"
+            },
+            {
+              "texto": "Signos de alarma",
+              "ruta": "/ficha/neonatologia/neo-alarma"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de que aumente la ictericia relacionado con la poca ingesta.",
+            "Lactancia ineficaz relacionada con la somnolencia, manifestada por tomas cortas."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Avisar para que se valore y se indiquen estudios.",
+            "Acompañar la lactancia frecuente y observar la prendida.",
+            "Registrar tomas y pañales.",
+            "Si se indica luminoterapia, cuidar ojos, temperatura e hidratación según el protocolo."
+          ],
+          "irA": [
+            {
+              "texto": "Piel y lactancia",
+              "ruta": "/ficha/neonatologia/neo-piel-lactancia"
+            },
+            {
+              "texto": "Termorregulación",
+              "ruta": "/ficha/neonatologia/neo-termorregulacion"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué se mira hasta dónde llega el amarillo?",
+            "¿Qué le explicarías a la madre sobre la lactancia?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-neo-frio",
+      "modulo": "estudio",
+      "titulo": "Recién nacido frío después del baño",
+      "categoria": "Neonatología",
+      "sinonimos": [
+        "hipotermia",
+        "termorregulación",
+        "recién nacido"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Después de un baño, un recién nacido está con las manos y los pies fríos y algo pálido."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Temperatura.",
+            "Color de la piel y respiración.",
+            "Glucemia, si lo indica el protocolo.",
+            "Cómo se alimenta."
+          ],
+          "irA": [
+            {
+              "texto": "Termorregulación",
+              "ruta": "/ficha/neonatologia/neo-termorregulacion"
+            },
+            {
+              "texto": "Hipoglucemia neonatal",
+              "ruta": "/ficha/patologias/pat-hipoglucemia-neonatal"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Temperatura baja relacionada con la pérdida de calor durante el baño, manifestada por piel fría.",
+            "Riesgo de glucemia baja relacionado con el frío."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Secar bien, abrigar y favorecer el contacto piel a piel.",
+            "Controlar la temperatura hasta que se normalice.",
+            "Avisar si no mejora o si aparecen otros signos de alarma.",
+            "Revisar con el equipo cómo y cuándo se baña."
+          ],
+          "irA": [
+            {
+              "texto": "Recepción del recién nacido",
+              "ruta": "/checklist/recepcion-rn"
+            },
+            {
+              "texto": "Signos de alarma",
+              "ruta": "/ficha/neonatologia/neo-alarma"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué los recién nacidos pierden calor tan rápido?",
+            "¿Qué medidas de prevención propondrías?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-mat-hpp",
+      "modulo": "estudio",
+      "titulo": "Sangrado después del parto",
+      "categoria": "Maternidad",
+      "sinonimos": [
+        "hemorragia posparto",
+        "puerperio",
+        "útero"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una hora después de un parto, la puérpera dice que se siente mareada. Al revisar, la toalla está empapada y el útero se siente blando."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Cantidad de sangrado y cómo cambia.",
+            "Tono del útero (si está duro o blando) según el protocolo.",
+            "Signos vitales y color de la piel.",
+            "Estado de conciencia."
+          ],
+          "irA": [
+            {
+              "texto": "Hemorragia posparto",
+              "ruta": "/ficha/patologias/pat-hpp"
+            },
+            {
+              "texto": "Hemodinamia",
+              "ruta": "/ficha/cuidados-sistema/cs-hemodinamia"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de shock relacionado con la pérdida de sangre.",
+            "Sangrado aumentado relacionado con el útero que no se contrae bien, manifestado por toalla empapada."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Pedir ayuda y avisar de inmediato.",
+            "Controlar signos vitales y sangrado de forma seguida.",
+            "Preparar lo que se indique (vía periférica, muestras).",
+            "Quedarse con la persona y explicarle lo que pasa."
+          ],
+          "irA": [
+            {
+              "texto": "Canalización periférica",
+              "ruta": "/checklist/proc-canalizacion"
+            },
+            {
+              "texto": "Control pretransfusional",
+              "ruta": "/checklist/pretransfusional"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué es importante controlar el útero en las primeras horas?",
+            "¿Cómo medirías el sangrado de forma comparable?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-mat-preeclampsia",
+      "modulo": "estudio",
+      "titulo": "Dolor de cabeza en el tercer trimestre",
+      "categoria": "Maternidad",
+      "sinonimos": [
+        "preeclampsia",
+        "embarazo",
+        "hipertensión"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona embarazada en el último trimestre consulta por dolor de cabeza fuerte y ve lucecitas. Tiene las manos y la cara hinchadas."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Presión arterial, con la técnica correcta.",
+            "Síntomas: dolor de cabeza, visión, dolor en la parte alta del abdomen.",
+            "Edemas.",
+            "Movimientos del bebé."
+          ],
+          "irA": [
+            {
+              "texto": "Preeclampsia",
+              "ruta": "/ficha/patologias/pat-preeclampsia"
+            },
+            {
+              "texto": "Síndrome HELLP",
+              "ruta": "/ficha/patologias/pat-hellp"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Riesgo de convulsiones relacionado con la presión elevada en el embarazo.",
+            "Ansiedad relacionada con la salud del bebé."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Avisar enseguida al equipo médico y obstétrico.",
+            "Dejarla en reposo, en un ambiente tranquilo y con poca luz.",
+            "Controlar la presión y los síntomas según el protocolo.",
+            "Explicar los pasos y acompañar."
+          ],
+          "irA": [
+            {
+              "texto": "Ley de parto respetado",
+              "ruta": "/ficha/legislacion/leg-25929"
+            },
+            {
+              "texto": "Frecuencias normales",
+              "ruta": "/valoracion/frecuencias"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Qué síntomas de alarma le enseñarías para que consulte?",
+            "¿Por qué importa la técnica al tomar la presión?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-sm-angustia",
+      "modulo": "estudio",
+      "titulo": "No puede dormir y siente que le falta el aire",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "ansiedad",
+        "crisis de angustia",
+        "insomnio"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "Una persona internada en salud mental llama de noche porque siente el corazón acelerado, le falta el aire y tiene miedo de que le pase algo."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Signos vitales, para descartar una causa física.",
+            "Qué siente, desde cuándo y si le pasó antes.",
+            "Qué la ayudó otras veces.",
+            "Riesgo para sí o para otros, según la valoración del servicio."
+          ],
+          "irA": [
+            {
+              "texto": "Ley de salud mental",
+              "ruta": "/ficha/legislacion/leg-26657"
+            },
+            {
+              "texto": "Valoración por sistemas",
+              "ruta": "/checklist/valoracion-por-sistemas"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Ansiedad relacionada con la situación de internación, manifestada por miedo, falta de aire y palpitaciones.",
+            "Alteración del sueño relacionada con la ansiedad."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Quedarse con la persona, hablar con calma y frases cortas.",
+            "Ayudar a respirar más despacio.",
+            "Comunicarlo al equipo y registrar lo que pasó.",
+            "Al día siguiente, buscar con el equipo estrategias para la noche."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Por qué controlar signos vitales aunque parezca \"solo ansiedad\"?",
+            "¿Qué frases ayudan y cuáles no?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
+    },
+    {
+      "id": "caso-sm-medicacion",
+      "modulo": "estudio",
+      "titulo": "No quiere tomar la medicación",
+      "categoria": "Salud mental",
+      "sinonimos": [
+        "adherencia",
+        "comunicación",
+        "consentimiento"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Caso inventado para estudiar: no corresponde a ninguna persona real."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Situación",
+          "puntos": [
+            "En el primer día de internación, una persona desconfía del equipo y no quiere tomar la medicación indicada. Dice que \"la quieren dopar\"."
+          ]
+        },
+        {
+          "titulo": "Qué valorar",
+          "puntos": [
+            "Qué entiende de su tratamiento y qué le preocupa.",
+            "Si tiene efectos adversos que le molestan.",
+            "Cómo es el vínculo con el equipo.",
+            "Qué dice la indicación médica y el protocolo del servicio."
+          ],
+          "irA": [
+            {
+              "texto": "Ley de salud mental",
+              "ruta": "/ficha/legislacion/leg-26657"
+            },
+            {
+              "texto": "Ley 26.529: derechos del paciente",
+              "ruta": "/ficha/legislacion/leg-26529"
+            }
+          ]
+        },
+        {
+          "titulo": "Problemas de enfermería",
+          "puntos": [
+            "Desconfianza hacia el tratamiento relacionada con la falta de información, manifestada por rechazo de la medicación.",
+            "Riesgo de que el tratamiento no se cumpla."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Intervenciones",
+          "puntos": [
+            "Escuchar sin discutir y sin presionar.",
+            "Explicar para qué es la medicación con palabras simples.",
+            "Registrar el rechazo y comunicarlo al equipo tratante.",
+            "Respetar sus derechos según la ley de salud mental."
+          ],
+          "irA": [
+            {
+              "texto": "Buscador de lenguaje enfermero",
+              "ruta": "/pae/lenguaje"
+            }
+          ]
+        },
+        {
+          "titulo": "Para pensar",
+          "puntos": [
+            "¿Cómo construirías confianza en los próximos días?",
+            "¿Qué dice la ley sobre la información y el consentimiento?"
+          ]
+        }
+      ],
+      "fuente": "Caso inventado por el Equipo Ambo con fines educativos.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }

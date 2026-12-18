@@ -1687,3 +1687,13 @@ describe('Casos ficticios: parte 1 (AMBO-305)', () => {
     expect(texto).not.toMatch(/\b(Sr\.|Sra\.|señor [A-Z]|señora [A-Z])/);
   });
 });
+
+describe('Casos ficticios: parte 2 (AMBO-306)', () => {
+  const fichas = (casos as unknown as PaqueteContenido).fichas;
+
+  it('hay al menos 2 casos de pediatría, neonatología, maternidad y salud mental', () => {
+    for (const s of ['Pediatría', 'Neonatología', 'Maternidad', 'Salud mental']) {
+      expect(fichas.filter((f) => f.categoria === s).length, s).toBeGreaterThanOrEqual(2);
+    }
+  });
+});
