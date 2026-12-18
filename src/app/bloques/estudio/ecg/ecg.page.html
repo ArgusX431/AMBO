@@ -12,6 +12,8 @@
     Material de estudio. Los trazados son dibujos esquemáticos, no registros reales, y la app no interpreta ECG de pacientes.
   </app-aviso>
 
+  <p><a routerLink="/estudio/ecg/guia" id="ir-guia-ecg">¿Cómo se lee una tira de ritmo? Ver la guía paso a paso</a></p>
+
   <div class="filtros" role="group" aria-label="Filtrar por grupo">
     <ion-chip class="grupo-chip" [outline]="grupo() !== null" (click)="elegir(null)">Todos</ion-chip>
     @for (g of grupos; track g) {

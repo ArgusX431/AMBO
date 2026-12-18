@@ -10,6 +10,7 @@ describe('EstudioPage', () => {
     fixture.detectChanges();
     const el: HTMLElement = fixture.nativeElement;
     expect(el.querySelector('#item-ecg')?.textContent).toContain('ECG');
+    expect(el.querySelector('#item-ecg-guia')?.textContent).toContain('paso a paso');
     expect(el.textContent).not.toContain('Próximamente');
   });
 });
