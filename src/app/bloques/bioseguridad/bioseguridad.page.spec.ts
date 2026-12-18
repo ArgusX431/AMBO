@@ -1,17 +1,25 @@
-import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { describe, it, expect, beforeEach } from 'vitest';
+import { TestBed } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 import { BioseguridadPage } from './bioseguridad.page';
 
-describe('BioseguridadPage', () => {
-  let component: BioseguridadPage;
-  let fixture: ComponentFixture<BioseguridadPage>;
+describe('BioseguridadPage (AMBO-223)', () => {
+  beforeEach(() => TestBed.configureTestingModule({ providers: [provideRouter([])] }));
 
-  beforeEach(() => {
-    fixture = TestBed.createComponent(BioseguridadPage);
-    component = fixture.componentInstance;
+  function abrir(): HTMLElement {
+    const fixture = TestBed.createComponent(BioseguridadPage);
     fixture.detectChanges();
+    return fixture.nativeElement as HTMLElement;
+  }
+
+  it('ya no dice "Próximamente"', () => {
+    expect(abrir().textContent).not.toContain('Próximamente');
   });
 
-  it('should create', () => {
-    expect(component).toBeTruthy();
+  it('tiene los accesos a aislamientos, higiene de manos y EPP', () => {
+    const el = abrir();
+    expect(el.querySelector('#item-aislamientos')?.textContent).toContain('Aislamientos');
+    expect(el.querySelector('#item-lavado-manos')?.textContent).toContain('Higiene de manos');
+    expect(el.querySelector('#item-epp')?.textContent).toContain('protección personal');
   });
 });

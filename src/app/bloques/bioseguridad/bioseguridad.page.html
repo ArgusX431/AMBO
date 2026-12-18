@@ -7,6 +7,29 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-list-header><ion-label>Prevención de infecciones</ion-label></ion-list-header>
+    <ion-item button detail routerLink="/bioseguridad/aislamientos" class="herramienta" id="item-aislamientos">
+      <ion-icon name="shield-half-outline" slot="start" aria-hidden="true"></ion-icon>
+      <ion-label>
+        <h2>Aislamientos</h2>
+        <p>Tipos, gérmenes frecuentes y cartelería</p>
+      </ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/checklist/proc-lavado-manos" class="herramienta" id="item-lavado-manos">
+      <ion-icon name="hand-left-outline" slot="start" aria-hidden="true"></ion-icon>
+      <ion-label>
+        <h2>Higiene de manos</h2>
+        <p>Paso a paso</p>
+      </ion-label>
+    </ion-item>
+    <ion-item button detail routerLink="/checklist/proc-epp" class="herramienta" id="item-epp">
+      <ion-icon name="shirt-outline" slot="start" aria-hidden="true"></ion-icon>
+      <ion-label>
+        <h2>Equipo de protección personal</h2>
+        <p>Colocación y retiro, paso a paso</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>
