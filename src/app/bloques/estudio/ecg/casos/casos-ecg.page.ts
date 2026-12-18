@@ -13,7 +13,7 @@ import {
 import { AvisoComponent } from '../../../../shared/aviso/aviso.component';
 import { TrazadoEcgComponent } from '../../../../shared/trazado-ecg/trazado-ecg.component';
 import { CASOS_ECG } from '../../../../core/modelos/ecg-casos';
-import { RITMOS_ECG, RitmoEcg } from '../../../../core/modelos/ecg';
+import { RITMOS_ECG, RitmoEcg, fuenteDe } from '../../../../core/modelos/ecg';
 
 const ritmoPorId = (id: string): RitmoEcg => RITMOS_ECG.find((r) => r.id === id)!;
 
@@ -26,6 +26,7 @@ const ritmoPorId = (id: string): RitmoEcg => RITMOS_ECG.find((r) => r.id === id)
 })
 export class CasosEcgPage {
   protected readonly casos = CASOS_ECG;
+  protected readonly fuenteDe = fuenteDe;
   protected readonly indice = signal(0);
   protected readonly elegida = signal<string | null>(null);
   protected readonly aciertos = signal(0);

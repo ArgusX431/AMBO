@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { GRUPOS_RITMO, RITMOS_ECG, generarTrazado } from './ecg';
+import { GRUPOS_RITMO, RITMOS_ECG, fuenteDe, generarTrazado } from './ecg';
 
 /** Cuenta picos de R (cruces hacia arriba de un umbral). */
 function picos(y: number[], umbral = 0.6): number {
@@ -42,5 +42,21 @@ describe('ECG: biblioteca de ritmos (AMBO-290)', () => {
     expect(Math.max(...plana.map(Math.abs))).toBeLessThan(0.1);
     const fv = ritmo('fibrilacion-ventricular');
     expect(generarTrazado(fv.trazado, fv.id)).toEqual(generarTrazado(fv.trazado, fv.id));
+  });
+
+  it('AMBO-294: suma arritmia sinusal y ritmo de la unión, y cada ritmo tiene fuente', () => {
+    expect(RITMOS_ECG.map((r) => r.id)).toEqual(expect.arrayContaining(['arritmia-sinusal', 'ritmo-union']));
+    for (const r of RITMOS_ECG) expect(fuenteDe(r).url, r.id).toMatch(/^https:\/\/litfl\.com\//);
+  });
+
+  it('la arritmia sinusal varía la distancia entre latidos y el ritmo de la unión es lento', () => {
+    const union = picos(generarTrazado(ritmo('ritmo-union').trazado, 'ritmo-union'));
+    expect(union).toBeGreaterThanOrEqual(4);
+    expect(union).toBeLessThanOrEqual(6);
+    const y = generarTrazado(ritmo('arritmia-sinusal').trazado, 'arritmia-sinusal');
+    const idx: number[] = [];
+    for (let i = 1; i < y.length; i++) if (y[i - 1] < 0.6 && y[i] >= 0.6) idx.push(i);
+    const rr = idx.slice(1).map((v, i) => v - idx[i]);
+    expect(Math.max(...rr) - Math.min(...rr)).toBeGreaterThan(24); // más de 0,12 s (paso 0,005 s)
   });
 });

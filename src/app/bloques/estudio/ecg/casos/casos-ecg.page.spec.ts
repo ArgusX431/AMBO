@@ -26,6 +26,7 @@ describe('CasosEcgPage (AMBO-293)', () => {
     fixture.detectChanges();
     expect(el.querySelector('#explicacion')?.textContent).toContain('¡Bien!');
     expect(el.querySelector('#explicacion')?.textContent).toContain(CASOS_ECG[0].porQue);
+    expect(el.querySelector('.fuente-caso a')?.getAttribute('href')).toMatch(/^https:\/\/litfl\.com\//);
   });
 
   it('si se equivoca, igual explica cuál era', () => {
