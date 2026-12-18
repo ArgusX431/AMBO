@@ -29,6 +29,8 @@ El título se guarda sin prefijo; el prefijo lo pone el enunciado.
 
 `src/app/core/modelos/omaha.ts` trae la traducción propia de los 4 dominios (ambiental, psicosocial, fisiológico y conductas relacionadas con la salud), los 42 problemas y los dos juegos de modificadores: tipo (promoción de la salud, potencial y real, que coinciden con `TipoDiagnostico`) y alcance (individual, familiar y comunitario). Cada problema guarda su nombre original en inglés. Fuente: https://www.omahasystem.org/problemclassificationscheme
 
+El esquema de intervenciones está en el mismo archivo: `CATEGORIAS_OMAHA` (las 4 categorías, en el mismo orden que `CATEGORIAS_INTERVENCION`) y `OBJETIVOS_OMAHA` (los 75 objetivos, o *targets*, más "otro"), con traducción propia y nombre original. Fuente: https://www.omahasystem.org/interventionscheme
+
 ## Derechos de autor
 
 Los títulos, definiciones y actividades se escriben con palabras propias. No se copian etiquetas, definiciones ni códigos de NANDA-I, NOC o NIC. Del sistema Omaha se usa la estructura (problemas, escala de 1 a 5 e intervenciones por categoría), siempre redactada por el equipo.

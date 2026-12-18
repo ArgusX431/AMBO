@@ -3,7 +3,10 @@
  * Traducción propia al español de los 4 dominios, los 42 problemas y los
  * modificadores. Se guarda el nombre original en inglés para poder buscarlo
  * en la fuente: https://www.omahasystem.org/problemclassificationscheme
+ * Intervenciones: https://www.omahasystem.org/interventionscheme
  */
+
+import { CategoriaIntervencion } from './lenguaje-enfermero.model';
 
 export const DOMINIOS_OMAHA = [
   { id: 'ambiental', nombre: 'Ambiental', original: 'Environmental', descripcion: 'Recursos materiales y entorno físico de la persona, el hogar y la comunidad.' },
@@ -87,3 +90,97 @@ export const MODIFICADORES_ALCANCE = [
   { id: 'familiar', nombre: 'Familiar', original: 'Family' },
   { id: 'comunitario', nombre: 'Comunitario', original: 'Community' },
 ] as const;
+
+/** Categorías del esquema de intervenciones, en el orden de CATEGORIAS_INTERVENCION. */
+export const CATEGORIAS_OMAHA: { nombre: CategoriaIntervencion; original: string }[] = [
+  { nombre: 'Enseñanza, orientación y consejo', original: 'Teaching, Guidance, and Counseling' },
+  { nombre: 'Tratamientos y procedimientos', original: 'Treatments and Procedures' },
+  { nombre: 'Gestión de casos', original: 'Case Management' },
+  { nombre: 'Vigilancia', original: 'Surveillance' },
+];
+
+export interface ObjetivoOmaha {
+  id: string;
+  nombre: string;
+  original: string;
+}
+
+/** Objetivos (targets) de intervención: los 75 del esquema más "otro", en el orden de la fuente. */
+export const OBJETIVOS_OMAHA: ObjetivoOmaha[] = [
+  { id: 'obj-anatomy-physiology', nombre: 'Anatomía y fisiología', original: 'anatomy/physiology' },
+  { id: 'obj-anger-management', nombre: 'Manejo del enojo', original: 'anger management' },
+  { id: 'obj-behavior-modification', nombre: 'Modificación de conductas', original: 'behavior modification' },
+  { id: 'obj-bladder-care', nombre: 'Cuidado de la vejiga', original: 'bladder care' },
+  { id: 'obj-bonding-attachment', nombre: 'Vínculo y apego', original: 'bonding/attachment' },
+  { id: 'obj-bowel-care', nombre: 'Cuidado intestinal', original: 'bowel care' },
+  { id: 'obj-cardiac-care', nombre: 'Cuidado cardíaco', original: 'cardiac care' },
+  { id: 'obj-caretaking-parenting-skills', nombre: 'Habilidades de cuidado y crianza', original: 'caretaking/parenting skills' },
+  { id: 'obj-cast-care', nombre: 'Cuidado del yeso', original: 'cast care' },
+  { id: 'obj-communication', nombre: 'Comunicación', original: 'communication' },
+  { id: 'obj-community-outreach-worker-services', nombre: 'Servicios de agentes comunitarios', original: 'community outreach worker services' },
+  { id: 'obj-continuity-of-care', nombre: 'Continuidad del cuidado', original: 'continuity of care' },
+  { id: 'obj-coping-skills', nombre: 'Estrategias de afrontamiento', original: 'coping skills' },
+  { id: 'obj-day-care-respite', nombre: 'Centro de día y relevo del cuidador', original: 'day care/respite' },
+  { id: 'obj-dietary-management', nombre: 'Manejo de la dieta', original: 'dietary management' },
+  { id: 'obj-discipline', nombre: 'Límites y disciplina', original: 'discipline' },
+  { id: 'obj-dressing-change-wound-care', nombre: 'Cambio de apósitos y cuidado de heridas', original: 'dressing change/wound care' },
+  { id: 'obj-durable-medical-equipment', nombre: 'Equipamiento médico duradero', original: 'durable medical equipment' },
+  { id: 'obj-education', nombre: 'Educación', original: 'education' },
+  { id: 'obj-employment', nombre: 'Empleo', original: 'employment' },
+  { id: 'obj-end-of-life-care', nombre: 'Cuidados al final de la vida', original: 'end-of-life care' },
+  { id: 'obj-environment', nombre: 'Entorno', original: 'environment' },
+  { id: 'obj-exercises', nombre: 'Ejercicios', original: 'exercises' },
+  { id: 'obj-family-planning-care', nombre: 'Cuidados de planificación familiar', original: 'family planning care' },
+  { id: 'obj-feeding-procedures', nombre: 'Procedimientos de alimentación', original: 'feeding procedures' },
+  { id: 'obj-finances', nombre: 'Economía', original: 'finances' },
+  { id: 'obj-gait-training', nombre: 'Entrenamiento de la marcha', original: 'gait training' },
+  { id: 'obj-genetics', nombre: 'Genética', original: 'genetics' },
+  { id: 'obj-growth-development-care', nombre: 'Cuidados del crecimiento y desarrollo', original: 'growth/development care' },
+  { id: 'obj-home', nombre: 'Hogar', original: 'home' },
+  { id: 'obj-homemaking-housekeeping', nombre: 'Tareas del hogar', original: 'homemaking/housekeeping' },
+  { id: 'obj-infection-precautions', nombre: 'Precauciones contra infecciones', original: 'infection precautions' },
+  { id: 'obj-interaction', nombre: 'Interacción', original: 'interaction' },
+  { id: 'obj-interpreter-translator-services', nombre: 'Servicios de intérprete o traductor', original: 'interpreter/translator services' },
+  { id: 'obj-laboratory-findings', nombre: 'Resultados de laboratorio', original: 'laboratory findings' },
+  { id: 'obj-legal-system', nombre: 'Sistema legal', original: 'legal system' },
+  { id: 'obj-medical-dental-care', nombre: 'Atención médica y odontológica', original: 'medical/dental care' },
+  { id: 'obj-medication-action-side-effects', nombre: 'Acción y efectos adversos de la medicación', original: 'medication action/side effects' },
+  { id: 'obj-medication-administration', nombre: 'Administración de medicación', original: 'medication administration' },
+  { id: 'obj-medication-coordination-ordering', nombre: 'Coordinación y pedido de medicación', original: 'medication coordination/ordering' },
+  { id: 'obj-medication-prescription', nombre: 'Prescripción de medicación', original: 'medication prescription' },
+  { id: 'obj-medication-set-up', nombre: 'Preparación de la medicación', original: 'medication set-up' },
+  { id: 'obj-mobility-transfers', nombre: 'Movilidad y traslados', original: 'mobility/transfers' },
+  { id: 'obj-nursing-care', nombre: 'Cuidados de enfermería', original: 'nursing care' },
+  { id: 'obj-nutritionist-care', nombre: 'Atención nutricional', original: 'nutritionist care' },
+  { id: 'obj-occupational-therapy-care', nombre: 'Terapia ocupacional', original: 'occupational therapy care' },
+  { id: 'obj-ostomy-care', nombre: 'Cuidado de ostomías', original: 'ostomy care' },
+  { id: 'obj-other-community-resources', nombre: 'Otros recursos de la comunidad', original: 'other community resources' },
+  { id: 'obj-paraprofessional-aide-care', nombre: 'Asistentes y auxiliares', original: 'paraprofessional/aide care' },
+  { id: 'obj-personal-hygiene', nombre: 'Higiene personal', original: 'personal hygiene' },
+  { id: 'obj-physical-therapy-care', nombre: 'Kinesiología', original: 'physical therapy care' },
+  { id: 'obj-positioning', nombre: 'Posicionamiento', original: 'positioning' },
+  { id: 'obj-recreational-therapy-care', nombre: 'Terapia recreativa', original: 'recreational therapy care' },
+  { id: 'obj-relaxation-breathing-techniques', nombre: 'Técnicas de relajación y respiración', original: 'relaxation/breathing techniques' },
+  { id: 'obj-respiratory-care', nombre: 'Cuidado respiratorio', original: 'respiratory care' },
+  { id: 'obj-respiratory-therapy-care', nombre: 'Terapia respiratoria', original: 'respiratory therapy care' },
+  { id: 'obj-rest-sleep', nombre: 'Descanso y sueño', original: 'rest/sleep' },
+  { id: 'obj-safety', nombre: 'Seguridad', original: 'safety' },
+  { id: 'obj-screening-procedures', nombre: 'Procedimientos de tamizaje', original: 'screening procedures' },
+  { id: 'obj-sickness-injury-care', nombre: 'Cuidado de enfermedades y lesiones', original: 'sickness/injury care' },
+  { id: 'obj-signs-symptoms-mental-emotional', nombre: 'Signos y síntomas mentales o emocionales', original: 'signs/symptoms-mental/emotional' },
+  { id: 'obj-signs-symptoms-physical', nombre: 'Signos y síntomas físicos', original: 'signs/symptoms-physical' },
+  { id: 'obj-skin-care', nombre: 'Cuidado de la piel', original: 'skin care' },
+  { id: 'obj-social-work-counseling-care', nombre: 'Trabajo social y consejería', original: 'social work/counseling care' },
+  { id: 'obj-specimen-collection', nombre: 'Toma de muestras', original: 'specimen collection' },
+  { id: 'obj-speech-and-language-pathology-care', nombre: 'Fonoaudiología', original: 'speech and language pathology care' },
+  { id: 'obj-spiritual-care', nombre: 'Cuidado espiritual', original: 'spiritual care' },
+  { id: 'obj-stimulation-nurturance', nombre: 'Estimulación y contención', original: 'stimulation/nurturance' },
+  { id: 'obj-stress-management', nombre: 'Manejo del estrés', original: 'stress management' },
+  { id: 'obj-substance-use-cessation', nombre: 'Abandono del consumo de sustancias', original: 'substance use cessation' },
+  { id: 'obj-supplies', nombre: 'Insumos', original: 'supplies' },
+  { id: 'obj-support-group', nombre: 'Grupo de apoyo', original: 'support group' },
+  { id: 'obj-support-system', nombre: 'Red de apoyo', original: 'support system' },
+  { id: 'obj-transportation', nombre: 'Transporte', original: 'transportation' },
+  { id: 'obj-wellness', nombre: 'Bienestar', original: 'wellness' },
+  { id: 'obj-other', nombre: 'Otro', original: 'other' },
+];

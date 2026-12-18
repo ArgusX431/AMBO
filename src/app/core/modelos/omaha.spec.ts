@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { DOMINIOS_OMAHA, MODIFICADORES_ALCANCE, MODIFICADORES_TIPO, PROBLEMAS_OMAHA } from './omaha';
-import { TipoDiagnostico } from './lenguaje-enfermero.model';
+import { CATEGORIAS_OMAHA, OBJETIVOS_OMAHA, DOMINIOS_OMAHA, MODIFICADORES_ALCANCE, MODIFICADORES_TIPO, PROBLEMAS_OMAHA } from './omaha';
+import { CATEGORIAS_INTERVENCION, TipoDiagnostico } from './lenguaje-enfermero.model';
 
 describe('Omaha: 42 problemas (AMBO-270)', () => {
   it('trae los 42 problemas en los 4 dominios', () => {
@@ -23,5 +23,19 @@ describe('Omaha: 42 problemas (AMBO-270)', () => {
     const tipos: TipoDiagnostico[] = MODIFICADORES_TIPO.map((m) => m.id);
     expect(tipos.sort()).toEqual(['promocion', 'real', 'riesgo']);
     expect(MODIFICADORES_ALCANCE.map((m) => m.id)).toEqual(['individual', 'familiar', 'comunitario']);
+  });
+});
+
+describe('Omaha: categorías y objetivos de intervención (AMBO-271)', () => {
+  it('las 4 categorías coinciden con el modelo común', () => {
+    expect(CATEGORIAS_OMAHA.map((c) => c.nombre)).toEqual([...CATEGORIAS_INTERVENCION]);
+  });
+
+  it('trae los 75 objetivos más "otro", traducidos y sin repetir', () => {
+    expect(OBJETIVOS_OMAHA.length).toBe(76);
+    expect(OBJETIVOS_OMAHA[OBJETIVOS_OMAHA.length - 1].original).toBe('other');
+    expect(new Set(OBJETIVOS_OMAHA.map((o) => o.id)).size).toBe(76);
+    expect(new Set(OBJETIVOS_OMAHA.map((o) => o.nombre)).size).toBe(76);
+    for (const o of OBJETIVOS_OMAHA) expect(o.nombre.trim(), o.id).not.toBe('');
   });
 });
