@@ -1369,8 +1369,18 @@ describe('Neonatología: contenido (AMBO-218)', () => {
     expect(rutas).toEqual(expect.arrayContaining(['/checklist/recepcion-rn', '/escala/apgar']));
   });
 
-  it('las mediciones no traen tablas de valores de referencia (AMBO-217 necesita licencia)', () => {
+  it('las mediciones no traen tablas de valores de referencia (AMBO-217)', () => {
     expect(JSON.stringify(fichas.find((f) => f.id === 'neo-mediciones'))).not.toMatch(/percentil|\d+\s*(g|cm|kg)\b/);
+  });
+
+  it('las mediciones enlazan a las curvas oficiales: OMS, SAP e INTERGROWTH-21st (AMBO-217)', () => {
+    const f = fichas.find((x) => x.id === 'neo-mediciones')!;
+    const urls = (f.enlaces ?? []).map((e) => e.url);
+    expect(urls).toContain('https://www.who.int/tools/child-growth-standards');
+    expect(urls.some((u) => u.includes('sap.org.ar'))).toBe(true);
+    expect(urls.some((u) => u.includes('S0140-6736(14)60932-6'))).toBe(true);
+    for (const u of urls) expect(u.startsWith('https://'), u).toBe(true);
+    expect(f.cuerpo.map((c) => c.titulo)).toContain('Dónde ver los valores');
   });
 });
 

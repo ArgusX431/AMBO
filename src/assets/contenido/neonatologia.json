@@ -90,18 +90,42 @@
           ]
         },
         {
-          "titulo": "Para tener en cuenta",
+          "titulo": "Dónde ver los valores",
           "puntos": [
-            "Los valores se comparan con las curvas de referencia de tu servicio según la edad gestacional.",
-            "Avisar si una medida parece muy baja o muy alta para la edad gestacional, o si el peso baja más de lo esperado en los primeros días."
+            "Ambo no trae tablas de valores: se consultan en las curvas oficiales (enlaces abajo).",
+            "En Argentina, el Ministerio de Salud y la Sociedad Argentina de Pediatría adoptaron los patrones de crecimiento de la OMS para menores de 5 años.",
+            "Para recién nacidos prematuros se usan curvas por edad gestacional (por ejemplo, las de INTERGROWTH-21st), según lo que use tu servicio.",
+            "Cada medida se marca en la curva que corresponde al sexo y a la edad gestacional, y se registra en la historia clínica."
+          ]
+        },
+        {
+          "titulo": "Avisar si",
+          "puntos": [
+            "Una medida parece muy baja o muy alta para la edad gestacional.",
+            "El peso baja más de lo esperado en los primeros días.",
+            "El perímetro cefálico no coincide con controles anteriores o cambia mucho entre una medición y otra."
           ]
         }
       ],
-      "fuente": "Ministerio de Salud de la Nación (Argentina), Atención y cuidado del recién nacido prematuro. Recomendaciones y lineamientos prácticos; Potter PA, Perry AG. Fundamentos de enfermería (Elsevier); Manual MSD (versión para profesionales).",
+      "fuente": "OMS, Child growth standards; Sociedad Argentina de Pediatría, Comité Nacional de Crecimiento y Desarrollo, La Sociedad Argentina de Pediatría actualiza las curvas de crecimiento de niñas y niños menores de 5 años (Arch Argent Pediatr 2008;106(5):462-467); Villar J y col., International standards for newborn weight, length, and head circumference by gestational age and sex (INTERGROWTH-21st, Lancet 2014); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
       "autor": "Equipo Ambo",
       "revisor": null,
       "fecha": "2026-12-17",
-      "version": 1
+      "version": 2,
+      "enlaces": [
+        {
+          "texto": "Patrones de crecimiento infantil de la OMS (Child growth standards)",
+          "url": "https://www.who.int/tools/child-growth-standards"
+        },
+        {
+          "texto": "SAP: actualización de las curvas de crecimiento de niñas y niños menores de 5 años (Arch Argent Pediatr 2008)",
+          "url": "https://sap.org.ar/docs/archivos/2008/arch08_5/v106n5a17.pdf"
+        },
+        {
+          "texto": "INTERGROWTH-21st: estándares de peso, longitud y perímetro cefálico al nacer por edad gestacional (Lancet 2014)",
+          "url": "https://doi.org/10.1016/S0140-6736(14)60932-6"
+        }
+      ]
     },
     {
       "id": "neo-termorregulacion",
