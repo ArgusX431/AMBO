@@ -52,4 +52,10 @@ describe('CuidadosPage', () => {
     fixture.detectChanges();
     expect((fixture.nativeElement.querySelector('#item-dietas') as HTMLElement).textContent).toContain('Dietas');
   });
+
+  it('tiene el acceso a movilización (AMBO-204)', () => {
+    const fixture = TestBed.createComponent(CuidadosPage);
+    fixture.detectChanges();
+    expect((fixture.nativeElement.querySelector('#item-movilizacion') as HTMLElement).textContent).toContain('Movilización');
+  });
 });
