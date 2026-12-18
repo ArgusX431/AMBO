@@ -1,4 +1,5 @@
 import { Component, computed, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import {
   IonBackButton,
   IonBadge,
@@ -23,6 +24,7 @@ import { FUENTE_ECG, GRUPOS_RITMO, GrupoRitmo, RITMOS_ECG } from '../../../core/
   selector: 'app-ecg',
   templateUrl: './ecg.page.html',
   imports: [
+    RouterLink,
     IonHeader,
     IonToolbar,
     IonButtons,

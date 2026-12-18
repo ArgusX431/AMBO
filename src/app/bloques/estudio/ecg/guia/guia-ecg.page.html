@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio/ecg" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Leer un ECG paso a paso</ion-title>
+  </ion-toolbar>
+  <ion-progress-bar [value]="progreso()" aria-hidden="true"></ion-progress-bar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (esPrimero()) {
+    <app-aviso nivel="info">Guía de estudio con ejemplos dibujados. No interpreta ECG de pacientes.</app-aviso>
+  }
+
+  @let p = paso();
+  <p class="numero-paso"><ion-note>Paso {{ indice() + 1 }} de {{ pasos.length }}</ion-note></p>
+  <h2 class="titulo-paso">{{ p.titulo }}</h2>
+  <p class="pregunta"><strong>{{ p.pregunta }}</strong></p>
+  <ul class="que-mirar">
+    @for (q of p.queMirar; track q) {
+      <li>{{ q }}</li>
+    }
+  </ul>
+
+  <h3>Ejemplo: {{ ejemplo().nombre }}</h3>
+  <app-trazado-ecg [ritmo]="ejemplo()"></app-trazado-ecg>
+  <p class="en-el-ejemplo">{{ p.enElEjemplo }}</p>
+
+  @if (esUltimo()) {
+    <p class="fuente">
+      Fuente: {{ fuente.texto }}
+      @for (e of fuente.enlaces; track e.url) {
+        <a [href]="e.url" target="_blank" rel="noopener" class="enlace-fuente">{{ e.texto }}</a>
+      }
+      Revisado: {{ fuente.revisado }}. Autor: Equipo Ambo. Pendiente de revisión profesional.
+    </p>
+  }
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button id="paso-anterior" [disabled]="esPrimero()" (click)="anterior()">Anterior</ion-button>
+    </ion-buttons>
+    <ion-buttons slot="end">
+      <ion-button id="paso-siguiente" [disabled]="esUltimo()" (click)="siguiente()" fill="solid">Siguiente</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>
