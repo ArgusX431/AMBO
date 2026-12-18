@@ -1,0 +1,37 @@
+.explicacion {
+  margin: 12px 0 4px;
+  color: var(--ion-color-medium);
+}
+
+.pasos-epp {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 16px;
+}
+
+.paso-epp {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--ion-color-light-shade);
+
+  p {
+    margin: 2px 0 0;
+  }
+}
+
+.numero {
+  flex: 0 0 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #fff;
+  background: var(--ion-color-primary);
+}
+
+.retiro .numero {
+  background: var(--ion-color-warning-shade);
+}

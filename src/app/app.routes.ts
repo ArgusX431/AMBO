@@ -81,6 +81,7 @@ export const routes: Routes = [
       aviso: 'Preparación antes de la cirugía, recuperación de la anestesia y cuidados en sala. Seguí el protocolo de tu institución.',
     },
   },
+  { path: 'bioseguridad/epp', loadComponent: () => import('./bloques/bioseguridad/epp/epp.page').then((m) => m.EppPage) },
   {
     path: 'bioseguridad/aislamientos',
     loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
