@@ -1,16 +1,30 @@
-import { Component, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonMenuButton } from '@ionic/angular';
+import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import {
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonIcon,
+  IonItem,
+  IonLabel,
+  IonList,
+  IonMenuButton,
+  IonRouterLink,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { addIcons } from 'ionicons';
+import { pulseOutline } from 'ionicons/icons';
 
+/** Bloque Estudio y prácticas: índice de sus módulos. */
 @Component({
   selector: 'app-estudio',
   templateUrl: './estudio.page.html',
   styleUrls: ['./estudio.page.scss'],
-  imports: [IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule],
+  imports: [RouterLink, IonRouterLink, IonButtons, IonMenuButton, IonContent, IonHeader, IonTitle, IonToolbar, IonList, IonItem, IonIcon, IonLabel],
 })
-export class EstudioPage implements OnInit {
-  constructor() {}
-
-  ngOnInit() {}
+export class EstudioPage {
+  constructor() {
+    addIcons({ pulseOutline });
+  }
 }

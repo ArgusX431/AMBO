@@ -7,6 +7,14 @@
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-item button detail routerLink="/estudio/ecg" class="herramienta" id="item-ecg">
+      <ion-icon name="pulse-outline" slot="start" aria-hidden="true"></ion-icon>
+      <ion-label>
+        <h2>ECG: biblioteca de ritmos</h2>
+        <p>Trazados ilustrados y cómo reconocer cada ritmo</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
 </ion-content>

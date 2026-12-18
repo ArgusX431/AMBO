@@ -127,6 +127,7 @@ export const routes: Routes = [
   { path: 'mi-guardia', loadComponent: () => import('./bloques/mi-guardia/mi-guardia.page').then((m) => m.MiGuardiaPage) },
   { path: 'pae/lenguaje', loadComponent: () => import('./bloques/pae/lenguaje/buscador-lenguaje.page').then((m) => m.BuscadorLenguajePage) },
   { path: 'pae', loadComponent: () => import('./bloques/pae/pae.page').then((m) => m.PaePage) },
+  { path: 'estudio/ecg', loadComponent: () => import('./bloques/estudio/ecg/ecg.page').then((m) => m.EcgPage) },
   { path: 'estudio', loadComponent: () => import('./bloques/estudio/estudio.page').then((m) => m.EstudioPage) },
   { path: 'legislacion', loadComponent: () => import('./bloques/legislacion/legislacion.page').then((m) => m.LegislacionPage) },
   { path: 'cuenta', loadComponent: () => import('./bloques/cuenta/cuenta.page').then((m) => m.CuentaPage) },
