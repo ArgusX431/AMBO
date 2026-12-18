@@ -1,0 +1,180 @@
+{
+  "modulo": "emergencias",
+  "version": 1,
+  "fichas": [
+    {
+      "id": "qx-preparacion",
+      "modulo": "emergencias",
+      "titulo": "Preparación prequirúrgica",
+      "sinonimos": [
+        "prequirúrgico",
+        "preoperatorio",
+        "preparación para cirugía",
+        "antes de la cirugía"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo quirúrgico y de anestesia de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Documentación y seguridad",
+          "puntos": [
+            "Identificación del paciente con pulsera; verificar nombre, procedimiento y sitio con la historia clínica.",
+            "Consentimiento informado firmado.",
+            "Alergias registradas y visibles.",
+            "Estudios prequirúrgicos indicados en la historia (laboratorio, imágenes, evaluación de anestesia)."
+          ]
+        },
+        {
+          "titulo": "Preparación del paciente",
+          "puntos": [
+            "Ayuno según la indicación y el protocolo; confirmar desde qué hora.",
+            "Medicación habitual: tomar o suspender solo según la indicación (anticoagulantes, insulina, antihipertensivos).",
+            "Baño y preparación de la piel según el protocolo; no rasurar salvo indicación (si hace falta, cortar el vello con máquina, no con hoja).",
+            "Retirar prótesis dentales, alhajas, piercings, lentes de contacto, maquillaje y esmalte; guardar y registrar las pertenencias.",
+            "Acceso venoso según indicación.",
+            "Vaciar la vejiga antes de ir al quirófano, salvo que tenga sonda.",
+            "Profilaxis antitrombótica y medias de compresión si están indicadas."
+          ]
+        },
+        {
+          "titulo": "Antes de salir de la sala",
+          "puntos": [
+            "Controlar y registrar signos vitales y glucemia si corresponde.",
+            "Entregar el paciente en quirófano con la historia clínica y la información relevante.",
+            "Acompañar y explicar: el miedo y la ansiedad antes de una cirugía son frecuentes."
+          ],
+          "irA": [
+            {
+              "texto": "Cirugía segura (lista OMS)",
+              "ruta": "/checklist/cirugia-segura"
+            }
+          ]
+        }
+      ],
+      "fuente": "Organización Mundial de la Salud, Lista de verificación de la seguridad de la cirugía (2009); Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "qx-recuperacion",
+      "modulo": "emergencias",
+      "titulo": "Recepción en recuperación (posanestesia)",
+      "sinonimos": [
+        "recuperación",
+        "posanestesia",
+        "URPA",
+        "sala de recuperación",
+        "despertar de la anestesia"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo quirúrgico y de anestesia de tu institución."
+        },
+        {
+          "nivel": "critico",
+          "texto": "En la recuperación de la anestesia la prioridad es la vía aérea: un paciente que ronca o se pone cianótico puede estar obstruido."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Al recibir al paciente",
+          "puntos": [
+            "Recibir el informe del equipo: cirugía realizada, anestesia, incidentes, sangrado, drenajes, indicaciones.",
+            "Vía aérea permeable y respiración: frecuencia, saturación, oxígeno según indicación.",
+            "Signos vitales con la frecuencia del protocolo."
+          ]
+        },
+        {
+          "titulo": "Controles",
+          "puntos": [
+            "Nivel de conciencia y orientación a medida que despierta.",
+            "Dolor con escala y analgesia indicada.",
+            "Náuseas y vómitos: posición lateral si está somnoliento.",
+            "Temperatura y abrigo (la hipotermia es frecuente).",
+            "Herida, apósito y drenajes: cantidad y aspecto.",
+            "Diuresis y balance.",
+            "Movilidad y sensibilidad de los miembros si tuvo anestesia raquídea o peridural."
+          ]
+        },
+        {
+          "titulo": "Alta de recuperación",
+          "puntos": [
+            "Se decide según la escala y los criterios del servicio (conciencia, respiración, circulación, dolor y náuseas controlados).",
+            "Entregar al paciente en sala con un informe claro."
+          ]
+        },
+        {
+          "titulo": "Avisar si aparece",
+          "puntos": [
+            "Dificultad respiratoria, saturación que baja o ronquido (obstrucción de la vía aérea).",
+            "Hipotensión, taquicardia o sangrado.",
+            "No despierta como se espera, agitación o confusión.",
+            "Dolor que no cede con lo indicado."
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    },
+    {
+      "id": "qx-sala",
+      "modulo": "emergencias",
+      "titulo": "Cuidados posoperatorios en sala",
+      "sinonimos": [
+        "posoperatorio en sala",
+        "posquirúrgico",
+        "después de la cirugía"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Orientativo para enfermería. Seguí el protocolo quirúrgico y de anestesia de tu institución."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Al recibir al paciente en sala",
+          "puntos": [
+            "Recibir el informe de recuperación y las indicaciones.",
+            "Controlar signos vitales, conciencia, dolor, herida, drenajes y diuresis, y repetir con la frecuencia indicada."
+          ]
+        },
+        {
+          "titulo": "Cuidados",
+          "puntos": [
+            "Los cuidados de los días siguientes (dolor, movilización precoz, respiración, herida, drenajes, prevención de trombosis) están en las fichas enlazadas."
+          ],
+          "irA": [
+            {
+              "texto": "Cuidados posoperatorios",
+              "ruta": "/ficha/patologias/pat-posoperatorio"
+            },
+            {
+              "texto": "Herida quirúrgica",
+              "ruta": "/ficha/heridas/her-quirurgica"
+            },
+            {
+              "texto": "Cuidados de un drenaje (paso a paso)",
+              "ruta": "/checklist/proc-drenajes"
+            }
+          ]
+        }
+      ],
+      "fuente": "Potter PA, Perry AG. Fundamentos de enfermería (Elsevier).",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-17",
+      "version": 1
+    }
+  ]
+}

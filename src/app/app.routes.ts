@@ -71,6 +71,16 @@ export const routes: Routes = [
       aviso: 'Recepción, mediciones, termorregulación, lactancia y signos de alarma del recién nacido. Seguí el protocolo de neonatología de tu institución.',
     },
   },
+  {
+    path: 'emergencias/quirofano',
+    loadComponent: () => import('./shared/modulo-fichas/modulo-fichas.page').then((m) => m.ModuloFichasPage),
+    data: {
+      titulo: 'Cuidados pre y posquirúrgicos',
+      paquete: 'quirofano',
+      volverA: '/emergencias',
+      aviso: 'Preparación antes de la cirugía, recuperación de la anestesia y cuidados en sala. Seguí el protocolo de tu institución.',
+    },
+  },
   { path: 'cuidados/heridas', loadComponent: () => import('./bloques/cuidados/heridas/heridas.page').then((m) => m.HeridasPage) },
   { path: 'cuidados/apositos', loadComponent: () => import('./bloques/cuidados/apositos/apositos.page').then((m) => m.ApositosPage) },
   { path: 'cuidados/ostomias', loadComponent: () => import('./bloques/cuidados/ostomias/ostomias.page').then((m) => m.OstomiasPage) },

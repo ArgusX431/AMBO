@@ -38,6 +38,10 @@ describe('EmergenciasPage', () => {
     expect((fixture.nativeElement.querySelector('#item-cirugia-segura') as HTMLElement).textContent).toContain('Cirugía segura');
   });
 
+  it('tiene un acceso a los cuidados pre y posquirúrgicos (AMBO-221)', () => {
+    expect((fixture.nativeElement.querySelector('#item-quirofano') as HTMLElement).textContent).toContain('posquirúrgicos');
+  });
+
   it('el botón del menú tiene nombre para el lector de pantalla', () => {
     // Ionic pasa el aria-label al <button> interno y lo quita del host: se lee el atributo del template.
     const boton = fixture.debugElement.query(By.css('ion-menu-button'));
