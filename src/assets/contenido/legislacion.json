@@ -1110,6 +1110,62 @@
       "revisor": null,
       "fecha": "2026-12-18",
       "version": 1
+    },
+    {
+      "id": "leg-cie-etica",
+      "modulo": "legislacion",
+      "titulo": "Código de ética del CIE para las enfermeras",
+      "categoria": "Internacional",
+      "sinonimos": [
+        "CIE",
+        "ICN",
+        "Consejo Internacional de Enfermeras",
+        "código deontológico",
+        "ética"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Resumen propio para orientarte. Para el texto completo, consultá la publicación del CIE."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Resumen",
+          "puntos": [
+            "El Consejo Internacional de Enfermeras (CIE) adoptó su primer código internacional de ética en 1953; la versión vigente es la revisión de 2021.",
+            "Reúne los valores, las responsabilidades y las normas profesionales que orientan la práctica ética de la enfermería en sus distintos roles.",
+            "Se ordena en cuatro elementos: la enfermera y las personas que necesitan cuidados; la enfermera y la práctica; la enfermera y la profesión; y la enfermera y la salud global.",
+            "No es un reglamento con sanciones: es un marco para decidir. Las obligaciones legales las fijan las leyes de cada jurisdicción."
+          ]
+        },
+        {
+          "titulo": "Qué significa en la práctica",
+          "puntos": [
+            "Ante un dilema, preguntate qué respeta mejor los derechos, la dignidad y la autonomía de la persona.",
+            "Cuidá la confidencialidad y los datos de los pacientes.",
+            "Mantené tu formación al día y pedí condiciones de trabajo seguras: también son parte de la ética profesional.",
+            "Si algo pone en riesgo a un paciente, actuá y avisalo por los canales de tu institución."
+          ],
+          "irA": [
+            {
+              "texto": "Ley 24.004 de ejercicio de la enfermería",
+              "ruta": "/ficha/legislacion/leg-24004"
+            }
+          ]
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Comunicado del CIE sobre el código revisado (2021, en español)",
+          "url": "https://www.icn.ch/sites/default/files/inline-files/PR_52_%20ICN%20Code%20of%20Ethics%202021_V2_ES_FINAL.pdf"
+        }
+      ],
+      "fuente": "Consejo Internacional de Enfermeras (CIE). Código de ética del CIE para las enfermeras, revisado en 2021.",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-18",
+      "version": 1
     }
   ]
 }
