@@ -42,3 +42,32 @@ export function problemasDeFlashcard(t: Flashcard): string[] {
   if (!t.frente.trim() || !t.dorso.trim()) p.push('Falta el frente o el dorso');
   return p;
 }
+
+export interface PreguntaEstudio {
+  id: string;
+  tema: string;
+  enunciado: string;
+  opciones: string[];
+  /** Índice de la opción correcta. */
+  correcta: number;
+  /** Por qué es la correcta (y por qué no las otras, si hace falta). */
+  explicacion: string;
+}
+
+export interface PaquetePreguntas {
+  version: number;
+  fecha: string;
+  autor: string;
+  fuente: string;
+  preguntas: PreguntaEstudio[];
+}
+
+export function problemasDePregunta(p: PreguntaEstudio): string[] {
+  const r: string[] = [];
+  if (!TEMAS_ESTUDIO.includes(p.tema)) r.push(`Tema desconocido: ${p.tema}`);
+  if (p.opciones.length < 3 || p.opciones.length > 5) r.push('Entre 3 y 5 opciones');
+  if (new Set(p.opciones.map((o) => o.trim().toLowerCase())).size !== p.opciones.length) r.push('Opciones repetidas');
+  if (!Number.isInteger(p.correcta) || p.correcta < 0 || p.correcta >= p.opciones.length) r.push('La correcta no es una de las opciones');
+  if (!p.enunciado.trim() || !p.explicacion.trim()) r.push('Falta el enunciado o la explicación');
+  return r;
+}
