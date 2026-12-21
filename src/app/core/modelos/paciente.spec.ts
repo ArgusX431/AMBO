@@ -15,6 +15,8 @@ import {
   tareasDeGuardia,
   textoRecordatorio,
   FichaPaciente,
+  armarPase,
+  textoPase,
 } from './paciente';
 
 describe('Ficha del paciente: identificador mínimo (AMBO-247)', () => {
@@ -123,5 +125,61 @@ describe('Tareas y recordatorios (AMBO-255 y 256)', () => {
     expect(textoRecordatorio(0)).toBeNull();
     expect(textoRecordatorio(1)).toBe('Tenés 1 tarea pendiente');
     expect(textoRecordatorio(2)).toBe('Tenés 2 tareas pendientes');
+  });
+});
+
+describe('Pase ISBAR (AMBO-257 y 258)', () => {
+  function ficha(): FichaPaciente {
+    const f: FichaPaciente = {
+      ...datosVacios(),
+      identificador: 'JP',
+      edad: 70,
+      sexo: 'M',
+      sector: 'UTI',
+      cama: '4',
+      estado: 'activa',
+      registro: [
+        { id: '2', fecha: '2026-12-21T12:00:00', texto: 'Refiere dolor leve' },
+        { id: '1', fecha: '2026-12-21T08:00:00', texto: 'Ingresa al servicio' },
+      ],
+      escalas: [
+        { id: 'e1', fecha: '2026-12-21T08:00:00', escalaId: 'glasgow', titulo: 'Glasgow', puntaje: 14, maximo: 15, interpretacion: 'Leve' },
+        { id: 'e2', fecha: '2026-12-21T11:00:00', escalaId: 'glasgow', titulo: 'Glasgow', puntaje: 15, maximo: 15, interpretacion: 'Leve' },
+      ],
+      balances: [{ id: 'b1', fecha: '2026-12-21T13:00:00', ingresos: 2000, egresos: 1500, texto: '+500 ml' }],
+      tareas: [
+        { id: 't1', hora: '14:00', texto: 'Signos vitales', hecha: false },
+        { id: 't2', hora: '10:00', texto: 'Curación', hecha: true },
+      ],
+    };
+    f.secciones.antecedentes = 'HTA';
+    f.secciones.indicaciones = 'Reposo';
+    return f;
+  }
+
+  const lineas = (p: ReturnType<typeof armarPase>, letra: string) => p.secciones.find((s) => s.letra === letra)!.lineas;
+
+  it('toma los datos de la ficha y las notas', () => {
+    const p = armarPase(ficha(), 1);
+    expect(p.secciones.map((s) => s.letra)).toEqual(['I', 'S', 'B', 'A', 'R']);
+    expect(lineas(p, 'S')).toEqual(['12:00 Refiere dolor leve']);
+    expect(lineas(p, 'B')).toEqual(['Antecedentes: HTA', 'Alergias: sin dato']);
+    expect(lineas(p, 'A')).toEqual(['Glasgow: 15 de 15 (Leve)', 'Balance: +500 ml', '08:00 Ingresa al servicio']);
+    expect(lineas(p, 'R')).toEqual(['Indicaciones: Reposo', 'Pendiente 14:00: Signos vitales']);
+  });
+
+  it('por defecto quita el identificador', () => {
+    const anonimo = textoPase([armarPase(ficha(), 1)]);
+    expect(anonimo).toContain('Paciente 1 · 70 años · M');
+    expect(anonimo).not.toContain('JP');
+    expect(textoPase([armarPase(ficha(), 1, true)])).toContain('JP · 70 años · M');
+  });
+
+  it('el texto tiene título y todas las secciones', () => {
+    const t = textoPase([armarPase(ficha(), 1)]);
+    expect(t.startsWith('Pase de guardia (ISBAR)')).toBe(true);
+    for (const titulo of ['I · Identificación', 'S · Situación', 'B · Antecedentes', 'A · Evaluación', 'R · Recomendación']) {
+      expect(t).toContain(titulo);
+    }
   });
 });

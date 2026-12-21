@@ -86,6 +86,7 @@
     }
 
     @if (pacientes.activas().length) {
+      <ion-button expand="block" fill="outline" id="ir-pase" routerLink="/mi-guardia/pase">Pase de guardia (ISBAR)</ion-button>
       <section id="cierre-guardia">
         <h2>Cerrar la guardia</h2>
         <p><ion-note>Al terminar el turno, archivá o borrá todas las fichas a cargo. También se vacía el balance hídrico.</ion-note></p>

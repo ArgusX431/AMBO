@@ -284,3 +284,91 @@ export function textoRecordatorio(pendientes: number): string | null {
 
 /** Opciones del cierre de guardia (AMBO-259). */
 export type OpcionCierre = 'archivar' | 'borrar';
+
+/** Una sección del pase ISBAR (AMBO-257). */
+export interface SeccionIsbar {
+  letra: 'I' | 'S' | 'B' | 'A' | 'R';
+  titulo: string;
+  lineas: string[];
+}
+
+export interface PasePaciente {
+  ubicacion: string;
+  secciones: SeccionIsbar[];
+}
+
+const hora = (iso: string) => {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? '' : `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+};
+
+/**
+ * Arma el pase de guardia con estructura ISBAR desde la ficha y el registro (AMBO-257).
+ * Por defecto no incluye el identificador: el paciente queda como "Paciente N" (AMBO-258).
+ */
+export function armarPase(f: FichaPaciente, numero: number, incluirIdentificador = false): PasePaciente {
+  const notas = ordenarRegistro(f.registro);
+  const ultima = notas.at(-1);
+  const anteriores = notas.slice(0, -1);
+  const ultimaPorEscala = new Map<string, EscalaAplicada>();
+  for (const e of [...(f.escalas ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha))) ultimaPorEscala.set(e.escalaId, e);
+  const balance = [...(f.balances ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha)).at(-1);
+  const pendientes = ordenarTareas(f.tareas ?? []).filter((t) => !t.hecha);
+  const quien = incluirIdentificador ? f.identificador : `Paciente ${numero}`;
+  const conTexto = (lineas: (string | false | undefined)[]) => lineas.filter((l): l is string => !!l);
+
+  return {
+    ubicacion: `${f.sector} · cama ${f.cama}`,
+    secciones: [
+      {
+        letra: 'I',
+        titulo: 'Identificación',
+        lineas: [`${quien} · ${resumenEdadSexo(f)}`, `${f.sector} · cama ${f.cama}`],
+      },
+      {
+        letra: 'S',
+        titulo: 'Situación',
+        lineas: ultima ? [`${hora(ultima.fecha)} ${ultima.texto}`.trim()] : ['Sin notas en el registro.'],
+      },
+      {
+        letra: 'B',
+        titulo: 'Antecedentes',
+        lineas: conTexto([
+          f.secciones.antecedentes && `Antecedentes: ${f.secciones.antecedentes}`,
+          `Alergias: ${f.secciones.alergias || 'sin dato'}`,
+          f.secciones.estudios && `Estudios: ${f.secciones.estudios}`,
+        ]),
+      },
+      {
+        letra: 'A',
+        titulo: 'Evaluación',
+        lineas: conTexto([
+          ...[...ultimaPorEscala.values()].map(
+            (e) => `${e.titulo}: ${e.puntaje} de ${e.maximo}${e.interpretacion ? ` (${e.interpretacion})` : ''}`,
+          ),
+          balance && `Balance: ${balance.texto}`,
+          f.secciones.notas && `Notas: ${f.secciones.notas}`,
+          ...anteriores.map((n) => `${hora(n.fecha)} ${n.texto}`.trim()),
+        ]),
+      },
+      {
+        letra: 'R',
+        titulo: 'Recomendación',
+        lineas: conTexto([
+          f.secciones.indicaciones && `Indicaciones: ${f.secciones.indicaciones}`,
+          ...pendientes.map((t) => `Pendiente ${t.hora}: ${t.texto}`),
+        ]),
+      },
+    ],
+  };
+}
+
+/** El pase como texto para copiar o compartir (AMBO-258). */
+export function textoPase(pases: PasePaciente[]): string {
+  const bloques = pases.map((p) =>
+    p.secciones
+      .map((s) => `${s.letra} · ${s.titulo}\n${(s.lineas.length ? s.lineas : ['—']).map((l) => `  ${l}`).join('\n')}`)
+      .join('\n'),
+  );
+  return ['Pase de guardia (ISBAR)', ...bloques].join('\n\n');
+}
