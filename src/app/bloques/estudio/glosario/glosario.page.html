@@ -1,0 +1,62 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Glosario</ion-title>
+  </ion-toolbar>
+  <ion-toolbar>
+    <ion-searchbar
+      placeholder="Buscar sigla o significado"
+      [debounce]="150"
+      (ionInput)="buscar($event)"
+      aria-label="Buscar en el glosario"
+    ></ion-searchbar>
+  </ion-toolbar>
+  <ion-toolbar>
+    <ion-segment [value]="tipo()" (ionChange)="elegirTipo($event)" aria-label="Tipo de término">
+      <ion-segment-button value="todos"><ion-label>Todos</ion-label></ion-segment-button>
+      @for (t of tipos; track t.id) {
+        <ion-segment-button [value]="t.id"><ion-label>{{ t.nombre }}</ion-label></ion-segment-button>
+      }
+    </ion-segment>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (cargando()) {
+    <div class="ion-padding ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p class="ion-padding" id="error-glosario">No se pudo cargar el glosario. Probá de nuevo.</p></ion-text>
+  } @else {
+    <div class="ion-padding-horizontal ion-padding-top">
+      <app-aviso nivel="info">{{ paquete()!.fuente }}</app-aviso>
+    </div>
+    <p class="ion-padding-horizontal" id="cantidad-glosario"><ion-note>{{ resultados().length }} términos</ion-note></p>
+    <ion-list id="lista-glosario">
+      @for (t of resultados(); track t.id) {
+        <ion-item class="termino">
+          <ion-label class="ion-text-wrap">
+            <h2><strong class="sigla">{{ t.termino }}</strong> · {{ t.significado }}</h2>
+            @if (t.ejemplo) {
+              <p class="ejemplo">{{ t.ejemplo }}</p>
+            }
+            @if (t.nota) {
+              <p class="nota"><ion-text color="warning">{{ t.nota }}</ion-text></p>
+            }
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <p class="ion-padding" id="sin-resultados-glosario">No hay términos para esa búsqueda.</p>
+      }
+    </ion-list>
+    @if (paquete()!.enlaces.length) {
+      <p class="ion-padding fuente">
+        Fuentes:
+        @for (e of paquete()!.enlaces; track e.url) {
+          <a [href]="e.url" target="_blank" rel="noopener" class="enlace-fuente">{{ e.texto }}</a>
+        }
+      </p>
+    }
+  }
+</ion-content>

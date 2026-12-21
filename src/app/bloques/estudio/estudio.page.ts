@@ -14,7 +14,7 @@ import {
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { briefcaseOutline, footstepsOutline, helpCircleOutline, peopleOutline, pulseOutline } from 'ionicons/icons';
+import { bookOutline, briefcaseOutline, footstepsOutline, helpCircleOutline, peopleOutline, pulseOutline } from 'ionicons/icons';
 
 /** Bloque Estudio y prácticas: índice de sus módulos. */
 @Component({
@@ -25,6 +25,6 @@ import { briefcaseOutline, footstepsOutline, helpCircleOutline, peopleOutline, p
 })
 export class EstudioPage {
   constructor() {
-    addIcons({ peopleOutline, briefcaseOutline, pulseOutline, footstepsOutline, helpCircleOutline });
+    addIcons({ bookOutline, peopleOutline, briefcaseOutline, pulseOutline, footstepsOutline, helpCircleOutline });
   }
 }

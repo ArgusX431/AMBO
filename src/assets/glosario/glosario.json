@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "fecha": "2026-12-20",
+  "autor": "Equipo Ambo",
+  "fuente": "Glosario propio del Equipo Ambo. Las abreviaturas cambian entre instituciones: usá las aprobadas en la tuya.",
+  "enlaces": [],
+  "terminos": [
+    {
+      "id": "abr-sv",
+      "tipo": "abreviatura",
+      "termino": "SV",
+      "significado": "Signos vitales"
+    },
+    {
+      "id": "abr-fc",
+      "tipo": "abreviatura",
+      "termino": "FC",
+      "significado": "Frecuencia cardíaca"
+    },
+    {
+      "id": "abr-fr",
+      "tipo": "abreviatura",
+      "termino": "FR",
+      "significado": "Frecuencia respiratoria"
+    },
+    {
+      "id": "abr-ta",
+      "tipo": "abreviatura",
+      "termino": "TA",
+      "significado": "Tensión arterial"
+    },
+    {
+      "id": "abr-npo",
+      "tipo": "abreviatura",
+      "termino": "NPO",
+      "significado": "Nada por boca"
+    },
+    {
+      "id": "pre-hiper",
+      "tipo": "prefijo",
+      "termino": "hiper-",
+      "significado": "Exceso, por encima de lo normal",
+      "ejemplo": "Hipertensión: presión por encima de lo normal."
+    },
+    {
+      "id": "pre-hipo",
+      "tipo": "prefijo",
+      "termino": "hipo-",
+      "significado": "Déficit, por debajo de lo normal",
+      "ejemplo": "Hipoglucemia: glucosa en sangre por debajo de lo normal."
+    },
+    {
+      "id": "suf-itis",
+      "tipo": "sufijo",
+      "termino": "-itis",
+      "significado": "Inflamación",
+      "ejemplo": "Apendicitis: inflamación del apéndice."
+    },
+    {
+      "id": "suf-algia",
+      "tipo": "sufijo",
+      "termino": "-algia",
+      "significado": "Dolor",
+      "ejemplo": "Mialgia: dolor muscular."
+    }
+  ]
+}
