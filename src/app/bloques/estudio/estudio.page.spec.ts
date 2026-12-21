@@ -16,6 +16,7 @@ describe('EstudioPage', () => {
     expect(el.querySelector('#item-glosario')?.textContent).toContain('Glosario');
     expect(el.querySelector('#item-flashcards')?.textContent).toContain('Flashcards');
     expect(el.querySelector('#item-preguntas')?.textContent).toContain('Preguntas');
+    expect(el.querySelector('#item-examen')?.textContent).toContain('Modo examen');
     expect(el.textContent).not.toContain('Próximamente');
   });
 });
