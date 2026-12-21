@@ -47,6 +47,46 @@
     </ion-item>
   </ion-list>
 
+  <ion-list id="seguridad">
+    <ion-list-header><ion-label>Seguridad</ion-label></ion-list-header>
+    @if (bloqueo.configurado()) {
+      <ion-item lines="none"><ion-label class="ion-text-wrap"><p id="pin-activo">El PIN está activado.</p></ion-label></ion-item>
+      <ion-item>
+        <ion-select id="minutos-bloqueo" label="Bloquear después de" labelPlacement="stacked" interface="popover" [value]="bloqueo.minutos()" (ionChange)="cambiarMinutos($event)">
+          @for (m of minutosBloqueo; track m.minutos) {
+            <ion-select-option [value]="m.minutos">{{ m.texto }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <div class="ion-padding-horizontal">
+        <ion-button expand="block" fill="outline" id="bloquear-ahora" (click)="bloqueo.bloquear()">Bloquear ahora</ion-button>
+      </div>
+      <ion-item>
+        <ion-input id="pin-actual" type="password" inputmode="numeric" [maxlength]="6" label="PIN actual, para desactivarlo" labelPlacement="stacked" [value]="pinActual()" (ionInput)="pinActual.set(valor($event))"></ion-input>
+      </ion-item>
+      <div class="ion-padding-horizontal">
+        <ion-button expand="block" fill="clear" color="danger" id="desactivar-pin" [disabled]="pinActual().length < 4" (click)="desactivarPin()">Desactivar PIN</ion-button>
+      </div>
+    } @else {
+      <ion-item lines="none"><ion-label class="ion-text-wrap"><p>Con un PIN, Ambo se bloquea al abrirla y después de un rato sin usarla.</p></ion-label></ion-item>
+      <ion-item>
+        <ion-input id="pin-nuevo" type="password" inputmode="numeric" [maxlength]="6" label="PIN de 4 a 6 números" labelPlacement="stacked" [value]="pinNuevo()" (ionInput)="pinNuevo.set(valor($event))"></ion-input>
+      </ion-item>
+      <ion-item>
+        <ion-input id="pin-repetido" type="password" inputmode="numeric" [maxlength]="6" label="Repetilo" labelPlacement="stacked" [value]="pinRepetido()" (ionInput)="pinRepetido.set(valor($event))"></ion-input>
+      </ion-item>
+      <div class="ion-padding-horizontal">
+        <ion-button expand="block" fill="outline" id="activar-pin" (click)="activarPin()">Activar PIN</ion-button>
+      </div>
+    }
+    @for (m of mensajesPin(); track m) {
+      <p class="ion-padding-horizontal mensaje-pin" role="status">{{ m }}</p>
+    }
+    <ion-item lines="none">
+      <ion-note>En Android, Ambo no permite capturas de pantalla y se ve en blanco en las apps recientes.</ion-note>
+    </ion-item>
+  </ion-list>
+
   <ion-list id="datos-telefono">
     <ion-list-header><ion-label>Datos del teléfono</ion-label></ion-list-header>
 

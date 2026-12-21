@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, DestroyRef, inject } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import {
   IonApp, IonSplitPane, IonMenu, IonContent, IonList, IonListHeader, IonNote,
@@ -18,6 +18,8 @@ import { LetraService, TamanoLetra } from './core/servicios/letra.service';
 import { AvisoInicialService } from './core/servicios/aviso-inicial.service';
 import { AvisoInicialComponent } from './shared/aviso-inicial/aviso-inicial.component';
 import { BaseLocalService } from './core/datos/base-local.service';
+import { BloqueoService } from './core/servicios/bloqueo.service';
+import { PantallaBloqueoComponent } from './shared/pantalla-bloqueo/pantalla-bloqueo.component';
 
 @Component({
   selector: 'app-root',
@@ -26,7 +28,7 @@ import { BaseLocalService } from './core/datos/base-local.service';
   imports: [
     RouterLink, RouterLinkActive, IonApp, IonSplitPane, IonMenu, IonContent, IonList,
     IonListHeader, IonNote, IonMenuToggle, IonItem, IonIcon, IonLabel, IonRouterLink, IonRouterOutlet,
-    IonSegment, IonSegmentButton, IonText, AvisoInicialComponent,
+    IonSegment, IonSegmentButton, IonText, AvisoInicialComponent, PantallaBloqueoComponent,
   ],
 })
 export class AppComponent {
@@ -40,6 +42,9 @@ export class AppComponent {
   /** Base local cifrada: se crea en el primer inicio (AMBO-26). En el navegador no hace nada. */
   private readonly base = inject(BaseLocalService);
 
+  /** PIN y bloqueo por inactividad (AMBO-106 y 108). */
+  protected readonly bloqueo = inject(BloqueoService);
+
   protected readonly appPages = MODULOS.map((m) => ({ title: m.titulo, url: `/${m.id}`, icon: m.icono }));
 
   constructor() {
@@ -50,6 +55,7 @@ export class AppComponent {
       sunnyOutline, moonOutline, contrastOutline, searchOutline, starOutline, alertCircleOutline,
     });
     this.base.abrir().catch((error) => console.error('No se pudo abrir la base local', error));
+    this.bloqueo.iniciarVigilancia(inject(DestroyRef));
   }
 
   protected cambiarLetra(evento: Event): void {

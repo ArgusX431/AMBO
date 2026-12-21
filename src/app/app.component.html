@@ -1,5 +1,5 @@
-<!-- Mientras el aviso de primer uso no se acepte, la app queda inerte (no se puede tocar ni leer con el lector). -->
-<ion-app [attr.inert]="aviso.aceptado() ? null : ''">
+<!-- Mientras el aviso de primer uso no se acepte, o la app esté bloqueada con PIN, queda inerte (no se puede tocar ni leer con el lector). -->
+<ion-app [attr.inert]="aviso.aceptado() && !bloqueo.bloqueado() ? null : ''">
   <ion-split-pane contentId="main-content">
     <ion-menu contentId="main-content" type="overlay">
       <ion-content>
@@ -78,4 +78,8 @@
 
 @if (!aviso.aceptado()) {
   <app-aviso-inicial (aceptar)="aviso.aceptar()"></app-aviso-inicial>
+}
+
+@if (aviso.aceptado() && bloqueo.bloqueado()) {
+  <app-pantalla-bloqueo></app-pantalla-bloqueo>
 }

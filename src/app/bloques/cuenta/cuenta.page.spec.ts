@@ -82,4 +82,16 @@ describe('CuentaPage', () => {
     const mensajes = Array.from(el.querySelectorAll('.mensaje-copia')).map((m) => m.textContent);
     expect(mensajes).toEqual(['La contraseña tiene que tener al menos 8 caracteres.', 'Las contraseñas no coinciden.']);
   });
+
+  it('activa el PIN y muestra las opciones de bloqueo (AMBO-106 y 108)', async () => {
+    const el: HTMLElement = fixture.nativeElement;
+    el.querySelector('#pin-nuevo')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: '2580' } }));
+    el.querySelector('#pin-repetido')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: '2580' } }));
+    (el.querySelector('#activar-pin') as HTMLElement).click();
+    for (let i = 0; i < 300 && !localStorage.getItem('ambo.pin'); i++) await new Promise((r) => setTimeout(r, 10));
+    fixture.detectChanges();
+    expect(el.querySelector('#pin-activo')).toBeTruthy();
+    expect(el.querySelector('#minutos-bloqueo')).toBeTruthy();
+    expect(localStorage.getItem('ambo.pin')).not.toContain('2580');
+  });
 });

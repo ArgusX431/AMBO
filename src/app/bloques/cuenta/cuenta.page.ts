@@ -26,6 +26,7 @@ import { AjustesGuardiaService, PLAZOS_BORRADO } from '../../core/servicios/ajus
 import { EtiquetasService } from '../../core/servicios/etiquetas.service';
 import { PacientesService } from '../../core/servicios/pacientes.service';
 import { CopiaSeguridadService } from '../../core/servicios/copia-seguridad.service';
+import { BloqueoService, MINUTOS_BLOQUEO } from '../../core/servicios/bloqueo.service';
 import { ContrasenaIncorrectaError, problemasDeContrasena } from '../../core/utilidades/copia-cifrada';
 
 /** Documento legal que se lista en esta pantalla. */
@@ -50,6 +51,14 @@ export class CuentaPage {
   protected readonly etiquetas = inject(EtiquetasService);
   private readonly pacientes = inject(PacientesService);
   protected readonly copia = inject(CopiaSeguridadService);
+  protected readonly bloqueo = inject(BloqueoService);
+  protected readonly minutosBloqueo = MINUTOS_BLOQUEO;
+
+  // PIN (AMBO-106 y 108)
+  protected readonly pinNuevo = signal('');
+  protected readonly pinRepetido = signal('');
+  protected readonly pinActual = signal('');
+  protected readonly mensajesPin = signal<string[]>([]);
 
   // Copia cifrada (AMBO-286 y 287)
   protected readonly contrasena = signal('');
@@ -166,5 +175,24 @@ export class CuentaPage {
     this.pasoBorrado.set(0);
     this.palabraBorrado.set('');
     this.mensajeBorrado.set('');
+  }
+
+  protected async activarPin(): Promise<void> {
+    const problemas = await this.bloqueo.activar(this.pinNuevo(), this.pinRepetido());
+    this.mensajesPin.set(problemas.length ? problemas : ['PIN activado. Ambo te lo va a pedir al abrirla y después de un rato sin usarla.']);
+    if (!problemas.length) {
+      this.pinNuevo.set('');
+      this.pinRepetido.set('');
+    }
+  }
+
+  protected async desactivarPin(): Promise<void> {
+    const ok = await this.bloqueo.desactivar(this.pinActual());
+    this.mensajesPin.set([ok ? 'PIN desactivado.' : 'El PIN no es correcto.']);
+    this.pinActual.set('');
+  }
+
+  protected cambiarMinutos(evento: Event): void {
+    this.bloqueo.cambiarMinutos(Number(this.valor(evento)));
   }
 }
