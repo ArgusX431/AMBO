@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 11 y anteriores (AMBO-28). La base local cifrada y la clave no se copian en las copias
+  de seguridad automáticas. Igual allowBackup="false" en el manifiesto desactiva la copia; esto
+  queda por si algún día se activa.
+-->
+<full-backup-content>
+    <exclude domain="database" path="." />
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="." />
+</full-backup-content>
