@@ -28,7 +28,7 @@ describe('CopiaSeguridadService (AMBO-285 a 287)', () => {
         },
       ],
     });
-    await base.crear('pacientes', 'p1', { identificador: 'JP' });
+    await base.crear('pacientes', 'p1', { identificador: 'secreto-del-paciente' });
     await base.crear('pae', 'a1', { items: [] });
     localStorage.setItem('ambo.letra', 'grande');
     localStorage.setItem('otra-app', 'no tocar');
@@ -38,13 +38,13 @@ describe('CopiaSeguridadService (AMBO-285 a 287)', () => {
     const servicio = TestBed.inject(CopiaSeguridadService);
     await servicio.exportar('clave-segura', new Date('2026-12-21T10:00:00Z'));
     expect(archivo!.nombre).toBe('ambo-copia-2026-12-21.ambo');
-    expect(archivo!.texto).not.toContain('JP');
+    expect(archivo!.texto).not.toContain('secreto-del-paciente');
 
     // "Teléfono nuevo": base vacía y sin ajustes.
     await base.borrarTodo();
     localStorage.clear();
     expect(await servicio.importar(archivo!.texto, 'clave-segura')).toBe(2);
-    expect((await base.leer<{ identificador: string }>('pacientes', 'p1'))!.datos.identificador).toBe('JP');
+    expect((await base.leer<{ identificador: string }>('pacientes', 'p1'))!.datos.identificador).toBe('secreto-del-paciente');
     expect(localStorage.getItem('ambo.letra')).toBe('grande');
   }, 30000);
 

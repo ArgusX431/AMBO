@@ -3,15 +3,16 @@ import { ContrasenaIncorrectaError, ContenidoCopia, cifrarCopia, descifrarCopia,
 
 const contenido: ContenidoCopia = {
   creada: '2026-12-21T08:00:00.000Z',
-  registros: [{ coleccion: 'pacientes', id: 'p1', datos: '{"identificador":"JP"}', creado: 'x', actualizado: 'x' }],
+  registros: [{ coleccion: 'pacientes', id: 'p1', datos: '{"identificador":"secreto-del-paciente"}', creado: 'x', actualizado: 'x' }],
   ajustes: { 'ambo.letra': 'grande' },
 };
 
 describe('Copia cifrada (AMBO-286 y 287)', () => {
   it('cifra y descifra con la contraseña', async () => {
     const texto = await cifrarCopia(contenido, 'clave-segura', 1000);
-    expect(texto).not.toContain('JP');
-    expect(texto).not.toContain('pacientes');
+    // Con guiones: no pueden aparecer por casualidad dentro del base64.
+    expect(texto).not.toContain('secreto-del-paciente');
+    expect(texto).not.toContain('"pacientes"');
     const a = leerArchivoCopia(texto);
     expect(a.formato).toBe('ambo-copia');
     expect(a.kdf).toEqual(expect.objectContaining({ algoritmo: 'PBKDF2-SHA256', iteraciones: 1000 }));

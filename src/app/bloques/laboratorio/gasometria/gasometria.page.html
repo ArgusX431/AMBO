@@ -1,0 +1,65 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/laboratorio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Gasometría arterial</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @for (a of avisos; track a) {
+    <p class="aviso"><ion-note>{{ a }}</ion-note></p>
+  }
+
+  <h2>Interpretar paso a paso</h2>
+  <ion-list lines="full" id="datos-gasometria">
+    @for (v of valores; track v.id) {
+      <ion-item>
+        <ion-input
+          [class]="'campo campo-' + v.id"
+          inputmode="decimal"
+          [label]="v.nombre + (v.unidad ? ' (' + v.unidad + ')' : '') + (v.id === 'pao2' || v.id === 'eb' ? ', opcional' : '')"
+          labelPlacement="stacked"
+          [value]="textos()[v.id]"
+          (ionInput)="escribir(v.id, $event)"
+        ></ion-input>
+      </ion-item>
+    }
+  </ion-list>
+  <ion-button expand="block" id="interpretar" (click)="interpretar()">Interpretar</ion-button>
+
+  @for (e of errores(); track e) {
+    <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+  }
+
+  @if (resultado(); as r) {
+    <section id="resultado-gasometria" aria-live="polite">
+      <h2 id="trastorno">{{ r.trastorno }}</h2>
+      <ol class="pasos">
+        @for (p of r.pasos; track p.titulo) {
+          <li class="paso"><strong>{{ p.titulo }}:</strong> {{ p.texto }}</li>
+        }
+      </ol>
+      <p><ion-note>Compensación según el {{ fuenteMsd }} y la revisión de Medicina Crítica (2018).</ion-note></p>
+    </section>
+  }
+
+  <h2>Valores de referencia</h2>
+  <table id="valores-referencia">
+    <thead>
+      <tr><th scope="col">Parámetro</th><th scope="col">Referencia</th><th scope="col">Fuente</th></tr>
+    </thead>
+    <tbody>
+      @for (v of valores; track v.id) {
+        <tr class="valor-referencia">
+          <th scope="row">{{ v.nombre }}</th>
+          <td>{{ rango(v.min, v.max) }} {{ v.unidad }}</td>
+          <td><a [href]="v.url" target="_blank" rel="noopener">{{ v.fuente }}</a></td>
+        </tr>
+      }
+    </tbody>
+  </table>
+  <p><ion-note>En adultos, sangre arterial, a nivel del mar. Para cómo enviar la muestra, mirá <a routerLink="/ficha/laboratorio/muestra-gasometria">la ficha de la gasometría</a>.</ion-note></p>
+  <p><ion-note>Más sobre el tema: <a [href]="urlMsd" target="_blank" rel="noopener">{{ fuenteMsd }}</a>.</ion-note></p>
+</ion-content>

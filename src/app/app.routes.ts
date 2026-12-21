@@ -27,6 +27,7 @@ export const routes: Routes = [
   { path: 'valoracion/neurologica', loadComponent: () => import('./bloques/valoracion/neurologica/neurologica.page').then((m) => m.NeurologicaPage) },
   { path: 'procedimientos', loadComponent: () => import('./bloques/procedimientos/procedimientos.page').then((m) => m.ProcedimientosPage) },
   { path: 'laboratorio', loadComponent: () => import('./bloques/laboratorio/laboratorio.page').then((m) => m.LaboratorioPage) },
+  { path: 'laboratorio/gasometria', loadComponent: () => import('./bloques/laboratorio/gasometria/gasometria.page').then((m) => m.GasometriaPage) },
   { path: 'laboratorio/orden-extraccion', loadComponent: () => import('./bloques/laboratorio/orden-extraccion/orden-extraccion.page').then((m) => m.OrdenExtraccionPage) },
   { path: 'patologias', loadComponent: () => import('./bloques/patologias/patologias.page').then((m) => m.PatologiasPage) },
   { path: 'cuidados', loadComponent: () => import('./bloques/cuidados/cuidados.page').then((m) => m.CuidadosPage) },
