@@ -30,7 +30,8 @@ describe('ExamenPage (AMBO-312)', () => {
   }
 
   const click = (el: HTMLElement, sel: string) => (el.querySelector(sel) as HTMLElement).click();
-  const total = preguntas.preguntas.length;
+  // El examen arranca con 10 preguntas por defecto (o menos, si no hay tantas).
+  const total = Math.min(10, preguntas.preguntas.length);
 
   it('rinde todo bien y muestra puntaje final y respuestas', () => {
     const fixture = crear();

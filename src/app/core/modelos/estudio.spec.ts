@@ -77,3 +77,18 @@ describe('Estudio: progreso (AMBO-313)', () => {
     expect(filas.find((f) => f.tema === 'Emergencias')!.avance).toBe(0);
   });
 });
+
+describe('Estudio: preguntas parte 1 (AMBO-314)', () => {
+  const lista = (preguntas as unknown as PaquetePreguntas).preguntas;
+
+  it('al menos 5 preguntas de clínica, cirugía, guardia y terapia, todas con explicación', () => {
+    for (const r of ['Clínica médica', 'Cirugía', 'Guardia', 'Terapia intensiva']) {
+      expect(lista.filter((p) => p.rotaciones?.includes(r)).length, r).toBeGreaterThanOrEqual(5);
+    }
+    for (const p of lista) expect(p.explicacion.length, p.id).toBeGreaterThan(40);
+  });
+
+  it('sin dosis', () => {
+    expect(JSON.stringify(lista)).not.toMatch(/\b\d+([.,]\d+)?\s*(mg|mcg|ml|ui|j|joules?)\b/i);
+  });
+});
