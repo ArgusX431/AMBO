@@ -67,8 +67,8 @@ describe('Estudio: modo examen (AMBO-312)', () => {
 describe('Estudio: progreso (AMBO-313)', () => {
   it('calcula el avance por tema', () => {
     const tarjetas = [
-      { id: 't1', tema: 'Bioseguridad', rotaciones: [], frente: 'a', dorso: 'b' },
-      { id: 't2', tema: 'Bioseguridad', rotaciones: [], frente: 'c', dorso: 'd' },
+      { id: 't1', tema: 'Bioseguridad', rotaciones: [], frente: 'a', dorso: 'b', fuente: { texto: 'f', ruta: '/estudio' } },
+      { id: 't2', tema: 'Bioseguridad', rotaciones: [], frente: 'c', dorso: 'd', fuente: { texto: 'f', ruta: '/estudio' } },
     ];
     const pregs = [{ id: 'p1', tema: 'Bioseguridad', enunciado: 'e', opciones: ['a', 'b', 'c'], correcta: 0, explicacion: 'x' }];
     const filas = calcularProgreso(tarjetas, pregs, new Set(['t1']), { p1: true });
