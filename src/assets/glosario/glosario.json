@@ -7,37 +7,17 @@
     {
       "texto": "Estandarización de abreviaturas, símbolos y expresiones (Comunidad de Madrid, con ISMP-España)",
       "url": "https://gestiona3.madrid.org/bvirtual/BVCM017661.pdf"
+    },
+    {
+      "texto": "Términos médicos: prefijos, raíces y sufijos (Manual MSD, versión para el público)",
+      "url": "https://www.msdmanuals.com/es/hogar/resourcespages/medical-terms"
+    },
+    {
+      "texto": "Understanding Medical Words (MedlinePlus, Biblioteca Nacional de Medicina de EE. UU.)",
+      "url": "https://medlineplus.gov/medwords/index.html"
     }
   ],
   "terminos": [
-    {
-      "id": "pre-hiper",
-      "tipo": "prefijo",
-      "termino": "hiper-",
-      "significado": "Exceso, por encima de lo normal",
-      "ejemplo": "Hipertensión: presión por encima de lo normal."
-    },
-    {
-      "id": "pre-hipo",
-      "tipo": "prefijo",
-      "termino": "hipo-",
-      "significado": "Déficit, por debajo de lo normal",
-      "ejemplo": "Hipoglucemia: glucosa en sangre por debajo de lo normal."
-    },
-    {
-      "id": "suf-itis",
-      "tipo": "sufijo",
-      "termino": "-itis",
-      "significado": "Inflamación",
-      "ejemplo": "Apendicitis: inflamación del apéndice."
-    },
-    {
-      "id": "suf-algia",
-      "tipo": "sufijo",
-      "termino": "-algia",
-      "significado": "Dolor",
-      "ejemplo": "Mialgia: dolor muscular."
-    },
     {
       "id": "abr-sv",
       "tipo": "abreviatura",
@@ -545,6 +525,468 @@
       "termino": "µg",
       "significado": "Microgramos",
       "nota": "Evitar: puede leerse como mg. Escribir mcg o \"microgramos\"."
+    },
+    {
+      "id": "pre-a",
+      "tipo": "prefijo",
+      "termino": "a-",
+      "significado": "Sin, falta de",
+      "ejemplo": "Afasia: falta del habla."
+    },
+    {
+      "id": "pre-an",
+      "tipo": "prefijo",
+      "termino": "an-",
+      "significado": "Sin, falta de (ante vocal)",
+      "ejemplo": "Anuria: falta de orina."
+    },
+    {
+      "id": "pre-anti",
+      "tipo": "prefijo",
+      "termino": "anti-",
+      "significado": "Contra",
+      "ejemplo": "Antiséptico: contra la infección."
+    },
+    {
+      "id": "pre-bi",
+      "tipo": "prefijo",
+      "termino": "bi-",
+      "significado": "Dos",
+      "ejemplo": "Bilateral: de los dos lados."
+    },
+    {
+      "id": "pre-bradi",
+      "tipo": "prefijo",
+      "termino": "bradi-",
+      "significado": "Lento",
+      "ejemplo": "Bradicardia: frecuencia cardíaca lenta."
+    },
+    {
+      "id": "pre-taqui",
+      "tipo": "prefijo",
+      "termino": "taqui-",
+      "significado": "Rápido",
+      "ejemplo": "Taquipnea: respiración rápida."
+    },
+    {
+      "id": "pre-dis",
+      "tipo": "prefijo",
+      "termino": "dis-",
+      "significado": "Dificultad, alteración",
+      "ejemplo": "Disnea: dificultad para respirar."
+    },
+    {
+      "id": "pre-endo",
+      "tipo": "prefijo",
+      "termino": "endo-",
+      "significado": "Dentro",
+      "ejemplo": "Endovenoso: dentro de la vena."
+    },
+    {
+      "id": "pre-epi",
+      "tipo": "prefijo",
+      "termino": "epi-",
+      "significado": "Sobre, encima",
+      "ejemplo": "Epidural: sobre la duramadre."
+    },
+    {
+      "id": "pre-hemi",
+      "tipo": "prefijo",
+      "termino": "hemi-",
+      "significado": "Mitad",
+      "ejemplo": "Hemiplejía: parálisis de la mitad del cuerpo."
+    },
+    {
+      "id": "pre-hiper",
+      "tipo": "prefijo",
+      "termino": "hiper-",
+      "significado": "Exceso, por encima de lo normal",
+      "ejemplo": "Hipertensión: presión por encima de lo normal."
+    },
+    {
+      "id": "pre-hipo",
+      "tipo": "prefijo",
+      "termino": "hipo-",
+      "significado": "Déficit, por debajo de lo normal",
+      "ejemplo": "Hipoglucemia: glucosa en sangre por debajo de lo normal."
+    },
+    {
+      "id": "pre-intra",
+      "tipo": "prefijo",
+      "termino": "intra-",
+      "significado": "Dentro de",
+      "ejemplo": "Intramuscular: dentro del músculo."
+    },
+    {
+      "id": "pre-inter",
+      "tipo": "prefijo",
+      "termino": "inter-",
+      "significado": "Entre",
+      "ejemplo": "Intercostal: entre las costillas."
+    },
+    {
+      "id": "pre-macro",
+      "tipo": "prefijo",
+      "termino": "macro-",
+      "significado": "Grande",
+      "ejemplo": "Macrocefalia: cabeza más grande de lo esperado."
+    },
+    {
+      "id": "pre-micro",
+      "tipo": "prefijo",
+      "termino": "micro-",
+      "significado": "Pequeño",
+      "ejemplo": "Microcefalia: cabeza más chica de lo esperado."
+    },
+    {
+      "id": "pre-neo",
+      "tipo": "prefijo",
+      "termino": "neo-",
+      "significado": "Nuevo",
+      "ejemplo": "Neonato: recién nacido."
+    },
+    {
+      "id": "pre-oligo",
+      "tipo": "prefijo",
+      "termino": "oligo-",
+      "significado": "Poco, escaso",
+      "ejemplo": "Oliguria: poca orina."
+    },
+    {
+      "id": "pre-pan",
+      "tipo": "prefijo",
+      "termino": "pan-",
+      "significado": "Todo",
+      "ejemplo": "Pancitopenia: disminución de todas las células de la sangre."
+    },
+    {
+      "id": "pre-para",
+      "tipo": "prefijo",
+      "termino": "para-",
+      "significado": "Junto a, alrededor",
+      "ejemplo": "Paravertebral: junto a la columna."
+    },
+    {
+      "id": "pre-peri",
+      "tipo": "prefijo",
+      "termino": "peri-",
+      "significado": "Alrededor",
+      "ejemplo": "Pericardio: membrana alrededor del corazón."
+    },
+    {
+      "id": "pre-poli",
+      "tipo": "prefijo",
+      "termino": "poli-",
+      "significado": "Muchos, mucho",
+      "ejemplo": "Poliuria: mucha orina."
+    },
+    {
+      "id": "pre-post",
+      "tipo": "prefijo",
+      "termino": "post-",
+      "significado": "Después",
+      "ejemplo": "Posoperatorio: después de la operación."
+    },
+    {
+      "id": "pre-pre",
+      "tipo": "prefijo",
+      "termino": "pre-",
+      "significado": "Antes",
+      "ejemplo": "Prequirúrgico: antes de la cirugía."
+    },
+    {
+      "id": "pre-sub",
+      "tipo": "prefijo",
+      "termino": "sub-",
+      "significado": "Debajo",
+      "ejemplo": "Subcutáneo: debajo de la piel."
+    },
+    {
+      "id": "pre-supra",
+      "tipo": "prefijo",
+      "termino": "supra-",
+      "significado": "Encima",
+      "ejemplo": "Supraclavicular: encima de la clavícula."
+    },
+    {
+      "id": "pre-trans",
+      "tipo": "prefijo",
+      "termino": "trans-",
+      "significado": "A través de",
+      "ejemplo": "Transdérmico: a través de la piel."
+    },
+    {
+      "id": "pre-cardio",
+      "tipo": "prefijo",
+      "termino": "cardio-",
+      "significado": "Corazón",
+      "ejemplo": "Cardiopatía: enfermedad del corazón."
+    },
+    {
+      "id": "pre-gastro",
+      "tipo": "prefijo",
+      "termino": "gastro-",
+      "significado": "Estómago",
+      "ejemplo": "Gastroenteritis: inflamación del estómago y el intestino."
+    },
+    {
+      "id": "pre-hemo",
+      "tipo": "prefijo",
+      "termino": "hemo-",
+      "significado": "Sangre",
+      "ejemplo": "Hemoptisis: expulsión de sangre al toser."
+    },
+    {
+      "id": "pre-hepato",
+      "tipo": "prefijo",
+      "termino": "hepato-",
+      "significado": "Hígado",
+      "ejemplo": "Hepatomegalia: hígado agrandado."
+    },
+    {
+      "id": "pre-nefro",
+      "tipo": "prefijo",
+      "termino": "nefro-",
+      "significado": "Riñón",
+      "ejemplo": "Nefrolitiasis: cálculos en el riñón."
+    },
+    {
+      "id": "pre-neumo",
+      "tipo": "prefijo",
+      "termino": "neumo-",
+      "significado": "Pulmón, aire",
+      "ejemplo": "Neumotórax: aire en la cavidad pleural."
+    },
+    {
+      "id": "pre-neuro",
+      "tipo": "prefijo",
+      "termino": "neuro-",
+      "significado": "Nervio, sistema nervioso",
+      "ejemplo": "Neuropatía: enfermedad de los nervios."
+    },
+    {
+      "id": "pre-osteo",
+      "tipo": "prefijo",
+      "termino": "osteo-",
+      "significado": "Hueso",
+      "ejemplo": "Osteoporosis: hueso poroso, frágil."
+    },
+    {
+      "id": "pre-derma",
+      "tipo": "prefijo",
+      "termino": "derma-",
+      "significado": "Piel",
+      "ejemplo": "Dermatitis: inflamación de la piel."
+    },
+    {
+      "id": "suf-algia",
+      "tipo": "sufijo",
+      "termino": "-algia",
+      "significado": "Dolor",
+      "ejemplo": "Mialgia: dolor muscular."
+    },
+    {
+      "id": "suf-itis",
+      "tipo": "sufijo",
+      "termino": "-itis",
+      "significado": "Inflamación",
+      "ejemplo": "Apendicitis: inflamación del apéndice."
+    },
+    {
+      "id": "suf-emia",
+      "tipo": "sufijo",
+      "termino": "-emia",
+      "significado": "Sangre (presencia en la sangre)",
+      "ejemplo": "Glucemia: glucosa en la sangre."
+    },
+    {
+      "id": "suf-uria",
+      "tipo": "sufijo",
+      "termino": "-uria",
+      "significado": "Orina",
+      "ejemplo": "Hematuria: sangre en la orina."
+    },
+    {
+      "id": "suf-ectomia",
+      "tipo": "sufijo",
+      "termino": "-ectomía",
+      "significado": "Extirpación, sacar",
+      "ejemplo": "Colecistectomía: extirpación de la vesícula."
+    },
+    {
+      "id": "suf-ostomia",
+      "tipo": "sufijo",
+      "termino": "-ostomía",
+      "significado": "Abertura, boca artificial",
+      "ejemplo": "Colostomía: abertura del colon hacia la piel."
+    },
+    {
+      "id": "suf-otomia",
+      "tipo": "sufijo",
+      "termino": "-otomía",
+      "significado": "Corte, incisión",
+      "ejemplo": "Traqueotomía: incisión en la tráquea."
+    },
+    {
+      "id": "suf-plastia",
+      "tipo": "sufijo",
+      "termino": "-plastia",
+      "significado": "Reparación, reconstrucción",
+      "ejemplo": "Rinoplastia: reconstrucción de la nariz."
+    },
+    {
+      "id": "suf-scopia",
+      "tipo": "sufijo",
+      "termino": "-scopia",
+      "significado": "Observación con un instrumento",
+      "ejemplo": "Endoscopia: observación del interior."
+    },
+    {
+      "id": "suf-grafia",
+      "tipo": "sufijo",
+      "termino": "-grafía",
+      "significado": "Registro, imagen",
+      "ejemplo": "Ecografía: imagen con ultrasonido."
+    },
+    {
+      "id": "suf-grama",
+      "tipo": "sufijo",
+      "termino": "-grama",
+      "significado": "Resultado de un registro",
+      "ejemplo": "Electrocardiograma: registro de la actividad eléctrica del corazón."
+    },
+    {
+      "id": "suf-logia",
+      "tipo": "sufijo",
+      "termino": "-logía",
+      "significado": "Estudio, ciencia",
+      "ejemplo": "Cardiología: estudio del corazón."
+    },
+    {
+      "id": "suf-megalia",
+      "tipo": "sufijo",
+      "termino": "-megalia",
+      "significado": "Agrandamiento",
+      "ejemplo": "Esplenomegalia: bazo agrandado."
+    },
+    {
+      "id": "suf-patia",
+      "tipo": "sufijo",
+      "termino": "-patía",
+      "significado": "Enfermedad",
+      "ejemplo": "Nefropatía: enfermedad del riñón."
+    },
+    {
+      "id": "suf-penia",
+      "tipo": "sufijo",
+      "termino": "-penia",
+      "significado": "Disminución, escasez",
+      "ejemplo": "Leucopenia: pocos glóbulos blancos."
+    },
+    {
+      "id": "suf-plejia",
+      "tipo": "sufijo",
+      "termino": "-plejía",
+      "significado": "Parálisis",
+      "ejemplo": "Paraplejía: parálisis de las piernas."
+    },
+    {
+      "id": "suf-paresia",
+      "tipo": "sufijo",
+      "termino": "-paresia",
+      "significado": "Parálisis parcial, debilidad",
+      "ejemplo": "Hemiparesia: debilidad de la mitad del cuerpo."
+    },
+    {
+      "id": "suf-pnea",
+      "tipo": "sufijo",
+      "termino": "-pnea",
+      "significado": "Respiración",
+      "ejemplo": "Apnea: falta de respiración."
+    },
+    {
+      "id": "suf-rragia",
+      "tipo": "sufijo",
+      "termino": "-rragia",
+      "significado": "Sangrado abundante",
+      "ejemplo": "Hemorragia: salida abundante de sangre."
+    },
+    {
+      "id": "suf-rrea",
+      "tipo": "sufijo",
+      "termino": "-rrea",
+      "significado": "Flujo, salida",
+      "ejemplo": "Diarrea: salida frecuente de heces líquidas."
+    },
+    {
+      "id": "suf-oma",
+      "tipo": "sufijo",
+      "termino": "-oma",
+      "significado": "Tumor, masa",
+      "ejemplo": "Lipoma: tumor de grasa."
+    },
+    {
+      "id": "suf-osis",
+      "tipo": "sufijo",
+      "termino": "-osis",
+      "significado": "Proceso, estado (a menudo anormal)",
+      "ejemplo": "Trombosis: formación de un trombo."
+    },
+    {
+      "id": "suf-cito",
+      "tipo": "sufijo",
+      "termino": "-cito",
+      "significado": "Célula",
+      "ejemplo": "Leucocito: glóbulo blanco."
+    },
+    {
+      "id": "suf-fagia",
+      "tipo": "sufijo",
+      "termino": "-fagia",
+      "significado": "Comer, tragar",
+      "ejemplo": "Disfagia: dificultad para tragar."
+    },
+    {
+      "id": "suf-tomia",
+      "tipo": "sufijo",
+      "termino": "-tomía",
+      "significado": "Corte (igual que -otomía)",
+      "ejemplo": "Episiotomía: corte en el periné durante el parto."
+    },
+    {
+      "id": "suf-cele",
+      "tipo": "sufijo",
+      "termino": "-cele",
+      "significado": "Hernia, protrusión",
+      "ejemplo": "Hidrocele: acumulación de líquido en el escroto."
+    },
+    {
+      "id": "suf-lisis",
+      "tipo": "sufijo",
+      "termino": "-lisis",
+      "significado": "Destrucción, disolución",
+      "ejemplo": "Hemólisis: destrucción de glóbulos rojos."
+    },
+    {
+      "id": "suf-trofia",
+      "tipo": "sufijo",
+      "termino": "-trofia",
+      "significado": "Nutrición, desarrollo",
+      "ejemplo": "Atrofia: disminución del tamaño de un órgano o tejido."
+    },
+    {
+      "id": "suf-estasia",
+      "tipo": "sufijo",
+      "termino": "-estasia",
+      "significado": "Detención",
+      "ejemplo": "Hemostasia: detención del sangrado."
+    },
+    {
+      "id": "suf-genia",
+      "tipo": "sufijo",
+      "termino": "-genia",
+      "significado": "Origen, producción",
+      "ejemplo": "Patogenia: origen de una enfermedad."
     }
   ]
 }
