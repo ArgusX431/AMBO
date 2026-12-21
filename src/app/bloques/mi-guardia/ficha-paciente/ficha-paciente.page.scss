@@ -1,0 +1,13 @@
+.encabezado h1 {
+  margin-bottom: 4px;
+}
+
+.texto-seccion,
+.texto-nota {
+  white-space: pre-wrap;
+  color: var(--ion-text-color);
+}
+
+.hora {
+  font-weight: 600;
+}

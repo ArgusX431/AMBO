@@ -1,0 +1,77 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/mi-guardia" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ ficha()?.identificador ?? 'Ficha' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (ficha(); as f) {
+    <div class="ion-padding-horizontal encabezado">
+      <h1 id="identificador">{{ f.identificador }}</h1>
+      <p id="ubicacion">{{ f.sector }} · cama {{ f.cama }} · {{ resumen() }}</p>
+      @if (f.estado === 'archivada') {
+        <p id="aviso-archivada"><ion-note>Ficha archivada: no aparece en la guardia activa.</ion-note></p>
+      }
+      <ion-button size="small" fill="outline" id="editar-ficha" [routerLink]="['/mi-guardia/ficha', id, 'editar']">Editar</ion-button>
+    </div>
+
+    <ion-list lines="full" id="secciones">
+      <ion-list-header><ion-label>Secciones</ion-label></ion-list-header>
+      @for (s of seccionesConTexto(); track s.id) {
+        <ion-item [class]="'seccion seccion-' + s.id">
+          <ion-label class="ion-text-wrap">
+            <h3>{{ s.titulo }}</h3>
+            <p class="texto-seccion">{{ f.secciones[s.id] }}</p>
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Sin antecedentes, alergias, indicaciones, estudios ni notas cargados.</ion-note></ion-label></ion-item>
+      }
+    </ion-list>
+
+    <ion-list lines="full" id="registro">
+      <ion-list-header><ion-label>Registro de enfermería</ion-label></ion-list-header>
+      @for (n of notas(); track n.id) {
+        <ion-item class="nota">
+          <ion-label class="ion-text-wrap">
+            <p class="hora">{{ n.fecha | date: 'dd/MM HH:mm' }}</p>
+            <p class="texto-nota">{{ n.texto }}</p>
+          </ion-label>
+          <ion-button slot="end" fill="clear" size="small" class="borrar-nota" [attr.aria-label]="'Borrar nota de las ' + (n.fecha | date: 'HH:mm')" (click)="borrarNota(n.id)">Borrar</ion-button>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Todavía no hay notas.</ion-note></ion-label></ion-item>
+      }
+      <ion-item>
+        <ion-textarea
+          id="nueva-nota"
+          label="Nueva nota"
+          labelPlacement="stacked"
+          [autoGrow]="true"
+          [value]="nota()"
+          (ionInput)="nota.set(valor($event))"
+        ></ion-textarea>
+      </ion-item>
+    </ion-list>
+
+    <div class="ion-padding">
+      @for (e of errores(); track e) {
+        <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+      }
+      <ion-button expand="block" id="agregar-nota" [disabled]="!nota().trim()" (click)="agregarNota()">Agregar nota con la hora de ahora</ion-button>
+      <ion-button expand="block" fill="outline" id="archivar-ficha" (click)="alternarArchivo()">
+        {{ f.estado === 'activa' ? 'Archivar' : 'Volver a la guardia' }}
+      </ion-button>
+      <ion-button expand="block" fill="clear" color="danger" id="borrar-ficha" (click)="borrar()">
+        {{ confirmarBorrado() ? 'Tocá de nuevo para borrar la ficha' : 'Borrar ficha' }}
+      </ion-button>
+    </div>
+  } @else {
+    <p class="ion-padding" id="ficha-no-encontrada">La ficha ya no existe.</p>
+  }
+</ion-content>
