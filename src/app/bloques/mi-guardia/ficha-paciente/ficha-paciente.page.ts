@@ -1,0 +1,121 @@
+import { Component, OnInit, computed, inject, signal } from '@angular/core';
+import { DatePipe } from '@angular/common';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import {
+  IonBackButton,
+  IonButton,
+  IonButtons,
+  IonContent,
+  IonHeader,
+  IonItem,
+  IonLabel,
+  IonList,
+  IonListHeader,
+  IonNote,
+  IonSpinner,
+  IonText,
+  IonTextarea,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
+import { Registro } from '../../../core/datos/datos-locales.service';
+import { PacientesService, ResultadoFicha } from '../../../core/servicios/pacientes.service';
+import { FichaPaciente, SECCIONES_FICHA, ordenarRegistro, resumenEdadSexo } from '../../../core/modelos/paciente';
+
+/** Ficha del paciente: datos, secciones (AMBO-248), registro de enfermería (AMBO-253) y archivo (AMBO-249). */
+@Component({
+  selector: 'app-ficha-paciente',
+  templateUrl: './ficha-paciente.page.html',
+  styleUrls: ['./ficha-paciente.page.scss'],
+  imports: [
+    DatePipe,
+    RouterLink,
+    IonHeader,
+    IonToolbar,
+    IonButtons,
+    IonBackButton,
+    IonTitle,
+    IonContent,
+    IonList,
+    IonListHeader,
+    IonItem,
+    IonLabel,
+    IonNote,
+    IonTextarea,
+    IonButton,
+    IonSpinner,
+    IonText,
+  ],
+})
+export class FichaPacientePage implements OnInit {
+  private readonly pacientes = inject(PacientesService);
+  private readonly router = inject(Router);
+  protected readonly id = inject(ActivatedRoute).snapshot.paramMap.get('id') ?? '';
+
+  protected readonly registro = signal<Registro<FichaPaciente> | null>(null);
+  protected readonly cargando = signal(true);
+  protected readonly nota = signal('');
+  protected readonly errores = signal<string[]>([]);
+  protected readonly confirmarBorrado = signal(false);
+
+  protected readonly secciones = SECCIONES_FICHA;
+  protected readonly ficha = computed(() => this.registro()?.datos ?? null);
+  protected readonly notas = computed(() => ordenarRegistro(this.ficha()?.registro ?? []));
+  protected readonly resumen = computed(() => {
+    const f = this.ficha();
+    return f ? resumenEdadSexo(f) : '';
+  });
+  protected readonly seccionesConTexto = computed(() => {
+    const f = this.ficha();
+    return f ? this.secciones.filter((s) => f.secciones[s.id]) : [];
+  });
+
+  async ngOnInit(): Promise<void> {
+    try {
+      this.registro.set(await this.pacientes.leer(this.id));
+    } catch {
+      this.registro.set(null);
+    }
+    this.cargando.set(false);
+  }
+
+  protected valor(evento: Event): string {
+    return String((evento as CustomEvent<{ value?: string | null }>).detail.value ?? '');
+  }
+
+  protected async agregarNota(): Promise<void> {
+    const r = await this.pacientes.agregarNota(this.id, this.nota());
+    if (this.aplicar(r)) this.nota.set('');
+  }
+
+  protected async borrarNota(notaId: string): Promise<void> {
+    this.aplicar(await this.pacientes.borrarNota(this.id, notaId));
+  }
+
+  protected async alternarArchivo(): Promise<void> {
+    const f = this.ficha();
+    if (!f) return;
+    const r = f.estado === 'activa' ? await this.pacientes.archivar(this.id) : await this.pacientes.reactivar(this.id);
+    this.aplicar(r);
+  }
+
+  /** Primer toque pide confirmación; el segundo borra la ficha. */
+  protected async borrar(): Promise<void> {
+    if (!this.confirmarBorrado()) {
+      this.confirmarBorrado.set(true);
+      return;
+    }
+    await this.pacientes.borrar(this.id);
+    await this.router.navigate(['/mi-guardia'], { replaceUrl: true });
+  }
+
+  private aplicar(r: ResultadoFicha): boolean {
+    if (r.ok) {
+      this.registro.set(r.registro);
+      this.errores.set([]);
+      return true;
+    }
+    this.errores.set(r.problemas);
+    return false;
+  }
+}

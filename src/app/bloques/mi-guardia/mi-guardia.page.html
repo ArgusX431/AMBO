@@ -8,5 +8,50 @@
 </ion-header>
 
 <ion-content [fullscreen]="true" class="ion-padding">
-  <p>Próximamente.</p>
+  @if (!disponible) {
+    <p id="sin-base">
+      <ion-icon name="lock-closed-outline" aria-hidden="true"></ion-icon>
+      Mi guardia guarda las fichas cifradas en el teléfono. Abrí Ambo desde la app instalada para usarla.
+    </p>
+  } @else if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-guardia">No se pudieron leer las fichas. Probá de nuevo.</p></ion-text>
+  } @else {
+    <p class="aviso-privacidad">
+      <ion-note>Cargá solo iniciales o un alias, edad, sexo, sector y cama. Nunca el nombre completo, el DNI ni fotos.</ion-note>
+    </p>
+
+    <ion-button expand="block" id="nueva-ficha" routerLink="/mi-guardia/nueva">
+      <ion-icon slot="start" name="add-outline" aria-hidden="true"></ion-icon>
+      Nueva ficha
+    </ion-button>
+
+    <ion-segment [value]="vista()" (ionChange)="elegirVista($event)" aria-label="Fichas">
+      <ion-segment-button value="activas" id="ver-activas">
+        <ion-label>A cargo ({{ pacientes.activas().length }})</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="archivadas" id="ver-archivadas">
+        <ion-label>Archivadas ({{ pacientes.archivadas().length }})</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+
+    @if (lista().length) {
+      <ion-list id="lista-pacientes">
+        @for (r of lista(); track r.id) {
+          <ion-item button detail class="paciente" [routerLink]="['/mi-guardia/ficha', r.id]">
+            <ion-label>
+              <h2>{{ r.datos.identificador }}</h2>
+              <p>{{ r.datos.sector }} · cama {{ r.datos.cama }}</p>
+              <p>{{ resumen(r.datos) }}</p>
+            </ion-label>
+          </ion-item>
+        }
+      </ion-list>
+    } @else {
+      <p id="lista-vacia">
+        <ion-note>{{ vista() === 'activas' ? 'No tenés pacientes a cargo cargados.' : 'No hay fichas archivadas.' }}</ion-note>
+      </p>
+    }
+  }
 </ion-content>

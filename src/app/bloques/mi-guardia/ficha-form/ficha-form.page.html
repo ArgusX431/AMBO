@@ -1,0 +1,89 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/mi-guardia" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ id ? 'Editar ficha' : 'Nueva ficha' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (noEncontrada()) {
+    <p class="ion-padding" id="ficha-no-encontrada">La ficha ya no existe.</p>
+  } @else {
+    <p class="ion-padding-horizontal">
+      <ion-note>Solo un identificador mínimo. No cargues nombre completo, DNI, historia clínica ni fotos.</ion-note>
+    </p>
+
+    <ion-list lines="full">
+      <ion-list-header><ion-label>Identificación</ion-label></ion-list-header>
+      <ion-item>
+        <ion-input
+          class="identificador"
+          label="Iniciales o alias"
+          labelPlacement="stacked"
+          placeholder="J. P."
+          [maxlength]="maximo"
+          [value]="datos().identificador"
+          (ionInput)="cambiarTexto('identificador', $event)"
+        ></ion-input>
+      </ion-item>
+      <ion-item>
+        <ion-input
+          class="edad"
+          type="number"
+          inputmode="numeric"
+          label="Edad"
+          labelPlacement="stacked"
+          min="0"
+          [value]="datos().edad ?? ''"
+          (ionInput)="cambiarEdad($event)"
+        ></ion-input>
+        <ion-select slot="end" aria-label="Unidad de edad" interface="popover" [value]="datos().unidadEdad" (ionChange)="cambiarUnidad($event)">
+          @for (u of unidades; track u) {
+            <ion-select-option [value]="u">{{ u }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <ion-item>
+        <ion-select class="sexo" label="Sexo" interface="popover" [value]="datos().sexo" (ionChange)="cambiarSexo($event)">
+          @for (s of sexos; track s.valor) {
+            <ion-select-option [value]="s.valor">{{ s.texto }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <ion-item>
+        <ion-input class="sector" label="Sector" labelPlacement="stacked" placeholder="Clínica médica" [value]="datos().sector" (ionInput)="cambiarTexto('sector', $event)"></ion-input>
+      </ion-item>
+      <ion-item>
+        <ion-input class="cama" label="Cama" labelPlacement="stacked" placeholder="12" [value]="datos().cama" (ionInput)="cambiarTexto('cama', $event)"></ion-input>
+      </ion-item>
+
+      <ion-list-header><ion-label>Secciones</ion-label></ion-list-header>
+      @for (s of secciones; track s.id) {
+        <ion-item>
+          <ion-textarea
+            [class]="'seccion seccion-' + s.id"
+            [label]="s.titulo"
+            labelPlacement="stacked"
+            [autoGrow]="true"
+            [value]="datos().secciones[s.id]"
+            (ionInput)="cambiarSeccion(s.id, $event)"
+          ></ion-textarea>
+        </ion-item>
+      }
+    </ion-list>
+
+    <div class="ion-padding">
+      @if (intentado()) {
+        @for (p of problemas(); track p) {
+          <p class="problema"><ion-text color="danger">{{ p }}</ion-text></p>
+        }
+      }
+      @for (e of errores(); track e) {
+        <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+      }
+      <ion-button expand="block" id="guardar-ficha" [disabled]="guardando()" (click)="guardar()">Guardar</ion-button>
+    </div>
+  }
+</ion-content>
