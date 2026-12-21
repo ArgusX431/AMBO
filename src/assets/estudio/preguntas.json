@@ -366,6 +366,328 @@
       ],
       "correcta": 1,
       "explicacion": "La FV es un ritmo de paro desfibrilable: el tiempo hasta la desfibrilación y una RCP de calidad son lo que más importa."
+    },
+    {
+      "id": "pq-pe-tiraje",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Pediatría"
+      ],
+      "enunciado": "En un lactante con bronquiolitis, ¿qué signo muestra que le cuesta respirar?",
+      "opciones": [
+        "Que duerme tranquilo",
+        "Que se le marcan las costillas al respirar (tiraje)",
+        "Que llora con lágrimas",
+        "Que tiene las manos tibias"
+      ],
+      "correcta": 1,
+      "explicacion": "El tiraje (hundimiento entre las costillas o debajo de ellas) indica mayor trabajo respiratorio. Junto con la frecuencia y la saturación ayuda a valorar la gravedad."
+    },
+    {
+      "id": "pq-pe-convulsion",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Pediatría"
+      ],
+      "enunciado": "Un niño empieza a convulsionar. ¿Qué corresponde hacer?",
+      "opciones": [
+        "Sujetarle fuerte los brazos y las piernas",
+        "Meterle algo en la boca para que no se muerda",
+        "Ponerlo de costado, protegerlo de golpes y registrar la duración",
+        "Darle agua"
+      ],
+      "correcta": 2,
+      "explicacion": "Durante la convulsión se protege de golpes, se lo coloca de costado para mantener libre la vía aérea y se anota cuánto dura. Nunca se introduce nada en la boca."
+    },
+    {
+      "id": "pq-pe-deshidratacion",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Pediatría"
+      ],
+      "enunciado": "¿Cuál de estos signos orienta a deshidratación en un lactante?",
+      "opciones": [
+        "Moja muchos pañales",
+        "Mucosas secas, menos pañales mojados y llanto sin lágrimas",
+        "Fontanela abombada",
+        "Piel muy húmeda"
+      ],
+      "correcta": 1,
+      "explicacion": "Boca seca, pocos pañales mojados, llanto sin lágrimas, ojos hundidos y decaimiento orientan a deshidratación y hay que comunicarlos."
+    },
+    {
+      "id": "pq-pe-fr-edad",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Pediatría"
+      ],
+      "enunciado": "Comparada con la de un adulto, la frecuencia respiratoria normal de un lactante es…",
+      "opciones": [
+        "Más baja",
+        "Igual",
+        "Más alta",
+        "Imposible de medir"
+      ],
+      "correcta": 2,
+      "explicacion": "Los valores normales cambian con la edad: los lactantes respiran más rápido que los adultos. Por eso se comparan con las tablas por edad."
+    },
+    {
+      "id": "pq-pe-ley-26061",
+      "tema": "Legislación y ética",
+      "rotaciones": [
+        "Pediatría"
+      ],
+      "enunciado": "Según la ley de protección integral de niñas, niños y adolescentes, ¿qué derecho tienen en la atención?",
+      "opciones": [
+        "A que decidan siempre sus padres sin escucharlos",
+        "A ser oídos y a que se tenga en cuenta su opinión según su edad y madurez",
+        "A no recibir información",
+        "A ser atendidos solo si están acompañados por un abogado"
+      ],
+      "correcta": 1,
+      "explicacion": "La Ley 26.061 reconoce el derecho a ser oídos y el interés superior del niño. La opinión se considera según la edad y la madurez."
+    },
+    {
+      "id": "pq-ne-apgar-momento",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "enunciado": "¿En qué momentos se calcula el puntaje de Apgar?",
+      "opciones": [
+        "Al nacer y a las 24 horas",
+        "Al primer y al quinto minuto de vida",
+        "Solo al alta",
+        "Cada hora durante el primer día"
+      ],
+      "correcta": 1,
+      "explicacion": "El Apgar se calcula al minuto y a los cinco minutos de vida; si el puntaje es bajo puede repetirse más adelante."
+    },
+    {
+      "id": "pq-ne-apgar-items",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "enunciado": "¿Qué valora el puntaje de Apgar?",
+      "opciones": [
+        "Peso, talla y perímetro cefálico",
+        "Frecuencia cardíaca, esfuerzo respiratorio, tono, irritabilidad refleja y color",
+        "Temperatura y glucemia",
+        "Llanto, sueño y apetito"
+      ],
+      "correcta": 1,
+      "explicacion": "El Apgar suma cinco parámetros: frecuencia cardíaca, esfuerzo respiratorio, tono muscular, irritabilidad refleja y color de la piel."
+    },
+    {
+      "id": "pq-ne-termorregulacion",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "enunciado": "¿Qué ayuda a que un recién nacido no pierda calor?",
+      "opciones": [
+        "Bañarlo apenas nace",
+        "Secarlo bien y ponerlo en contacto piel a piel",
+        "Dejarlo destapado para observarlo",
+        "Ponerlo cerca de una ventana"
+      ],
+      "correcta": 1,
+      "explicacion": "El recién nacido pierde calor muy rápido. Secarlo, cambiar los paños húmedos y el contacto piel a piel con la madre lo protegen del frío."
+    },
+    {
+      "id": "pq-ne-ictericia-24h",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "enunciado": "Un recién nacido se pone amarillo en sus primeras horas de vida. ¿Cómo se interpreta?",
+      "opciones": [
+        "Es normal y no hay que avisar",
+        "Es un signo de alarma: la ictericia en las primeras 24 horas debe valorarse",
+        "Indica que tiene frío",
+        "Se resuelve dándole agua"
+      ],
+      "correcta": 1,
+      "explicacion": "La ictericia que aparece en las primeras 24 horas no es la fisiológica y requiere valoración médica."
+    },
+    {
+      "id": "pq-ne-lactancia",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología",
+        "Maternidad"
+      ],
+      "enunciado": "En un recién nacido sano, ¿cuándo se recomienda iniciar la lactancia?",
+      "opciones": [
+        "A las 24 horas",
+        "Dentro de la primera hora de vida",
+        "Cuando la madre se vaya de alta",
+        "Después del primer baño"
+      ],
+      "correcta": 1,
+      "explicacion": "Se recomienda iniciar la lactancia en la primera hora, favoreciendo el contacto piel a piel, y seguir a libre demanda."
+    },
+    {
+      "id": "pq-ma-preeclampsia",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Maternidad"
+      ],
+      "enunciado": "¿Cuál de estos síntomas en una embarazada es un signo de alarma de preeclampsia?",
+      "opciones": [
+        "Antojos",
+        "Dolor de cabeza intenso y ver lucecitas",
+        "Acidez después de comer",
+        "Cansancio leve al final del día"
+      ],
+      "correcta": 1,
+      "explicacion": "Cefalea intensa, alteraciones visuales, dolor en la parte alta del abdomen e hinchazón brusca son signos de alarma que requieren consulta inmediata."
+    },
+    {
+      "id": "pq-ma-hpp",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Maternidad"
+      ],
+      "enunciado": "Después del parto, una puérpera sangra mucho y el útero está blando. ¿Qué causa es la más probable?",
+      "opciones": [
+        "Que el útero no se contrae bien",
+        "Una infección urinaria",
+        "Una reacción a la anestesia",
+        "Un problema del recién nacido"
+      ],
+      "correcta": 0,
+      "explicacion": "La causa más frecuente de hemorragia posparto es que el útero no se contrae bien. Hay que avisar de inmediato y seguir el protocolo del servicio."
+    },
+    {
+      "id": "pq-ma-parto-respetado",
+      "tema": "Legislación y ética",
+      "rotaciones": [
+        "Maternidad"
+      ],
+      "enunciado": "Según la ley de parto respetado, la persona gestante tiene derecho a…",
+      "opciones": [
+        "Estar sola obligatoriamente",
+        "Estar acompañada por quien elija durante el trabajo de parto, el parto y el posparto",
+        "Que no le informen sobre las intervenciones",
+        "Que separen al bebé siempre después del parto"
+      ],
+      "correcta": 1,
+      "explicacion": "La Ley 25.929 reconoce, entre otros, el derecho a estar acompañada por quien elija, a recibir información y a un trato respetuoso."
+    },
+    {
+      "id": "pq-ma-piel-a-piel",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Maternidad",
+        "Neonatología"
+      ],
+      "enunciado": "¿Qué beneficio tiene el contacto piel a piel después del parto?",
+      "opciones": [
+        "Ninguno, es solo una costumbre",
+        "Ayuda a mantener la temperatura del bebé y favorece la lactancia",
+        "Reemplaza los controles del recién nacido",
+        "Acelera el alta"
+      ],
+      "correcta": 1,
+      "explicacion": "El contacto piel a piel ayuda a la termorregulación del recién nacido, favorece el vínculo y el inicio de la lactancia."
+    },
+    {
+      "id": "pq-ma-utero",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Maternidad"
+      ],
+      "enunciado": "En el puerperio inmediato, ¿cómo se espera encontrar el útero al palparlo?",
+      "opciones": [
+        "Blando y difícil de ubicar",
+        "Firme y contraído",
+        "Doloroso y caliente",
+        "No se palpa nunca"
+      ],
+      "correcta": 1,
+      "explicacion": "Un útero firme y contraído es lo esperable. Si está blando, puede asociarse a mayor sangrado y hay que avisar."
+    },
+    {
+      "id": "pq-sm-ultimo-recurso",
+      "tema": "Legislación y ética",
+      "rotaciones": [
+        "Salud mental"
+      ],
+      "enunciado": "Según la ley de salud mental, ¿cómo se considera la internación?",
+      "opciones": [
+        "La primera opción para todos",
+        "Un recurso de última instancia, por el menor tiempo posible",
+        "Obligatoria si la familia lo pide",
+        "Indefinida hasta que la persona acepte todo"
+      ],
+      "correcta": 1,
+      "explicacion": "La Ley 26.657 promueve la atención comunitaria y considera la internación como último recurso, por el menor tiempo posible y con controles."
+    },
+    {
+      "id": "pq-sm-escucha",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Salud mental"
+      ],
+      "enunciado": "¿Qué caracteriza a una comunicación terapéutica?",
+      "opciones": [
+        "Dar consejos rápidos y cambiar de tema",
+        "Escuchar sin juzgar, con preguntas abiertas",
+        "Discutir para que la persona cambie de idea",
+        "Hablar mientras se hacen otras tareas"
+      ],
+      "correcta": 1,
+      "explicacion": "Escuchar con atención, sin juzgar, con preguntas abiertas y respetando los silencios ayuda a construir confianza."
+    },
+    {
+      "id": "pq-sm-angustia-sv",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Salud mental"
+      ],
+      "enunciado": "Una persona internada refiere palpitaciones y falta de aire de noche, con mucho miedo. ¿Qué conviene hacer además de acompañarla?",
+      "opciones": [
+        "Nada: es solo ansiedad",
+        "Controlar los signos vitales para descartar una causa física",
+        "Dejarla sola para que se calme",
+        "Decirle que no exagere"
+      ],
+      "correcta": 1,
+      "explicacion": "Aunque parezca una crisis de angustia, controlar signos vitales permite descartar un problema físico. Después se acompaña, se ayuda a respirar despacio y se comunica al equipo."
+    },
+    {
+      "id": "pq-sm-rechazo",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Salud mental"
+      ],
+      "enunciado": "Una persona no quiere tomar la medicación indicada. ¿Qué corresponde?",
+      "opciones": [
+        "Esconderla en la comida",
+        "Escuchar sus motivos, informar, registrar el rechazo y comunicarlo al equipo",
+        "Obligarla sin explicarle",
+        "Ignorarlo y no anotarlo"
+      ],
+      "correcta": 1,
+      "explicacion": "La persona tiene derecho a recibir información. Se escuchan sus motivos, se explica para qué es el tratamiento, se registra y se comunica al equipo tratante."
+    },
+    {
+      "id": "pq-sm-estigma",
+      "tema": "Legislación y ética",
+      "rotaciones": [
+        "Salud mental"
+      ],
+      "enunciado": "Según la ley de salud mental, un diagnóstico no puede basarse solamente en…",
+      "opciones": [
+        "Una entrevista",
+        "La condición social, la identidad sexual o los antecedentes de internación de la persona",
+        "Una evaluación interdisciplinaria",
+        "Los síntomas"
+      ],
+      "correcta": 1,
+      "explicacion": "La Ley 26.657 prohíbe basar un diagnóstico solo en factores como el estatus social, la identidad sexual o internaciones anteriores."
     }
   ]
 }
