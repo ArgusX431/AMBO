@@ -1,4 +1,4 @@
-import { Registro } from './datos-locales.service';
+import { FilaCompleta, Registro } from './datos-locales.service';
 
 /**
  * Reemplazo en memoria de DatosLocalesService para los tests de pantallas y servicios que lo usan.
@@ -51,6 +51,30 @@ export class DatosLocalesFalso {
 
   async borrar(coleccion: string, id: string): Promise<boolean> {
     return this.tabla(coleccion).delete(id);
+  }
+
+  async exportarTodo(): Promise<FilaCompleta[]> {
+    const filas: FilaCompleta[] = [];
+    for (const [coleccion, t] of this.tablas) {
+      for (const r of t.values()) filas.push({ coleccion, id: r.id, datos: JSON.stringify(r.datos), creado: r.creado, actualizado: r.actualizado });
+    }
+    return filas.sort((a, b) => a.coleccion.localeCompare(b.coleccion) || a.id.localeCompare(b.id));
+  }
+
+  async borrarTodo(): Promise<void> {
+    this.tablas.clear();
+  }
+
+  async restaurar(filas: FilaCompleta[]): Promise<void> {
+    this.tablas.clear();
+    for (const f of filas) {
+      this.tabla(f.coleccion).set(f.id, { id: f.id, datos: JSON.parse(f.datos), creado: f.creado, actualizado: f.actualizado });
+    }
+  }
+
+  /** Para tests: cuántos registros hay en total. */
+  total(): number {
+    return [...this.tablas.values()].reduce((n, t) => n + t.size, 0);
   }
 
   /** Para tests: cuántos registros hay en una colección. */
