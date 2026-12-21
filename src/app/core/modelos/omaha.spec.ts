@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { ESCALA_CCE, CATEGORIAS_OMAHA, OBJETIVOS_OMAHA, DOMINIOS_OMAHA, MODIFICADORES_ALCANCE, MODIFICADORES_TIPO, PROBLEMAS_OMAHA } from './omaha';
-import { CATEGORIAS_INTERVENCION, TipoDiagnostico, problemasDeEscala } from './lenguaje-enfermero.model';
+import { diagnosticoDesdeOmaha, lineas, ESCALA_CCE, CATEGORIAS_OMAHA, OBJETIVOS_OMAHA, DOMINIOS_OMAHA, MODIFICADORES_ALCANCE, MODIFICADORES_TIPO, PROBLEMAS_OMAHA } from './omaha';
+import { CATEGORIAS_INTERVENCION, TipoDiagnostico, enunciado, problemasDeDiagnostico, problemasDeEscala } from './lenguaje-enfermero.model';
 
 describe('Omaha: 42 problemas (AMBO-270)', () => {
   it('trae los 42 problemas en los 4 dominios', () => {
@@ -48,5 +48,26 @@ describe('Omaha: escala Conocimiento, Conducta y Estado (AMBO-272)', () => {
       expect(e.originales.length, e.concepto).toBe(5);
       expect(new Set(e.niveles.map((n) => n.texto)).size, e.concepto).toBe(5);
     }
+  });
+});
+
+describe('Omaha en formato de enunciado enfermero (ajuste final)', () => {
+  const respiracion = PROBLEMAS_OMAHA.find((p) => p.original === 'Respiration')!;
+
+  it('arma un enunciado real con r/c y m/p e indica el sistema', () => {
+    const d = diagnosticoDesdeOmaha(respiracion, 'Fisiológico', 'real', 'Dificultad para respirar', ['secreciones abundantes'], ['tos ineficaz', 'saturación baja']);
+    expect(d.sistema).toBe('Omaha');
+    expect(enunciado(d)).toBe('Dificultad para respirar r/c secreciones abundantes m/p tos ineficaz y saturación baja');
+    expect(problemasDeDiagnostico(d)).toEqual([]);
+  });
+
+  it('en riesgo descarta el m/p y usa el nombre Omaha si no hay título', () => {
+    const d = diagnosticoDesdeOmaha(respiracion, 'Fisiológico', 'riesgo', '', ['inmovilidad'], ['algo']);
+    expect(d.manifestadoPor).toEqual([]);
+    expect(enunciado(d)).toBe('Riesgo de respiración r/c inmovilidad');
+  });
+
+  it('separa causas y signos por línea o punto y coma', () => {
+    expect(lineas(' a\n\nb; c ')).toEqual(['a', 'b', 'c']);
   });
 });

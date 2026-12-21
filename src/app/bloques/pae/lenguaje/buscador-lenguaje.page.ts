@@ -17,7 +17,8 @@ import {
   IonTitle,
   IonToolbar,
 } from '@ionic/angular';
-import { DominioOmaha, PaqueteOmaha } from '../../../core/modelos/omaha';
+import { DominioOmaha, PaqueteOmaha, ProblemaOmaha } from '../../../core/modelos/omaha';
+import { ArmarEnunciadoComponent } from './armar-enunciado.component';
 import { LenguajeService } from '../../../core/servicios/lenguaje.service';
 import { ResultadoLenguaje, buscarLenguaje, resultadosOmaha } from '../../../core/utilidades/buscar-lenguaje';
 
@@ -42,6 +43,7 @@ import { ResultadoLenguaje, buscarLenguaje, resultadosOmaha } from '../../../cor
     IonNote,
     IonSpinner,
     IonText,
+    ArmarEnunciadoComponent,
   ],
 })
 export class BuscadorLenguajePage implements OnInit {
@@ -52,6 +54,8 @@ export class BuscadorLenguajePage implements OnInit {
   protected readonly error = signal(false);
   protected readonly texto = signal('');
   protected readonly dominio = signal<DominioOmaha | null>(null);
+  /** Problema con el armador de enunciado abierto. */
+  protected readonly abierto = signal<string | null>(null);
 
   private readonly todos = computed<ResultadoLenguaje[]>(() => {
     const p = this.paquete();
@@ -74,6 +78,14 @@ export class BuscadorLenguajePage implements OnInit {
 
   protected buscar(evento: Event): void {
     this.texto.set((evento as CustomEvent<{ value?: string | null }>).detail.value ?? '');
+  }
+
+  protected alternar(id: string): void {
+    this.abierto.set(this.abierto() === id ? null : id);
+  }
+
+  protected problemaDe(id: string): ProblemaOmaha | undefined {
+    return this.paquete()?.problemas.find((p) => p.id === id);
   }
 
   protected elegirDominio(d: DominioOmaha | null): void {

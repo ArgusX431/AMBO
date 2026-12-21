@@ -35,6 +35,10 @@ La escala de resultados está en `ESCALA_CCE`: Conocimiento, Conducta y Estado, 
 
 Los mismos datos están en `src/assets/lenguaje/omaha.json`, que es lo que lee la app con `LenguajeService.cargarOmaha()`. Un test compara el JSON con `omaha.ts`: si se cambia uno, hay que cambiar el otro.
 
+## Omaha con formato de enunciado enfermero
+
+En el buscador, al tocar un problema Omaha se abre un armador de enunciado: se elige el modificador (real, potencial/riesgo o promoción) y el alcance, se escribe el problema con palabras propias y se cargan las causas (r/c) y los signos (m/p), uno por línea. `diagnosticoDesdeOmaha()` arma el `DiagnosticoEnfermero` con `sistema: 'Omaha'`, `enunciado()` produce la frase y `problemasDeDiagnostico()` avisa lo que falta. En riesgo no hay m/p. No se usan etiquetas NANDA-I.
+
 ## Derechos de autor
 
 Los títulos, definiciones y actividades se escriben con palabras propias. No se copian etiquetas, definiciones ni códigos de NANDA-I, NOC o NIC. Del sistema Omaha se usa la estructura (problemas, escala de 1 a 5 e intervenciones por categoría), siempre redactada por el equipo.

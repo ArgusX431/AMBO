@@ -46,6 +46,18 @@ describe('BuscadorLenguajePage (AMBO-275)', () => {
     expect(el.querySelector('#nota-lenguaje')?.textContent).toContain('biblioteca personal');
   });
 
+  it('al tocar un problema abre el armador de enunciado en formato r/c y m/p', () => {
+    const fixture = crear();
+    const el: HTMLElement = fixture.nativeElement;
+    const item = Array.from(el.querySelectorAll<HTMLElement>('.resultado-lenguaje')).find((i) => i.textContent?.includes('Dolor'))!;
+    item.click();
+    fixture.detectChanges();
+    expect(el.querySelector('app-armar-enunciado')?.textContent).toContain('Problema Omaha: Dolor');
+    item.click();
+    fixture.detectChanges();
+    expect(el.querySelector('app-armar-enunciado')).toBeNull();
+  });
+
   it('avisa si no se pudo cargar', () => {
     const fixture = TestBed.createComponent(BuscadorLenguajePage);
     fixture.detectChanges();

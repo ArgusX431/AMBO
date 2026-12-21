@@ -35,13 +35,25 @@
 
     <ion-list id="resultados-lenguaje">
       @for (r of resultados(); track r.id) {
-        <ion-item class="resultado-lenguaje">
+        <ion-item
+          class="resultado-lenguaje"
+          [button]="r.clase === 'Problema'"
+          [detail]="false"
+          (click)="r.clase === 'Problema' && alternar(r.id)"
+          [attr.aria-expanded]="r.clase === 'Problema' ? abierto() === r.id : null"
+        >
           <ion-label>
             <h2>{{ r.nombre }}</h2>
             <p>{{ r.clase }}@if (r.dominioNombre) { · {{ r.dominioNombre }}} · <em>{{ r.original }}</em></p>
+            @if (r.clase === 'Problema' && abierto() !== r.id) {
+              <p class="pista"><ion-note>Tocá para armar el enunciado (r/c, m/p)</ion-note></p>
+            }
           </ion-label>
           <ion-badge slot="end" class="sistema" color="medium">{{ r.sistema }}</ion-badge>
         </ion-item>
+        @if (abierto() === r.id && problemaDe(r.id); as prob) {
+          <app-armar-enunciado [problema]="prob" [dominioNombre]="r.dominioNombre ?? ''"></app-armar-enunciado>
+        }
       } @empty {
         <p class="ion-padding" id="sin-resultados">No hay resultados para esa búsqueda.</p>
       }

@@ -7,7 +7,7 @@
  * Escala: https://www.omahasystem.org/problemratingscaleforoutcomes
  */
 
-import { CategoriaIntervencion, NivelResultado } from './lenguaje-enfermero.model';
+import { CategoriaIntervencion, DiagnosticoEnfermero, NivelResultado, TipoDiagnostico } from './lenguaje-enfermero.model';
 
 export const DOMINIOS_OMAHA = [
   { id: 'ambiental', nombre: 'Ambiental', original: 'Environmental', descripcion: 'Recursos materiales y entorno físico de la persona, el hogar y la comunidad.' },
@@ -272,4 +272,36 @@ export interface PaqueteOmaha {
   categorias: { nombre: CategoriaIntervencion; original: string }[];
   objetivos: ObjetivoOmaha[];
   escala: EscalaOmaha[];
+}
+
+/** Separa un texto en líneas no vacías (una causa o un signo por línea). */
+export function lineas(texto: string): string[] {
+  return texto
+    .split(/\n|;/)
+    .map((l) => l.trim())
+    .filter(Boolean);
+}
+
+/**
+ * Arma un diagnóstico con formato de enunciado enfermero (r/c, m/p; real, riesgo o promoción)
+ * a partir de un problema Omaha. El título lo escribe la persona con sus palabras; si lo deja
+ * vacío se usa el nombre del problema Omaha. No usa etiquetas NANDA.
+ */
+export function diagnosticoDesdeOmaha(
+  problema: ProblemaOmaha,
+  dominioNombre: string,
+  tipo: TipoDiagnostico,
+  titulo: string,
+  relacionadoCon: string[],
+  manifestadoPor: string[],
+): DiagnosticoEnfermero {
+  return {
+    id: `${problema.id}-${tipo}`,
+    sistema: 'Omaha',
+    titulo: titulo.trim() || problema.nombre,
+    tipo,
+    dominio: dominioNombre,
+    relacionadoCon,
+    manifestadoPor: tipo === 'riesgo' ? [] : manifestadoPor,
+  };
 }
