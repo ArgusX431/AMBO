@@ -81,3 +81,10 @@ pasos, y cada cambio se guarda cifrado en el teléfono (colección `pae`):
   (las horas quedan relativas).
 - **Entrega del archivo:** `ArchivosService` usa el token `ENTREGADOR`. Por ahora comparte con el navegador si puede, y
   si no, descarga. En el teléfono falta conectarlo con `@capacitor/share` y `@capacitor/filesystem` (AMBO-282).
+
+## Practicar el PAE con un caso ficticio (AMBO-308 y 309)
+
+Cada caso ficticio tiene el enlace "Practicar el PAE con este caso" (`/pae/desde-caso/:casoId`). Arma un PAE de
+práctica con la situación y "qué valorar" del caso y abre el constructor con Omaha elegido para los diagnósticos. Los
+problemas e intervenciones los arma el estudiante. Los tests usan los 16 casos como datos de prueba y verifican que no
+tengan textos de NANDA, NOC ni NIC.

@@ -128,6 +128,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-clinica-ic"
             }
           ]
         },
@@ -216,6 +220,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-clinica-dbt"
             }
           ]
         },
@@ -305,6 +313,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-cirugia-dolor"
             }
           ]
         },
@@ -393,6 +405,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-cirugia-fiebre"
             }
           ]
         },
@@ -486,6 +502,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-uti-sepsis"
             }
           ]
         },
@@ -575,6 +595,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-uti-via-aerea"
             }
           ]
         },
@@ -662,6 +686,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-guardia-dolor-pecho"
             }
           ]
         },
@@ -754,6 +782,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-guardia-acv"
             }
           ]
         },
@@ -844,6 +876,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-ped-bronquiolitis"
             }
           ]
         },
@@ -937,6 +973,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-ped-convulsion"
             }
           ]
         },
@@ -1025,6 +1065,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-neo-ictericia"
             }
           ]
         },
@@ -1113,6 +1157,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-neo-frio"
             }
           ]
         },
@@ -1201,6 +1249,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-mat-hpp"
             }
           ]
         },
@@ -1289,6 +1341,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-mat-preeclampsia"
             }
           ]
         },
@@ -1377,6 +1433,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-sm-angustia"
             }
           ]
         },
@@ -1461,6 +1521,10 @@
             {
               "texto": "Buscador de lenguaje enfermero",
               "ruta": "/pae/lenguaje"
+            },
+            {
+              "texto": "Practicar el PAE con este caso",
+              "ruta": "/pae/desde-caso/caso-sm-medicacion"
             }
           ]
         },

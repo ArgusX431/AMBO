@@ -2,7 +2,8 @@ import { Injectable, inject, signal } from '@angular/core';
 import { DatosLocalesService, Registro } from '../datos/datos-locales.service';
 import { PacientesService } from './pacientes.service';
 import { nuevoId } from '../modelos/paciente';
-import { Pae, valoracionDesdeFicha, valoracionVacia } from '../modelos/pae';
+import { Pae, valoracionDesdeCaso, valoracionDesdeFicha, valoracionVacia } from '../modelos/pae';
+import { Ficha } from '../modelos/ficha.model';
 import { paeAnonimo } from '../modelos/pae-pdf';
 
 export const COLECCION_PAE = 'pae';
@@ -36,6 +37,15 @@ export class PaeService {
       items: [],
       ejecucion: [],
     };
+    const id = nuevoId();
+    await this.datos.crear(COLECCION_PAE, id, pae);
+    await this.cargar();
+    return id;
+  }
+
+  /** PAE de práctica con la situación de un caso ficticio (AMBO-308). */
+  async crearDesdeCaso(caso: Ficha): Promise<string> {
+    const pae: Pae = { fichaId: null, desdeCaso: { id: caso.id, titulo: caso.titulo }, valoracion: valoracionDesdeCaso(caso), items: [], ejecucion: [] };
     const id = nuevoId();
     await this.datos.crear(COLECCION_PAE, id, pae);
     await this.cargar();

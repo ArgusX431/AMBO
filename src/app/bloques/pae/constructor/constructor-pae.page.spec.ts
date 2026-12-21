@@ -184,4 +184,27 @@ describe('ConstructorPaePage (AMBO-276 a 279)', () => {
     const planes = TestBed.inject(PaeService).planes();
     expect(planes.filter((p) => p.datos.caso).length).toBe(1);
   });
+
+  it('desde un caso ficticio arranca con Omaha y muestra el caso (AMBO-308)', async () => {
+    paeId = await TestBed.inject(PaeService).crearDesdeCaso({
+      id: 'caso-x',
+      modulo: 'estudio',
+      titulo: 'Caso de prueba',
+      categoria: 'Clínica médica',
+      sinonimos: [],
+      avisos: [],
+      cuerpo: [{ titulo: 'Situación', puntos: ['Ingresa por dolor.'] }],
+      fuente: 'x',
+      autor: 'Equipo Ambo',
+      revisor: null,
+      fecha: '2026-12-21',
+      version: 1,
+    } as never);
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    expect(el.querySelector('#aviso-caso')?.textContent).toContain('Caso de prueba');
+    expect((el.querySelector('#datos-valoracion') as unknown as { value: string }).value).toContain('Ingresa por dolor.');
+    irA(fixture, 'diagnostico');
+    expect(el.querySelector('#problema-omaha')).toBeTruthy();
+  });
 });
