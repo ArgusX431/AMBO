@@ -51,4 +51,25 @@ describe('OrdenExtraccionPage (AMBO-171)', () => {
     const el = crear().nativeElement as HTMLElement;
     expect(el.querySelector('.ir-tubos')?.textContent).toContain('tabla de tubos');
   });
+
+  it('permite anotar los estudios de cada tubo para tu hospital (AMBO-170)', () => {
+    const fixture = crear();
+    const el = fixture.nativeElement as HTMLElement;
+    const estudios = () => el.querySelector('.estudios[data-fila="citrato-32"]')?.textContent ?? '';
+    expect(estudios()).toContain('Coagulación');
+    (el.querySelector('.editar') as HTMLElement).click();
+    fixture.detectChanges();
+    el.querySelector('.editar-estudios')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: 'TP, KPTT y dímero D' } }));
+    (el.querySelector('.guardar-estudios') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(estudios()).toContain('TP, KPTT y dímero D');
+    expect(estudios()).toContain('de tu hospital');
+    expect(JSON.parse(localStorage.getItem('ambo.estudios-tubos')!)).toEqual({ 'citrato-32': 'TP, KPTT y dímero D' });
+
+    (el.querySelector('.editar') as HTMLElement).click();
+    fixture.detectChanges();
+    (el.querySelector('.original-estudios') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(estudios()).toContain('Coagulación');
+  });
 });
