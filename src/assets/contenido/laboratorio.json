@@ -331,6 +331,78 @@
       "revisor": null,
       "fecha": "2026-12-16",
       "version": 1
+    },
+    {
+      "id": "muestra-gasometria",
+      "modulo": "laboratorio",
+      "titulo": "Gasometría arterial: muestra y cuidados",
+      "categoria": "Toma de muestras",
+      "sinonimos": [
+        "gases en sangre",
+        "gasometría",
+        "EAB",
+        "estado ácido-base",
+        "GSA",
+        "gases arteriales"
+      ],
+      "avisos": [
+        {
+          "nivel": "info",
+          "texto": "Cada laboratorio define la jeringa, el tiempo máximo hasta el análisis y si la muestra viaja en frío: seguí siempre sus indicaciones."
+        },
+        {
+          "nivel": "precaucion",
+          "texto": "La punción arterial la hace quien está capacitado según el protocolo del hospital. Esta ficha no describe la técnica."
+        }
+      ],
+      "cuerpo": [
+        {
+          "titulo": "Antes",
+          "puntos": [
+            "Identificar al paciente y confirmar la orden.",
+            "Anotar en la orden si recibe oxígeno y con qué dispositivo y flujo, y su temperatura: el laboratorio los necesita para interpretar el resultado.",
+            "Si se cambió el aporte de oxígeno, esperar el tiempo que indique el protocolo antes de tomar la muestra.",
+            "Tener lista la jeringa para gasometría que provee el servicio, el descartador y el material para comprimir el sitio."
+          ],
+          "irA": [
+            {
+              "texto": "Interpretar la gasometría",
+              "ruta": "/laboratorio/gasometria"
+            }
+          ]
+        },
+        {
+          "titulo": "Manejo de la muestra",
+          "puntos": [
+            "Sacar enseguida las burbujas de aire: el aire cambia los valores de oxígeno y dióxido de carbono.",
+            "Descartar la aguja en el descartador sin reencapuchar y tapar la jeringa con su tapón.",
+            "Mezclar suavemente rodando la jeringa entre las manos, sin sacudirla.",
+            "Rotular con los datos del paciente, la hora y el oxígeno que recibía.",
+            "Enviar al laboratorio o analizar lo antes posible. Si hay demora, seguir lo que indique el laboratorio."
+          ]
+        },
+        {
+          "titulo": "Cuidados del sitio",
+          "puntos": [
+            "Comprimir firme el sitio el tiempo que indique el protocolo, más si el paciente recibe anticoagulantes o tiene alteraciones de la coagulación.",
+            "Controlar que no sangre ni se forme un hematoma.",
+            "Controlar el pulso, el color y la temperatura de la mano o el pie de ese lado.",
+            "Avisar si aparece dolor intenso, palidez, frialdad u hormigueo."
+          ]
+        },
+        {
+          "titulo": "Registro",
+          "puntos": [
+            "Hora de la muestra, sitio y oxígeno que recibía.",
+            "Cómo quedó el sitio y si hubo alguna complicación."
+          ]
+        }
+      ],
+      "fuente": "OMS, Directrices de la OMS sobre la extracción de sangre: las mejores prácticas en la flebotomía, 2010 (capítulo de muestras de sangre arterial); MedlinePlus en español, Gasometría arterial — https://medlineplus.gov/spanish/ency/article/003855.htm",
+      "autor": "Equipo Ambo",
+      "revisor": null,
+      "fecha": "2026-12-21",
+      "version": 1
     }
   ]
 }

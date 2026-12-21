@@ -113,3 +113,17 @@ procedimiento. El PDF para la escuela lleva solo esos totales, sin notas ni dato
   de PIN. La huella o el rostro (AMBO-107) necesitan un plugin.
 - **Pantalla privada:** en Android, `MainActivity` activa `FLAG_SECURE` para toda la app: no se permiten capturas ni
   grabaciones de pantalla, y en "apps recientes" se ve en blanco.
+
+## Gasometría (AMBO-174 a 177)
+
+`/laboratorio/gasometria` muestra los valores de referencia con su fuente y un asistente paso a paso
+(`core/calculos/gasometria.ts`): pH, componente respiratorio y metabólico, trastorno principal y compensación.
+
+- Referencias: pH 7,35 a 7,45, PaCO₂ 35 a 45 mmHg y exceso de base −2 a +2 (Sánchez Díaz y col., Medicina Crítica
+  2018); HCO₃⁻ 22 a 28 mmol/L y PaO₂ 75 a 100 mmHg (MedlinePlus).
+- Compensación: en lo metabólico, PaCO₂ esperada con Winter, (1,5 × HCO₃⁻) + 8 ± 2, y (0,7 × HCO₃⁻) + 21 ± 2 en la
+  alcalosis. En lo respiratorio, el HCO₃⁻ esperado por cada 10 mmHg de cambio de la PaCO₂, agudo o crónico, según el
+  Manual MSD, con ± 2 de tolerancia.
+- Con pH normal y valores alterados, indica si puede ser un trastorno compensado o uno mixto.
+- La ficha "Gasometría arterial: muestra y cuidados" cubre el antes, el manejo de la muestra, los cuidados del sitio
+  y el registro, sin describir la técnica de punción.
