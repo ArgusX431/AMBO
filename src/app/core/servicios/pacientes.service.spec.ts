@@ -5,6 +5,7 @@ import { AjustesGuardiaService } from './ajustes-guardia.service';
 import { DatosLocalesService } from '../datos/datos-locales.service';
 import { DatosLocalesFalso } from '../datos/datos-locales-falso';
 import { DatosFicha, datosVacios } from '../modelos/paciente';
+import { controlVacio } from '../modelos/herida';
 
 function datos(cambios: Partial<DatosFicha> = {}): DatosFicha {
   return { ...datosVacios(), identificador: 'JP', sector: 'UTI', cama: '4', edad: 70, sexo: 'M', ...cambios };
@@ -215,5 +216,20 @@ describe('PacientesService (AMBO-247 a 254)', () => {
     f = (await servicio.leer(r.registro.id))!.datos;
     expect(f.etiquetas).toEqual([]);
     expect(f.prioridad).toBeNull();
+  });
+
+  it('guarda heridas con su evolución, sin fotos (AMBO-263)', async () => {
+    const r = await servicio.crear(datos());
+    if (!r.ok) throw new Error('no creó');
+    expect((await servicio.agregarHerida(r.registro.id, '', 'Quirúrgica')).ok).toBe(false);
+    await servicio.agregarHerida(r.registro.id, 'Sacro', 'Por presión');
+    const heridaId = (await servicio.leer(r.registro.id))!.datos.heridas![0].id;
+    expect((await servicio.agregarControlHerida(r.registro.id, heridaId, controlVacio())).ok).toBe(false);
+    await servicio.agregarControlHerida(r.registro.id, heridaId, { ...controlVacio(), largo: 3, ancho: 2, estadio: 'Estadio 2' });
+    const h = (await servicio.leer(r.registro.id))!.datos.heridas![0];
+    expect(h.controles).toEqual([expect.objectContaining({ largo: 3, ancho: 2, estadio: 'Estadio 2' })]);
+    expect(JSON.stringify(h)).not.toMatch(/foto|imagen|base64/i);
+    await servicio.borrarHerida(r.registro.id, heridaId);
+    expect((await servicio.leer(r.registro.id))!.datos.heridas).toEqual([]);
   });
 });

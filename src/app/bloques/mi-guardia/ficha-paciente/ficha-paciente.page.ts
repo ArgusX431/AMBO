@@ -15,6 +15,8 @@ import {
   IonList,
   IonListHeader,
   IonNote,
+  IonSelect,
+  IonSelectOption,
   IonSegment,
   IonSegmentButton,
   IonSpinner,
@@ -26,6 +28,7 @@ import {
 import { Registro } from '../../../core/datos/datos-locales.service';
 import { PacientesService, ResultadoFicha } from '../../../core/servicios/pacientes.service';
 import { EtiquetasService } from '../../../core/servicios/etiquetas.service';
+import { TIPOS_HERIDA, evolucion, textoMedidas } from '../../../core/modelos/herida';
 import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, PRIORIDADES, Prioridad, SECCIONES_FICHA, ordenarRegistro, ordenarTareas, resumenEdadSexo } from '../../../core/modelos/paciente';
 
 /** Ficha del paciente: datos, secciones (AMBO-248), registro de enfermería (AMBO-253) y archivo (AMBO-249). */
@@ -51,6 +54,8 @@ import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, PRIORIDADES, Prioridad, SECCI
     IonInput,
     IonCheckbox,
     IonChip,
+    IonSelect,
+    IonSelectOption,
     IonSegment,
     IonSegmentButton,
     IonButton,
@@ -64,6 +69,14 @@ export class FichaPacientePage implements OnInit {
   protected readonly etiquetasPropias = inject(EtiquetasService);
   protected readonly prioridades = PRIORIDADES;
   protected readonly nuevaEtiqueta = signal('');
+  protected readonly tiposHerida = TIPOS_HERIDA;
+  protected readonly ubicacionHerida = signal('');
+  protected readonly tipoHerida = signal('');
+  protected readonly medidas = textoMedidas;
+  /** Heridas con su último control, para el resumen (AMBO-263). */
+  protected readonly heridas = computed(() =>
+    (this.ficha()?.heridas ?? []).map((h) => ({ herida: h, ultimo: evolucion(h).at(-1) ?? null })),
+  );
   protected readonly id = inject(ActivatedRoute).snapshot.paramMap.get('id') ?? '';
 
   protected readonly registro = signal<Registro<FichaPaciente> | null>(null);
@@ -138,6 +151,15 @@ export class FichaPacientePage implements OnInit {
     }
     this.nuevaEtiqueta.set('');
     this.aplicar(await this.pacientes.alternarEtiqueta(this.id, nombre));
+  }
+
+  /** Nueva herida (AMBO-263): ubicación y tipo; los controles se cargan en su pantalla. */
+  protected async agregarHerida(): Promise<void> {
+    const r = await this.pacientes.agregarHerida(this.id, this.ubicacionHerida(), this.tipoHerida());
+    if (this.aplicar(r)) {
+      this.ubicacionHerida.set('');
+      this.tipoHerida.set('');
+    }
   }
 
   /** Tareas y controles con hora (AMBO-255). */
