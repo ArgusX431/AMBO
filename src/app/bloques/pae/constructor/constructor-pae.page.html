@@ -7,7 +7,7 @@
   </ion-toolbar>
   @if (pae()) {
     <ion-toolbar>
-      <ion-segment [value]="paso()" (ionChange)="elegirPaso($event)" aria-label="Paso del PAE" [scrollable]="true">
+      <ion-segment [value]="paso()" (ionChange)="elegirPaso($event)" aria-label="Paso del PAE">
         @for (p of pasos; track p.id) {
           <ion-segment-button [value]="p.id" [attr.data-paso]="p.id"><ion-label>{{ p.titulo }}</ion-label></ion-segment-button>
         }
