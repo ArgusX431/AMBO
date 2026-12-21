@@ -61,6 +61,15 @@ export interface BalanceGuardado {
   texto: string;
 }
 
+/** Tarea o control con hora (AMBO-255). */
+export interface Tarea {
+  id: string;
+  /** "HH:MM", 24 h. */
+  hora: string;
+  texto: string;
+  hecha: boolean;
+}
+
 export interface FichaPaciente {
   identificador: string;
   edad: number | null;
@@ -75,6 +84,8 @@ export interface FichaPaciente {
   escalas?: EscalaAplicada[];
   /** Balances guardados (AMBO-252). */
   balances?: BalanceGuardado[];
+  /** Tareas y controles del turno (AMBO-255). */
+  tareas?: Tarea[];
   /** Cuándo se archivó (al alta o a mano). Desde ahí corre el borrado automático (AMBO-251). */
   archivadaEl?: string | null;
 }
@@ -225,3 +236,51 @@ export function vencida(f: Pick<FichaPaciente, 'estado' | 'archivadaEl'>, dias: 
   if (dias === null || f.estado !== 'archivada' || !f.archivadaEl) return false;
   return Date.parse(ahora) - Date.parse(f.archivadaEl) >= dias * 24 * 60 * 60 * 1000;
 }
+
+const HORA = /^([01]\d|2[0-3]):[0-5]\d$/;
+
+export function problemasDeTarea(hora: string, texto: string): string[] {
+  const problemas: string[] = [];
+  if (!HORA.test(hora)) problemas.push('Poné la hora con el formato 08:30.');
+  if (!texto.trim()) problemas.push('Escribí la tarea.');
+  if (pareceDocumento(texto)) problemas.push('La tarea tiene un número que parece un documento: sacalo.');
+  return problemas;
+}
+
+/** Tareas de una ficha por hora; a igual hora, las pendientes primero. */
+export function ordenarTareas(tareas: Tarea[]): Tarea[] {
+  return [...tareas].sort((a, b) => a.hora.localeCompare(b.hora) || Number(a.hecha) - Number(b.hecha));
+}
+
+/** Una tarea en la lista de toda la guardia, con la ubicación del paciente. */
+export interface TareaDeGuardia {
+  fichaId: string;
+  identificador: string;
+  ubicacion: string;
+  tarea: Tarea;
+}
+
+export function tareasDeGuardia(fichas: { id: string; datos: FichaPaciente }[]): TareaDeGuardia[] {
+  return fichas
+    .flatMap((r) =>
+      (r.datos.tareas ?? []).map((tarea) => ({
+        fichaId: r.id,
+        identificador: r.datos.identificador,
+        ubicacion: `${r.datos.sector} · cama ${r.datos.cama}`,
+        tarea,
+      })),
+    )
+    .sort((a, b) => a.tarea.hora.localeCompare(b.tarea.hora) || Number(a.tarea.hecha) - Number(b.tarea.hecha));
+}
+
+/**
+ * Texto del recordatorio (AMBO-256). Nunca lleva datos del paciente: solo la cantidad de tareas.
+ * null si no hay pendientes.
+ */
+export function textoRecordatorio(pendientes: number): string | null {
+  if (pendientes <= 0) return null;
+  return pendientes === 1 ? 'Tenés 1 tarea pendiente' : `Tenés ${pendientes} tareas pendientes`;
+}
+
+/** Opciones del cierre de guardia (AMBO-259). */
+export type OpcionCierre = 'archivar' | 'borrar';

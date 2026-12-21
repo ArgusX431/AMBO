@@ -166,4 +166,37 @@ describe('PacientesService (AMBO-247 a 254)', () => {
       expect(servicio.activas().length).toBe(1);
     });
   });
+
+  describe('tareas y cierre de guardia (AMBO-255 y 259)', () => {
+    it('agrega, marca y borra tareas', async () => {
+      const r = await servicio.crear(datos());
+      if (!r.ok) throw new Error('no creó');
+      expect((await servicio.agregarTarea(r.registro.id, '25:00', 'x')).ok).toBe(false);
+      await servicio.agregarTarea(r.registro.id, '10:00', 'Control de glucemia');
+      await servicio.agregarTarea(r.registro.id, '08:00', 'Signos vitales');
+      let tareas = (await servicio.leer(r.registro.id))!.datos.tareas!;
+      expect(tareas.map((t) => t.hecha)).toEqual([false, false]);
+      await servicio.alternarTarea(r.registro.id, tareas[0].id);
+      tareas = (await servicio.leer(r.registro.id))!.datos.tareas!;
+      expect(tareas[0].hecha).toBe(true);
+      await servicio.borrarTarea(r.registro.id, tareas[1].id);
+      expect((await servicio.leer(r.registro.id))!.datos.tareas!.length).toBe(1);
+    });
+
+    it('cierra la guardia archivando las activas', async () => {
+      await servicio.crear(datos({ identificador: 'A' }));
+      await servicio.crear(datos({ identificador: 'B' }));
+      expect(await servicio.cerrarGuardia('archivar')).toBe(2);
+      expect(servicio.activas()).toEqual([]);
+      expect(servicio.archivadas().every((f) => !!f.datos.archivadaEl)).toBe(true);
+    });
+
+    it('cierra la guardia borrando solo las activas', async () => {
+      const vieja = await servicio.crear(datos({ identificador: 'V' }));
+      if (vieja.ok) await servicio.archivar(vieja.registro.id);
+      await servicio.crear(datos({ identificador: 'A' }));
+      expect(await servicio.cerrarGuardia('borrar')).toBe(1);
+      expect(servicio.fichas().map((f) => f.datos.identificador)).toEqual(['V']);
+    });
+  });
 });

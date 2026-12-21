@@ -8,12 +8,14 @@ import {
   EscalaAplicada,
   FichaPaciente,
   OpcionAlta,
+  OpcionCierre,
   anonimizar,
   compararUbicacion,
   normalizar,
   nuevoId,
   pareceDocumento,
   problemasDeFicha,
+  problemasDeTarea,
   vencida,
 } from '../modelos/paciente';
 
@@ -109,6 +111,37 @@ export class PacientesService {
 
   async borrarCaso(id: string): Promise<boolean> {
     return this.datos.borrar(COLECCION_CASOS_ANONIMOS, id);
+  }
+
+  /** Agrega una tarea con hora (AMBO-255). */
+  async agregarTarea(id: string, hora: string, texto: string): Promise<ResultadoFicha> {
+    const problemas = problemasDeTarea(hora, texto);
+    if (problemas.length) return { ok: false, problemas };
+    const tarea = { id: nuevoId(), hora, texto: texto.trim(), hecha: false };
+    return this.cambiar(id, (f) => ({ ...f, tareas: [...(f.tareas ?? []), tarea] }));
+  }
+
+  async alternarTarea(id: string, tareaId: string): Promise<ResultadoFicha> {
+    return this.cambiar(id, (f) => ({
+      ...f,
+      tareas: (f.tareas ?? []).map((t) => (t.id === tareaId ? { ...t, hecha: !t.hecha } : t)),
+    }));
+  }
+
+  async borrarTarea(id: string, tareaId: string): Promise<ResultadoFicha> {
+    return this.cambiar(id, (f) => ({ ...f, tareas: (f.tareas ?? []).filter((t) => t.id !== tareaId) }));
+  }
+
+  /** Cierre de guardia (AMBO-259): archiva o borra todas las fichas a cargo. Devuelve cuántas tocó. */
+  async cerrarGuardia(opcion: OpcionCierre): Promise<number> {
+    const activas = (await this.datos.listar<FichaPaciente>(COLECCION_PACIENTES)).filter((r) => r.datos.estado === 'activa');
+    const fecha = this.datos.ahora();
+    for (const r of activas) {
+      if (opcion === 'borrar') await this.datos.borrar(COLECCION_PACIENTES, r.id);
+      else await this.datos.actualizar(COLECCION_PACIENTES, r.id, { ...r.datos, estado: 'archivada', archivadaEl: fecha });
+    }
+    await this.cargar();
+    return activas.length;
   }
 
   /** Guarda una escala aplicada en la ficha, con la fecha y hora de ahora (AMBO-252). */

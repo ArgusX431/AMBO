@@ -22,6 +22,13 @@
       <ion-note>Cargá solo iniciales o un alias, edad, sexo, sector y cama. Nunca el nombre completo, el DNI ni fotos.</ion-note>
     </p>
 
+    @if (recordatorios.texto(); as aviso) {
+      <p id="recordatorio" role="status">
+        <ion-icon name="notifications-outline" aria-hidden="true"></ion-icon>
+        {{ aviso }}
+      </p>
+    }
+
     <ion-button expand="block" id="nueva-ficha" routerLink="/mi-guardia/nueva">
       <ion-icon slot="start" name="add-outline" aria-hidden="true"></ion-icon>
       Nueva ficha
@@ -31,12 +38,36 @@
       <ion-segment-button value="activas" id="ver-activas">
         <ion-label>A cargo ({{ pacientes.activas().length }})</ion-label>
       </ion-segment-button>
+      <ion-segment-button value="tareas" id="ver-tareas">
+        <ion-label>Tareas ({{ recordatorios.pendientes() }})</ion-label>
+      </ion-segment-button>
       <ion-segment-button value="archivadas" id="ver-archivadas">
         <ion-label>Archivadas ({{ pacientes.archivadas().length }})</ion-label>
       </ion-segment-button>
     </ion-segment>
 
-    @if (lista().length) {
+    @if (vista() === 'tareas') {
+      @if (tareas().length) {
+        <ion-list id="lista-tareas">
+          @for (t of tareas(); track t.tarea.id) {
+            <ion-item class="tarea" [class.hecha]="t.tarea.hecha">
+              <ion-checkbox
+                slot="start"
+                [checked]="t.tarea.hecha"
+                [attr.aria-label]="'Marcar como hecha: ' + t.tarea.texto"
+                (ionChange)="alternarTarea(t.fichaId, t.tarea.id)"
+              ></ion-checkbox>
+              <ion-label class="ion-text-wrap">
+                <h3><span class="hora-tarea">{{ t.tarea.hora }}</span> {{ t.tarea.texto }}</h3>
+                <p>{{ t.identificador }} · {{ t.ubicacion }}</p>
+              </ion-label>
+            </ion-item>
+          }
+        </ion-list>
+      } @else {
+        <p id="sin-tareas"><ion-note>No hay tareas. Se agregan desde la ficha de cada paciente.</ion-note></p>
+      }
+    } @else if (lista().length) {
       <ion-list id="lista-pacientes">
         @for (r of lista(); track r.id) {
           <ion-item button detail class="paciente" [routerLink]="['/mi-guardia/ficha', r.id]">
@@ -52,6 +83,27 @@
       <p id="lista-vacia">
         <ion-note>{{ vista() === 'activas' ? 'No tenés pacientes a cargo cargados.' : 'No hay fichas archivadas.' }}</ion-note>
       </p>
+    }
+
+    @if (pacientes.activas().length) {
+      <section id="cierre-guardia">
+        <h2>Cerrar la guardia</h2>
+        <p><ion-note>Al terminar el turno, archivá o borrá todas las fichas a cargo. También se vacía el balance hídrico.</ion-note></p>
+        <ion-segment [value]="cierre() ?? ''" (ionChange)="elegirCierre($any($event).detail.value)" aria-label="Qué hacer al cerrar">
+          <ion-segment-button value="archivar" id="cierre-archivar"><ion-label>Archivar</ion-label></ion-segment-button>
+          <ion-segment-button value="borrar" id="cierre-borrar"><ion-label>Borrar</ion-label></ion-segment-button>
+        </ion-segment>
+        <ion-button expand="block" fill="outline" color="danger" id="cerrar-guardia" [disabled]="!cierre()" (click)="cerrarGuardia()">
+          @if (confirmarCierre()) {
+            Tocá de nuevo para {{ cierre() === 'archivar' ? 'archivar' : 'borrar' }} {{ pacientes.activas().length }} {{ pacientes.activas().length === 1 ? 'ficha' : 'fichas' }}
+          } @else {
+            Cerrar guardia
+          }
+        </ion-button>
+      </section>
+    }
+    @if (mensajeCierre()) {
+      <p id="mensaje-cierre" role="status">{{ mensajeCierre() }}</p>
     }
 
     <p class="enlace-casos"><a routerLink="/mi-guardia/casos" id="ir-casos">Casos anónimos guardados</a></p>

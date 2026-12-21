@@ -6,6 +6,8 @@ import { DatosLocalesService } from '../../core/datos/datos-locales.service';
 import { DatosLocalesFalso } from '../../core/datos/datos-locales-falso';
 import { PacientesService } from '../../core/servicios/pacientes.service';
 import { datosVacios } from '../../core/modelos/paciente';
+import { NOTIFICADOR } from '../../core/servicios/recordatorios.service';
+import { BalanceService } from '../../core/servicios/balance.service';
 
 
 /** Deja correr las promesas pendientes (la base falsa responde enseguida). */
@@ -13,10 +15,19 @@ const esperar = () => new Promise((r) => setTimeout(r, 0));
 
 describe('MiGuardiaPage (AMBO-254)', () => {
   let base: DatosLocalesFalso;
+  let avisos: string[];
 
   beforeEach(() => {
+    localStorage.clear();
     base = new DatosLocalesFalso();
-    TestBed.configureTestingModule({ providers: [provideRouter([]), { provide: DatosLocalesService, useValue: base }] });
+    avisos = [];
+    TestBed.configureTestingModule({
+      providers: [
+        provideRouter([]),
+        { provide: DatosLocalesService, useValue: base },
+        { provide: NOTIFICADOR, useValue: { avisar: async (t: string) => void avisos.push(t) } },
+      ],
+    });
   });
 
   async function crear() {
@@ -58,5 +69,48 @@ describe('MiGuardiaPage (AMBO-254)', () => {
     el.querySelector('ion-segment')!.dispatchEvent(new CustomEvent('ionChange', { detail: { value: 'archivadas' } }));
     fixture.detectChanges();
     expect(el.querySelector('.paciente')?.textContent).toContain('AG');
+  });
+
+  it('muestra las tareas de toda la guardia por hora y el recordatorio sin datos (AMBO-255 y 256)', async () => {
+    const pacientes = TestBed.inject(PacientesService);
+    const a = await pacientes.crear({ ...datosVacios(), identificador: 'JP', sector: 'UTI', cama: '4' });
+    const b = await pacientes.crear({ ...datosVacios(), identificador: 'AG', sector: 'UTI', cama: '5' });
+    if (!a.ok || !b.ok) throw new Error('no creó');
+    await pacientes.agregarTarea(a.registro.id, '12:00', 'Curación');
+    await pacientes.agregarTarea(b.registro.id, '08:00', 'Signos vitales');
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    expect(el.querySelector('#recordatorio')?.textContent?.trim()).toBe('Tenés 2 tareas pendientes');
+    expect(avisos).toEqual(['Tenés 2 tareas pendientes']);
+    el.querySelector('ion-segment')!.dispatchEvent(new CustomEvent('ionChange', { detail: { value: 'tareas' } }));
+    fixture.detectChanges();
+    expect(Array.from(el.querySelectorAll('.hora-tarea')).map((h) => h.textContent)).toEqual(['08:00', '12:00']);
+    el.querySelector('.tarea ion-checkbox')!.dispatchEvent(new CustomEvent('ionChange', { detail: { checked: true } }));
+    await esperar();
+    fixture.detectChanges();
+    expect(el.querySelector('#recordatorio')?.textContent?.trim()).toBe('Tenés 1 tarea pendiente');
+    expect(el.querySelector('.tarea.hecha')).toBeTruthy();
+  });
+
+  it('cierra la guardia con confirmación (AMBO-259)', async () => {
+    const pacientes = TestBed.inject(PacientesService);
+    await pacientes.crear({ ...datosVacios(), identificador: 'JP', sector: 'UTI', cama: '4' });
+    const balance = TestBed.inject(BalanceService);
+    balance.agregar('ingreso', 'oral', '200');
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    el.querySelector('#cierre-guardia ion-segment')!.dispatchEvent(new CustomEvent('ionChange', { detail: { value: 'archivar' } }));
+    fixture.detectChanges();
+    (el.querySelector('#cerrar-guardia') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    expect(el.querySelector('#cerrar-guardia')?.textContent).toContain('Tocá de nuevo para archivar 1 ficha');
+    expect(pacientes.activas().length).toBe(1);
+    (el.querySelector('#cerrar-guardia') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    expect(pacientes.activas()).toEqual([]);
+    expect(balance.movimientos()).toEqual([]);
+    expect(el.querySelector('#mensaje-cierre')?.textContent).toContain('1 ficha archivada');
   });
 });
