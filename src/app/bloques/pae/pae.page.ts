@@ -14,7 +14,7 @@ import {
   IonToolbar,
 } from '@ionic/angular';
 import { addIcons } from 'ionicons';
-import { searchOutline } from 'ionicons/icons';
+import { libraryOutline, searchOutline } from 'ionicons/icons';
 
 /** Bloque PAE: índice de sus herramientas. */
 @Component({
@@ -25,6 +25,6 @@ import { searchOutline } from 'ionicons/icons';
 })
 export class PaePage {
   constructor() {
-    addIcons({ searchOutline });
+    addIcons({ searchOutline, libraryOutline });
   }
 }

@@ -11,5 +11,6 @@ describe('PaePage', () => {
     const el: HTMLElement = fixture.nativeElement;
     expect(el.querySelector('#item-lenguaje')?.textContent).toContain('Buscador de lenguaje enfermero');
     expect(el.textContent).not.toContain('Próximamente');
+    expect(el.querySelector('#item-biblioteca')?.textContent).toContain('Mi biblioteca');
   });
 });

@@ -42,3 +42,17 @@ En el buscador, al tocar un problema Omaha se abre un armador de enunciado: se e
 ## Derechos de autor
 
 Los títulos, definiciones y actividades se escriben con palabras propias. No se copian etiquetas, definiciones ni códigos de NANDA-I, NOC o NIC. Del sistema Omaha se usa la estructura (problemas, escala de 1 a 5 e intervenciones por categoría), siempre redactada por el equipo.
+
+## Biblioteca personal (AMBO-266 a 269)
+
+`/pae/biblioteca` guarda, solo en el teléfono y cifrado, el material propio de cada usuario:
+
+- **Diagnósticos** (`biblioteca-diagnosticos`): título con palabras propias, tipo (real, riesgo o promoción),
+  dominio, r/c y m/p. Se validan con `problemasDeDiagnostico()` y muestran el enunciado.
+- **Resultados** (`biblioteca-resultados`): título, indicadores y escala de 1 a 5 (arranca con `ESCALA_GENERICA` y se
+  puede editar).
+- **Intervenciones** (`biblioteca-intervenciones`): título y actividades.
+- **Relaciones** (`biblioteca-relaciones`, con el id del diagnóstico): qué resultados e intervenciones van con cada
+  diagnóstico. `BibliotecaService.sugerencias()` las devuelve al elegir el diagnóstico en un PAE nuevo.
+
+Al borrar un resultado o una intervención se saca de las relaciones; al borrar un diagnóstico se borra su relación.

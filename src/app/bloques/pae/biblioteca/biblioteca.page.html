@@ -1,0 +1,48 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/pae" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Mi biblioteca</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (!disponible) {
+    <p id="sin-base">La biblioteca se guarda cifrada en el teléfono. Abrí Ambo desde la app instalada.</p>
+  } @else if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-biblioteca">No se pudo leer la biblioteca. Probá de nuevo.</p></ion-text>
+  } @else {
+    <p>
+      <ion-note>
+        Cargá tus diagnósticos, resultados e intervenciones desde tu propio material y relacionalos para usarlos en tus
+        PAE. Queda solo en este teléfono.
+      </ion-note>
+    </p>
+
+    <ion-segment [value]="tipo()" (ionChange)="elegirTipo($event)" aria-label="Qué ver">
+      @for (t of tipos; track t.id) {
+        <ion-segment-button [value]="t.id" [attr.data-tipo]="t.id"><ion-label>{{ t.titulo }}</ion-label></ion-segment-button>
+      }
+    </ion-segment>
+
+    <ion-button expand="block" id="nuevo-elemento" [routerLink]="['/pae/biblioteca', tipo(), 'nuevo']">{{ info().nuevo }}</ion-button>
+
+    @if (filas().length) {
+      <ion-list id="lista-biblioteca">
+        @for (f of filas(); track f.id) {
+          <ion-item button detail class="elemento" [routerLink]="['/pae/biblioteca', tipo(), f.id]">
+            <ion-label class="ion-text-wrap">
+              <h3>{{ f.titulo }}</h3>
+              <p>{{ f.detalle }}</p>
+            </ion-label>
+          </ion-item>
+        }
+      </ion-list>
+    } @else {
+      <p id="biblioteca-vacia"><ion-note>{{ info().vacio }}</ion-note></p>
+    }
+  }
+</ion-content>
