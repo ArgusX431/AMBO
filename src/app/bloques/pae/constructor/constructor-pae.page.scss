@@ -1,0 +1,29 @@
+.datos-ficha dt {
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.datos-ficha dd {
+  margin: 0;
+}
+
+.plan-item,
+.evaluacion-item {
+  border-bottom: 1px solid var(--ion-color-light-shade, #ddd);
+}
+
+.plan-item h2,
+.evaluacion-item h3 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.puntajes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
+.sangria {
+  padding-left: 32px;
+}

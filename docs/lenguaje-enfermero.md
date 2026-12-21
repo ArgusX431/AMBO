@@ -56,3 +56,16 @@ Los títulos, definiciones y actividades se escriben con palabras propias. No se
   diagnóstico. `BibliotecaService.sugerencias()` las devuelve al elegir el diagnóstico en un PAE nuevo.
 
 Al borrar un resultado o una intervención se saca de las relaciones; al borrar un diagnóstico se borra su relación.
+
+## Constructor de PAE (AMBO-276 a 279)
+
+`/pae/planes` lista los PAE y crea uno nuevo desde una ficha de Mi guardia o en blanco. `/pae/plan/:id` tiene cuatro
+pasos, y cada cambio se guarda cifrado en el teléfono (colección `pae`):
+
+1. **Valoración:** precarga de la ficha, sin reescribir: paciente, antecedentes, alergias, estudios y la última
+   aplicación de cada escala. "Actualizar con la ficha" vuelve a leerla sin perder lo escrito.
+2. **Diagnóstico:** de la biblioteca personal o de Omaha (con `diagnosticoDesdeOmaha()`). Cada uno muestra el sistema.
+3. **Planificación:** resultado con puntaje inicial y meta (escala de 1 a 5 del resultado) e intervenciones. Lo
+   relacionado en la biblioteca aparece primero y se puede usar de una vez. En Omaha cada intervención lleva categoría.
+4. **Ejecución y evaluación:** se tildan notas del registro y balances de la ficha, o se agregan actividades propias.
+   Para cada diagnóstico se muestran el puntaje inicial, la meta y el de evaluación, y si se alcanzó la meta.

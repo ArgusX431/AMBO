@@ -1,0 +1,46 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/pae" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Mis PAE</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (!disponible) {
+    <p id="sin-base">Los PAE se guardan cifrados en el teléfono. Abrí Ambo desde la app instalada.</p>
+  } @else if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-planes">No se pudieron leer los PAE. Probá de nuevo.</p></ion-text>
+  } @else {
+    <section id="nuevo-pae">
+      <ion-item lines="none">
+        <ion-select id="elegir-ficha" label="Paciente" labelPlacement="stacked" interface="popover" [value]="ficha()" (ionChange)="elegirFicha($event)">
+          <ion-select-option value="">Sin ficha (en blanco)</ion-select-option>
+          @for (r of pacientes.activas(); track r.id) {
+            <ion-select-option [value]="r.id">{{ r.datos.identificador }} · {{ r.datos.sector }} {{ r.datos.cama }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <p><ion-note>Con una ficha de Mi guardia, la valoración se completa sola con sus datos y escalas.</ion-note></p>
+      <ion-button expand="block" id="crear-pae" (click)="nuevo()">Nuevo PAE</ion-button>
+    </section>
+
+    @if (pae.planes().length) {
+      <ion-list id="lista-pae">
+        @for (p of pae.planes(); track p.id) {
+          <ion-item button detail class="pae" [routerLink]="['/pae/plan', p.id]">
+            <ion-label class="ion-text-wrap">
+              <h3>{{ titulo(p.datos) }}</h3>
+              <p>{{ p.datos.items.length }} {{ p.datos.items.length === 1 ? 'diagnóstico' : 'diagnósticos' }}</p>
+            </ion-label>
+          </ion-item>
+        }
+      </ion-list>
+    } @else {
+      <p id="sin-pae"><ion-note>Todavía no armaste ningún PAE.</ion-note></p>
+    }
+  }
+</ion-content>

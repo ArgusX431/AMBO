@@ -1,0 +1,283 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/pae/planes" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>PAE</ion-title>
+  </ion-toolbar>
+  @if (pae()) {
+    <ion-toolbar>
+      <ion-segment [value]="paso()" (ionChange)="elegirPaso($event)" aria-label="Paso del PAE">
+        @for (p of pasos; track p.id) {
+          <ion-segment-button [value]="p.id" [attr.data-paso]="p.id"><ion-label>{{ p.titulo }}</ion-label></ion-segment-button>
+        }
+      </ion-segment>
+    </ion-toolbar>
+  }
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (pae(); as p) {
+    @switch (paso()) {
+      @case ('valoracion') {
+        <section class="ion-padding" id="paso-valoracion">
+          @if (p.fichaId) {
+            <p><ion-note>Datos tomados de la ficha de Mi guardia, sin reescribirlos.</ion-note></p>
+          } @else {
+            <p><ion-note>PAE sin ficha: escribí la valoración abajo.</ion-note></p>
+          }
+          <dl class="datos-ficha">
+            @if (p.valoracion.identificador) {
+              <dt>Paciente</dt>
+              <dd id="valoracion-paciente">{{ p.valoracion.identificador }} · {{ resumen() }} · {{ p.valoracion.sector }} cama {{ p.valoracion.cama }}</dd>
+            }
+            @if (p.valoracion.antecedentes) {
+              <dt>Antecedentes</dt>
+              <dd>{{ p.valoracion.antecedentes }}</dd>
+            }
+            @if (p.fichaId) {
+              <dt>Alergias</dt>
+              <dd id="valoracion-alergias">{{ p.valoracion.alergias || 'Sin dato' }}</dd>
+            }
+            @if (p.valoracion.estudios) {
+              <dt>Estudios</dt>
+              <dd>{{ p.valoracion.estudios }}</dd>
+            }
+            @if (p.valoracion.escalas.length) {
+              <dt>Escalas</dt>
+              @for (e of p.valoracion.escalas; track e.id) {
+                <dd class="escala-valoracion">{{ e.titulo }}: {{ e.puntaje }} de {{ e.maximo }}{{ e.interpretacion ? ' (' + e.interpretacion + ')' : '' }} · {{ e.fecha | date: 'dd/MM HH:mm' }}</dd>
+              }
+            }
+          </dl>
+          @if (p.fichaId) {
+            <ion-button size="small" fill="outline" id="actualizar-ficha" (click)="actualizarDesdeFicha()">Actualizar con la ficha</ion-button>
+          }
+          <ion-item lines="none">
+            <ion-textarea
+              id="datos-valoracion"
+              label="Valoración (datos subjetivos y objetivos)"
+              labelPlacement="stacked"
+              [autoGrow]="true"
+              [value]="p.valoracion.datos"
+              (ionInput)="escribirValoracion($event)"
+            ></ion-textarea>
+          </ion-item>
+        </section>
+      }
+
+      @case ('diagnostico') {
+        <section id="paso-diagnostico">
+          <ion-list lines="full">
+            @for (i of p.items; track i.id) {
+              <ion-item class="item-diagnostico">
+                <ion-label class="ion-text-wrap">
+                  <h3>{{ enunciado(i.diagnostico) }}</h3>
+                  <p class="sistema">{{ sistema(i) }}</p>
+                </ion-label>
+                <ion-button slot="end" fill="clear" color="danger" size="small" class="quitar-diagnostico" (click)="quitarDiagnostico(i.id)">Quitar</ion-button>
+              </ion-item>
+            } @empty {
+              <ion-item><ion-label><ion-note>Todavía no hay diagnósticos.</ion-note></ion-label></ion-item>
+            }
+          </ion-list>
+
+          <div class="ion-padding">
+            <h2>Agregar diagnóstico</h2>
+            <ion-segment [value]="origen()" (ionChange)="elegirOrigen($event)" aria-label="De dónde" id="origen-diagnostico">
+              <ion-segment-button value="biblioteca"><ion-label>Mi biblioteca</ion-label></ion-segment-button>
+              <ion-segment-button value="omaha"><ion-label>Omaha</ion-label></ion-segment-button>
+            </ion-segment>
+
+            @if (origen() === 'biblioteca') {
+              @if (biblioteca.diagnosticos().length) {
+                <ion-item>
+                  <ion-select id="diagnostico-biblioteca" label="Diagnóstico" labelPlacement="stacked" interface="popover" [value]="diagnosticoBiblioteca()" (ionChange)="diagnosticoBiblioteca.set(valor($event))">
+                    @for (d of biblioteca.diagnosticos(); track d.id) {
+                      <ion-select-option [value]="d.id">{{ enunciado(d) }}</ion-select-option>
+                    }
+                  </ion-select>
+                </ion-item>
+              } @else {
+                <p><ion-note>Tu biblioteca está vacía. Cargá diagnósticos en PAE > Mi biblioteca.</ion-note></p>
+              }
+            } @else {
+              <ion-item>
+                <ion-select id="problema-omaha" label="Problema Omaha" labelPlacement="stacked" interface="popover" [value]="problemaOmaha()" (ionChange)="problemaOmaha.set(valor($event))">
+                  @for (o of problemasOmaha; track o.id) {
+                    <ion-select-option [value]="o.id">{{ o.nombre }} ({{ nombreDominio(o.dominio) }})</ion-select-option>
+                  }
+                </ion-select>
+              </ion-item>
+              <ion-item>
+                <ion-select id="tipo-omaha" label="Tipo" interface="popover" [value]="tipoOmaha()" (ionChange)="tipoOmaha.set($any(valor($event)))">
+                  @for (t of tiposOmaha; track t.id) {
+                    <ion-select-option [value]="t.id">{{ t.nombre }}</ion-select-option>
+                  }
+                </ion-select>
+              </ion-item>
+              <ion-item>
+                <ion-input id="titulo-omaha" label="Problema, con tus palabras (opcional)" labelPlacement="stacked" [value]="tituloOmaha()" (ionInput)="tituloOmaha.set(valor($event))"></ion-input>
+              </ion-item>
+              <ion-item>
+                <ion-textarea id="rc-omaha" label="r/c, uno por línea" labelPlacement="stacked" [autoGrow]="true" [value]="rcOmaha()" (ionInput)="rcOmaha.set(valor($event))"></ion-textarea>
+              </ion-item>
+              @if (tipoOmaha() !== 'riesgo') {
+                <ion-item>
+                  <ion-textarea id="mp-omaha" label="m/p, uno por línea" labelPlacement="stacked" [autoGrow]="true" [value]="mpOmaha()" (ionInput)="mpOmaha.set(valor($event))"></ion-textarea>
+                </ion-item>
+              }
+              <p><ion-note>Sistema Omaha con formato de enunciado enfermero. No reemplaza las etiquetas oficiales de NANDA-I.</ion-note></p>
+            }
+            @for (e of errores(); track e) {
+              <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+            }
+            <ion-button expand="block" id="agregar-diagnostico" (click)="agregarDiagnostico()">Agregar</ion-button>
+          </div>
+        </section>
+      }
+
+      @case ('planificacion') {
+        <section id="paso-planificacion">
+          @for (i of p.items; track i.id) {
+            <div class="plan-item ion-padding">
+              <h2>{{ enunciado(i.diagnostico) }}</h2>
+              <p class="sistema"><ion-note>{{ sistema(i) }}</ion-note></p>
+              @if (i.origen === 'biblioteca' && (biblioteca.sugerencias(i.diagnostico.id).resultados.length || biblioteca.sugerencias(i.diagnostico.id).intervenciones.length)) {
+                <ion-button size="small" fill="outline" class="usar-sugeridos" (click)="usarSugeridos(i)">Usar lo relacionado en mi biblioteca</ion-button>
+              }
+              <ion-item>
+                <ion-select class="resultado" label="Resultado" labelPlacement="stacked" interface="popover" [value]="i.resultado?.id ?? ''" (ionChange)="elegirResultado(i, $event)">
+                  <ion-select-option value="">Sin elegir</ion-select-option>
+                  @for (r of resultadosPara(i); track r.id) {
+                    <ion-select-option [value]="r.id">{{ r.titulo }}{{ r.sugerido ? ' (relacionado)' : '' }}</ion-select-option>
+                  }
+                </ion-select>
+              </ion-item>
+              @if (i.resultado; as r) {
+                <p class="indicadores"><ion-note>Indicadores: {{ r.indicadores.join(' · ') }}</ion-note></p>
+                <ion-item>
+                  <ion-select class="puntaje-inicial" label="Puntaje inicial" interface="popover" [value]="i.puntajeInicial ?? ''" (ionChange)="elegirPuntaje(i, 'puntajeInicial', $event)">
+                    @for (n of r.escala; track n.valor) {
+                      <ion-select-option [value]="n.valor">{{ n.valor }} · {{ n.texto }}</ion-select-option>
+                    }
+                  </ion-select>
+                </ion-item>
+                <ion-item>
+                  <ion-select class="puntaje-meta" label="Meta" interface="popover" [value]="i.puntajeMeta ?? ''" (ionChange)="elegirPuntaje(i, 'puntajeMeta', $event)">
+                    @for (n of r.escala; track n.valor) {
+                      <ion-select-option [value]="n.valor">{{ n.valor }} · {{ n.texto }}</ion-select-option>
+                    }
+                  </ion-select>
+                </ion-item>
+              }
+              <ion-list-header><ion-label>Intervenciones</ion-label></ion-list-header>
+              @for (x of intervencionesPara(i); track x.intervencion.id) {
+                <ion-item lines="none">
+                  <ion-checkbox class="intervencion" [checked]="tieneIntervencion(i, x.intervencion.id)" (ionChange)="alternarIntervencion(i, x.intervencion)">
+                    {{ x.intervencion.titulo }}{{ x.sugerida ? ' (relacionada)' : '' }}
+                  </ion-checkbox>
+                </ion-item>
+                @if (i.diagnostico.sistema === 'Omaha' && tieneIntervencion(i, x.intervencion.id)) {
+                  <ion-item lines="none" class="sangria">
+                    <ion-select class="categoria" label="Categoría Omaha" interface="popover" [value]="categoriaDe(i, x.intervencion.id)" (ionChange)="elegirCategoria(i, x.intervencion.id, $event)">
+                      @for (c of categorias; track c) {
+                        <ion-select-option [value]="c">{{ c }}</ion-select-option>
+                      }
+                    </ion-select>
+                  </ion-item>
+                }
+              } @empty {
+                <p><ion-note>Cargá intervenciones en PAE > Mi biblioteca para elegirlas acá.</ion-note></p>
+              }
+              @if (faltan(i).length) {
+                <p class="faltan"><ion-note>Falta: {{ faltan(i).join(' · ') }}</ion-note></p>
+              } @else {
+                <p class="completo"><ion-text color="success">Plan completo.</ion-text></p>
+              }
+            </div>
+          } @empty {
+            <p class="ion-padding"><ion-note>Primero agregá diagnósticos en el paso anterior.</ion-note></p>
+          }
+        </section>
+      }
+
+      @case ('ejecucion') {
+        <section id="paso-ejecucion">
+          <ion-list lines="full">
+            <ion-list-header><ion-label>Ejecución</ion-label></ion-list-header>
+            @if (candidatos().length) {
+              <p class="ion-padding-horizontal"><ion-note>Tildá las notas del registro y los balances de la ficha que formen parte de la ejecución.</ion-note></p>
+              @for (c of candidatos(); track c.id) {
+                <ion-item lines="none">
+                  <ion-checkbox class="candidato" [checked]="incluidos().has(c.id)" (ionChange)="alternarEjecucion(c)">
+                    {{ c.fecha | date: 'dd/MM HH:mm' }} · {{ c.texto }}
+                  </ion-checkbox>
+                </ion-item>
+              }
+            }
+            @for (e of ejecucionOrdenada(); track e.id) {
+              @if (e.origen === 'propia') {
+                <ion-item class="nota-propia">
+                  <ion-label class="ion-text-wrap">{{ e.fecha | date: 'dd/MM HH:mm' }} · {{ e.texto }}</ion-label>
+                  <ion-button slot="end" fill="clear" size="small" (click)="quitarEjecucion(e.id)">Quitar</ion-button>
+                </ion-item>
+              }
+            }
+            <ion-item>
+              <ion-textarea id="nota-propia" label="Otra actividad realizada" labelPlacement="stacked" [autoGrow]="true" [value]="notaPropia()" (ionInput)="notaPropia.set(valor($event))"></ion-textarea>
+            </ion-item>
+            <ion-item lines="none">
+              <ion-button fill="outline" id="agregar-nota-propia" [disabled]="!notaPropia().trim()" (click)="agregarNotaPropia()">Agregar</ion-button>
+            </ion-item>
+          </ion-list>
+
+          <div class="ion-padding">
+            <h2>Evaluación</h2>
+            @for (i of p.items; track i.id) {
+              <div class="evaluacion-item">
+                <h3>{{ enunciado(i.diagnostico) }}</h3>
+                @if (i.resultado; as r) {
+                  <p class="puntajes">
+                    <span>Inicial: <strong>{{ nivel(r, i.puntajeInicial) }}</strong></span>
+                    <span>Meta: <strong>{{ nivel(r, i.puntajeMeta) }}</strong></span>
+                    <span>Evaluación: <strong>{{ nivel(r, i.puntajeEvaluacion) }}</strong></span>
+                  </p>
+                  <ion-item>
+                    <ion-select class="puntaje-evaluacion" label="Puntaje de evaluación" interface="popover" [value]="i.puntajeEvaluacion ?? ''" (ionChange)="elegirPuntaje(i, 'puntajeEvaluacion', $event)">
+                      @for (n of r.escala; track n.valor) {
+                        <ion-select-option [value]="n.valor">{{ n.valor }} · {{ n.texto }}</ion-select-option>
+                      }
+                    </ion-select>
+                  </ion-item>
+                  @if (i.puntajeEvaluacion !== null && i.puntajeMeta !== null) {
+                    <p class="logro">
+                      <ion-note>{{ i.puntajeEvaluacion >= i.puntajeMeta ? 'Se alcanzó la meta.' : 'Todavía no se alcanzó la meta.' }}</ion-note>
+                    </p>
+                  }
+                } @else {
+                  <p><ion-note>Elegí un resultado en Planificación para evaluar con su escala.</ion-note></p>
+                }
+                <ion-item>
+                  <ion-textarea class="texto-evaluacion" label="Evaluación" labelPlacement="stacked" [autoGrow]="true" [value]="i.evaluacion" (ionInput)="escribirEvaluacion(i, $event)"></ion-textarea>
+                </ion-item>
+              </div>
+            } @empty {
+              <p><ion-note>No hay diagnósticos para evaluar.</ion-note></p>
+            }
+          </div>
+        </section>
+      }
+    }
+
+    <div class="ion-padding">
+      <ion-button expand="block" fill="clear" color="danger" id="borrar-pae" (click)="borrar()">
+        {{ confirmarBorrado() ? 'Tocá de nuevo para borrar el PAE' : 'Borrar PAE' }}
+      </ion-button>
+    </div>
+  } @else {
+    <p class="ion-padding" id="pae-no-encontrado">Este PAE ya no existe o la base no está disponible.</p>
+  }
+</ion-content>
