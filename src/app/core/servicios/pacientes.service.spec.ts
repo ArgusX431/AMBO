@@ -199,4 +199,21 @@ describe('PacientesService (AMBO-247 a 254)', () => {
       expect(servicio.fichas().map((f) => f.datos.identificador)).toEqual(['V']);
     });
   });
+
+  it('guarda la prioridad manual y las etiquetas (AMBO-260 y 262)', async () => {
+    const r = await servicio.crear(datos());
+    if (!r.ok) throw new Error('no creó');
+    await servicio.cambiarPrioridad(r.registro.id, 'alta');
+    await servicio.alternarEtiqueta(r.registro.id, 'Ayuno');
+    await servicio.alternarEtiqueta(r.registro.id, 'Aislamiento');
+    let f = (await servicio.leer(r.registro.id))!.datos;
+    expect(f.prioridad).toBe('alta');
+    expect(f.etiquetas).toEqual(['Ayuno', 'Aislamiento']);
+    await servicio.alternarEtiqueta(r.registro.id, 'Ayuno');
+    await servicio.quitarEtiquetaDeTodas('Aislamiento');
+    await servicio.cambiarPrioridad(r.registro.id, null);
+    f = (await servicio.leer(r.registro.id))!.datos;
+    expect(f.etiquetas).toEqual([]);
+    expect(f.prioridad).toBeNull();
+  });
 });

@@ -20,6 +20,28 @@
       <ion-button size="small" fill="outline" id="editar-ficha" [routerLink]="['/mi-guardia/ficha', id, 'editar']">Editar</ion-button>
     </div>
 
+    <section class="ion-padding-horizontal" id="prioridad-etiquetas">
+      <h2>Prioridad y etiquetas</h2>
+      <ion-segment [value]="f.prioridad ?? ''" (ionChange)="cambiarPrioridad($event)" aria-label="Prioridad" id="segmento-prioridad">
+        <ion-segment-button value=""><ion-label>Sin</ion-label></ion-segment-button>
+        @for (p of prioridades; track p.id) {
+          <ion-segment-button [value]="p.id" [attr.data-prioridad]="p.id"><ion-label>{{ p.texto }}</ion-label></ion-segment-button>
+        }
+      </ion-segment>
+      <p><ion-note>La prioridad la definís vos. La app no calcula riesgo.</ion-note></p>
+      <div class="etiquetas">
+        @for (e of etiquetasPropias.etiquetas(); track e) {
+          <ion-chip class="etiqueta" [outline]="!tieneEtiqueta(e)" [color]="tieneEtiqueta(e) ? 'primary' : 'medium'" [attr.aria-pressed]="tieneEtiqueta(e)" (click)="alternarEtiqueta(e)">
+            {{ e }}
+          </ion-chip>
+        }
+      </div>
+      <ion-item lines="none">
+        <ion-input id="nueva-etiqueta" label="Nueva etiqueta" labelPlacement="stacked" placeholder="Aislamiento" [maxlength]="20" [value]="nuevaEtiqueta()" (ionInput)="nuevaEtiqueta.set(valor($event))"></ion-input>
+        <ion-button slot="end" fill="outline" size="small" id="crear-etiqueta" [disabled]="!nuevaEtiqueta().trim()" (click)="crearEtiqueta()">Crear</ion-button>
+      </ion-item>
+    </section>
+
     <ion-list lines="full" id="secciones">
       <ion-list-header><ion-label>Secciones</ion-label></ion-list-header>
       @for (s of seccionesConTexto(); track s.id) {

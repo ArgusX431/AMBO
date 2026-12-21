@@ -9,6 +9,7 @@ import {
   FichaPaciente,
   OpcionAlta,
   OpcionCierre,
+  Prioridad,
   anonimizar,
   compararUbicacion,
   normalizar,
@@ -111,6 +112,30 @@ export class PacientesService {
 
   async borrarCaso(id: string): Promise<boolean> {
     return this.datos.borrar(COLECCION_CASOS_ANONIMOS, id);
+  }
+
+  /** Prioridad manual (AMBO-260). null la saca. */
+  async cambiarPrioridad(id: string, prioridad: Prioridad | null): Promise<ResultadoFicha> {
+    return this.cambiar(id, (f) => ({ ...f, prioridad }));
+  }
+
+  /** Pone o saca una etiqueta propia de la ficha (AMBO-262). */
+  async alternarEtiqueta(id: string, etiqueta: string): Promise<ResultadoFicha> {
+    return this.cambiar(id, (f) => {
+      const actuales = f.etiquetas ?? [];
+      const etiquetas = actuales.includes(etiqueta) ? actuales.filter((e) => e !== etiqueta) : [...actuales, etiqueta];
+      return { ...f, etiquetas };
+    });
+  }
+
+  /** Cuando se borra una etiqueta, se saca de todas las fichas. */
+  async quitarEtiquetaDeTodas(etiqueta: string): Promise<void> {
+    for (const r of await this.datos.listar<FichaPaciente>(COLECCION_PACIENTES)) {
+      if (r.datos.etiquetas?.includes(etiqueta)) {
+        await this.datos.actualizar(COLECCION_PACIENTES, r.id, { ...r.datos, etiquetas: (r.datos.etiquetas ?? []).filter((e) => e !== etiqueta) });
+      }
+    }
+    await this.cargar();
   }
 
   /** Agrega una tarea con hora (AMBO-255). */

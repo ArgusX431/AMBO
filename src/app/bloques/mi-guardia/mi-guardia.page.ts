@@ -5,6 +5,9 @@ import {
   IonButtons,
   IonCheckbox,
   IonContent,
+  IonSelect,
+  IonSelectOption,
+  IonBadge,
   IonHeader,
   IonIcon,
   IonItem,
@@ -24,7 +27,17 @@ import { addOutline, lockClosedOutline, notificationsOutline } from 'ionicons/ic
 import { PacientesService } from '../../core/servicios/pacientes.service';
 import { RecordatoriosService } from '../../core/servicios/recordatorios.service';
 import { BalanceService } from '../../core/servicios/balance.service';
-import { OpcionCierre, resumenEdadSexo, tareasDeGuardia } from '../../core/modelos/paciente';
+import { EtiquetasService } from '../../core/servicios/etiquetas.service';
+import {
+  FiltrosGuardia,
+  OpcionCierre,
+  PRIORIDADES,
+  SIN_FILTROS,
+  filtrarGuardia,
+  opcionesFiltroEscalas,
+  resumenEdadSexo,
+  tareasDeGuardia,
+} from '../../core/modelos/paciente';
 
 type Vista = 'activas' | 'tareas' | 'archivadas';
 
@@ -53,6 +66,9 @@ type Vista = 'activas' | 'tareas' | 'archivadas';
     IonButton,
     IonIcon,
     IonCheckbox,
+    IonSelect,
+    IonSelectOption,
+    IonBadge,
     IonSpinner,
     IonText,
   ],
@@ -65,7 +81,15 @@ export class MiGuardiaPage implements OnInit {
   protected readonly cargando = signal(true);
   protected readonly error = signal(false);
   protected readonly vista = signal<Vista>('activas');
-  protected readonly lista = computed(() => (this.vista() === 'archivadas' ? this.pacientes.archivadas() : this.pacientes.activas()));
+  protected readonly etiquetas = inject(EtiquetasService);
+  protected readonly prioridades = PRIORIDADES;
+  protected readonly filtros = signal<FiltrosGuardia>({ ...SIN_FILTROS });
+  protected readonly opcionesEscalas = computed(() => opcionesFiltroEscalas(this.pacientes.activas()));
+  protected readonly categorias = computed(() => this.opcionesEscalas().find((o) => o.escalaId === this.filtros().escalaId)?.categorias ?? []);
+  protected readonly hayFiltros = computed(() => Object.values(this.filtros()).some((v) => v !== ''));
+  protected readonly lista = computed(() =>
+    this.vista() === 'archivadas' ? this.pacientes.archivadas() : filtrarGuardia(this.pacientes.activas(), this.filtros()),
+  );
   protected readonly tareas = computed(() => tareasDeGuardia(this.pacientes.activas()));
   protected readonly cierre = signal<OpcionCierre | null>(null);
   protected readonly confirmarCierre = signal(false);
@@ -92,6 +116,20 @@ export class MiGuardiaPage implements OnInit {
 
   protected elegirVista(evento: Event): void {
     this.vista.set(((evento as CustomEvent<{ value?: string }>).detail.value ?? 'activas') as Vista);
+  }
+
+  /** Filtros por prioridad, etiqueta y categoría de escala (AMBO-260 a 262). */
+  protected filtrar(campo: keyof FiltrosGuardia, evento: Event): void {
+    const v = String((evento as CustomEvent<{ value?: string }>).detail.value ?? '');
+    this.filtros.update((f) => (campo === 'escalaId' ? { ...f, escalaId: v, categoria: '' } : { ...f, [campo]: v }));
+  }
+
+  protected limpiarFiltros(): void {
+    this.filtros.set({ ...SIN_FILTROS });
+  }
+
+  protected textoPrioridad(p: string | null | undefined): string {
+    return this.prioridades.find((x) => x.id === p)?.texto ?? '';
   }
 
   protected async alternarTarea(fichaId: string, tareaId: string): Promise<void> {

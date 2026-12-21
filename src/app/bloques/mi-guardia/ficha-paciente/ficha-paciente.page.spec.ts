@@ -141,4 +141,22 @@ describe('FichaPacientePage (AMBO-248, 249 y 253)', () => {
     expect(el.querySelector('#aviso-archivada')).toBeTruthy();
     expect(el.querySelector('#dar-alta')).toBeNull();
   });
+
+  it('cambia la prioridad y crea etiquetas propias (AMBO-260 y 262)', async () => {
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    expect(el.textContent).toContain('La app no calcula riesgo');
+    el.querySelector('#segmento-prioridad')!.dispatchEvent(new CustomEvent('ionChange', { detail: { value: 'media' } }));
+    await esperar();
+    el.querySelector('#nueva-etiqueta')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: 'Ayuno' } }));
+    fixture.detectChanges();
+    (el.querySelector('#crear-etiqueta') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    const f = (await TestBed.inject(PacientesService).leer('x'))!.datos;
+    expect(f.prioridad).toBe('media');
+    expect(f.etiquetas).toEqual(['Ayuno']);
+    expect(el.querySelector('.etiqueta')?.getAttribute('aria-pressed')).toBe('true');
+    expect(JSON.parse(localStorage.getItem('ambo.guardia.etiquetas')!)).toEqual(['Ayuno']);
+  });
 });

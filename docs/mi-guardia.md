@@ -69,3 +69,11 @@ identificador; para incluirlo hay que activar el interruptor, que muestra un avi
 Basado en: Centro Colaborador de la OMS sobre Soluciones para la Seguridad del Paciente, *Comunicación durante el
 traspaso de pacientes*, Soluciones para la seguridad del paciente, volumen 1, solución 3 (mayo de 2007), que recomienda
 una técnica estandarizada como SBAR. ISBAR le suma la identificación.
+
+## Prioridad, etiquetas y filtros (AMBO-260 a 262)
+
+- **Prioridad:** alta, media o baja, la elige el profesional en la ficha. La app no calcula riesgo.
+- **Etiquetas propias:** se crean desde la ficha (por ejemplo "Aislamiento") y se guardan en el teléfono
+  (`ambo.guardia.etiquetas`). Se borran en *Cuenta y privacidad*, y al borrarlas se sacan de las fichas.
+- **Filtros de la guardia:** por prioridad (o "sin prioridad"), por etiqueta y por escala. Por escala se usa la
+  categoría de la propia escala (su interpretación) en la última aplicación guardada en la ficha.
