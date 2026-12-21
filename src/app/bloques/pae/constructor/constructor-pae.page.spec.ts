@@ -9,6 +9,8 @@ import { BibliotecaService } from '../../../core/servicios/biblioteca.service';
 import { PaeService } from '../../../core/servicios/pae.service';
 import { datosVacios } from '../../../core/modelos/paciente';
 import { diagnosticoVacio, resultadoVacio } from '../../../core/modelos/biblioteca';
+import { ENTREGADOR } from '../../../core/servicios/archivos.service';
+import { textoDePdf } from '../../../core/utilidades/pdf';
 
 const esperar = () => new Promise((r) => setTimeout(r, 0));
 
@@ -16,14 +18,25 @@ describe('ConstructorPaePage (AMBO-276 a 279)', () => {
   let base: DatosLocalesFalso;
   let paeId = '';
   let diagnosticoId = '';
+  let entregados: { nombre: string; bytes: Uint8Array }[];
 
   beforeEach(async () => {
     localStorage.clear();
     base = new DatosLocalesFalso();
+    entregados = [];
     TestBed.configureTestingModule({
       providers: [
         provideRouter([]),
         { provide: DatosLocalesService, useValue: base },
+        {
+          provide: ENTREGADOR,
+          useValue: {
+            entregar: async (nombre: string, bytes: Uint8Array) => {
+              entregados.push({ nombre, bytes });
+              return 'descargado';
+            },
+          },
+        },
         { provide: ActivatedRoute, useValue: { snapshot: { paramMap: { get: () => paeId } } } },
       ],
     });
@@ -133,5 +146,42 @@ describe('ConstructorPaePage (AMBO-276 a 279)', () => {
     item = (await leerPae()).items[0];
     expect(item.puntajeEvaluacion).toBe(4);
     expect((await leerPae()).ejecucion.map((e) => e.texto)).toEqual(['Se coloca analgesia indicada']);
+  });
+
+  it('exporta el PDF anónimo y el completo solo con confirmación (AMBO-280 y 281)', async () => {
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    (el.querySelector('#pdf-anonimo') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    expect(entregados[0].nombre).toBe('pae-anonimo.pdf');
+    const anonimo = textoDePdf(entregados[0].bytes);
+    expect(anonimo).toContain('Paciente A');
+    expect(anonimo).not.toContain('JP ');
+    expect(anonimo).not.toContain('UTI');
+
+    (el.querySelector('#pdf-completo') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    expect(entregados.length).toBe(1);
+    expect(el.querySelector('#mensaje-exportar')?.textContent).toContain('tildá la confirmación');
+
+    el.querySelector('#confirmar-completo')!.dispatchEvent(new CustomEvent('ionChange', { detail: { checked: true } }));
+    fixture.detectChanges();
+    (el.querySelector('#pdf-completo') as HTMLElement).click();
+    await esperar();
+    expect(entregados[1].nombre).toBe('pae-jp.pdf');
+    expect(textoDePdf(entregados[1].bytes)).toContain('confidencial');
+  });
+
+  it('guarda una copia anónima como caso de estudio (AMBO-283)', async () => {
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    (el.querySelector('#guardar-caso') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    expect(el.querySelector('#mensaje-exportar')?.textContent).toContain('copia anónima');
+    const planes = TestBed.inject(PaeService).planes();
+    expect(planes.filter((p) => p.datos.caso).length).toBe(1);
   });
 });

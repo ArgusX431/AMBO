@@ -27,6 +27,9 @@ import {
 import { PaeService } from '../../../core/servicios/pae.service';
 import { BibliotecaService } from '../../../core/servicios/biblioteca.service';
 import { PacientesService } from '../../../core/servicios/pacientes.service';
+import { ArchivosService } from '../../../core/servicios/archivos.service';
+import { generarPdf } from '../../../core/utilidades/pdf';
+import { AVISO_CONFIDENCIAL, bloquesPdfPae, nombreArchivoPae } from '../../../core/modelos/pae-pdf';
 import {
   CATEGORIAS_INTERVENCION,
   CategoriaIntervencion,
@@ -86,6 +89,7 @@ export class ConstructorPaePage implements OnInit {
   protected readonly biblioteca = inject(BibliotecaService);
   private readonly pacientes = inject(PacientesService);
   private readonly router = inject(Router);
+  private readonly archivos = inject(ArchivosService);
   protected readonly id = inject(ActivatedRoute).snapshot.paramMap.get('id') ?? '';
 
   protected readonly pasos = PASOS_PAE;
@@ -105,6 +109,9 @@ export class ConstructorPaePage implements OnInit {
   protected readonly candidatos = signal<EjecucionPae[]>([]);
   protected readonly errores = signal<string[]>([]);
   protected readonly confirmarBorrado = signal(false);
+  protected readonly avisoConfidencial = AVISO_CONFIDENCIAL;
+  protected readonly confirmoCompleto = signal(false);
+  protected readonly mensajeExportar = signal('');
 
   // Paso de diagnóstico: de dónde se agrega.
   protected readonly origen = signal<'biblioteca' | 'omaha'>('biblioteca');
@@ -309,6 +316,36 @@ export class ConstructorPaePage implements OnInit {
   protected async escribirEvaluacion(item: ItemPae, evento: Event): Promise<void> {
     const texto = this.valor(evento);
     await this.cambiarItem(item.id, (i) => ({ ...i, evaluacion: texto }));
+  }
+
+  // ---- Exportar (AMBO-280, 281 y 283)
+
+  /** PDF anónimo: "Paciente A", sin sector ni cama. Se genera en el teléfono. */
+  protected async pdfAnonimo(): Promise<void> {
+    await this.exportar(true);
+  }
+
+  /** PDF completo: solo con la confirmación explícita tildada. */
+  protected async pdfCompleto(): Promise<void> {
+    if (!this.confirmoCompleto()) {
+      this.mensajeExportar.set('Para exportar con el identificador, tildá la confirmación.');
+      return;
+    }
+    await this.exportar(false);
+    this.confirmoCompleto.set(false);
+  }
+
+  private async exportar(anonimo: boolean): Promise<void> {
+    const p = this.pae();
+    if (!p) return;
+    const bytes = generarPdf(bloquesPdfPae(p, anonimo), anonimo ? 'PAE anónimo' : 'PAE');
+    const r = await this.archivos.entregar(nombreArchivoPae(p, anonimo), bytes, 'application/pdf');
+    this.mensajeExportar.set(r === 'cancelado' ? 'No se compartió el PDF.' : anonimo ? 'PDF anónimo listo.' : 'PDF completo listo.');
+  }
+
+  protected async guardarComoCaso(): Promise<void> {
+    const casoId = await this.servicio.guardarComoCaso(this.id);
+    this.mensajeExportar.set(casoId ? 'Se guardó una copia anónima en Mis PAE.' : 'No se pudo guardar la copia.');
   }
 
   // ---- Borrar

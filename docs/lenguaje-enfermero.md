@@ -69,3 +69,15 @@ pasos, y cada cambio se guarda cifrado en el teléfono (colección `pae`):
    relacionado en la biblioteca aparece primero y se puede usar de una vez. En Omaha cada intervención lleva categoría.
 4. **Ejecución y evaluación:** se tildan notas del registro y balances de la ficha, o se agregan actividades propias.
    Para cada diagnóstico se muestran el puntaje inicial, la meta y el de evaluación, y si se alcanzó la meta.
+
+## Exportar el PAE (AMBO-280 a 284)
+
+- **PDF anónimo:** `bloquesPdfPae(pae, true)` reemplaza el identificador por "Paciente A", quita sector y cama y deja
+  solo la hora en la ejecución. El PDF lo arma `generarPdf()` (`core/utilidades/pdf.ts`) en el teléfono, sin
+  servicios externos ni paquetes.
+- **PDF completo:** lleva el identificador y un aviso de confidencialidad. Solo se genera con la casilla de
+  confirmación tildada.
+- **Caso de estudio:** `paeAnonimo()` guarda una copia en Mis PAE sin identificador, sector, cama, ficha ni fechas
+  (las horas quedan relativas).
+- **Entrega del archivo:** `ArchivosService` usa el token `ENTREGADOR`. Por ahora comparte con el navegador si puede, y
+  si no, descarga. En el teléfono falta conectarlo con `@capacitor/share` y `@capacitor/filesystem` (AMBO-282).

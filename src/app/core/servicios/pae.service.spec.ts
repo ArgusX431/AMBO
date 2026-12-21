@@ -42,4 +42,18 @@ describe('PaeService (AMBO-276)', () => {
     expect(nuevo!.valoracion.escalas.length).toBe(1);
     expect(nuevo!.valoracion.datos).toBe('Mi valoración');
   });
+
+  it('guarda una copia anónima como caso de estudio (AMBO-283)', async () => {
+    const pacientes = TestBed.inject(PacientesService);
+    const r = await pacientes.crear({ ...datosVacios(), identificador: 'JPZ', sector: 'UTI', cama: '4' });
+    if (!r.ok) throw new Error('no creó');
+    const servicio = TestBed.inject(PaeService);
+    const id = await servicio.crear(r.registro.id);
+    const casoId = await servicio.guardarComoCaso(id);
+    const caso = (await servicio.leer(casoId!))!.datos;
+    expect(caso.caso).toBe(true);
+    expect(caso.fichaId).toBeNull();
+    expect(JSON.stringify(caso)).not.toContain('JPZ');
+    expect(base.cantidad(COLECCION_PAE)).toBe(2);
+  });
 });
