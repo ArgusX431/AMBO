@@ -17,6 +17,7 @@ import { Tema, TemaService } from './core/servicios/tema.service';
 import { LetraService, TamanoLetra } from './core/servicios/letra.service';
 import { AvisoInicialService } from './core/servicios/aviso-inicial.service';
 import { AvisoInicialComponent } from './shared/aviso-inicial/aviso-inicial.component';
+import { BaseLocalService } from './core/datos/base-local.service';
 
 @Component({
   selector: 'app-root',
@@ -36,6 +37,9 @@ export class AppComponent {
   /** Aviso de primer uso: hasta que se acepta, tapa la app. */
   protected readonly aviso = inject(AvisoInicialService);
 
+  /** Base local cifrada: se crea en el primer inicio (AMBO-26). En el navegador no hace nada. */
+  private readonly base = inject(BaseLocalService);
+
   protected readonly appPages = MODULOS.map((m) => ({ title: m.titulo, url: `/${m.id}`, icon: m.icono }));
 
   constructor() {
@@ -45,6 +49,7 @@ export class AppComponent {
       documentTextOutline, schoolOutline, libraryOutline, lockClosedOutline,
       sunnyOutline, moonOutline, contrastOutline, searchOutline, starOutline, alertCircleOutline,
     });
+    this.base.abrir().catch((error) => console.error('No se pudo abrir la base local', error));
   }
 
   protected cambiarLetra(evento: Event): void {
