@@ -15,8 +15,7 @@
           ],
           "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "nebulizador",
@@ -29,8 +28,7 @@
           ],
           "funcion": "Recipiente donde se coloca la medicación diluida; el flujo de gas la transforma en una niebla fina.",
           "calibres": "Uno por paciente, según el servicio.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "mascara",
@@ -41,8 +39,7 @@
           ],
           "funcion": "Se adapta al nebulizador y lleva la niebla a la nariz y la boca.",
           "calibres": "Adulto y pediátrica.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "tubuladura",
@@ -54,8 +51,7 @@
           ],
           "funcion": "Une el flujímetro con el nebulizador.",
           "calibres": "",
-          "guardado": "Viene con el nebulizador o por separado, en el depósito de insumos.",
-          "foto": null
+          "guardado": "Viene con el nebulizador o por separado, en el depósito de insumos."
         },
         {
           "id": "flujimetro",
@@ -67,8 +63,7 @@
           ],
           "funcion": "Regula el flujo de gas que hace funcionar el nebulizador (habitualmente entre 6 y 8 L/min, según el equipo).",
           "calibres": "Verde: oxígeno. Para aire comprimido, la toma suele ser de otro color.",
-          "guardado": "En la pared, junto a la cama.",
-          "foto": null
+          "guardado": "En la pared, junto a la cama."
         },
         {
           "id": "solucion",
@@ -80,8 +75,7 @@
           ],
           "funcion": "Se usa para diluir la medicación indicada.",
           "calibres": "Ampollas o sachets de distintos volúmenes.",
-          "guardado": "Depósito de farmacia o del servicio.",
-          "foto": null
+          "guardado": "Depósito de farmacia o del servicio."
         },
         {
           "id": "jeringa",
@@ -91,8 +85,7 @@
           ],
           "funcion": "Para medir y cargar la medicación y la solución.",
           "calibres": "5 o 10 mL, según el volumen a cargar.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "aguja",
@@ -103,8 +96,7 @@
           ],
           "funcion": "Para cargar desde ampollas o frascos. Se descarta en el descartador después de usarla.",
           "calibres": "18 G (rosa).",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "guantes",
@@ -115,8 +107,7 @@
           ],
           "funcion": "Protección durante la preparación y la administración.",
           "calibres": "Talles S, M y L.",
-          "guardado": "Junto a la entrada de la habitación o en el carro.",
-          "foto": null
+          "guardado": "Junto a la entrada de la habitación o en el carro."
         },
         {
           "id": "gasas",
@@ -127,8 +118,7 @@
           ],
           "funcion": "Para secar la cara del paciente y limpiar restos después de la nebulización.",
           "calibres": "",
-          "guardado": "Depósito de insumos o carro de curaciones.",
-          "foto": null
+          "guardado": "Depósito de insumos o carro de curaciones."
         }
       ],
       "notas": [
@@ -156,8 +146,7 @@
           ],
           "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "campo",
@@ -169,8 +158,7 @@
           ],
           "funcion": "Arma una zona estéril alrededor de los genitales: la abertura deja libre el meato y el resto queda cubierto.",
           "calibres": "Viene solo o dentro de los kits de sondaje.",
-          "guardado": "Depósito de insumos estériles o dentro del kit.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles o dentro del kit."
         },
         {
           "id": "sonda",
@@ -182,8 +170,7 @@
           ],
           "funcion": "Se introduce por la uretra hasta la vejiga. Cerca de la punta tiene un balón que se infla para que no se salga; una vía drena la orina y la otra, con válvula, sirve para inflar el balón.",
           "calibres": "Se mide en French (Fr) o Ch; el calibre y el material los elige el servicio según el paciente.",
-          "guardado": "Depósito de insumos descartables, por calibre.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables, por calibre."
         },
         {
           "id": "bolsa",
@@ -195,8 +182,7 @@
           ],
           "funcion": "Recibe la orina. Se conecta a la sonda formando un circuito cerrado; suele tener válvula antirreflujo, escala para medir y canilla de vaciado.",
           "calibres": "Con o sin medición horaria (urimetro).",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "guantes",
@@ -206,8 +192,7 @@
           ],
           "funcion": "Para manipular la sonda y el material estéril sin contaminarlos.",
           "calibres": "Talles por número (6½ a 8½).",
-          "guardado": "Depósito de insumos estériles.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles."
         },
         {
           "id": "lubricante",
@@ -219,8 +204,7 @@
           ],
           "funcion": "Lubrica la sonda para que pase por la uretra sin lastimar. Algunos servicios usan un gel con anestésico local, según indicación.",
           "calibres": "Pomo o sachet de un solo uso.",
-          "guardado": "Depósito de farmacia o del servicio.",
-          "foto": null
+          "guardado": "Depósito de farmacia o del servicio."
         },
         {
           "id": "jeringa",
@@ -230,8 +214,7 @@
           ],
           "funcion": "Para inflar el balón con agua destilada por la válvula de la sonda, y para comprobar que quedó inflado.",
           "calibres": "El volumen del balón viene marcado en la válvula de cada sonda.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "agua",
@@ -242,8 +225,7 @@
           ],
           "funcion": "Se usa para inflar el balón. No se usa solución fisiológica ni aire.",
           "calibres": "Ampollas de distintos volúmenes.",
-          "guardado": "Depósito de farmacia o del servicio.",
-          "foto": null
+          "guardado": "Depósito de farmacia o del servicio."
         },
         {
           "id": "antiseptico",
@@ -255,8 +237,7 @@
           ],
           "funcion": "Para limpiar los genitales y el meato antes de colocar la sonda, según el protocolo del servicio.",
           "calibres": "El producto lo define el protocolo de cada institución.",
-          "guardado": "Office de enfermería o depósito de farmacia.",
-          "foto": null
+          "guardado": "Office de enfermería o depósito de farmacia."
         },
         {
           "id": "gasas",
@@ -267,8 +248,7 @@
           ],
           "funcion": "Para la higiene del meato con la solución y para secar.",
           "calibres": "Sobres estériles de distintos tamaños.",
-          "guardado": "Depósito de insumos estériles.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles."
         },
         {
           "id": "fijacion",
@@ -280,8 +260,7 @@
           ],
           "funcion": "Sujeta la sonda a la piel (muslo o abdomen) para que no tire de la uretra.",
           "calibres": "Cinta hipoalergénica o fijadores especiales.",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         }
       ],
       "notas": [
@@ -310,8 +289,7 @@
           ],
           "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "sonda",
@@ -324,8 +302,7 @@
           ],
           "funcion": "Tubo que se pasa por la nariz hasta el estómago para drenar, descomprimir o alimentar. Tiene marcas para saber cuánto se introdujo.",
           "calibres": "Se mide en French (Fr); el calibre y el material (para drenaje o para alimentación) los elige el servicio.",
-          "guardado": "Depósito de insumos descartables, por calibre.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables, por calibre."
         },
         {
           "id": "lubricante",
@@ -335,8 +312,7 @@
           ],
           "funcion": "Lubrica la punta de la sonda para que pase por la nariz sin lastimar. No se usa vaselina.",
           "calibres": "Pomo o sachet de un solo uso.",
-          "guardado": "Depósito de farmacia o del servicio.",
-          "foto": null
+          "guardado": "Depósito de farmacia o del servicio."
         },
         {
           "id": "jeringa",
@@ -348,8 +324,7 @@
           ],
           "funcion": "Para aspirar contenido del estómago y comprobar la posición, y para lavar la sonda o administrar alimento o medicación si está indicado.",
           "calibres": "Cono ancho o conexión enteral (ENFit), que no encaja en las vías venosas.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "tiras-ph",
@@ -360,8 +335,7 @@
           ],
           "funcion": "Se moja la tira con lo aspirado: un pH ácido orienta a que la sonda está en el estómago. Si no se puede confirmar, se hace según el protocolo (por ejemplo, radiografía).",
           "calibres": "Con escala de colores en el envase.",
-          "guardado": "Depósito de farmacia o del servicio.",
-          "foto": null
+          "guardado": "Depósito de farmacia o del servicio."
         },
         {
           "id": "vaso",
@@ -371,8 +345,7 @@
           ],
           "funcion": "Si el paciente puede tragar y no hay contraindicación, tragar pequeños sorbos ayuda a que la sonda pase al esófago.",
           "calibres": "",
-          "guardado": "Office de enfermería.",
-          "foto": null
+          "guardado": "Office de enfermería."
         },
         {
           "id": "guantes",
@@ -383,8 +356,7 @@
           ],
           "funcion": "Protección durante la colocación y la manipulación de secreciones.",
           "calibres": "Talles S, M y L.",
-          "guardado": "Junto a la entrada de la habitación o en el carro.",
-          "foto": null
+          "guardado": "Junto a la entrada de la habitación o en el carro."
         },
         {
           "id": "gasas",
@@ -394,8 +366,7 @@
           ],
           "funcion": "Para limpiar la nariz antes de colocar la sonda y secar después.",
           "calibres": "",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "marcador",
@@ -406,8 +377,7 @@
           ],
           "funcion": "Para marcar en la sonda la longitud medida (de la punta de la nariz al lóbulo de la oreja y de ahí al apéndice xifoides) y controlar después que no se movió.",
           "calibres": "",
-          "guardado": "Office de enfermería.",
-          "foto": null
+          "guardado": "Office de enfermería."
         },
         {
           "id": "fijacion",
@@ -419,8 +389,7 @@
           ],
           "funcion": "Sujeta la sonda a la nariz sin apretar el ala nasal, para que no se salga ni lastime.",
           "calibres": "Cinta hipoalergénica o fijadores especiales.",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "toalla",
@@ -432,8 +401,7 @@
           ],
           "funcion": "Protege el pecho y la ropa del paciente durante la colocación.",
           "calibres": "",
-          "guardado": "Office de enfermería o ropería.",
-          "foto": null
+          "guardado": "Office de enfermería o ropería."
         },
         {
           "id": "bolsa",
@@ -444,8 +412,7 @@
           ],
           "funcion": "Si la sonda es para drenar, se conecta a la bolsa; si no, se cierra con su tapón.",
           "calibres": "Bolsas graduadas de distintos volúmenes.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         }
       ],
       "notas": [
@@ -474,8 +441,7 @@
           ],
           "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de curaciones.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de curaciones."
         },
         {
           "id": "pinzas",
@@ -488,8 +454,7 @@
           ],
           "funcion": "Para tomar las gasas y el material sin tocarlos con la mano y para retirar restos del lecho. Suelen venir en una caja o sobre estéril.",
           "calibres": "De disección con o sin dientes, y pinzas de presión (Kocher, Kelly).",
-          "guardado": "Central de esterilización o depósito, en caja o sobre estéril.",
-          "foto": null
+          "guardado": "Central de esterilización o depósito, en caja o sobre estéril."
         },
         {
           "id": "tijera",
@@ -501,8 +466,7 @@
           ],
           "funcion": "Para cortar gasas, apósitos o cinta a medida. Si viene en el equipo estéril, se usa sobre la herida; si no, solo fuera del campo.",
           "calibres": "Recta o curva.",
-          "guardado": "Junto con las pinzas, en el equipo de curación.",
-          "foto": null
+          "guardado": "Junto con las pinzas, en el equipo de curación."
         },
         {
           "id": "solucion",
@@ -514,8 +478,7 @@
           ],
           "funcion": "Para limpiar el lecho de la herida y la piel de alrededor, por arrastre.",
           "calibres": "Frascos o sachets de distintos volúmenes; una vez abierto se rotula o se descarta según el protocolo.",
-          "guardado": "Depósito de farmacia o del servicio.",
-          "foto": null
+          "guardado": "Depósito de farmacia o del servicio."
         },
         {
           "id": "jeringa",
@@ -526,8 +489,7 @@
           ],
           "funcion": "Para lavar la herida con solución fisiológica a una presión suave, sobre todo en cavidades o tunelizaciones.",
           "calibres": "20 mL con aguja o catéter romo, o según el protocolo.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "gasas",
@@ -538,8 +500,7 @@
           ],
           "funcion": "Para limpiar con la solución y secar la piel de alrededor.",
           "calibres": "Sobres estériles de distintos tamaños.",
-          "guardado": "Depósito de insumos estériles.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles."
         },
         {
           "id": "regla",
@@ -550,8 +511,7 @@
           ],
           "funcion": "Para medir largo y ancho de la herida y comparar entre curaciones. Es descartable o se limpia, porque toca la piel.",
           "calibres": "En centímetros.",
-          "guardado": "Office de enfermería o carro de curaciones.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de curaciones."
         },
         {
           "id": "aposito",
@@ -563,8 +523,7 @@
           ],
           "funcion": "Cubre y protege la herida. El tipo (gasa, hidrocoloide, espuma, alginato, etc.) depende de la herida y del protocolo.",
           "calibres": "Muchos tamaños y materiales; el equipo de heridas indica cuál usar.",
-          "guardado": "Depósito de insumos estériles o carro de curaciones.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles o carro de curaciones."
         },
         {
           "id": "guantes",
@@ -574,8 +533,7 @@
           ],
           "funcion": "Para tocar la herida o el material estéril sin contaminarlos. Para retirar el apósito sucio se usan guantes de procedimiento.",
           "calibres": "Talles por número (6½ a 8½).",
-          "guardado": "Depósito de insumos estériles.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles."
         },
         {
           "id": "antiseptico",
@@ -587,8 +545,7 @@
           ],
           "funcion": "Solo si lo indica el protocolo o el equipo de heridas: no es de uso rutinario en el lecho de todas las heridas.",
           "calibres": "El producto lo define el protocolo de cada institución.",
-          "guardado": "Office de enfermería o depósito de farmacia.",
-          "foto": null
+          "guardado": "Office de enfermería o depósito de farmacia."
         },
         {
           "id": "fijacion",
@@ -600,8 +557,7 @@
           ],
           "funcion": "Fija el apósito cuando no es autoadhesivo, cuidando la piel.",
           "calibres": "Distintos anchos; preferir la hipoalergénica.",
-          "guardado": "Office de enfermería o carro de curaciones.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de curaciones."
         },
         {
           "id": "residuos",
@@ -612,8 +568,7 @@
           ],
           "funcion": "Para descartar el apósito retirado, las gasas usadas y todo lo que tuvo contacto con la herida.",
           "calibres": "Bolsa roja, según la normativa de residuos.",
-          "guardado": "En el carro o junto a la cama durante la curación.",
-          "foto": null
+          "guardado": "En el carro o junto a la cama durante la curación."
         }
       ],
       "notas": [
@@ -642,8 +597,7 @@
           ],
           "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "guantes",
@@ -654,8 +608,7 @@
           ],
           "funcion": "Protección durante la punción y el manejo de las muestras.",
           "calibres": "Talles S, M y L.",
-          "guardado": "Junto a la entrada de la habitación o en el carro.",
-          "foto": null
+          "guardado": "Junto a la entrada de la habitación o en el carro."
         },
         {
           "id": "torniquete",
@@ -667,8 +620,7 @@
           ],
           "funcion": "Se ajusta por encima del sitio para que la vena se llene y se vea mejor. Se suelta antes de retirar la aguja y no se deja más de un minuto.",
           "calibres": "Elástico con traba o de goma; idealmente de un solo uso o que se pueda limpiar entre pacientes.",
-          "guardado": "Carro de procedimientos o bandeja de extracción.",
-          "foto": null
+          "guardado": "Carro de procedimientos o bandeja de extracción."
         },
         {
           "id": "antiseptico",
@@ -680,8 +632,7 @@
           ],
           "funcion": "Para desinfectar la piel antes de punzar. Hay que dejarlo secar: si no, arde y puede alterar la muestra.",
           "calibres": "Frasco o toallitas individuales.",
-          "guardado": "Office de enfermería o depósito de farmacia.",
-          "foto": null
+          "guardado": "Office de enfermería o depósito de farmacia."
         },
         {
           "id": "algodon",
@@ -693,8 +644,7 @@
           ],
           "funcion": "Seco, para comprimir el sitio al retirar la aguja.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "aguja",
@@ -706,8 +656,7 @@
           ],
           "funcion": "Una punta va en la vena y la otra, cubierta, perfora el tapón de cada tubo dentro de la camisa.",
           "calibres": "El calibre más usado en adultos es 21 G (verde); el servicio elige según la vena.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "camisa",
@@ -719,8 +668,7 @@
           ],
           "funcion": "Sostiene la aguja de doble punta y guía cada tubo para que se llene por vacío.",
           "calibres": "Un solo uso o según el protocolo del servicio.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "tubos",
@@ -732,8 +680,7 @@
           ],
           "funcion": "Cada color de tapa lleva un aditivo distinto. Se llenan en el orden de extracción y hasta la marca.",
           "calibres": "Los colores y aditivos están en la tabla de tubos de Laboratorio.",
-          "guardado": "Depósito de insumos o laboratorio.",
-          "foto": null
+          "guardado": "Depósito de insumos o laboratorio."
         },
         {
           "id": "mariposa",
@@ -745,8 +692,7 @@
           ],
           "funcion": "Para venas finas o frágiles. Si se usa con tubos de vacío y el primero es de coagulación, antes se llena un tubo de descarte para sacar el aire de la tubuladura.",
           "calibres": "Calibres 21 a 23 G, entre otros.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "jeringa",
@@ -756,8 +702,7 @@
           ],
           "funcion": "Alternativa al vacío cuando las venas colapsan. La sangre se pasa a los tubos con un dispositivo de transferencia, no pinchando el tapón a mano.",
           "calibres": "Según el volumen a extraer.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "curita",
@@ -769,8 +714,7 @@
           ],
           "funcion": "Cubre el sitio de punción después de comprimir.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "rotulos",
@@ -782,8 +726,7 @@
           ],
           "funcion": "Para identificar cada tubo junto al paciente, después de la extracción, con los datos que pide el laboratorio.",
           "calibres": "",
-          "guardado": "Office de enfermería o las provee el laboratorio.",
-          "foto": null
+          "guardado": "Office de enfermería o las provee el laboratorio."
         },
         {
           "id": "descartador",
@@ -795,8 +738,7 @@
           ],
           "funcion": "Recipiente rígido donde se descarta la aguja enseguida, sin recapucharla. Se cambia cuando llega a la marca de llenado.",
           "calibres": "Distintos tamaños.",
-          "guardado": "En el carro o al alcance de la mano durante el procedimiento.",
-          "foto": null
+          "guardado": "En el carro o al alcance de la mano durante el procedimiento."
         }
       ],
       "notas": [
@@ -825,8 +767,7 @@
           ],
           "funcion": "Base limpia para preparar y llevar los materiales a la habitación.",
           "calibres": "",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "guantes",
@@ -837,8 +778,7 @@
           ],
           "funcion": "Protección durante la punción. Después de desinfectar la piel, no se vuelve a tocar el sitio.",
           "calibres": "Talles S, M y L.",
-          "guardado": "Junto a la entrada de la habitación o en el carro.",
-          "foto": null
+          "guardado": "Junto a la entrada de la habitación o en el carro."
         },
         {
           "id": "torniquete",
@@ -850,8 +790,7 @@
           ],
           "funcion": "Se ajusta por encima del sitio para que la vena se llene. Se suelta en cuanto refluye sangre en el catéter.",
           "calibres": "Elástico con traba o de goma; idealmente de un solo uso o que se pueda limpiar entre pacientes.",
-          "guardado": "Carro de procedimientos.",
-          "foto": null
+          "guardado": "Carro de procedimientos."
         },
         {
           "id": "antiseptico",
@@ -863,8 +802,7 @@
           ],
           "funcion": "Para desinfectar la piel antes de punzar. Se deja secar por completo antes de colocar el catéter.",
           "calibres": "El producto lo define el protocolo; la clorhexidina alcohólica es la opción más recomendada si no hay contraindicación.",
-          "guardado": "Office de enfermería o depósito de farmacia.",
-          "foto": null
+          "guardado": "Office de enfermería o depósito de farmacia."
         },
         {
           "id": "cateteres",
@@ -877,8 +815,7 @@
           ],
           "funcion": "Cánula plástica que queda en la vena, montada sobre una aguja que se retira. El color del cono indica el calibre: cuanto más grande el número G, más fino.",
           "calibres": "14 G naranja, 16 G gris, 18 G verde, 20 G rosa, 22 G azul, 24 G amarillo (colores habituales según la norma ISO). Se elige el más fino que sirva para la indicación.",
-          "guardado": "Depósito de insumos descartables, por calibre.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables, por calibre."
         },
         {
           "id": "llave",
@@ -889,8 +826,7 @@
           ],
           "funcion": "Permite conectar más de una línea y elegir por dónde pasa el líquido girando la manija.",
           "calibres": "Con o sin prolongador incorporado.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "prolongador",
@@ -902,8 +838,7 @@
           ],
           "funcion": "Tubo corto entre el catéter y la llave o el conector; evita mover el catéter al conectar y desconectar.",
           "calibres": "Distintos largos, con o sin clamp.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "conector",
@@ -915,8 +850,7 @@
           ],
           "funcion": "Cierra la vía cuando no se usa. Se desinfecta antes de cada acceso.",
           "calibres": "Tapón común o conector libre de agujas, según el servicio.",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "jeringa",
@@ -928,8 +862,7 @@
           ],
           "funcion": "Para comprobar que el catéter quedó permeable y lavarlo antes y después de cada uso.",
           "calibres": "De 10 mL, cargada o prellenada.",
-          "guardado": "Depósito de insumos o de farmacia.",
-          "foto": null
+          "guardado": "Depósito de insumos o de farmacia."
         },
         {
           "id": "aposito",
@@ -941,8 +874,7 @@
           ],
           "funcion": "Cubre y fija el sitio de inserción y deja verlo sin levantarlo, para controlar flebitis o infiltración.",
           "calibres": "Con ventana o escotadura para la vía; anotar la fecha de colocación.",
-          "guardado": "Depósito de insumos estériles.",
-          "foto": null
+          "guardado": "Depósito de insumos estériles."
         },
         {
           "id": "gasas",
@@ -952,8 +884,7 @@
           ],
           "funcion": "Para comprimir si sangra y secar la zona.",
           "calibres": "",
-          "guardado": "Depósito de insumos descartables.",
-          "foto": null
+          "guardado": "Depósito de insumos descartables."
         },
         {
           "id": "fijacion",
@@ -964,8 +895,7 @@
           ],
           "funcion": "Para fijar el prolongador y evitar tirones, sin tapar el sitio de inserción.",
           "calibres": "Distintos anchos; preferir la hipoalergénica.",
-          "guardado": "Office de enfermería o carro de procedimientos.",
-          "foto": null
+          "guardado": "Office de enfermería o carro de procedimientos."
         },
         {
           "id": "descartador",
@@ -977,8 +907,7 @@
           ],
           "funcion": "Para descartar enseguida la aguja del catéter, sin recapucharla.",
           "calibres": "Distintos tamaños.",
-          "guardado": "En el carro o al alcance de la mano durante el procedimiento.",
-          "foto": null
+          "guardado": "En el carro o al alcance de la mano durante el procedimiento."
         }
       ],
       "notas": [

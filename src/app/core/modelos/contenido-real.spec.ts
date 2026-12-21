@@ -544,7 +544,7 @@ describe('Bandejas (assets/bandejas/bandejas.json)', () => {
       for (const e of b.elementos) {
         expect(e.nombre.trim() && e.funcion.trim() && e.guardado.trim(), e.id).toBeTruthy();
         expect(Array.isArray(e.otrosNombres)).toBe(true);
-        expect(e.foto === null || /^assets\/bandejas\/fotos\/.+\.(webp|jpg|png)$/.test(e.foto)).toBe(true);
+        expect('foto' in e).toBe(false);
       }
     }
   });

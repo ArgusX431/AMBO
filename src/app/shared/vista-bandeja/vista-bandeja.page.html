@@ -77,13 +77,6 @@
 
     @if (!practica() && elemento(); as e) {
       <section class="ficha-elemento" aria-live="polite" aria-labelledby="titulo-elemento">
-        <div class="foto">
-          @if (e.foto) {
-            <img [src]="e.foto" [alt]="'Foto de ' + e.nombre" />
-          } @else {
-            <p class="foto-pendiente">Foto real pendiente</p>
-          }
-        </div>
         <h2 id="titulo-elemento">{{ e.nombre }}</h2>
         <dl>
           @if (e.otrosNombres.length) {

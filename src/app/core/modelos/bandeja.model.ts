@@ -8,8 +8,6 @@ export interface ElementoBandeja {
   calibres: string;
   /** Dónde se guarda habitualmente. */
   guardado: string;
-  /** Foto real (assets/bandejas/fotos/...). null mientras no exista: se muestra el dibujo. */
-  foto: string | null;
 }
 
 /** Una bandeja dibujada (AMBO-331). El dibujo está en un componente con el mismo id. */

@@ -48,7 +48,7 @@ describe('VistaBandejaPage', () => {
     expect(ficha.textContent).toContain('Para qué sirve');
     expect(ficha.textContent).toContain('18 G');
     expect(ficha.textContent).toContain('Dónde se guarda');
-    expect(ficha.querySelector('.foto-pendiente')).toBeTruthy();
+    expect(ficha.querySelector('img')).toBeNull();
     expect(pantalla.querySelector('.elemento.resaltado')?.getAttribute('aria-label')).toBe('Aguja de carga');
   });
 
