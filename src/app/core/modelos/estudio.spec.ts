@@ -102,3 +102,16 @@ describe('Estudio: preguntas parte 2 (AMBO-315)', () => {
     }
   });
 });
+
+describe('Estudio: flashcards (AMBO-316)', () => {
+  it('hay al menos 5 tarjetas por tema y cada una indica su fuente', () => {
+    for (const tema of ['Bioseguridad', 'Valoración y signos vitales', 'Medicación y cálculos', 'Emergencias', 'Cuidados', 'Materno infantil', 'Legislación y ética']) {
+      expect(tarjetas.filter((t) => t.tema === tema).length, tema).toBeGreaterThanOrEqual(5);
+    }
+    for (const t of tarjetas) expect(t.fuente.ruta || t.fuente.url, t.id).toBeTruthy();
+  });
+
+  it('marca tarjetas sin fuente', () => {
+    expect(problemasDeFlashcard({ id: 'x', tema: 'Cuidados', rotaciones: [], frente: 'a', dorso: 'b', fuente: { texto: '' } })).toContain('Falta la fuente');
+  });
+});

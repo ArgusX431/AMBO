@@ -1,4 +1,5 @@
 import { Component, OnInit, computed, inject, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import {
   IonBackButton,
   IonButton,
@@ -28,6 +29,7 @@ import { ProgresoEstudioService } from '../../../core/servicios/progreso-estudio
   templateUrl: './flashcards.page.html',
   styleUrls: ['./flashcards.page.scss'],
   imports: [
+    RouterLink,
     IonHeader,
     IonToolbar,
     IonButtons,

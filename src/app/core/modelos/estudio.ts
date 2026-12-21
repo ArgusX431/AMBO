@@ -21,6 +21,8 @@ export interface Flashcard {
   rotaciones: string[];
   frente: string;
   dorso: string;
+  /** De dónde sale: una pantalla de la app (ruta) o una página externa (url). */
+  fuente: { texto: string; ruta?: string; url?: string };
 }
 
 export interface PaqueteFlashcards {
@@ -40,6 +42,8 @@ export function problemasDeFlashcard(t: Flashcard): string[] {
   if (!TEMAS_ESTUDIO.includes(t.tema)) p.push(`Tema desconocido: ${t.tema}`);
   for (const r of t.rotaciones) if (!ROTACIONES_ESTUDIO.includes(r)) p.push(`Rotación desconocida: ${r}`);
   if (!t.frente.trim() || !t.dorso.trim()) p.push('Falta el frente o el dorso');
+  if (!t.fuente?.texto?.trim() || (!t.fuente.ruta && !t.fuente.url)) p.push('Falta la fuente');
+  if (t.fuente?.url && !t.fuente.url.startsWith('https://')) p.push('La fuente externa tiene que ser https');
   return p;
 }
 

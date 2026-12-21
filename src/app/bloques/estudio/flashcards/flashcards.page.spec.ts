@@ -34,6 +34,7 @@ describe('FlashcardsPage (AMBO-310)', () => {
     click(el, '.tarjeta');
     fixture.detectChanges();
     expect(el.querySelector('.dorso')?.textContent).toBe(flashcards.tarjetas[0].dorso);
+    expect(el.querySelector('.fuente-tarjeta')?.textContent).toContain(flashcards.tarjetas[0].fuente.texto);
   });
 
   it('se puede marcar como sabida y queda guardada', () => {

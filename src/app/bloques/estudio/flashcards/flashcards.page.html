@@ -38,6 +38,16 @@
         <ion-card-content>
           @if (dada()) {
             <p class="dorso">{{ t.dorso }}</p>
+            <p class="fuente-tarjeta">
+              <ion-note>
+                Fuente:
+                @if (t.fuente.ruta) {
+                  <a [routerLink]="t.fuente.ruta" (click)="$event.stopPropagation()">{{ t.fuente.texto }}</a>
+                } @else {
+                  <a [href]="t.fuente.url" target="_blank" rel="noopener" (click)="$event.stopPropagation()">{{ t.fuente.texto }}</a>
+                }
+              </ion-note>
+            </p>
           } @else {
             <p class="frente">{{ t.frente }}</p>
             <ion-note>Tocá para ver la respuesta</ion-note>
