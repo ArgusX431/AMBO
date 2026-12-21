@@ -64,6 +64,8 @@ export interface EjecucionPae {
 
 export interface Pae {
   fichaId: string | null;
+  /** Copia anónima para estudiar (AMBO-283). */
+  caso?: boolean;
   valoracion: ValoracionPae;
   items: ItemPae[];
   ejecucion: EjecucionPae[];
@@ -158,7 +160,7 @@ export function problemasDeItem(item: ItemPae): string[] {
 
 /** Título de la lista de PAE: sin datos del paciente si se pide anónimo. */
 export function tituloPae(p: Pae, anonimo = false): string {
-  const quien = anonimo || !p.valoracion.identificador ? 'Paciente A' : p.valoracion.identificador;
+  const quien = p.caso ? 'Caso de estudio' : anonimo || !p.valoracion.identificador ? 'Paciente A' : p.valoracion.identificador;
   const diag = p.items[0] ? enunciado(p.items[0].diagnostico) : 'sin diagnósticos';
   return `${quien} · ${diag}`;
 }

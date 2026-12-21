@@ -3,6 +3,7 @@ import { DatosLocalesService, Registro } from '../datos/datos-locales.service';
 import { PacientesService } from './pacientes.service';
 import { nuevoId } from '../modelos/paciente';
 import { Pae, valoracionDesdeFicha, valoracionVacia } from '../modelos/pae';
+import { paeAnonimo } from '../modelos/pae-pdf';
 
 export const COLECCION_PAE = 'pae';
 
@@ -55,6 +56,16 @@ export class PaeService {
     const nuevo = { ...pae, valoracion: valoracionDesdeFicha(ficha.datos, pae.valoracion.datos) };
     await this.guardar(id, nuevo);
     return nuevo;
+  }
+
+  /** Guarda una copia anónima para estudiar (AMBO-283). Devuelve el id de la copia. */
+  async guardarComoCaso(id: string): Promise<string | null> {
+    const r = await this.leer(id);
+    if (!r) return null;
+    const casoId = nuevoId();
+    await this.datos.crear(COLECCION_PAE, casoId, paeAnonimo(r.datos));
+    await this.cargar();
+    return casoId;
   }
 
   async borrar(id: string): Promise<boolean> {

@@ -272,6 +272,28 @@
       }
     }
 
+    <section class="ion-padding" id="exportar-pae">
+      <h2>Exportar</h2>
+      @if (p.caso) {
+        <p><ion-note>Caso de estudio anónimo: no tiene identificador, sector, cama ni fechas.</ion-note></p>
+      }
+      <ion-button expand="block" fill="outline" id="pdf-anonimo" (click)="pdfAnonimo()">PDF anónimo</ion-button>
+      <p><ion-note>Reemplaza el identificador por "Paciente A" y quita sector y cama. Revisá que el texto libre no tenga nombres.</ion-note></p>
+      @if (!p.caso) {
+        <ion-item lines="none">
+          <ion-checkbox id="confirmar-completo" [checked]="confirmoCompleto()" (ionChange)="confirmoCompleto.set(!confirmoCompleto())">
+            Entiendo que el PDF completo lleva el identificador del paciente
+          </ion-checkbox>
+        </ion-item>
+        <p><ion-note>{{ avisoConfidencial }}</ion-note></p>
+        <ion-button expand="block" fill="outline" color="warning" id="pdf-completo" [disabled]="!confirmoCompleto()" (click)="pdfCompleto()">PDF completo</ion-button>
+        <ion-button expand="block" fill="clear" id="guardar-caso" (click)="guardarComoCaso()">Guardar como caso de estudio anónimo</ion-button>
+      }
+      @if (mensajeExportar()) {
+        <p id="mensaje-exportar" role="status">{{ mensajeExportar() }}</p>
+      }
+    </section>
+
     <div class="ion-padding">
       <ion-button expand="block" fill="clear" color="danger" id="borrar-pae" (click)="borrar()">
         {{ confirmarBorrado() ? 'Tocá de nuevo para borrar el PAE' : 'Borrar PAE' }}

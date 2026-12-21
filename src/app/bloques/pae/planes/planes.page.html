@@ -34,6 +34,9 @@
           <ion-item button detail class="pae" [routerLink]="['/pae/plan', p.id]">
             <ion-label class="ion-text-wrap">
               <h3>{{ titulo(p.datos) }}</h3>
+              @if (p.datos.caso) {
+                <p class="etiqueta-caso">Caso de estudio anónimo</p>
+              }
               <p>{{ p.datos.items.length }} {{ p.datos.items.length === 1 ? 'diagnóstico' : 'diagnósticos' }}</p>
             </ion-label>
           </ion-item>
