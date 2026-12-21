@@ -10,6 +10,15 @@ export interface Registro<T> {
   actualizado: string;
 }
 
+/** Una fila completa de la base, para copias de seguridad (AMBO-286 y 287). */
+export interface FilaCompleta {
+  coleccion: string;
+  id: string;
+  datos: string;
+  creado: string;
+  actualizado: string;
+}
+
 /** Error cuando la base no está disponible (por ejemplo, en el navegador). */
 export class BaseNoDisponibleError extends Error {
   constructor() {
@@ -81,6 +90,35 @@ export class DatosLocalesService {
     if (!(await this.existe(db, coleccion, id))) return false;
     await db.run('DELETE FROM registros WHERE coleccion = ? AND id = ?', [coleccion, id]);
     return true;
+  }
+
+  /** Todas las filas de todas las colecciones (para la copia cifrada, AMBO-286). */
+  async exportarTodo(): Promise<FilaCompleta[]> {
+    const db = await this.db();
+    const res = await db.query('SELECT coleccion, id, datos, creado, actualizado FROM registros ORDER BY coleccion, id', []);
+    return (res.values ?? []) as FilaCompleta[];
+  }
+
+  /** Borra todos los registros de la base (AMBO-285). */
+  async borrarTodo(): Promise<void> {
+    const db = await this.db();
+    await db.run('DELETE FROM registros', []);
+  }
+
+  /** Reemplaza todo el contenido por el de una copia (AMBO-287). */
+  async restaurar(filas: FilaCompleta[]): Promise<void> {
+    for (const f of filas) validar(f.coleccion, f.id);
+    const db = await this.db();
+    await db.run('DELETE FROM registros', []);
+    for (const f of filas) {
+      await db.run('INSERT INTO registros (coleccion, id, datos, creado, actualizado) VALUES (?, ?, ?, ?, ?)', [
+        f.coleccion,
+        f.id,
+        f.datos,
+        f.creado,
+        f.actualizado,
+      ]);
+    }
   }
 
   private async db(): Promise<ConexionSqlite> {

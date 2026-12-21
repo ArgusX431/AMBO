@@ -46,4 +46,62 @@
       <ion-note>El plazo corre desde que la ficha se archiva (al alta o a mano). Las fichas activas nunca se borran solas.</ion-note>
     </ion-item>
   </ion-list>
+
+  <ion-list id="datos-telefono">
+    <ion-list-header><ion-label>Datos del teléfono</ion-label></ion-list-header>
+
+    @if (copia.disponible) {
+      <ion-item lines="none"><ion-label class="ion-text-wrap"><h3>Copia cifrada para cambiar de teléfono</h3>
+        <p>Incluye las fichas de pacientes, los PAE y tu biblioteca. Se cifra con una contraseña tuya.</p></ion-label></ion-item>
+      <ion-item>
+        <ion-input id="contrasena-copia" type="password" label="Contraseña" labelPlacement="stacked" [value]="contrasena()" (ionInput)="contrasena.set(valor($event))"></ion-input>
+      </ion-item>
+      <ion-item>
+        <ion-input id="repetir-contrasena" type="password" label="Repetila" labelPlacement="stacked" [value]="repetida()" (ionInput)="repetida.set(valor($event))"></ion-input>
+      </ion-item>
+      <div class="ion-padding-horizontal">
+        <ion-button expand="block" fill="outline" id="exportar-copia" [disabled]="trabajando()" (click)="exportarCopia()">Exportar copia cifrada</ion-button>
+      </div>
+
+      <ion-item lines="none"><ion-label class="ion-text-wrap"><h3>Restaurar una copia</h3>
+        <p>Reemplaza todo lo que hay en este teléfono por lo de la copia.</p></ion-label></ion-item>
+      <div class="ion-padding-horizontal">
+        <input id="archivo-copia" type="file" accept=".ambo,application/json" aria-label="Archivo de la copia" (change)="elegirArchivo($event)" />
+        @if (archivoCopia(); as a) {
+          <p><ion-note>Archivo: {{ a.nombre }}</ion-note></p>
+        }
+      </div>
+      <ion-item>
+        <ion-input id="contrasena-importar" type="password" label="Contraseña de la copia" labelPlacement="stacked" [value]="contrasenaImportar()" (ionInput)="contrasenaImportar.set(valor($event))"></ion-input>
+      </ion-item>
+      <div class="ion-padding-horizontal">
+        <ion-button expand="block" fill="outline" id="importar-copia" [disabled]="trabajando() || !archivoCopia() || !contrasenaImportar()" (click)="importarCopia()">
+          {{ confirmarImportar() ? 'Tocá de nuevo para reemplazar todo' : 'Restaurar copia' }}
+        </ion-button>
+      </div>
+      @for (m of mensajesCopia(); track m) {
+        <p class="ion-padding-horizontal mensaje-copia" role="status">{{ m }}</p>
+      }
+    }
+
+    <ion-item lines="none"><ion-label class="ion-text-wrap"><h3>Borrar todo</h3>
+      <p>Borra las fichas, los PAE, la biblioteca y los ajustes de Ambo en este teléfono. No se puede deshacer.</p></ion-label></ion-item>
+    <div class="ion-padding-horizontal ion-padding-bottom">
+      @if (pasoBorrado() === 1) {
+        <p id="aviso-borrado"><ion-text color="danger">Esto borra todo. Escribí BORRAR para confirmar.</ion-text></p>
+        <ion-item lines="none">
+          <ion-input id="palabra-borrado" label="Confirmación" labelPlacement="stacked" placeholder="BORRAR" [value]="palabraBorrado()" (ionInput)="palabraBorrado.set(valor($event))"></ion-input>
+        </ion-item>
+      }
+      <ion-button expand="block" color="danger" [fill]="pasoBorrado() === 1 ? 'solid' : 'outline'" id="borrar-todo" (click)="borrarTodo()">
+        {{ pasoBorrado() === 1 ? 'Borrar todo definitivamente' : 'Borrar todos los datos' }}
+      </ion-button>
+      @if (pasoBorrado() === 1) {
+        <ion-button expand="block" fill="clear" id="cancelar-borrado" (click)="cancelarBorrado()">Cancelar</ion-button>
+      }
+      @if (mensajeBorrado()) {
+        <p id="mensaje-borrado" role="status">{{ mensajeBorrado() }}</p>
+      }
+    </div>
+  </ion-list>
 </ion-content>

@@ -26,6 +26,8 @@ class BaseEnMemoria implements ConexionSqlite {
       const [datos, actualizado, coleccion, id] = v as string[];
       const f = this.filas.get(this.clave(coleccion, id))!;
       this.filas.set(this.clave(coleccion, id), { ...f, datos, actualizado });
+    } else if (sql === 'DELETE FROM registros') {
+      this.filas.clear();
     } else if (sql.startsWith('DELETE')) {
       this.filas.delete(this.clave(v[0], v[1]));
     }
@@ -34,6 +36,9 @@ class BaseEnMemoria implements ConexionSqlite {
 
   async query(sql: string, v: unknown[] = []): Promise<{ values?: unknown[] }> {
     this.sentencias.push(sql);
+    if (sql.includes('ORDER BY coleccion, id')) {
+      return { values: [...this.filas.values()].sort((a, b) => a.coleccion.localeCompare(b.coleccion) || a.id.localeCompare(b.id)) };
+    }
     if (sql.includes('AND id = ?')) {
       const f = this.filas.get(this.clave(v[0], v[1]));
       return { values: f ? [sql.startsWith('SELECT 1') ? { 1: 1 } : f] : [] };
@@ -107,5 +112,17 @@ describe('DatosLocalesService (AMBO-27)', () => {
     const s = TestBed.inject(DatosLocalesService);
     expect(s.disponible).toBe(false);
     await expect(s.listar('pae')).rejects.toBeInstanceOf(BaseNoDisponibleError);
+  });
+
+  it('exporta, borra todo y restaura (AMBO-285 a 287)', async () => {
+    await servicio.crear('pae', 'a', { x: 1 });
+    await servicio.crear('pacientes', 'p', { y: 2 });
+    const copia = await servicio.exportarTodo();
+    expect(copia.map((f) => `${f.coleccion}/${f.id}`)).toEqual(['pacientes/p', 'pae/a']);
+    await servicio.borrarTodo();
+    expect(await servicio.listar('pae')).toEqual([]);
+    await servicio.restaurar(copia);
+    expect((await servicio.leer('pacientes', 'p'))?.datos).toEqual({ y: 2 });
+    await expect(servicio.restaurar([{ ...copia[0], coleccion: 'MAL NOMBRE' }])).rejects.toThrow('Colección inválida');
   });
 });

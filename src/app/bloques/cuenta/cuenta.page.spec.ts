@@ -4,13 +4,26 @@ import { Router, RouterLink, provideRouter } from '@angular/router';
 import { By } from '@angular/platform-browser';
 import { CuentaPage } from './cuenta.page';
 import { AjustesGuardiaService } from '../../core/servicios/ajustes-guardia.service';
+import { DatosLocalesService } from '../../core/datos/datos-locales.service';
+import { DatosLocalesFalso } from '../../core/datos/datos-locales-falso';
+import { RECARGAR_APP } from '../../core/servicios/copia-seguridad.service';
 
 describe('CuentaPage', () => {
   let fixture: ComponentFixture<CuentaPage>;
+  let base: DatosLocalesFalso;
+  let recargas: number;
 
   beforeEach(() => {
     localStorage.clear();
-    TestBed.configureTestingModule({ providers: [provideRouter([])] });
+    base = new DatosLocalesFalso();
+    recargas = 0;
+    TestBed.configureTestingModule({
+      providers: [
+        provideRouter([]),
+        { provide: DatosLocalesService, useValue: base },
+        { provide: RECARGAR_APP, useValue: () => void recargas++ },
+      ],
+    });
     fixture = TestBed.createComponent(CuentaPage);
     fixture.detectChanges();
   });
@@ -34,5 +47,39 @@ describe('CuentaPage', () => {
     select.dispatchEvent(new CustomEvent('ionChange', { detail: { value: 'nunca' } }));
     expect(TestBed.inject(AjustesGuardiaService).diasBorrado()).toBeNull();
     expect(JSON.parse(localStorage.getItem('ambo.guardia')!)).toEqual({ diasBorrado: null });
+  });
+
+  it('borrar todo pide confirmación doble (AMBO-285)', async () => {
+    await base.crear('pacientes', 'p1', { identificador: 'JP' });
+    localStorage.setItem('ambo.favoritos', '[]');
+    const el: HTMLElement = fixture.nativeElement;
+    const boton = () => el.querySelector('#borrar-todo') as HTMLElement;
+    boton().click();
+    await new Promise((r) => setTimeout(r, 0));
+    fixture.detectChanges();
+    expect(el.querySelector('#aviso-borrado')).toBeTruthy();
+    boton().click();
+    await new Promise((r) => setTimeout(r, 0));
+    fixture.detectChanges();
+    expect(el.querySelector('#mensaje-borrado')?.textContent).toContain('Escribí BORRAR');
+    expect(base.total()).toBe(1);
+    el.querySelector('#palabra-borrado')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: 'borrar' } }));
+    boton().click();
+    await new Promise((r) => setTimeout(r, 0));
+    fixture.detectChanges();
+    expect(base.total()).toBe(0);
+    expect(localStorage.getItem('ambo.favoritos')).toBeNull();
+    expect(recargas).toBe(1);
+  });
+
+  it('para exportar pide una contraseña repetida de 8 caracteres o más (AMBO-286)', async () => {
+    const el: HTMLElement = fixture.nativeElement;
+    el.querySelector('#contrasena-copia')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: 'corta' } }));
+    el.querySelector('#repetir-contrasena')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: 'otra' } }));
+    (el.querySelector('#exportar-copia') as HTMLElement).click();
+    await new Promise((r) => setTimeout(r, 0));
+    fixture.detectChanges();
+    const mensajes = Array.from(el.querySelectorAll('.mensaje-copia')).map((m) => m.textContent);
+    expect(mensajes).toEqual(['La contraseña tiene que tener al menos 8 caracteres.', 'Las contraseñas no coinciden.']);
   });
 });

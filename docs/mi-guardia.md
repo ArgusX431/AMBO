@@ -85,3 +85,14 @@ con largo, ancho y profundidad en cm (con coma o punto), estadio si es por presi
 y una nota. La evolución se muestra por fecha, la más reciente arriba, con el cambio de largo × ancho respecto del
 control anterior (es una aproximación, no un área exacta). No hay fotos. Los campos siguen el checklist
 "Valoración de una herida", y los estadios son los de la pantalla de estadios (NPIAP 2016).
+
+## Datos del teléfono (AMBO-285 a 287)
+
+En *Cuenta y privacidad > Datos del teléfono*:
+
+- **Copia cifrada:** `CopiaSeguridadService.exportar()` junta todos los registros de la base y los ajustes `ambo.*`,
+  y los cifra con AES-GCM de 256 bits. La clave sale de la contraseña del usuario con PBKDF2-SHA256 (310.000
+  iteraciones, sal al azar). El archivo `ambo-copia-AAAA-MM-DD.ambo` no tiene nada legible sin la contraseña.
+- **Restaurar:** se elige el archivo, se pone la contraseña y se confirma con un segundo toque. Reemplaza todo lo que
+  hay en el teléfono. Con otra contraseña no toca nada.
+- **Borrar todo:** dos pasos, el segundo pide escribir BORRAR. Borra la base y los ajustes de Ambo, y recarga la app.
