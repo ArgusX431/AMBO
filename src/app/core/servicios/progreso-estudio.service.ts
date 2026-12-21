@@ -37,6 +37,12 @@ export class ProgresoEstudioService {
     return queda;
   }
 
+  /** Borra todo el progreso de estudio. */
+  reiniciar(): void {
+    this.estado.set({ sabidas: [], respuestas: {} });
+    this.guardar();
+  }
+
   private guardar(): void {
     try {
       this.ventana?.localStorage.setItem(CLAVE_GUARDADO, JSON.stringify(this.estado()));
