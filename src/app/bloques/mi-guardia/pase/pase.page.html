@@ -1,0 +1,71 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/mi-guardia" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Pase de guardia</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (!disponible) {
+    <p id="sin-base">El pase se arma con las fichas guardadas en el teléfono. Abrí Ambo desde la app instalada.</p>
+  } @else if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (!pases().length) {
+    <p id="sin-pacientes"><ion-note>No hay pacientes a cargo para el pase.</ion-note></p>
+  } @else {
+    <p>
+      <ion-note>
+        Estructura ISBAR: Identificación, Situación, Antecedentes, Evaluación y Recomendación. Se arma con la ficha, las
+        escalas, el balance, las notas y las tareas pendientes. Revisalo antes de pasarlo.
+      </ion-note>
+    </p>
+
+    <ion-item lines="none">
+      <ion-toggle id="incluir-identificador" [checked]="incluirIdentificador()" (ionChange)="alternarIdentificador($event)">
+        Incluir iniciales o alias
+      </ion-toggle>
+    </ion-item>
+    @if (incluirIdentificador()) {
+      <p id="aviso-identificador"><ion-note>El texto va a llevar el identificador. Compartilo solo por un canal del hospital.</ion-note></p>
+    }
+
+    <div class="acciones">
+      <ion-button id="copiar-pase" (click)="copiar()">Copiar</ion-button>
+      @if (puedeCompartir) {
+        <ion-button id="compartir-pase" fill="outline" (click)="compartir()">Compartir</ion-button>
+      }
+    </div>
+    @if (mensaje()) {
+      <p id="mensaje-pase" role="status">{{ mensaje() }}</p>
+    }
+
+    @for (p of pases(); track $index) {
+      <ion-card class="pase">
+        <ion-card-header>
+          <ion-card-title>{{ p.secciones[0].lineas[0] }}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          @for (s of p.secciones; track s.letra) {
+            <div class="seccion-isbar" [attr.data-letra]="s.letra">
+              <h3><span class="letra">{{ s.letra }}</span> {{ s.titulo }}</h3>
+              @for (l of s.lineas; track $index) {
+                <p>{{ l }}</p>
+              } @empty {
+                <p><ion-note>—</ion-note></p>
+              }
+            </div>
+          }
+        </ion-card-content>
+      </ion-card>
+    }
+
+    <p class="fuente">
+      <ion-note>
+        Fuente de la estructura: Organización Mundial de la Salud y Joint Commission International, "Soluciones para la
+        seguridad del paciente", solución 3: comunicación durante el traspaso de pacientes (2007).
+      </ion-note>
+    </p>
+  }
+</ion-content>

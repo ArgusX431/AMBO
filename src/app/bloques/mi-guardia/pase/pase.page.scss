@@ -1,0 +1,25 @@
+.acciones {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.seccion-isbar h3 {
+  margin: 10px 0 2px;
+  font-weight: 600;
+}
+
+.letra {
+  display: inline-block;
+  min-width: 1.5em;
+  text-align: center;
+  border-radius: 4px;
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+  margin-right: 4px;
+}
+
+.seccion-isbar p {
+  margin: 2px 0;
+  white-space: pre-wrap;
+}

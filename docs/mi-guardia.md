@@ -51,3 +51,20 @@ una base en memoria con el mismo comportamiento que el servicio real.
   `@capacitor/local-notifications` cuando se instale el paquete (por ahora no hace nada).
 - **Cierre de guardia:** archiva o borra todas las fichas a cargo y vacía el balance hídrico. Pide un segundo toque
   para confirmar.
+
+## Pase de guardia (AMBO-257 y 258)
+
+`/mi-guardia/pase` arma una tarjeta ISBAR por paciente a cargo con `armarPase()`:
+
+| Letra | De dónde sale |
+|---|---|
+| I · Identificación | "Paciente N" (o el identificador si se activa la opción), edad, sexo, sector y cama |
+| S · Situación | La última nota del registro |
+| B · Antecedentes | Antecedentes, alergias (o "sin dato") y estudios |
+| A · Evaluación | La última aplicación de cada escala, el último balance, la sección Notas y las notas anteriores |
+| R · Recomendación | Indicaciones y tareas pendientes |
+
+"Copiar" y "Compartir" (si el sistema lo permite) usan `textoPase()`. Por defecto el texto no lleva el
+identificador; para incluirlo hay que activar el interruptor, que muestra un aviso.
+Fuente de la estructura: OMS y Joint Commission International, *Soluciones para la seguridad del paciente*,
+solución 3 (2007).
