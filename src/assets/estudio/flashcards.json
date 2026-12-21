@@ -2,21 +2,125 @@
   "version": 1,
   "fecha": "2026-12-20",
   "autor": "Equipo Ambo",
-  "fuente": "Tarjetas propias del Equipo Ambo, armadas a partir de los módulos de la app.",
+  "fuente": "Tarjetas propias del Equipo Ambo. Cada una indica de dónde sale.",
   "tarjetas": [
     {
       "id": "fc-momentos-manos",
       "tema": "Bioseguridad",
       "rotaciones": [],
       "frente": "¿Cuáles son los cinco momentos de la higiene de manos?",
-      "dorso": "Antes de tocar al paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos, después de tocar al paciente y después de tocar su entorno."
+      "dorso": "Antes de tocar al paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos, después de tocar al paciente y después de tocar su entorno.",
+      "fuente": {
+        "texto": "Higiene de manos (lista de pasos)",
+        "ruta": "/checklist/proc-lavado-manos"
+      }
+    },
+    {
+      "id": "fc-precauciones-estandar",
+      "tema": "Bioseguridad",
+      "rotaciones": [],
+      "frente": "¿Con quién se aplican las precauciones estándar?",
+      "dorso": "Con todas las personas, siempre, sin importar el diagnóstico.",
+      "fuente": {
+        "texto": "Aislamientos: precauciones estándar",
+        "ruta": "/ficha/aislamientos/ais-estandar"
+      }
+    },
+    {
+      "id": "fc-aislamiento-gotas",
+      "tema": "Bioseguridad",
+      "rotaciones": [],
+      "frente": "¿Qué se usa en un aislamiento por gotas?",
+      "dorso": "Barbijo quirúrgico para quien entra a la habitación, además de las precauciones estándar.",
+      "fuente": {
+        "texto": "Aislamiento por gotas",
+        "ruta": "/ficha/aislamientos/ais-gotas"
+      }
+    },
+    {
+      "id": "fc-pinchazo",
+      "tema": "Bioseguridad",
+      "rotaciones": [],
+      "frente": "¿Qué hacés primero si te pinchás con una aguja usada?",
+      "dorso": "Lavar la zona con agua y jabón sin frotar fuerte, avisar y consultar enseguida para evaluar la profilaxis.",
+      "fuente": {
+        "texto": "Me pinché o me salpiqué",
+        "ruta": "/bioseguridad/cortopunzante"
+      }
+    },
+    {
+      "id": "fc-descartador",
+      "tema": "Bioseguridad",
+      "rotaciones": [],
+      "frente": "¿Hasta dónde se llena un descartador de cortopunzantes?",
+      "dorso": "Hasta la marca de llenado (sin pasarla) y sin forzar el material.",
+      "fuente": {
+        "texto": "Residuos cortopunzantes",
+        "ruta": "/ficha/residuos/res-cortopunzantes"
+      }
     },
     {
       "id": "fc-fc-adulto",
       "tema": "Valoración y signos vitales",
       "rotaciones": [],
       "frente": "Frecuencia cardíaca normal en un adulto en reposo",
-      "dorso": "Entre 60 y 100 latidos por minuto."
+      "dorso": "Entre 60 y 100 latidos por minuto.",
+      "fuente": {
+        "texto": "Frecuencias normales",
+        "ruta": "/valoracion/frecuencias"
+      }
+    },
+    {
+      "id": "fc-glasgow",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Guardia",
+        "Terapia intensiva"
+      ],
+      "frente": "¿Qué tres respuestas suma la escala de Glasgow?",
+      "dorso": "Apertura ocular, respuesta verbal y respuesta motora.",
+      "fuente": {
+        "texto": "Escala de Glasgow",
+        "ruta": "/escala/glasgow"
+      }
+    },
+    {
+      "id": "fc-eva",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [],
+      "frente": "¿Cómo se usa la escala EVA?",
+      "dorso": "La persona marca la intensidad de su dolor de 0 (sin dolor) a 10 (el peor dolor imaginable).",
+      "fuente": {
+        "texto": "Escala de dolor",
+        "ruta": "/escala/eva-dolor"
+      }
+    },
+    {
+      "id": "fc-fovea",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "frente": "¿Qué es un edema con fóvea?",
+      "dorso": "El que, al presionarlo con el dedo, deja una marca que tarda en desaparecer.",
+      "fuente": {
+        "texto": "Edemas",
+        "ruta": "/ficha/cuidados-sistema/cs-edemas"
+      }
+    },
+    {
+      "id": "fc-pupilas",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Guardia",
+        "Terapia intensiva"
+      ],
+      "frente": "¿Qué se valora en las pupilas?",
+      "dorso": "Tamaño, si son iguales y si reaccionan a la luz.",
+      "fuente": {
+        "texto": "Pupilas",
+        "ruta": "/valoracion/pupilas"
+      }
     },
     {
       "id": "fc-npo",
@@ -26,7 +130,312 @@
         "Quirófano"
       ],
       "frente": "¿Qué significa NPO?",
-      "dorso": "Nada por boca."
+      "dorso": "Nada por boca.",
+      "fuente": {
+        "texto": "Glosario",
+        "ruta": "/estudio/glosario"
+      }
+    },
+    {
+      "id": "fc-u-unidades",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [],
+      "frente": "¿Por qué no se abrevia \"unidades\" con U?",
+      "dorso": "Porque escrita a mano puede leerse como un 0 o un 4. Se escribe \"unidades\" completo.",
+      "fuente": {
+        "texto": "Estandarización de abreviaturas (Comunidad de Madrid, ISMP-España)",
+        "url": "https://gestiona3.madrid.org/bvirtual/BVCM017661.pdf"
+      }
+    },
+    {
+      "id": "fc-doble-chequeo",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [
+        "Terapia intensiva"
+      ],
+      "frente": "¿Qué es el doble chequeo independiente?",
+      "dorso": "Que una segunda persona verifique por separado la indicación, el cálculo y la preparación de un medicamento de alto riesgo.",
+      "fuente": {
+        "texto": "Doble chequeo",
+        "ruta": "/ficha/medicacion/seg-doble-chequeo"
+      }
+    },
+    {
+      "id": "fc-lasa",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [],
+      "frente": "¿Qué son los medicamentos LASA?",
+      "dorso": "Los que se parecen en el nombre o en el envase y se pueden confundir.",
+      "fuente": {
+        "texto": "Medicamentos LASA",
+        "ruta": "/ficha/medicacion/seg-lasa"
+      }
+    },
+    {
+      "id": "fc-goteo",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [],
+      "frente": "¿Qué datos necesitás para calcular un goteo?",
+      "dorso": "El volumen a pasar, el tiempo y el tipo de equipo (gotas o microgotas por mililitro).",
+      "fuente": {
+        "texto": "Cálculo de gotas por minuto",
+        "ruta": "/calculos/gotas-min"
+      }
+    },
+    {
+      "id": "fc-rcp-ritmo",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "frente": "¿A qué ritmo se hacen las compresiones en un adulto?",
+      "dorso": "Entre 100 y 120 por minuto, dejando que el pecho vuelva entre compresiones.",
+      "fuente": {
+        "texto": "Metrónomo de RCP",
+        "ruta": "/rcp"
+      }
+    },
+    {
+      "id": "fc-svb",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "frente": "¿Cuál es el primer paso ante una persona que no responde?",
+      "dorso": "Asegurar la escena, comprobar si responde, pedir ayuda y ver si respira con normalidad.",
+      "fuente": {
+        "texto": "RCP del adulto",
+        "ruta": "/ficha/emergencias/algoritmo-svb-adulto"
+      }
+    },
+    {
+      "id": "fc-fv",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia",
+        "Terapia intensiva"
+      ],
+      "frente": "¿Qué se ve en el monitor en una fibrilación ventricular?",
+      "dorso": "Ondas caóticas de distinto tamaño, sin complejos QRS reconocibles. Es un ritmo de paro.",
+      "fuente": {
+        "texto": "LITFL, Ventricular Fibrillation",
+        "url": "https://litfl.com/ventricular-fibrillation-vf-ecg-library/"
+      }
+    },
+    {
+      "id": "fc-acv-hora",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "frente": "¿Qué dato no puede faltar ante un posible ACV?",
+      "dorso": "La hora de inicio de los síntomas o la última vez que se vio bien a la persona.",
+      "fuente": {
+        "texto": "ACV",
+        "ruta": "/ficha/patologias/pat-acv"
+      }
+    },
+    {
+      "id": "fc-carro-paro",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Terapia intensiva",
+        "Guardia"
+      ],
+      "frente": "¿Cada cuánto se controla el carro de paro?",
+      "dorso": "Según el protocolo del servicio y siempre después de usarlo.",
+      "fuente": {
+        "texto": "Carro de paro (lista de pasos)",
+        "ruta": "/checklist/carro-de-paro"
+      }
+    },
+    {
+      "id": "fc-fowler",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "frente": "¿Qué es la posición de Fowler?",
+      "dorso": "Semisentada, con la cabecera elevada. Ayuda a respirar mejor.",
+      "fuente": {
+        "texto": "Posición de Fowler",
+        "ruta": "/ficha/movilizacion/mov-fowler"
+      }
+    },
+    {
+      "id": "fc-lpp-prevencion",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica",
+        "Terapia intensiva"
+      ],
+      "frente": "¿Qué previene las lesiones por presión?",
+      "dorso": "Cambios de posición regulares, revisar la piel, mantenerla limpia y seca, y buena nutrición.",
+      "fuente": {
+        "texto": "Prevención de lesiones por presión",
+        "ruta": "/ficha/heridas/her-prevencion-lpp"
+      }
+    },
+    {
+      "id": "fc-caidas",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "frente": "Tres medidas para prevenir caídas",
+      "dorso": "Cama baja y frenada, timbre al alcance y buena iluminación.",
+      "fuente": {
+        "texto": "Riesgo de caídas",
+        "ruta": "/ficha/cuidados-sistema/cs-caidas"
+      }
+    },
+    {
+      "id": "fc-aspiracion",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Terapia intensiva"
+      ],
+      "frente": "¿Con qué técnica se aspira por un tubo endotraqueal?",
+      "dorso": "Con técnica estéril.",
+      "fuente": {
+        "texto": "Aspiración de secreciones",
+        "ruta": "/checklist/proc-aspiracion"
+      }
+    },
+    {
+      "id": "fc-mecanica-corporal",
+      "tema": "Cuidados",
+      "rotaciones": [],
+      "frente": "Una regla de mecánica corporal para movilizar pacientes",
+      "dorso": "Flexionar las rodillas, mantener la espalda recta y acercar la carga al cuerpo.",
+      "fuente": {
+        "texto": "Mecánica corporal",
+        "ruta": "/ficha/movilizacion/mov-mecanica-corporal"
+      }
+    },
+    {
+      "id": "fc-apgar",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "frente": "¿Cuándo se calcula el Apgar?",
+      "dorso": "Al minuto y a los cinco minutos de vida.",
+      "fuente": {
+        "texto": "Puntaje de Apgar",
+        "ruta": "/escala/apgar"
+      }
+    },
+    {
+      "id": "fc-termorregulacion",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "frente": "¿Cómo se evita que un recién nacido pierda calor?",
+      "dorso": "Secándolo bien, cambiando los paños húmedos y con contacto piel a piel.",
+      "fuente": {
+        "texto": "Termorregulación",
+        "ruta": "/ficha/neonatologia/neo-termorregulacion"
+      }
+    },
+    {
+      "id": "fc-ictericia-24h",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Neonatología"
+      ],
+      "frente": "¿Por qué alarma la ictericia en las primeras 24 horas?",
+      "dorso": "Porque no es la fisiológica y necesita valoración médica.",
+      "fuente": {
+        "texto": "Ictericia neonatal",
+        "ruta": "/ficha/patologias/pat-ictericia-neonatal"
+      }
+    },
+    {
+      "id": "fc-preeclampsia",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Maternidad"
+      ],
+      "frente": "Signos de alarma de preeclampsia",
+      "dorso": "Dolor de cabeza intenso, alteraciones visuales, dolor en la parte alta del abdomen e hinchazón brusca.",
+      "fuente": {
+        "texto": "Preeclampsia",
+        "ruta": "/ficha/patologias/pat-preeclampsia"
+      }
+    },
+    {
+      "id": "fc-bronquiolitis",
+      "tema": "Materno infantil",
+      "rotaciones": [
+        "Pediatría"
+      ],
+      "frente": "¿Qué signos de dificultad respiratoria buscás en un lactante?",
+      "dorso": "Respiración rápida, tiraje, aleteo nasal, quejido y dificultad para alimentarse.",
+      "fuente": {
+        "texto": "Bronquiolitis",
+        "ruta": "/ficha/patologias/pat-bronquiolitis"
+      }
+    },
+    {
+      "id": "fc-ley-24004",
+      "tema": "Legislación y ética",
+      "rotaciones": [],
+      "frente": "¿Qué regula la Ley 24.004?",
+      "dorso": "El ejercicio de la enfermería en la jurisdicción nacional.",
+      "fuente": {
+        "texto": "Ley 24.004",
+        "ruta": "/ficha/legislacion/leg-24004"
+      }
+    },
+    {
+      "id": "fc-ley-26529",
+      "tema": "Legislación y ética",
+      "rotaciones": [],
+      "frente": "Tres derechos del paciente según la Ley 26.529",
+      "dorso": "Trato digno, intimidad y confidencialidad, e información sobre su salud (entre otros).",
+      "fuente": {
+        "texto": "Ley 26.529",
+        "ruta": "/ficha/legislacion/leg-26529"
+      }
+    },
+    {
+      "id": "fc-ley-26657",
+      "tema": "Legislación y ética",
+      "rotaciones": [
+        "Salud mental"
+      ],
+      "frente": "¿Cómo considera la internación la Ley de Salud Mental?",
+      "dorso": "Como último recurso, por el menor tiempo posible.",
+      "fuente": {
+        "texto": "Ley 26.657",
+        "ruta": "/ficha/legislacion/leg-26657"
+      }
+    },
+    {
+      "id": "fc-ley-25929",
+      "tema": "Legislación y ética",
+      "rotaciones": [
+        "Maternidad"
+      ],
+      "frente": "¿Qué reconoce la Ley de Parto Respetado?",
+      "dorso": "Los derechos de la persona gestante y del recién nacido: información, trato respetuoso, acompañamiento elegido y evitar intervenciones innecesarias.",
+      "fuente": {
+        "texto": "Ley 25.929",
+        "ruta": "/ficha/legislacion/leg-25929"
+      }
+    },
+    {
+      "id": "fc-cie-etica",
+      "tema": "Legislación y ética",
+      "rotaciones": [],
+      "frente": "¿Cuáles son los cuatro elementos del código de ética del CIE?",
+      "dorso": "La enfermera y las personas que necesitan cuidados, la práctica, la profesión y la salud global.",
+      "fuente": {
+        "texto": "Código de ética del CIE",
+        "ruta": "/ficha/legislacion/leg-cie-etica"
+      }
     }
   ]
 }

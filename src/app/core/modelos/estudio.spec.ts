@@ -67,8 +67,8 @@ describe('Estudio: modo examen (AMBO-312)', () => {
 describe('Estudio: progreso (AMBO-313)', () => {
   it('calcula el avance por tema', () => {
     const tarjetas = [
-      { id: 't1', tema: 'Bioseguridad', rotaciones: [], frente: 'a', dorso: 'b' },
-      { id: 't2', tema: 'Bioseguridad', rotaciones: [], frente: 'c', dorso: 'd' },
+      { id: 't1', tema: 'Bioseguridad', rotaciones: [], frente: 'a', dorso: 'b', fuente: { texto: 'f', ruta: '/estudio' } },
+      { id: 't2', tema: 'Bioseguridad', rotaciones: [], frente: 'c', dorso: 'd', fuente: { texto: 'f', ruta: '/estudio' } },
     ];
     const pregs = [{ id: 'p1', tema: 'Bioseguridad', enunciado: 'e', opciones: ['a', 'b', 'c'], correcta: 0, explicacion: 'x' }];
     const filas = calcularProgreso(tarjetas, pregs, new Set(['t1']), { p1: true });
@@ -100,5 +100,18 @@ describe('Estudio: preguntas parte 2 (AMBO-315)', () => {
     for (const r of ['Pediatría', 'Neonatología', 'Maternidad', 'Salud mental']) {
       expect(lista.filter((p) => p.rotaciones?.includes(r)).length, r).toBeGreaterThanOrEqual(5);
     }
+  });
+});
+
+describe('Estudio: flashcards (AMBO-316)', () => {
+  it('hay al menos 5 tarjetas por tema y cada una indica su fuente', () => {
+    for (const tema of ['Bioseguridad', 'Valoración y signos vitales', 'Medicación y cálculos', 'Emergencias', 'Cuidados', 'Materno infantil', 'Legislación y ética']) {
+      expect(tarjetas.filter((t) => t.tema === tema).length, tema).toBeGreaterThanOrEqual(5);
+    }
+    for (const t of tarjetas) expect(t.fuente.ruta || t.fuente.url, t.id).toBeTruthy();
+  });
+
+  it('marca tarjetas sin fuente', () => {
+    expect(problemasDeFlashcard({ id: 'x', tema: 'Cuidados', rotaciones: [], frente: 'a', dorso: 'b', fuente: { texto: '' } })).toContain('Falta la fuente');
   });
 });
