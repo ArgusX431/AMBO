@@ -33,6 +33,9 @@
   @if (resultado().interpretacion; as interpretacion) {
     <app-aviso [nivel]="interpretacion.nivel">{{ interpretacion.texto }}</app-aviso>
   }
+  @if (paraFicha(); as c) {
+    <app-guardar-en-ficha [contenido]="c"></app-guardar-en-ficha>
+  }
 </section>
 
 <ion-button class="reiniciar" fill="outline" expand="block" (click)="reiniciar()">Reiniciar</ion-button>

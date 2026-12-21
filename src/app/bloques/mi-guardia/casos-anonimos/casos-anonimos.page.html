@@ -1,0 +1,44 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/mi-guardia" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Casos anónimos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (!disponible) {
+    <p id="sin-base">Los casos se guardan cifrados en el teléfono. Abrí Ambo desde la app instalada.</p>
+  } @else if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else {
+    <p><ion-note>Casos guardados al dar de alta, sin identificador, cama ni fechas. Los tiempos son desde el primer registro.</ion-note></p>
+    @for (c of casos(); track c.id) {
+      <ion-card class="caso">
+        <ion-card-header>
+          <ion-card-title>{{ c.datos.sector }} · {{ resumen(c.datos) }}</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          @for (s of secciones; track s.id) {
+            @if (c.datos.secciones[s.id]) {
+              <p><strong>{{ s.titulo }}:</strong> {{ c.datos.secciones[s.id] }}</p>
+            }
+          }
+          @for (n of c.datos.registro; track $index) {
+            <p class="nota-caso">{{ tiempo(n.minutos) }} · {{ n.texto }}</p>
+          }
+          @for (e of c.datos.escalas; track $index) {
+            <p class="escala-caso">{{ tiempo(e.minutos) }} · {{ e.titulo }}: {{ e.puntaje }} de {{ e.maximo }}</p>
+          }
+          @for (b of c.datos.balances; track $index) {
+            <p class="balance-caso">{{ tiempo(b.minutos) }} · Balance {{ b.texto }}</p>
+          }
+          <ion-button size="small" fill="clear" color="danger" class="borrar-caso" (click)="borrar(c.id)">Borrar caso</ion-button>
+        </ion-card-content>
+      </ion-card>
+    } @empty {
+      <p id="sin-casos"><ion-note>Todavía no guardaste casos anónimos.</ion-note></p>
+    }
+  }
+</ion-content>

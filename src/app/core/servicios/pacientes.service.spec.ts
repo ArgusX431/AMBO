@@ -1,6 +1,7 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { TestBed } from '@angular/core/testing';
-import { COLECCION_PACIENTES, PacientesService } from './pacientes.service';
+import { COLECCION_CASOS_ANONIMOS, COLECCION_PACIENTES, PacientesService } from './pacientes.service';
+import { AjustesGuardiaService } from './ajustes-guardia.service';
 import { DatosLocalesService } from '../datos/datos-locales.service';
 import { DatosLocalesFalso } from '../datos/datos-locales-falso';
 import { DatosFicha, datosVacios } from '../modelos/paciente';
@@ -14,6 +15,7 @@ describe('PacientesService (AMBO-247 a 254)', () => {
   let servicio: PacientesService;
 
   beforeEach(() => {
+    localStorage.clear();
     base = new DatosLocalesFalso();
     TestBed.configureTestingModule({ providers: [{ provide: DatosLocalesService, useValue: base }] });
     servicio = TestBed.inject(PacientesService);
@@ -80,5 +82,88 @@ describe('PacientesService (AMBO-247 a 254)', () => {
     if (!r.ok) throw new Error('no creó');
     expect(await servicio.borrar(r.registro.id)).toBe(true);
     expect(servicio.fichas()).toEqual([]);
+  });
+
+  describe('alta, borrado automático y anonimización (AMBO-250, 251 y 264)', () => {
+    async function fichaCompleta(): Promise<string> {
+      const r = await servicio.crear(datos({ identificador: 'JP', cama: '4', secciones: { ...datosVacios().secciones, alergias: 'Penicilina' } }));
+      if (!r.ok) throw new Error('no creó');
+      base.ahora = () => '2026-12-21T08:00:00.000Z';
+      await servicio.agregarNota(r.registro.id, 'Ingresa al servicio');
+      base.ahora = () => '2026-12-21T10:30:00.000Z';
+      await servicio.agregarEscala(r.registro.id, { escalaId: 'glasgow', titulo: 'Glasgow', puntaje: 15, maximo: 15, interpretacion: 'Leve' });
+      base.ahora = () => '2026-12-21T14:00:00.000Z';
+      await servicio.agregarBalance(r.registro.id, { ingresos: 2000, egresos: 1500, texto: '+500 ml' });
+      return r.registro.id;
+    }
+
+    it('guarda escalas y balances con fecha y hora (AMBO-252)', async () => {
+      const id = await fichaCompleta();
+      const f = (await servicio.leer(id))!.datos;
+      expect(f.escalas).toEqual([expect.objectContaining({ titulo: 'Glasgow', puntaje: 15, fecha: '2026-12-21T10:30:00.000Z' })]);
+      expect(f.balances).toEqual([expect.objectContaining({ texto: '+500 ml', fecha: '2026-12-21T14:00:00.000Z' })]);
+    });
+
+    it('el caso anónimo no conserva identificador, cama ni fechas', async () => {
+      const id = await fichaCompleta();
+      const r = await servicio.darDeAlta(id, 'caso');
+      expect(r.ok).toBe(true);
+      expect(base.cantidad(COLECCION_PACIENTES)).toBe(0);
+      const [caso] = await servicio.casosAnonimos();
+      const texto = JSON.stringify(caso.datos);
+      expect(texto).not.toContain('JP');
+      expect(texto).not.toContain('2026');
+      expect(caso.datos).not.toHaveProperty('identificador');
+      expect(caso.datos).not.toHaveProperty('cama');
+      expect(caso.datos.secciones.alergias).toBe('Penicilina');
+      expect(caso.datos.registro).toEqual([{ minutos: 0, texto: 'Ingresa al servicio' }]);
+      expect(caso.datos.escalas[0].minutos).toBe(150);
+      expect(caso.datos.balances[0].minutos).toBe(360);
+      expect(await servicio.borrarCaso(caso.id)).toBe(true);
+      expect(base.cantidad(COLECCION_CASOS_ANONIMOS)).toBe(0);
+    });
+
+    it('al alta se puede archivar o borrar', async () => {
+      const a = await fichaCompleta();
+      await servicio.darDeAlta(a, 'archivar');
+      expect((await servicio.leer(a))!.datos.archivadaEl).toBe('2026-12-21T14:00:00.000Z');
+      expect(servicio.activas()).toEqual([]);
+      await servicio.darDeAlta(a, 'borrar');
+      expect(await servicio.leer(a)).toBeNull();
+    });
+
+    it('borra solas las archivadas que pasaron el plazo, nunca las activas', async () => {
+      const archivada = await fichaCompleta();
+      await servicio.archivar(archivada);
+      const activa = await servicio.crear(datos({ identificador: 'AG', cama: '5' }));
+      base.ahora = () => '2027-01-19T14:00:00.000Z'; // 29 días
+      await servicio.cargar();
+      expect(servicio.fichas().length).toBe(2);
+      base.ahora = () => '2027-01-20T14:00:00.000Z'; // 30 días
+      await servicio.cargar();
+      expect(servicio.fichas().map((f) => f.datos.identificador)).toEqual(['AG']);
+      expect(activa.ok).toBe(true);
+    });
+
+    it('respeta el plazo elegido en Ajustes, y "nunca" no borra', async () => {
+      const id = await fichaCompleta();
+      await servicio.archivar(id);
+      TestBed.inject(AjustesGuardiaService).cambiarDiasBorrado(null);
+      base.ahora = () => '2028-01-01T00:00:00.000Z';
+      await servicio.cargar();
+      expect(servicio.fichas().length).toBe(1);
+      TestBed.inject(AjustesGuardiaService).cambiarDiasBorrado(1);
+      expect(await servicio.purgarVencidas()).toBe(1);
+    });
+
+    it('al volver a la guardia se cancela el borrado automático', async () => {
+      const id = await fichaCompleta();
+      await servicio.archivar(id);
+      await servicio.reactivar(id);
+      expect((await servicio.leer(id))!.datos.archivadaEl).toBeNull();
+      base.ahora = () => '2028-01-01T00:00:00.000Z';
+      await servicio.cargar();
+      expect(servicio.activas().length).toBe(1);
+    });
   });
 });

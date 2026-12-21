@@ -4,7 +4,7 @@ import { ActivatedRoute, Router, convertToParamMap, provideRouter } from '@angul
 import { FichaPacientePage } from './ficha-paciente.page';
 import { DatosLocalesService } from '../../../core/datos/datos-locales.service';
 import { DatosLocalesFalso } from '../../../core/datos/datos-locales-falso';
-import { COLECCION_PACIENTES, PacientesService } from '../../../core/servicios/pacientes.service';
+import { COLECCION_CASOS_ANONIMOS, COLECCION_PACIENTES, PacientesService } from '../../../core/servicios/pacientes.service';
 import { FichaPaciente, datosVacios } from '../../../core/modelos/paciente';
 
 /** Deja correr las promesas pendientes (la base falsa responde enseguida). */
@@ -14,6 +14,7 @@ describe('FichaPacientePage (AMBO-248, 249 y 253)', () => {
   let base: DatosLocalesFalso;
 
   beforeEach(async () => {
+    localStorage.clear();
     base = new DatosLocalesFalso();
     TestBed.configureTestingModule({
       providers: [
@@ -99,5 +100,45 @@ describe('FichaPacientePage (AMBO-248, 249 y 253)', () => {
     await esperar();
     expect(base.cantidad(COLECCION_PACIENTES)).toBe(0);
     expect(navegar).toHaveBeenCalledWith(['/mi-guardia'], { replaceUrl: true });
+  });
+
+  it('muestra escalas y balances guardados (AMBO-252)', async () => {
+    const pacientes = TestBed.inject(PacientesService);
+    await pacientes.agregarEscala('x', { escalaId: 'glasgow', titulo: 'Glasgow', puntaje: 15, maximo: 15, interpretacion: 'Leve' });
+    await pacientes.agregarBalance('x', { ingresos: 2000, egresos: 1500, texto: '+500 ml' });
+    const el: HTMLElement = (await crear()).nativeElement;
+    expect(el.querySelector('.escala-guardada')?.textContent).toContain('Glasgow: 15 de 15');
+    expect(el.querySelector('.balance-guardado')?.textContent).toContain('+500 ml');
+  });
+
+  it('al alta convierte en caso anónimo y borra la ficha (AMBO-250)', async () => {
+    const fixture = await crear();
+    const navegar = vi.spyOn(TestBed.inject(Router), 'navigate').mockResolvedValue(true);
+    const el: HTMLElement = fixture.nativeElement;
+    (el.querySelector('#dar-alta') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(el.querySelectorAll('.opcion-alta').length).toBe(3);
+    (el.querySelector('.opcion-caso') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(el.textContent).toContain('revisá que las secciones');
+    (el.querySelector('#confirmar-alta') as HTMLElement).click();
+    await esperar();
+    expect(base.cantidad(COLECCION_PACIENTES)).toBe(0);
+    expect(base.cantidad(COLECCION_CASOS_ANONIMOS)).toBe(1);
+    expect(navegar).toHaveBeenCalledWith(['/mi-guardia/casos'], { replaceUrl: true });
+  });
+
+  it('al alta puede archivar y queda en la ficha', async () => {
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    (el.querySelector('#dar-alta') as HTMLElement).click();
+    fixture.detectChanges();
+    (el.querySelector('.opcion-archivar') as HTMLElement).click();
+    fixture.detectChanges();
+    (el.querySelector('#confirmar-alta') as HTMLElement).click();
+    await esperar();
+    fixture.detectChanges();
+    expect(el.querySelector('#aviso-archivada')).toBeTruthy();
+    expect(el.querySelector('#dar-alta')).toBeNull();
   });
 });

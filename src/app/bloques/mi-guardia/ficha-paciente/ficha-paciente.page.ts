@@ -20,7 +20,7 @@ import {
 } from '@ionic/angular';
 import { Registro } from '../../../core/datos/datos-locales.service';
 import { PacientesService, ResultadoFicha } from '../../../core/servicios/pacientes.service';
-import { FichaPaciente, SECCIONES_FICHA, ordenarRegistro, resumenEdadSexo } from '../../../core/modelos/paciente';
+import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegistro, resumenEdadSexo } from '../../../core/modelos/paciente';
 
 /** Ficha del paciente: datos, secciones (AMBO-248), registro de enfermería (AMBO-253) y archivo (AMBO-249). */
 @Component({
@@ -57,6 +57,9 @@ export class FichaPacientePage implements OnInit {
   protected readonly nota = signal('');
   protected readonly errores = signal<string[]>([]);
   protected readonly confirmarBorrado = signal(false);
+  protected readonly mostrarAlta = signal(false);
+  protected readonly opcionAlta = signal<OpcionAlta | null>(null);
+  protected readonly opcionesAlta = OPCIONES_ALTA;
 
   protected readonly secciones = SECCIONES_FICHA;
   protected readonly ficha = computed(() => this.registro()?.datos ?? null);
@@ -65,6 +68,8 @@ export class FichaPacientePage implements OnInit {
     const f = this.ficha();
     return f ? resumenEdadSexo(f) : '';
   });
+  protected readonly escalas = computed(() => [...(this.ficha()?.escalas ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha)));
+  protected readonly balances = computed(() => [...(this.ficha()?.balances ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha)));
   protected readonly seccionesConTexto = computed(() => {
     const f = this.ficha();
     return f ? this.secciones.filter((s) => f.secciones[s.id]) : [];
@@ -107,6 +112,28 @@ export class FichaPacientePage implements OnInit {
     }
     await this.pacientes.borrar(this.id);
     await this.router.navigate(['/mi-guardia'], { replaceUrl: true });
+  }
+
+  /** Opciones al alta (AMBO-250): primero se elige, después se confirma. */
+  protected elegirAlta(opcion: OpcionAlta): void {
+    this.opcionAlta.set(opcion);
+  }
+
+  protected async confirmarAlta(): Promise<void> {
+    const opcion = this.opcionAlta();
+    if (!opcion) return;
+    const r = await this.pacientes.darDeAlta(this.id, opcion);
+    if (!r.ok) {
+      this.errores.set(['No se pudo dar de alta. Probá de nuevo.']);
+      return;
+    }
+    if (opcion === 'archivar') {
+      this.registro.set(await this.pacientes.leer(this.id));
+      this.mostrarAlta.set(false);
+      this.opcionAlta.set(null);
+      return;
+    }
+    await this.router.navigate([opcion === 'caso' ? '/mi-guardia/casos' : '/mi-guardia'], { replaceUrl: true });
   }
 
   private aplicar(r: ResultadoFicha): boolean {

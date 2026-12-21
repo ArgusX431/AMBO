@@ -59,11 +59,62 @@
       </ion-item>
     </ion-list>
 
+    <ion-list lines="full" id="escalas-ficha">
+      <ion-list-header><ion-label>Escalas aplicadas</ion-label></ion-list-header>
+      @for (e of escalas(); track e.id) {
+        <ion-item class="escala-guardada">
+          <ion-label class="ion-text-wrap">
+            <p class="hora">{{ e.fecha | date: 'dd/MM HH:mm' }}</p>
+            <h3>{{ e.titulo }}: {{ e.puntaje }} de {{ e.maximo }}</h3>
+            @if (e.interpretacion) {
+              <p>{{ e.interpretacion }}</p>
+            }
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Se guardan desde cada escala con "Guardar en la ficha".</ion-note></ion-label></ion-item>
+      }
+    </ion-list>
+
+    <ion-list lines="full" id="balances-ficha">
+      <ion-list-header><ion-label>Balances</ion-label></ion-list-header>
+      @for (b of balances(); track b.id) {
+        <ion-item class="balance-guardado">
+          <ion-label class="ion-text-wrap">
+            <p class="hora">{{ b.fecha | date: 'dd/MM HH:mm' }}</p>
+            <h3>{{ b.texto }}</h3>
+            <p>Ingresos {{ b.ingresos }} ml · Egresos {{ b.egresos }} ml</p>
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Se guardan desde Balance hídrico con "Guardar en la ficha".</ion-note></ion-label></ion-item>
+      }
+    </ion-list>
+
     <div class="ion-padding">
       @for (e of errores(); track e) {
         <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
       }
       <ion-button expand="block" id="agregar-nota" [disabled]="!nota().trim()" (click)="agregarNota()">Agregar nota con la hora de ahora</ion-button>
+      @if (f.estado === 'activa') {
+        <ion-button expand="block" id="dar-alta" (click)="mostrarAlta.set(!mostrarAlta())">Dar de alta</ion-button>
+        @if (mostrarAlta()) {
+          <ion-list id="opciones-alta" lines="full">
+            @for (o of opcionesAlta; track o.id) {
+              <ion-item button [class]="'opcion-alta opcion-' + o.id" [class.elegida]="opcionAlta() === o.id" (click)="elegirAlta(o.id)">
+                <ion-label class="ion-text-wrap">
+                  <h3>{{ o.titulo }}</h3>
+                  <p>{{ o.detalle }}</p>
+                </ion-label>
+              </ion-item>
+            }
+          </ion-list>
+          @if (opcionAlta() === 'caso') {
+            <p><ion-note>Antes de confirmar, revisá que las secciones y las notas no tengan nombres ni otros datos que identifiquen al paciente.</ion-note></p>
+          }
+          <ion-button expand="block" color="secondary" id="confirmar-alta" [disabled]="!opcionAlta()" (click)="confirmarAlta()">Confirmar alta</ion-button>
+        }
+      }
       <ion-button expand="block" fill="outline" id="archivar-ficha" (click)="alternarArchivo()">
         {{ f.estado === 'activa' ? 'Archivar' : 'Volver a la guardia' }}
       </ion-button>

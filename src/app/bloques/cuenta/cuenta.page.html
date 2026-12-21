@@ -17,4 +17,25 @@
       </ion-item>
     }
   </ion-list>
+
+  <ion-list>
+    <ion-list-header><ion-label>Mi guardia</ion-label></ion-list-header>
+    <ion-item>
+      <ion-select
+        id="plazo-borrado"
+        label="Borrar fichas archivadas después de"
+        labelPlacement="stacked"
+        interface="popover"
+        [value]="plazoActual()"
+        (ionChange)="cambiarPlazo($event)"
+      >
+        @for (p of plazos; track p.valor) {
+          <ion-select-option [value]="p.valor">{{ p.texto }}</ion-select-option>
+        }
+      </ion-select>
+    </ion-item>
+    <ion-item lines="none">
+      <ion-note>El plazo corre desde que la ficha se archiva (al alta o a mano). Las fichas activas nunca se borran solas.</ion-note>
+    </ion-item>
+  </ion-list>
 </ion-content>

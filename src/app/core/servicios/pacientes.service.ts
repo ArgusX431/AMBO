@@ -1,16 +1,24 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { DatosLocalesService, Registro } from '../datos/datos-locales.service';
+import { AjustesGuardiaService } from './ajustes-guardia.service';
 import {
+  BalanceGuardado,
+  CasoAnonimo,
   DatosFicha,
+  EscalaAplicada,
   FichaPaciente,
+  OpcionAlta,
+  anonimizar,
   compararUbicacion,
   normalizar,
   nuevoId,
   pareceDocumento,
   problemasDeFicha,
+  vencida,
 } from '../modelos/paciente';
 
 export const COLECCION_PACIENTES = 'pacientes';
+export const COLECCION_CASOS_ANONIMOS = 'casos-anonimos';
 
 /** Resultado de guardar: el registro o la lista de problemas que lo impidieron. */
 export type ResultadoFicha = { ok: true; registro: Registro<FichaPaciente> } | { ok: false; problemas: string[] };
@@ -22,6 +30,7 @@ export type ResultadoFicha = { ok: true; registro: Registro<FichaPaciente> } | {
 @Injectable({ providedIn: 'root' })
 export class PacientesService {
   private readonly datos = inject(DatosLocalesService);
+  private readonly ajustes = inject(AjustesGuardiaService);
 
   readonly fichas = signal<Registro<FichaPaciente>[]>([]);
   readonly activas = computed(() =>
@@ -35,8 +44,22 @@ export class PacientesService {
     return this.datos.disponible;
   }
 
+  /** Lee las fichas y antes borra las archivadas que pasaron el plazo de Ajustes (AMBO-251). */
   async cargar(): Promise<void> {
+    await this.purgarVencidas();
     this.fichas.set(await this.datos.listar<FichaPaciente>(COLECCION_PACIENTES));
+  }
+
+  /** Borra las fichas archivadas que pasaron el plazo. Devuelve cuántas borró. */
+  async purgarVencidas(): Promise<number> {
+    const dias = this.ajustes.diasBorrado();
+    if (dias === null) return 0;
+    const ahora = this.datos.ahora();
+    let borradas = 0;
+    for (const r of await this.datos.listar<FichaPaciente>(COLECCION_PACIENTES)) {
+      if (vencida(r.datos, dias, ahora) && (await this.datos.borrar(COLECCION_PACIENTES, r.id))) borradas++;
+    }
+    return borradas;
   }
 
   async leer(id: string): Promise<Registro<FichaPaciente> | null> {
@@ -60,11 +83,44 @@ export class PacientesService {
   }
 
   async archivar(id: string): Promise<ResultadoFicha> {
-    return this.cambiar(id, (f) => ({ ...f, estado: 'archivada' }));
+    const fecha = this.datos.ahora();
+    return this.cambiar(id, (f) => ({ ...f, estado: 'archivada', archivadaEl: fecha }));
   }
 
   async reactivar(id: string): Promise<ResultadoFicha> {
-    return this.cambiar(id, (f) => ({ ...f, estado: 'activa' }));
+    return this.cambiar(id, (f) => ({ ...f, estado: 'activa', archivadaEl: null }));
+  }
+
+  /** Opciones al alta (AMBO-250). Con "caso" guarda el caso anónimo y borra la ficha. */
+  async darDeAlta(id: string, opcion: OpcionAlta): Promise<{ ok: boolean; casoId?: string }> {
+    if (opcion === 'archivar') return { ok: (await this.archivar(id)).ok };
+    if (opcion === 'borrar') return { ok: await this.borrar(id) };
+    const actual = await this.leer(id);
+    if (!actual) return { ok: false };
+    const casoId = nuevoId();
+    await this.datos.crear<CasoAnonimo>(COLECCION_CASOS_ANONIMOS, casoId, anonimizar(actual.datos));
+    await this.borrar(id);
+    return { ok: true, casoId };
+  }
+
+  async casosAnonimos(): Promise<Registro<CasoAnonimo>[]> {
+    return this.datos.listar<CasoAnonimo>(COLECCION_CASOS_ANONIMOS);
+  }
+
+  async borrarCaso(id: string): Promise<boolean> {
+    return this.datos.borrar(COLECCION_CASOS_ANONIMOS, id);
+  }
+
+  /** Guarda una escala aplicada en la ficha, con la fecha y hora de ahora (AMBO-252). */
+  async agregarEscala(id: string, e: Omit<EscalaAplicada, 'id' | 'fecha'>): Promise<ResultadoFicha> {
+    const fecha = this.datos.ahora();
+    return this.cambiar(id, (f) => ({ ...f, escalas: [...(f.escalas ?? []), { ...e, id: nuevoId(), fecha }] }));
+  }
+
+  /** Guarda el balance del turno en la ficha (AMBO-252). */
+  async agregarBalance(id: string, b: Omit<BalanceGuardado, 'id' | 'fecha'>): Promise<ResultadoFicha> {
+    const fecha = this.datos.ahora();
+    return this.cambiar(id, (f) => ({ ...f, balances: [...(f.balances ?? []), { ...b, id: nuevoId(), fecha }] }));
   }
 
   /** Agrega una nota con la fecha y hora de ahora al registro de enfermería (AMBO-253). */
