@@ -62,6 +62,7 @@ describe('FichaPacientePage (AMBO-248, 249 y 253)', () => {
 
   it('agrega una nota con la hora de ahora', async () => {
     const fixture = await crear();
+    base.ahora = () => '2026-12-21T11:00:00.000Z';
     const el: HTMLElement = fixture.nativeElement;
     el.querySelector('#nueva-nota')!.dispatchEvent(new CustomEvent('ionInput', { detail: { value: 'Tercera' } }));
     fixture.detectChanges();
