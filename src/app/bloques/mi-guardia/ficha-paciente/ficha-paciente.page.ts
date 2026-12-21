@@ -5,7 +5,9 @@ import {
   IonBackButton,
   IonButton,
   IonButtons,
+  IonCheckbox,
   IonContent,
+  IonInput,
   IonHeader,
   IonItem,
   IonLabel,
@@ -20,7 +22,7 @@ import {
 } from '@ionic/angular';
 import { Registro } from '../../../core/datos/datos-locales.service';
 import { PacientesService, ResultadoFicha } from '../../../core/servicios/pacientes.service';
-import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegistro, resumenEdadSexo } from '../../../core/modelos/paciente';
+import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegistro, ordenarTareas, resumenEdadSexo } from '../../../core/modelos/paciente';
 
 /** Ficha del paciente: datos, secciones (AMBO-248), registro de enfermería (AMBO-253) y archivo (AMBO-249). */
 @Component({
@@ -42,6 +44,8 @@ import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegis
     IonLabel,
     IonNote,
     IonTextarea,
+    IonInput,
+    IonCheckbox,
     IonButton,
     IonSpinner,
     IonText,
@@ -57,6 +61,8 @@ export class FichaPacientePage implements OnInit {
   protected readonly nota = signal('');
   protected readonly errores = signal<string[]>([]);
   protected readonly confirmarBorrado = signal(false);
+  protected readonly horaTarea = signal('');
+  protected readonly textoTarea = signal('');
   protected readonly mostrarAlta = signal(false);
   protected readonly opcionAlta = signal<OpcionAlta | null>(null);
   protected readonly opcionesAlta = OPCIONES_ALTA;
@@ -68,6 +74,7 @@ export class FichaPacientePage implements OnInit {
     const f = this.ficha();
     return f ? resumenEdadSexo(f) : '';
   });
+  protected readonly tareas = computed(() => ordenarTareas(this.ficha()?.tareas ?? []));
   protected readonly escalas = computed(() => [...(this.ficha()?.escalas ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha)));
   protected readonly balances = computed(() => [...(this.ficha()?.balances ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha)));
   protected readonly seccionesConTexto = computed(() => {
@@ -95,6 +102,23 @@ export class FichaPacientePage implements OnInit {
 
   protected async borrarNota(notaId: string): Promise<void> {
     this.aplicar(await this.pacientes.borrarNota(this.id, notaId));
+  }
+
+  /** Tareas y controles con hora (AMBO-255). */
+  protected async agregarTarea(): Promise<void> {
+    const r = await this.pacientes.agregarTarea(this.id, this.horaTarea(), this.textoTarea());
+    if (this.aplicar(r)) {
+      this.horaTarea.set('');
+      this.textoTarea.set('');
+    }
+  }
+
+  protected async alternarTarea(tareaId: string): Promise<void> {
+    this.aplicar(await this.pacientes.alternarTarea(this.id, tareaId));
+  }
+
+  protected async borrarTarea(tareaId: string): Promise<void> {
+    this.aplicar(await this.pacientes.borrarTarea(this.id, tareaId));
   }
 
   protected async alternarArchivo(): Promise<void> {

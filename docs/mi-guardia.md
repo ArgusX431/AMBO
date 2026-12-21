@@ -41,3 +41,13 @@ una base en memoria con el mismo comportamiento que el servicio real.
 - **Escalas y balances:** cuando una escala está completa, o el balance hídrico tiene movimientos, aparece
   "Guardar en la ficha de…" con los pacientes a cargo. Se ven en la ficha con fecha y hora.
 - Casos guardados: `/mi-guardia/casos`.
+
+## Tareas, recordatorios y cierre (AMBO-255, 256 y 259)
+
+- **Tareas y controles:** cada ficha tiene tareas con hora (formato 24 h). La pestaña *Tareas* de Mi guardia junta las
+  de todos los pacientes a cargo, ordenadas por hora, y se marcan como hechas.
+- **Recordatorio:** `textoRecordatorio()` arma "Tenés 2 tareas pendientes", sin datos del paciente. Se ve arriba en
+  Mi guardia. La notificación del sistema pasa por el token `NOTIFICADOR`; falta conectarlo con
+  `@capacitor/local-notifications` cuando se instale el paquete (por ahora no hace nada).
+- **Cierre de guardia:** archiva o borra todas las fichas a cargo y vacía el balance hídrico. Pide un segundo toque
+  para confirmar.

@@ -10,3 +10,29 @@ ion-segment {
   vertical-align: middle;
   margin-right: 4px;
 }
+
+#recordatorio {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--ion-color-warning-tint, #ffe9a8);
+  color: #3d2e00;
+  font-weight: 600;
+}
+
+#recordatorio ion-icon {
+  vertical-align: middle;
+}
+
+.tarea.hecha h3 {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.hora-tarea {
+  font-variant-numeric: tabular-nums;
+  margin-right: 6px;
+}
+
+#cierre-guardia {
+  margin-top: 24px;
+}

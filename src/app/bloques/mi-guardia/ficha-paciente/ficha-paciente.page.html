@@ -59,6 +59,26 @@
       </ion-item>
     </ion-list>
 
+    <ion-list lines="full" id="tareas-ficha">
+      <ion-list-header><ion-label>Tareas y controles</ion-label></ion-list-header>
+      @for (t of tareas(); track t.id) {
+        <ion-item class="tarea" [class.hecha]="t.hecha">
+          <ion-checkbox slot="start" [checked]="t.hecha" [attr.aria-label]="'Marcar como hecha: ' + t.texto" (ionChange)="alternarTarea(t.id)"></ion-checkbox>
+          <ion-label class="ion-text-wrap"><span class="hora-tarea">{{ t.hora }}</span> <span class="texto-tarea">{{ t.texto }}</span></ion-label>
+          <ion-button slot="end" fill="clear" size="small" class="borrar-tarea" [attr.aria-label]="'Borrar tarea: ' + t.texto" (click)="borrarTarea(t.id)">Borrar</ion-button>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Sin tareas. Agregá controles con hora, por ejemplo signos vitales.</ion-note></ion-label></ion-item>
+      }
+      <ion-item>
+        <ion-input id="hora-tarea" type="time" label="Hora" labelPlacement="stacked" [value]="horaTarea()" (ionInput)="horaTarea.set(valor($event))"></ion-input>
+        <ion-input id="texto-tarea" label="Tarea" labelPlacement="stacked" [value]="textoTarea()" (ionInput)="textoTarea.set(valor($event))"></ion-input>
+      </ion-item>
+      <ion-item lines="none">
+        <ion-button size="default" fill="outline" id="agregar-tarea" [disabled]="!horaTarea() || !textoTarea().trim()" (click)="agregarTarea()">Agregar tarea</ion-button>
+      </ion-item>
+    </ion-list>
+
     <ion-list lines="full" id="escalas-ficha">
       <ion-list-header><ion-label>Escalas aplicadas</ion-label></ion-list-header>
       @for (e of escalas(); track e.id) {

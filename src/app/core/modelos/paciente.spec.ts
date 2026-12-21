@@ -10,6 +10,11 @@ import {
   resumenEdadSexo,
   tiempoRelativo,
   vencida,
+  problemasDeTarea,
+  ordenarTareas,
+  tareasDeGuardia,
+  textoRecordatorio,
+  FichaPaciente,
 } from './paciente';
 
 describe('Ficha del paciente: identificador mínimo (AMBO-247)', () => {
@@ -91,5 +96,32 @@ describe('Alta y borrado automático (AMBO-250 y 251)', () => {
     expect(vencida(f, null, '2030-01-01T00:00:00.000Z')).toBe(false);
     expect(vencida({ ...f, estado: 'activa' }, 1, '2030-01-01T00:00:00.000Z')).toBe(false);
     expect(vencida({ estado: 'archivada', archivadaEl: null }, 1, '2030-01-01T00:00:00.000Z')).toBe(false);
+  });
+});
+
+describe('Tareas y recordatorios (AMBO-255 y 256)', () => {
+  it('valida hora y texto', () => {
+    expect(problemasDeTarea('08:30', 'Signos vitales')).toEqual([]);
+    expect(problemasDeTarea('8:30', 'x').join(' ')).toContain('08:30');
+    expect(problemasDeTarea('24:00', 'x').join(' ')).toContain('08:30');
+    expect(problemasDeTarea('10:00', ' ').join(' ')).toContain('Escribí');
+  });
+
+  it('ordena por hora y junta las de toda la guardia', () => {
+    const t = (id: string, hora: string, hecha = false) => ({ id, hora, texto: id, hecha });
+    expect(ordenarTareas([t('b', '10:00'), t('a', '08:00'), t('c', '08:00', true)]).map((x) => x.id)).toEqual(['a', 'c', 'b']);
+    const ficha = (identificador: string, tareas: ReturnType<typeof t>[]) =>
+      ({ ...datosVacios(), identificador, sector: 'UTI', cama: '1', estado: 'activa', registro: [], tareas }) as FichaPaciente;
+    const lista = tareasDeGuardia([
+      { id: '1', datos: ficha('JP', [t('x', '12:00')]) },
+      { id: '2', datos: ficha('AG', [t('y', '06:00')]) },
+    ]);
+    expect(lista.map((x) => `${x.tarea.hora} ${x.identificador}`)).toEqual(['06:00 AG', '12:00 JP']);
+  });
+
+  it('el recordatorio solo cuenta tareas, sin datos del paciente', () => {
+    expect(textoRecordatorio(0)).toBeNull();
+    expect(textoRecordatorio(1)).toBe('Tenés 1 tarea pendiente');
+    expect(textoRecordatorio(2)).toBe('Tenés 2 tareas pendientes');
   });
 });

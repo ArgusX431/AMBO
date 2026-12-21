@@ -16,3 +16,13 @@
   --background: var(--ion-color-light);
   font-weight: 600;
 }
+
+.tarea.hecha .texto-tarea {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.hora-tarea {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
