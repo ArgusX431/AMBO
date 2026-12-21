@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { FichaPaciente, datosVacios } from './paciente';
-import { candidatosEjecucion, nuevoItem, problemasDeItem, textoNivel, textoSistema, tituloPae, valoracionDesdeFicha, valoracionVacia } from './pae';
+import { valoracionDesdeCaso, candidatosEjecucion, nuevoItem, problemasDeItem, textoNivel, textoSistema, tituloPae, valoracionDesdeFicha, valoracionVacia } from './pae';
 import { ESCALA_GENERICA } from './lenguaje-enfermero.model';
 
 function ficha(): FichaPaciente {
@@ -78,5 +78,21 @@ describe('Constructor de PAE (AMBO-276 a 279)', () => {
     const p = { fichaId: null, valoracion: valoracionDesdeFicha(ficha()), items: [nuevoItem('1', diag, 'biblioteca')], ejecucion: [] };
     expect(tituloPae(p)).toBe('JP · Dolor r/c cirugía m/p refiere dolor');
     expect(tituloPae(p, true)).toBe('Paciente A · Dolor r/c cirugía m/p refiere dolor');
+  });
+});
+
+describe('PAE desde un caso ficticio (AMBO-308)', () => {
+  it('precarga solo la situación y qué valorar', () => {
+    const v = valoracionDesdeCaso({
+      titulo: 'Caso',
+      cuerpo: [
+        { titulo: 'Situación', puntos: ['Ingresa por dolor.'] },
+        { titulo: 'Qué valorar', puntos: ['Dolor con EVA.', 'Signos vitales.'] },
+        { titulo: 'Problemas de enfermería', puntos: ['La respuesta'] },
+      ],
+    });
+    expect(v.datos).toBe('Situación:\n- Ingresa por dolor.\n\nQué valorar:\n- Dolor con EVA.\n- Signos vitales.');
+    expect(v.datos).not.toContain('La respuesta');
+    expect(v.identificador).toBe('');
   });
 });

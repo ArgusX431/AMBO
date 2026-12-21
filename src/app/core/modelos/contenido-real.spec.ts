@@ -1030,6 +1030,7 @@ describe('Enlaces internos de las fichas', () => {
     if (tipo === 'ficha') return !!PAQUETES[a]?.fichas.some((f) => f.id === b);
     if (tipo === 'tabla') return (tablas as unknown as PaqueteTablas).tablas.some((t) => t.id === a);
     if (tipo === 'escala') return (escalas as unknown as PaqueteEscalas).escalas.some((e) => e.id === a);
+    if (tipo === 'pae' && a === 'desde-caso') return !!PAQUETES['casos']?.fichas.some((f) => f.id === b);
     return rutasFijas.includes(ruta);
   }
 

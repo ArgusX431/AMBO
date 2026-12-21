@@ -23,7 +23,11 @@
     @switch (paso()) {
       @case ('valoracion') {
         <section class="ion-padding" id="paso-valoracion">
-          @if (p.fichaId) {
+          @if (p.desdeCaso; as caso) {
+            <p id="aviso-caso">
+              <ion-note>Práctica con el caso ficticio <a [routerLink]="['/ficha/casos', caso.id]">{{ caso.titulo }}</a>. Se cargaron la situación y qué valorar; los problemas e intervenciones los armás vos.</ion-note>
+            </p>
+          } @else if (p.fichaId) {
             <p><ion-note>Datos tomados de la ficha de Mi guardia, sin reescribirlos.</ion-note></p>
           } @else {
             <p><ion-note>PAE sin ficha: escribí la valoración abajo.</ion-note></p>

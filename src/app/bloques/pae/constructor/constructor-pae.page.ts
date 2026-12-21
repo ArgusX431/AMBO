@@ -1,6 +1,6 @@
 import { Component, OnInit, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import {
   IonBackButton,
   IonButton,
@@ -61,6 +61,7 @@ import {
   styleUrls: ['./constructor-pae.page.scss'],
   imports: [
     DatePipe,
+    RouterLink,
     IonHeader,
     IonToolbar,
     IonButtons,
@@ -139,6 +140,8 @@ export class ConstructorPaePage implements OnInit {
     try {
       const r = await this.servicio.leer(this.id);
       this.pae.set(r?.datos ?? null);
+      // Desde un caso ficticio se arranca con Omaha (AMBO-308).
+      if (r?.datos.desdeCaso) this.origen.set('omaha');
       await this.biblioteca.cargar();
       if (r?.datos.fichaId) {
         const ficha = await this.pacientes.leer(r.datos.fichaId);

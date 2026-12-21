@@ -66,6 +66,8 @@ export interface Pae {
   fichaId: string | null;
   /** Copia anónima para estudiar (AMBO-283). */
   caso?: boolean;
+  /** PAE de práctica armado desde un caso ficticio (AMBO-308). */
+  desdeCaso?: { id: string; titulo: string };
   valoracion: ValoracionPae;
   items: ItemPae[];
   ejecucion: EjecucionPae[];
@@ -160,11 +162,22 @@ export function problemasDeItem(item: ItemPae): string[] {
 
 /** Título de la lista de PAE: sin datos del paciente si se pide anónimo. */
 export function tituloPae(p: Pae, anonimo = false): string {
-  const quien = p.caso ? 'Caso de estudio' : anonimo || !p.valoracion.identificador ? 'Paciente A' : p.valoracion.identificador;
+  const quien = p.desdeCaso ? `Caso ficticio: ${p.desdeCaso.titulo}` : p.caso ? 'Caso de estudio' : anonimo || !p.valoracion.identificador ? 'Paciente A' : p.valoracion.identificador;
   const diag = p.items[0] ? enunciado(p.items[0].diagnostico) : 'sin diagnósticos';
   return `${quien} · ${diag}`;
 }
 
 export function resumenPaciente(v: ValoracionPae): string {
   return resumenEdadSexo(v);
+}
+
+/** Secciones del caso que se precargan: la situación y qué valorar. Los problemas e intervenciones los arma el estudiante. */
+export const SECCIONES_PRECARGA_CASO = ['Situación', 'Qué valorar'];
+
+/** Valoración de práctica desde un caso ficticio (AMBO-308). */
+export function valoracionDesdeCaso(caso: { titulo: string; cuerpo: { titulo: string; puntos: string[] }[] }): ValoracionPae {
+  const partes = caso.cuerpo
+    .filter((s) => SECCIONES_PRECARGA_CASO.includes(s.titulo))
+    .map((s) => `${s.titulo}:\n${s.puntos.map((x) => `- ${x}`).join('\n')}`);
+  return { ...valoracionVacia(), datos: partes.join('\n\n') };
 }

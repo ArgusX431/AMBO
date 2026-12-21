@@ -5,6 +5,8 @@ import { PacientesService } from './pacientes.service';
 import { DatosLocalesService } from '../datos/datos-locales.service';
 import { DatosLocalesFalso } from '../datos/datos-locales-falso';
 import { datosVacios } from '../modelos/paciente';
+import { PaqueteContenido } from '../modelos/ficha.model';
+import casosJson from '../../../assets/contenido/casos.json';
 
 describe('PaeService (AMBO-276)', () => {
   let base: DatosLocalesFalso;
@@ -55,5 +57,20 @@ describe('PaeService (AMBO-276)', () => {
     expect(caso.fichaId).toBeNull();
     expect(JSON.stringify(caso)).not.toContain('JPZ');
     expect(base.cantidad(COLECCION_PAE)).toBe(2);
+  });
+
+  it('usa los casos ficticios como datos de prueba, sin textos de NANDA, NOC ni NIC (AMBO-308 y 309)', async () => {
+    const servicio = TestBed.inject(PaeService);
+    const casos = (casosJson as unknown as PaqueteContenido).fichas.filter((f) => f.id !== 'caso-como-usarlos');
+    expect(casos.length).toBeGreaterThanOrEqual(16);
+    for (const caso of casos) {
+      const id = await servicio.crearDesdeCaso(caso);
+      const p = (await servicio.leer(id))!.datos;
+      expect(p.desdeCaso).toEqual({ id: caso.id, titulo: caso.titulo });
+      expect(p.valoracion.datos, caso.id).toContain('Situación:');
+      expect(p.valoracion.datos, caso.id).not.toMatch(/\b(NANDA|NOC|NIC)\b/);
+      expect(p.valoracion.identificador).toBe('');
+    }
+    expect(base.cantidad(COLECCION_PAE)).toBe(casos.length);
   });
 });

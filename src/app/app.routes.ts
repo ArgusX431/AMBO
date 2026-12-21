@@ -137,6 +137,7 @@ export const routes: Routes = [
   { path: 'pae/biblioteca/:tipo/:id', loadComponent: () => import('./bloques/pae/biblioteca/elemento/elemento-biblioteca.page').then((m) => m.ElementoBibliotecaPage) },
   { path: 'pae/planes', loadComponent: () => import('./bloques/pae/planes/planes.page').then((m) => m.PlanesPage) },
   { path: 'pae/plan/:id', loadComponent: () => import('./bloques/pae/constructor/constructor-pae.page').then((m) => m.ConstructorPaePage) },
+  { path: 'pae/desde-caso/:casoId', loadComponent: () => import('./bloques/pae/desde-caso/desde-caso.page').then((m) => m.DesdeCasoPage) },
   { path: 'pae/lenguaje', loadComponent: () => import('./bloques/pae/lenguaje/buscador-lenguaje.page').then((m) => m.BuscadorLenguajePage) },
   { path: 'pae', loadComponent: () => import('./bloques/pae/pae.page').then((m) => m.PaePage) },
   {
