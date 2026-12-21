@@ -96,3 +96,10 @@ En *Cuenta y privacidad > Datos del teléfono*:
 - **Restaurar:** se elige el archivo, se pone la contraseña y se confirma con un segundo toque. Reemplaza todo lo que
   hay en el teléfono. Con otra contraseña no toca nada.
 - **Borrar todo:** dos pasos, el segundo pide escribir BORRAR. Borra la base y los ajustes de Ambo, y recarga la app.
+
+## Bitácora de prácticas (AMBO-301 a 303)
+
+En *Estudio y prácticas > Bitácora*: horas por fecha y rotación (de a media hora), y procedimientos elegidos de una
+lista, marcados como hechos o vistos. El resumen muestra el total por rotación y cuántas veces se hizo o vio cada
+procedimiento. El PDF para la escuela lleva solo esos totales, sin notas ni datos de pacientes. Colecciones
+`bitacora-horas` y `bitacora-procedimientos`.

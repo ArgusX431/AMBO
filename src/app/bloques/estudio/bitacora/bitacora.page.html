@@ -1,0 +1,153 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Bitácora de prácticas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (!disponible) {
+    <p id="sin-base">La bitácora se guarda en el teléfono. Abrí Ambo desde la app instalada.</p>
+  } @else if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else {
+    <p><ion-note>Registrá tus horas y procedimientos. No cargues datos de pacientes.</ion-note></p>
+    <ion-segment [value]="vista()" (ionChange)="elegirVista($event)" aria-label="Qué ver">
+      <ion-segment-button value="horas" id="ver-horas"><ion-label>Horas</ion-label></ion-segment-button>
+      <ion-segment-button value="procedimientos" id="ver-procedimientos"><ion-label>Procedimientos</ion-label></ion-segment-button>
+      <ion-segment-button value="resumen" id="ver-resumen"><ion-label>Resumen</ion-label></ion-segment-button>
+    </ion-segment>
+
+    @switch (vista()) {
+      @case ('horas') {
+        <ion-list lines="full" id="form-horas">
+          <ion-item>
+            <ion-input class="fecha-horas" type="date" label="Fecha" labelPlacement="stacked" [value]="fechaHoras()" (ionInput)="fechaHoras.set(valor($event))"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-select class="rotacion-horas" label="Rotación" labelPlacement="stacked" interface="popover" [value]="rotacionHoras()" (ionChange)="rotacionHoras.set(valor($event))">
+              @for (r of rotaciones; track r) {
+                <ion-select-option [value]="r">{{ r }}</ion-select-option>
+              }
+            </ion-select>
+          </ion-item>
+          <ion-item>
+            <ion-input class="cantidad-horas" inputmode="decimal" label="Horas" labelPlacement="stacked" placeholder="6" [value]="cantidadHoras()" (ionInput)="cantidadHoras.set(valor($event))"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input class="nota-horas" label="Nota (opcional)" labelPlacement="stacked" [value]="notaHoras()" (ionInput)="notaHoras.set(valor($event))"></ion-input>
+          </ion-item>
+        </ion-list>
+        <ion-button expand="block" id="agregar-horas" (click)="agregarHoras()">Agregar horas</ion-button>
+
+        <ion-list id="lista-horas">
+          @for (h of bitacora.horas(); track h.id) {
+            <ion-item class="registro-horas">
+              <ion-label class="ion-text-wrap">
+                <h3>{{ fecha(h.datos.fecha) }} · {{ h.datos.rotacion }} · {{ horasTexto(h.datos.horas) }}</h3>
+                @if (h.datos.nota) {
+                  <p>{{ h.datos.nota }}</p>
+                }
+              </ion-label>
+              <ion-button slot="end" fill="clear" size="small" color="danger" (click)="borrar('horas', h.id)">Borrar</ion-button>
+            </ion-item>
+          }
+        </ion-list>
+      }
+
+      @case ('procedimientos') {
+        <ion-list lines="full" id="form-procedimiento">
+          <ion-item>
+            <ion-input class="fecha-proc" type="date" label="Fecha" labelPlacement="stacked" [value]="fechaProc()" (ionInput)="fechaProc.set(valor($event))"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-select class="rotacion-proc" label="Rotación" labelPlacement="stacked" interface="popover" [value]="rotacionProc()" (ionChange)="rotacionProc.set(valor($event))">
+              @for (r of rotaciones; track r) {
+                <ion-select-option [value]="r">{{ r }}</ion-select-option>
+              }
+            </ion-select>
+          </ion-item>
+          <ion-item>
+            <ion-select class="procedimiento" label="Procedimiento" labelPlacement="stacked" interface="popover" [value]="procedimiento()" (ionChange)="procedimiento.set(valor($event))">
+              @for (p of procedimientosLista; track p) {
+                <ion-select-option [value]="p">{{ p }}</ion-select-option>
+              }
+            </ion-select>
+          </ion-item>
+          @if (procedimiento() === 'Otro') {
+            <ion-item>
+              <ion-input class="otro" label="¿Cuál?" labelPlacement="stacked" [value]="otro()" (ionInput)="otro.set(valor($event))"></ion-input>
+            </ion-item>
+          }
+          <ion-segment class="modo" [value]="modo()" (ionChange)="modo.set($any(valor($event)))" aria-label="Cómo participaste">
+            <ion-segment-button value="realizado"><ion-label>Lo hice</ion-label></ion-segment-button>
+            <ion-segment-button value="presenciado"><ion-label>Lo vi</ion-label></ion-segment-button>
+          </ion-segment>
+          <ion-item>
+            <ion-input class="nota-proc" label="Nota (opcional)" labelPlacement="stacked" [value]="notaProc()" (ionInput)="notaProc.set(valor($event))"></ion-input>
+          </ion-item>
+        </ion-list>
+        <ion-button expand="block" id="agregar-procedimiento" (click)="agregarProcedimiento()">Agregar procedimiento</ion-button>
+
+        <ion-list id="lista-procedimientos">
+          @for (p of bitacora.procedimientos(); track p.id) {
+            <ion-item class="registro-procedimiento">
+              <ion-label class="ion-text-wrap">
+                <h3>{{ nombre(p.datos) }}</h3>
+                <p>{{ fecha(p.datos.fecha) }} · {{ p.datos.rotacion }} · {{ p.datos.modo === 'realizado' ? 'Lo hice' : 'Lo vi' }}</p>
+                @if (p.datos.nota) {
+                  <p>{{ p.datos.nota }}</p>
+                }
+              </ion-label>
+              <ion-button slot="end" fill="clear" size="small" color="danger" (click)="borrar('procedimiento', p.id)">Borrar</ion-button>
+            </ion-item>
+          }
+        </ion-list>
+      }
+
+      @case ('resumen') {
+        <h2>Horas por rotación</h2>
+        <ion-list id="totales">
+          @for (t of bitacora.totales(); track t.rotacion) {
+            <ion-item class="total-rotacion">
+              <ion-label>{{ t.rotacion }}</ion-label>
+              <ion-note slot="end">{{ horasTexto(t.horas) }} · {{ t.dias }} {{ t.dias === 1 ? 'día' : 'días' }}</ion-note>
+            </ion-item>
+          } @empty {
+            <ion-item><ion-label><ion-note>Todavía no cargaste horas.</ion-note></ion-label></ion-item>
+          }
+          @if (bitacora.totales().length) {
+            <ion-item id="total-general"><ion-label><strong>Total</strong></ion-label><ion-note slot="end">{{ horasTexto(totalGeneral()) }}</ion-note></ion-item>
+          }
+        </ion-list>
+
+        <h2>Procedimientos</h2>
+        <ion-list id="conteo">
+          @for (c of bitacora.conteo(); track c.procedimiento) {
+            <ion-item class="conteo-procedimiento">
+              <ion-label class="ion-text-wrap">{{ c.procedimiento }}</ion-label>
+              <ion-note slot="end">{{ c.realizados }} hechos · {{ c.presenciados }} vistos</ion-note>
+            </ion-item>
+          } @empty {
+            <ion-item><ion-label><ion-note>Todavía no cargaste procedimientos.</ion-note></ion-label></ion-item>
+          }
+        </ion-list>
+
+        <ion-item>
+          <ion-input id="estudiante" label="Tu nombre (opcional, para el PDF)" labelPlacement="stacked" [value]="estudiante()" (ionInput)="estudiante.set(valor($event))"></ion-input>
+        </ion-item>
+        <ion-button expand="block" fill="outline" id="exportar-bitacora" (click)="exportarPdf()">Exportar PDF para la escuela</ion-button>
+        <p><ion-note>El PDF tiene solo los totales y los procedimientos: no lleva notas ni datos de pacientes.</ion-note></p>
+      }
+    }
+
+    @for (e of errores(); track e) {
+      <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+    }
+    @if (mensaje()) {
+      <p id="mensaje-bitacora" role="status">{{ mensaje() }}</p>
+    }
+  }
+</ion-content>
