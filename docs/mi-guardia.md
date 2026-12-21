@@ -66,5 +66,6 @@ una base en memoria con el mismo comportamiento que el servicio real.
 
 "Copiar" y "Compartir" (si el sistema lo permite) usan `textoPase()`. Por defecto el texto no lleva el
 identificador; para incluirlo hay que activar el interruptor, que muestra un aviso.
-Fuente de la estructura: OMS y Joint Commission International, *Soluciones para la seguridad del paciente*,
-solución 3 (2007).
+Basado en: Centro Colaborador de la OMS sobre Soluciones para la Seguridad del Paciente, *Comunicación durante el
+traspaso de pacientes*, Soluciones para la seguridad del paciente, volumen 1, solución 3 (mayo de 2007), que recomienda
+una técnica estandarizada como SBAR. ISBAR le suma la identificación.
