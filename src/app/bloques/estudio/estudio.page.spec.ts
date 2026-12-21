@@ -14,6 +14,7 @@ describe('EstudioPage', () => {
     expect(el.querySelector('#item-practicas')?.textContent).toContain('Guía de prácticas');
     expect(el.querySelector('#item-casos')?.textContent).toContain('Casos ficticios');
     expect(el.querySelector('#item-glosario')?.textContent).toContain('Glosario');
+    expect(el.querySelector('#item-flashcards')?.textContent).toContain('Flashcards');
     expect(el.textContent).not.toContain('Próximamente');
   });
 });

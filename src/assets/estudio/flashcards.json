@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "fecha": "2026-12-20",
+  "autor": "Equipo Ambo",
+  "fuente": "Tarjetas propias del Equipo Ambo, armadas a partir de los módulos de la app.",
+  "tarjetas": [
+    {
+      "id": "fc-momentos-manos",
+      "tema": "Bioseguridad",
+      "rotaciones": [],
+      "frente": "¿Cuáles son los cinco momentos de la higiene de manos?",
+      "dorso": "Antes de tocar al paciente, antes de una tarea limpia o aséptica, después del riesgo de exposición a fluidos, después de tocar al paciente y después de tocar su entorno."
+    },
+    {
+      "id": "fc-fc-adulto",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [],
+      "frente": "Frecuencia cardíaca normal en un adulto en reposo",
+      "dorso": "Entre 60 y 100 latidos por minuto."
+    },
+    {
+      "id": "fc-npo",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [
+        "Cirugía",
+        "Quirófano"
+      ],
+      "frente": "¿Qué significa NPO?",
+      "dorso": "Nada por boca."
+    }
+  ]
+}

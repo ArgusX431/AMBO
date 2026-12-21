@@ -151,6 +151,7 @@ export const routes: Routes = [
       aviso: 'Casos inventados para estudiar: situación, qué valorar, problemas, intervenciones y preguntas para pensar.',
     },
   },
+  { path: 'estudio/flashcards', loadComponent: () => import('./bloques/estudio/flashcards/flashcards.page').then((m) => m.FlashcardsPage) },
   { path: 'estudio/glosario', loadComponent: () => import('./bloques/estudio/glosario/glosario.page').then((m) => m.GlosarioPage) },
   { path: 'estudio/ecg/casos', loadComponent: () => import('./bloques/estudio/ecg/casos/casos-ecg.page').then((m) => m.CasosEcgPage) },
   { path: 'estudio/ecg/guia', loadComponent: () => import('./bloques/estudio/ecg/guia/guia-ecg.page').then((m) => m.GuiaEcgPage) },
