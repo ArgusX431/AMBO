@@ -42,6 +42,330 @@
       ],
       "correcta": 1,
       "explicacion": "Escrita a mano, la U puede confundirse con un 0 o un 4 y multiplicar la dosis. Se recomienda escribir \"unidades\" completo."
+    },
+    {
+      "id": "pq-cm-hipoglucemia",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "enunciado": "Una persona con diabetes está sudorosa, temblorosa y algo confundida. ¿Qué es lo primero que conviene hacer?",
+      "opciones": [
+        "Esperar al próximo control programado",
+        "Medir la glucemia capilar y seguir el protocolo de hipoglucemia",
+        "Darle la insulina indicada para el almuerzo",
+        "Dejarla dormir para que descanse"
+      ],
+      "correcta": 1,
+      "explicacion": "Sudor, temblor y confusión son signos típicos de hipoglucemia. Hay que confirmarla con la glucemia capilar y actuar según el protocolo del servicio, avisando al médico."
+    },
+    {
+      "id": "pq-cm-fowler",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "enunciado": "Una persona con insuficiencia cardíaca tiene falta de aire al acostarse. ¿Qué posición la ayuda?",
+      "opciones": [
+        "Decúbito supino, sin almohada",
+        "Trendelenburg",
+        "Semisentada (Fowler)",
+        "Decúbito prono"
+      ],
+      "correcta": 2,
+      "explicacion": "Elevar la cabecera disminuye el retorno de líquido a los pulmones y facilita la respiración. Trendelenburg y supino empeoran la falta de aire."
+    },
+    {
+      "id": "pq-cm-lpp",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "enunciado": "¿Cuál de estas medidas previene las lesiones por presión?",
+      "opciones": [
+        "Masajear con fuerza las zonas enrojecidas",
+        "Cambiar de posición en forma regular y revisar la piel",
+        "Dejar a la persona siempre en la misma posición para que descanse",
+        "Usar flotadores tipo rosca bajo la cadera"
+      ],
+      "correcta": 1,
+      "explicacion": "Los cambios de posición regulares y la valoración de la piel alivian la presión. Masajear zonas enrojecidas y los flotadores tipo rosca pueden dañar más el tejido."
+    },
+    {
+      "id": "pq-cm-fovea",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "enunciado": "Al presionar el tobillo hinchado de una persona queda una marca que tarda en desaparecer. ¿Cómo se llama ese signo?",
+      "opciones": [
+        "Signo de la fóvea (edema con fóvea)",
+        "Cianosis",
+        "Relleno capilar lento",
+        "Ictericia"
+      ],
+      "correcta": 0,
+      "explicacion": "Cuando la presión deja un hoyo que tarda en volver, el edema es con fóvea. Se registra dónde está y cuánto tarda en recuperarse."
+    },
+    {
+      "id": "pq-cm-caidas",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Clínica médica"
+      ],
+      "enunciado": "Una persona mayor tiene riesgo de caídas. ¿Qué medida corresponde?",
+      "opciones": [
+        "Dejar la cama en la posición más alta",
+        "Dejar el timbre al alcance y la cama baja y frenada",
+        "Retirar los anteojos de noche",
+        "Pedirle que se levante sola para fortalecerse"
+      ],
+      "correcta": 1,
+      "explicacion": "Cama baja y frenada, timbre a mano, buena iluminación y elementos de uso al alcance reducen el riesgo de caídas."
+    },
+    {
+      "id": "pq-ci-cirugia-segura",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Cirugía",
+        "Quirófano"
+      ],
+      "enunciado": "¿En qué momentos se aplica la lista de verificación de cirugía segura?",
+      "opciones": [
+        "Solo al ingresar al hospital",
+        "Antes de la anestesia, antes de la incisión y antes de que el paciente salga del quirófano",
+        "Solo al terminar la cirugía",
+        "Una vez por día en la sala"
+      ],
+      "correcta": 1,
+      "explicacion": "La lista de la OMS tiene tres momentos: antes de la inducción anestésica, antes de la incisión y antes de que el paciente salga del quirófano."
+    },
+    {
+      "id": "pq-ci-infeccion-herida",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Cirugía"
+      ],
+      "enunciado": "¿Cuál de estos hallazgos en una herida quirúrgica sugiere infección?",
+      "opciones": [
+        "Bordes unidos y secos",
+        "Enrojecimiento, calor y secreción purulenta",
+        "Una costra fina",
+        "Leve molestia al tocar en el primer día"
+      ],
+      "correcta": 1,
+      "explicacion": "Enrojecimiento que se extiende, calor, secreción purulenta, mal olor y fiebre orientan a infección y hay que comunicarlos."
+    },
+    {
+      "id": "pq-ci-movilizacion",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Cirugía"
+      ],
+      "enunciado": "¿Por qué se promueve la movilización temprana después de una cirugía?",
+      "opciones": [
+        "Para que la herida cierre más rápido sin cuidados",
+        "Para prevenir complicaciones respiratorias y trombosis",
+        "Porque reemplaza la analgesia",
+        "Para acortar el ayuno"
+      ],
+      "correcta": 1,
+      "explicacion": "Moverse pronto mejora la ventilación y la circulación, y reduce el riesgo de neumonía, trombosis y lesiones por presión."
+    },
+    {
+      "id": "pq-ci-npo",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [
+        "Cirugía",
+        "Quirófano"
+      ],
+      "enunciado": "¿Por qué se indica nada por boca (NPO) antes de una cirugía con anestesia?",
+      "opciones": [
+        "Para que baje de peso",
+        "Para disminuir el riesgo de broncoaspiración",
+        "Porque la medicación no se absorbe",
+        "Para que duerma mejor"
+      ],
+      "correcta": 1,
+      "explicacion": "Con el estómago vacío disminuye el riesgo de que el contenido gástrico pase a la vía aérea durante la anestesia."
+    },
+    {
+      "id": "pq-ci-eva",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Cirugía"
+      ],
+      "enunciado": "¿Qué escala sirve para valorar el dolor en un adulto que puede comunicarse?",
+      "opciones": [
+        "Escala de Glasgow",
+        "Puntaje de Apgar",
+        "Escala visual analógica (EVA) de 0 a 10",
+        "Escala de Downton"
+      ],
+      "correcta": 2,
+      "explicacion": "La EVA permite que la persona marque la intensidad de su dolor de 0 a 10. Glasgow valora conciencia y Apgar se usa en el recién nacido."
+    },
+    {
+      "id": "pq-gu-no-responde",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "enunciado": "Encontrás a una persona tirada que no responde. ¿Qué hacés primero?",
+      "opciones": [
+        "Darle agua",
+        "Comprobar que el lugar sea seguro, pedir ayuda y ver si respira",
+        "Buscar sus documentos",
+        "Esperar a que se despierte"
+      ],
+      "correcta": 1,
+      "explicacion": "La secuencia de soporte vital básico empieza por la seguridad de la escena, comprobar si responde, pedir ayuda y ver si respira con normalidad."
+    },
+    {
+      "id": "pq-gu-rcp-frecuencia",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "enunciado": "¿A qué ritmo se hacen las compresiones torácicas en un adulto?",
+      "opciones": [
+        "Entre 60 y 80 por minuto",
+        "Entre 100 y 120 por minuto",
+        "Más de 150 por minuto",
+        "Lo más lento posible"
+      ],
+      "correcta": 1,
+      "explicacion": "Las guías de RCP indican compresiones de 100 a 120 por minuto, dejando que el pecho vuelva a su posición entre una y otra. El metrónomo de la app marca ese ritmo."
+    },
+    {
+      "id": "pq-gu-acv-hora",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "enunciado": "Ante una persona con síntomas de ACV, ¿qué dato es clave registrar?",
+      "opciones": [
+        "Su grupo sanguíneo",
+        "La hora de inicio de los síntomas o la última vez que se la vio bien",
+        "Qué comió ayer",
+        "Su peso exacto"
+      ],
+      "correcta": 1,
+      "explicacion": "Los tratamientos del ACV dependen del tiempo transcurrido desde el inicio, por eso la hora es un dato fundamental."
+    },
+    {
+      "id": "pq-gu-dolor-pecho",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Guardia"
+      ],
+      "enunciado": "Una persona llega con dolor de pecho opresivo. ¿Qué estudio se hace lo antes posible?",
+      "opciones": [
+        "Radiografía de tobillo",
+        "Electrocardiograma",
+        "Análisis de orina",
+        "Ecografía abdominal"
+      ],
+      "correcta": 1,
+      "explicacion": "El ECG temprano permite detectar un síndrome coronario agudo y decidir rápido. No hay que esperar a que pase el dolor."
+    },
+    {
+      "id": "pq-gu-glasgow",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Guardia",
+        "Terapia intensiva"
+      ],
+      "enunciado": "¿Qué evalúa la escala de Glasgow?",
+      "opciones": [
+        "Dolor, temperatura y pulso",
+        "Apertura ocular, respuesta verbal y respuesta motora",
+        "Fuerza en los cuatro miembros",
+        "Color, tono y llanto"
+      ],
+      "correcta": 1,
+      "explicacion": "Glasgow suma tres respuestas: ocular, verbal y motora. Sirve para valorar el nivel de conciencia y compararlo en el tiempo."
+    },
+    {
+      "id": "pq-uti-alarma",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Terapia intensiva"
+      ],
+      "enunciado": "Suena la alarma del monitor de un paciente. ¿Qué corresponde?",
+      "opciones": [
+        "Silenciarla y seguir con lo que estabas haciendo",
+        "Ir a ver al paciente antes de silenciarla",
+        "Bajar el volumen para siempre",
+        "Esperar a que deje de sonar"
+      ],
+      "correcta": 1,
+      "explicacion": "Una alarma puede indicar un problema real. Primero se valora al paciente; después se resuelve la causa y, si corresponde, se ajusta la alarma."
+    },
+    {
+      "id": "pq-uti-aspiracion",
+      "tema": "Cuidados",
+      "rotaciones": [
+        "Terapia intensiva"
+      ],
+      "enunciado": "¿Qué técnica se usa para aspirar secreciones por un tubo endotraqueal?",
+      "opciones": [
+        "Limpia, sin guantes",
+        "Estéril",
+        "Cualquiera, mientras sea rápida",
+        "Solo con la mano dominante sin guante"
+      ],
+      "correcta": 1,
+      "explicacion": "La vía aérea artificial es una puerta de entrada a infecciones, por eso la aspiración por tubo se hace con técnica estéril."
+    },
+    {
+      "id": "pq-uti-diuresis",
+      "tema": "Valoración y signos vitales",
+      "rotaciones": [
+        "Terapia intensiva"
+      ],
+      "enunciado": "En un paciente con sepsis, la diuresis horaria cae mucho. ¿Qué puede indicar?",
+      "opciones": [
+        "Que está mejorando",
+        "Que los riñones reciben poca sangre (posible shock)",
+        "Que tomó poca agua ayer",
+        "Nada relevante"
+      ],
+      "correcta": 1,
+      "explicacion": "La caída de la diuresis es un signo de hipoperfusión y puede indicar que la sepsis progresa hacia el shock. Hay que avisar enseguida."
+    },
+    {
+      "id": "pq-uti-doble-chequeo",
+      "tema": "Medicación y cálculos",
+      "rotaciones": [
+        "Terapia intensiva"
+      ],
+      "enunciado": "¿Qué práctica reduce errores con la medicación de alto riesgo?",
+      "opciones": [
+        "Prepararla de memoria",
+        "El doble chequeo independiente",
+        "Abreviar los nombres",
+        "Preparar todo el turno junto al principio"
+      ],
+      "correcta": 1,
+      "explicacion": "En los medicamentos de alto riesgo, que una segunda persona verifique por separado la indicación, el cálculo y la preparación ayuda a detectar errores."
+    },
+    {
+      "id": "pq-uti-fv",
+      "tema": "Emergencias",
+      "rotaciones": [
+        "Terapia intensiva",
+        "Guardia"
+      ],
+      "enunciado": "El monitor muestra fibrilación ventricular y la persona no tiene pulso. ¿Qué corresponde?",
+      "opciones": [
+        "Esperar a ver si se normaliza",
+        "Activar el código de paro, empezar RCP y desfibrilar lo antes posible",
+        "Tomar la presión",
+        "Hacer un ECG de 12 derivaciones primero"
+      ],
+      "correcta": 1,
+      "explicacion": "La FV es un ritmo de paro desfibrilable: el tiempo hasta la desfibrilación y una RCP de calidad son lo que más importa."
     }
   ]
 }
