@@ -1,6 +1,7 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { DatosLocalesService, Registro } from '../datos/datos-locales.service';
 import { AjustesGuardiaService } from './ajustes-guardia.service';
+import { DatosControl, TipoHerida, problemasDeControl, problemasDeHerida } from '../modelos/herida';
 import {
   BalanceGuardado,
   CasoAnonimo,
@@ -136,6 +137,29 @@ export class PacientesService {
       }
     }
     await this.cargar();
+  }
+
+  /** Agrega una herida a la ficha (AMBO-263). */
+  async agregarHerida(id: string, ubicacion: string, tipo: string): Promise<ResultadoFicha> {
+    const problemas = problemasDeHerida(ubicacion, tipo);
+    if (problemas.length) return { ok: false, problemas };
+    const herida = { id: nuevoId(), ubicacion: ubicacion.trim(), tipo: tipo as TipoHerida, creada: this.datos.ahora(), controles: [] };
+    return this.cambiar(id, (f) => ({ ...f, heridas: [...(f.heridas ?? []), herida] }));
+  }
+
+  /** Agrega un control con medidas a una herida, con la fecha y hora de ahora (AMBO-263). */
+  async agregarControlHerida(id: string, heridaId: string, c: DatosControl): Promise<ResultadoFicha> {
+    const problemas = problemasDeControl(c);
+    if (problemas.length) return { ok: false, problemas };
+    const control = { ...c, bordesYPiel: c.bordesYPiel.trim(), nota: c.nota.trim(), id: nuevoId(), fecha: this.datos.ahora() };
+    return this.cambiar(id, (f) => ({
+      ...f,
+      heridas: (f.heridas ?? []).map((h) => (h.id === heridaId ? { ...h, controles: [...h.controles, control] } : h)),
+    }));
+  }
+
+  async borrarHerida(id: string, heridaId: string): Promise<ResultadoFicha> {
+    return this.cambiar(id, (f) => ({ ...f, heridas: (f.heridas ?? []).filter((h) => h.id !== heridaId) }));
   }
 
   /** Agrega una tarea con hora (AMBO-255). */

@@ -1,0 +1,115 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button [defaultHref]="'/mi-guardia/ficha/' + fichaId" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ herida()?.ubicacion ?? 'Herida' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (cargando()) {
+    <div class="ion-text-center ion-padding"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (herida(); as h) {
+    <div class="ion-padding-horizontal">
+      <h1 id="titulo-herida">{{ h.ubicacion }}</h1>
+      <p>{{ h.tipo }} · cargada el {{ h.creada | date: 'dd/MM' }}</p>
+      <p><ion-note>Evolución escrita, sin fotos. Medí siempre con el mismo método.</ion-note></p>
+    </div>
+
+    <ion-list lines="full" id="evolucion">
+      <ion-list-header><ion-label>Evolución (la más reciente arriba)</ion-label></ion-list-header>
+      @for (f of filas(); track f.control.id) {
+        <ion-item class="control-herida">
+          <ion-label class="ion-text-wrap">
+            <p class="hora">{{ f.control.fecha | date: 'dd/MM HH:mm' }}</p>
+            @if (medidas(f.control)) {
+              <h3 class="medidas">
+                {{ medidas(f.control) }}
+                @if (f.cambio) {
+                  <span class="cambio">({{ f.cambio }})</span>
+                }
+              </h3>
+            }
+            @if (f.control.estadio) {
+              <p>{{ f.control.estadio }}</p>
+            }
+            @if (f.control.tejidos.length) {
+              <p>Lecho: {{ f.control.tejidos.join(', ') }}</p>
+            }
+            @if (f.control.exudadoCantidad || f.control.exudadoTipo) {
+              <p>Exudado: {{ exudado(f.control) }}</p>
+            }
+            @if (f.control.bordesYPiel) {
+              <p>Bordes y piel: {{ f.control.bordesYPiel }}</p>
+            }
+            @if (f.control.nota) {
+              <p class="nota-control">{{ f.control.nota }}</p>
+            }
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Todavía no hay controles.</ion-note></ion-label></ion-item>
+      }
+    </ion-list>
+
+    <ion-list lines="full" id="nuevo-control">
+      <ion-list-header><ion-label>Nuevo control</ion-label></ion-list-header>
+      <ion-item>
+        <ion-input class="medida-largo" inputmode="decimal" label="Largo (cm)" labelPlacement="stacked" [value]="textos().largo" (ionInput)="cambiarMedida('largo', $event)"></ion-input>
+        <ion-input class="medida-ancho" inputmode="decimal" label="Ancho (cm)" labelPlacement="stacked" [value]="textos().ancho" (ionInput)="cambiarMedida('ancho', $event)"></ion-input>
+        <ion-input class="medida-profundidad" inputmode="decimal" label="Profundidad (cm)" labelPlacement="stacked" [value]="textos().profundidad" (ionInput)="cambiarMedida('profundidad', $event)"></ion-input>
+      </ion-item>
+      @if (h.tipo === 'Por presión') {
+        <ion-item>
+          <ion-select class="estadio" label="Estadio" interface="popover" [value]="control().estadio" (ionChange)="cambiarTexto('estadio', $event)">
+            <ion-select-option value="">Sin dato</ion-select-option>
+            @for (e of estadios; track e) {
+              <ion-select-option [value]="e">{{ e }}</ion-select-option>
+            }
+          </ion-select>
+        </ion-item>
+      }
+      <ion-item lines="none"><ion-label>Lecho</ion-label></ion-item>
+      @for (t of tejidos; track t) {
+        <ion-item lines="none">
+          <ion-checkbox [class]="'tejido tejido-' + t" [checked]="control().tejidos.includes(t)" (ionChange)="alternarTejido(t)">{{ t }}</ion-checkbox>
+        </ion-item>
+      }
+      <ion-item>
+        <ion-select class="exudado-cantidad" label="Exudado: cantidad" interface="popover" [value]="control().exudadoCantidad" (ionChange)="cambiarTexto('exudadoCantidad', $event)">
+          <ion-select-option value="">Sin dato</ion-select-option>
+          @for (c of cantidades; track c) {
+            <ion-select-option [value]="c">{{ c }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <ion-item>
+        <ion-select class="exudado-tipo" label="Exudado: tipo" interface="popover" [value]="control().exudadoTipo" (ionChange)="cambiarTexto('exudadoTipo', $event)">
+          <ion-select-option value="">Sin dato</ion-select-option>
+          @for (t of tiposExudado; track t) {
+            <ion-select-option [value]="t">{{ t }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <ion-item>
+        <ion-textarea class="bordes" label="Bordes y piel alrededor" labelPlacement="stacked" [autoGrow]="true" [value]="control().bordesYPiel" (ionInput)="cambiarTexto('bordesYPiel', $event)"></ion-textarea>
+      </ion-item>
+      <ion-item>
+        <ion-textarea class="nota" label="Nota" labelPlacement="stacked" [autoGrow]="true" [value]="control().nota" (ionInput)="cambiarTexto('nota', $event)"></ion-textarea>
+      </ion-item>
+    </ion-list>
+
+    <div class="ion-padding">
+      @for (e of errores(); track e) {
+        <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+      }
+      <ion-button expand="block" id="guardar-control" (click)="guardar()">Guardar control con la hora de ahora</ion-button>
+      <ion-button expand="block" fill="clear" color="danger" id="borrar-herida" (click)="borrar()">
+        {{ confirmarBorrado() ? 'Tocá de nuevo para borrar la herida' : 'Borrar herida' }}
+      </ion-button>
+    </div>
+  } @else {
+    <p class="ion-padding" id="herida-no-encontrada">La herida ya no existe.</p>
+  }
+</ion-content>

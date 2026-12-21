@@ -101,6 +101,35 @@
       </ion-item>
     </ion-list>
 
+    <ion-list lines="full" id="heridas-ficha">
+      <ion-list-header><ion-label>Heridas</ion-label></ion-list-header>
+      @for (h of heridas(); track h.herida.id) {
+        <ion-item button detail class="herida" [routerLink]="['/mi-guardia/ficha', id, 'herida', h.herida.id]">
+          <ion-label class="ion-text-wrap">
+            <h3>{{ h.herida.ubicacion }} · {{ h.herida.tipo }}</h3>
+            @if (h.ultimo; as u) {
+              <p>Último control {{ u.fecha | date: 'dd/MM HH:mm' }}{{ medidas(u) ? ' · ' + medidas(u) : '' }}</p>
+            } @else {
+              <p>Sin controles todavía.</p>
+            }
+          </ion-label>
+        </ion-item>
+      } @empty {
+        <ion-item><ion-label><ion-note>Sin heridas cargadas. La evolución es escrita, sin fotos.</ion-note></ion-label></ion-item>
+      }
+      <ion-item>
+        <ion-input id="ubicacion-herida" label="Ubicación" labelPlacement="stacked" placeholder="Sacro" [maxlength]="60" [value]="ubicacionHerida()" (ionInput)="ubicacionHerida.set(valor($event))"></ion-input>
+        <ion-select id="tipo-herida" slot="end" label="Tipo" labelPlacement="stacked" interface="popover" [value]="tipoHerida()" (ionChange)="tipoHerida.set(valor($event))">
+          @for (t of tiposHerida; track t) {
+            <ion-select-option [value]="t">{{ t }}</ion-select-option>
+          }
+        </ion-select>
+      </ion-item>
+      <ion-item lines="none">
+        <ion-button fill="outline" id="agregar-herida" [disabled]="!ubicacionHerida().trim() || !tipoHerida()" (click)="agregarHerida()">Agregar herida</ion-button>
+      </ion-item>
+    </ion-list>
+
     <ion-list lines="full" id="escalas-ficha">
       <ion-list-header><ion-label>Escalas aplicadas</ion-label></ion-list-header>
       @for (e of escalas(); track e.id) {

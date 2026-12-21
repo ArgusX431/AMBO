@@ -1,3 +1,5 @@
+import { Herida } from './herida';
+
 /**
  * Ficha del paciente de Mi guardia (AMBO-247 a 253). Se guarda cifrada en el teléfono y lleva solo un
  * identificador mínimo: iniciales o alias, edad, sexo, sector y cama. Nunca nombre completo, DNI ni fotos.
@@ -95,6 +97,8 @@ export interface FichaPaciente {
   prioridad?: Prioridad | null;
   /** Etiquetas propias asignadas (AMBO-262). */
   etiquetas?: string[];
+  /** Heridas con su evolución (AMBO-263). */
+  heridas?: Herida[];
   /** Tareas y controles del turno (AMBO-255). */
   tareas?: Tarea[];
   /** Cuándo se archivó (al alta o a mano). Desde ahí corre el borrado automático (AMBO-251). */

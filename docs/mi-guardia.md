@@ -77,3 +77,11 @@ una técnica estandarizada como SBAR. ISBAR le suma la identificación.
   (`ambo.guardia.etiquetas`). Se borran en *Cuenta y privacidad*, y al borrarlas se sacan de las fichas.
 - **Filtros de la guardia:** por prioridad (o "sin prioridad"), por etiqueta y por escala. Por escala se usa la
   categoría de la propia escala (su interpretación) en la última aplicación guardada en la ficha.
+
+## Heridas (AMBO-263)
+
+Cada ficha puede tener heridas (ubicación y tipo). En `/mi-guardia/ficha/:id/herida/:heridaId` se cargan controles
+con largo, ancho y profundidad en cm (con coma o punto), estadio si es por presión, lecho, exudado, bordes y piel,
+y una nota. La evolución se muestra por fecha, la más reciente arriba, con el cambio de largo × ancho respecto del
+control anterior (es una aproximación, no un área exacta). No hay fotos. Los campos siguen el checklist
+"Valoración de una herida", y los estadios son los de la pantalla de estadios (NPIAP 2016).
