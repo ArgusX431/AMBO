@@ -21,4 +21,12 @@ describe('ProgresoEstudioService', () => {
     localStorage.setItem('ambo.estudio', '{roto');
     expect(TestBed.inject(ProgresoEstudioService).sabidas().size).toBe(0);
   });
+
+  it('registra la última respuesta de cada pregunta', () => {
+    const s = TestBed.inject(ProgresoEstudioService);
+    s.registrarRespuesta('p-1', false);
+    s.registrarRespuesta('p-1', true);
+    expect(s.respuestas()).toEqual({ 'p-1': true });
+    expect(JSON.parse(localStorage.getItem('ambo.estudio')!).respuestas).toEqual({ 'p-1': true });
+  });
 });

@@ -1,7 +1,7 @@
 import { Injectable, inject } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable, catchError, shareReplay, throwError } from 'rxjs';
-import { PaqueteFlashcards } from '../modelos/estudio';
+import { PaqueteFlashcards, PaquetePreguntas } from '../modelos/estudio';
 
 /** Carga los datos de estudio desde assets/estudio, una sola vez por archivo. */
 @Injectable({ providedIn: 'root' })
@@ -11,6 +11,10 @@ export class EstudioService {
 
   flashcards(): Observable<PaqueteFlashcards> {
     return this.cargar<PaqueteFlashcards>('assets/estudio/flashcards.json');
+  }
+
+  preguntas(): Observable<PaquetePreguntas> {
+    return this.cargar<PaquetePreguntas>('assets/estudio/preguntas.json');
   }
 
   protected cargar<T>(url: string): Observable<T> {

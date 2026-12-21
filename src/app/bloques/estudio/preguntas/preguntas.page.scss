@@ -1,0 +1,4 @@
+.opcion.correcta { --border-color: var(--ion-color-success); --color: var(--ion-color-success); }
+.opcion.incorrecta { --border-color: var(--ion-color-danger); --color: var(--ion-color-danger); }
+.opcion { text-transform: none; white-space: normal; }
+.explicacion { margin-top: 16px; padding: 12px; border-radius: 8px; background: var(--ion-color-light); }

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "fecha": "2026-12-20",
+  "autor": "Equipo Ambo",
+  "fuente": "Preguntas propias del Equipo Ambo, armadas a partir de los módulos de la app.",
+  "preguntas": [
+    {
+      "id": "pq-momento-manos",
+      "tema": "Bioseguridad",
+      "enunciado": "¿Cuándo corresponde hacer higiene de manos?",
+      "opciones": [
+        "Solo al terminar el turno",
+        "Antes y después de tocar al paciente, entre otros momentos",
+        "Solo si las manos se ven sucias",
+        "Solo antes de un procedimiento estéril"
+      ],
+      "correcta": 1,
+      "explicacion": "La higiene de manos se hace en cinco momentos: antes de tocar al paciente, antes de una tarea aséptica, después del riesgo de exposición a fluidos, después de tocar al paciente y después de tocar su entorno."
+    },
+    {
+      "id": "pq-fr-adulto",
+      "tema": "Valoración y signos vitales",
+      "enunciado": "Un adulto en reposo con 28 respiraciones por minuto tiene…",
+      "opciones": [
+        "Bradipnea",
+        "Frecuencia normal",
+        "Taquipnea",
+        "Apnea"
+      ],
+      "correcta": 2,
+      "explicacion": "En un adulto en reposo lo normal ronda entre 12 y 20 por minuto; por encima es taquipnea (taqui- = rápido, -pnea = respiración)."
+    },
+    {
+      "id": "pq-abreviatura-u",
+      "tema": "Medicación y cálculos",
+      "enunciado": "¿Por qué conviene no abreviar \"unidades\" con la letra U?",
+      "opciones": [
+        "Porque es poco elegante",
+        "Porque puede leerse como un cero o un cuatro",
+        "Porque está prohibido por ley",
+        "Porque no existe esa abreviatura"
+      ],
+      "correcta": 1,
+      "explicacion": "Escrita a mano, la U puede confundirse con un 0 o un 4 y multiplicar la dosis. Se recomienda escribir \"unidades\" completo."
+    }
+  ]
+}

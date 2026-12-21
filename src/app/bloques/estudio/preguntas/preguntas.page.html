@@ -1,0 +1,52 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Preguntas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-preguntas">No se pudieron cargar las preguntas. Probá de nuevo.</p></ion-text>
+  } @else {
+    <div class="filtros" role="group" aria-label="Filtrar por tema">
+      <ion-chip class="tema-chip" [outline]="tema() !== null" (click)="elegirTema(null)">Todos</ion-chip>
+      @for (t of temas; track t) {
+        <ion-chip class="tema-chip" [outline]="tema() !== t" (click)="elegirTema(t)">{{ t }}</ion-chip>
+      }
+    </div>
+
+    @if (actual(); as p) {
+      <p class="posicion"><ion-note>Pregunta {{ indice() + 1 }} de {{ lista().length }} · {{ p.tema }}</ion-note></p>
+      <h2 class="enunciado">{{ p.enunciado }}</h2>
+      <div class="opciones" role="group" aria-label="Opciones">
+        @for (o of p.opciones; track $index) {
+          <ion-button [class]="claseOpcion($index)" expand="block" fill="outline" [disabled]="respondida()" (click)="responder($index)">{{ o }}</ion-button>
+        }
+      </div>
+      @if (respondida()) {
+        <div class="explicacion" id="explicacion" role="status">
+          <h3>{{ elegida() === p.correcta ? '¡Correcto!' : 'No es esa.' }}</h3>
+          <p>{{ p.explicacion }}</p>
+        </div>
+      }
+    } @else {
+      <p id="sin-preguntas">Todavía no hay preguntas de este tema.</p>
+    }
+  }
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-note slot="start" class="ion-padding-start" id="aciertos">Aciertos: {{ aciertos() }} de {{ respondidas() }}</ion-note>
+    <ion-buttons slot="end">
+      <ion-button id="siguiente-pregunta" fill="solid" [disabled]="!respondida()" (click)="siguiente()">
+        {{ esUltima() ? 'Volver a empezar' : 'Siguiente' }}
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>
