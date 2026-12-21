@@ -25,4 +25,15 @@ describe('Glosario (AMBO-318)', () => {
   it('marca prefijos sin guion o sin ejemplo', () => {
     expect(problemasDeTermino({ id: 'x', tipo: 'prefijo', termino: 'hiper', significado: 'Exceso' }).length).toBe(2);
   });
+
+  it('AMBO-319: lista de abreviaturas hospitalarias con avisos en las ambiguas y las que conviene evitar', () => {
+    const abreviaturas = paquete.terminos.filter((t) => t.tipo === 'abreviatura');
+    expect(abreviaturas.length).toBeGreaterThanOrEqual(80);
+    for (const sigla of ['PCR', 'IRA', 'SC', 'SL', 'U', 'UI', 'cc', 'µg']) {
+      const t = abreviaturas.find((a) => a.termino === sigla);
+      expect(t?.nota, sigla).toBeTruthy();
+    }
+    expect(abreviaturas.filter((a) => a.termino === 'SV').length).toBe(2);
+    expect(paquete.enlaces.length).toBeGreaterThan(0);
+  });
 });

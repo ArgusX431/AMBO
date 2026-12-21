@@ -28,7 +28,8 @@ describe('GlosarioPage (AMBO-318)', () => {
     const el: HTMLElement = crear().nativeElement;
     const siglas = Array.from(el.querySelectorAll('.sigla')).map((s) => s.textContent?.trim());
     expect(siglas.length).toBe(glosario.terminos.length);
-    expect(siglas[0]).toBe('-algia');
+    const claves = siglas.map((x) => (x ?? '').replace(/-/g, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase());
+    expect(claves).toEqual([...claves].sort((a, b) => a.localeCompare(b)));
   });
 
   it('busca por sigla y por significado', () => {
