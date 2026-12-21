@@ -12,7 +12,7 @@
     <div class="ion-text-center ion-padding"><ion-spinner></ion-spinner></div>
   } @else if (tabla(); as t) {
     <h1 class="titulo">Orden de extracción de los tubos</h1>
-    <p class="descripcion">De arriba hacia abajo. Los colores son los de la tabla de tubos: si los cambiaste para tu hospital, acá se ven igual.</p>
+    <p class="descripcion">De arriba hacia abajo. Los colores son los de la tabla de tubos: si los cambiaste para tu hospital, acá se ven igual. Los estudios de cada tubo se pueden editar y quedan guardados en tu teléfono.</p>
     @for (a of t.avisos; track $index) {
       <app-aviso [nivel]="a.nivel">{{ a.texto }}</app-aviso>
     }
@@ -49,7 +49,32 @@
             @for (f of p.filas; track f.id) {
               @let color = colorDe(f.id, f.color);
               <h2><span class="nombre-color">{{ color.nombre }}</span> · {{ f.celdas['aditivo'] }}</h2>
-              <p>{{ f.celdas['estudios'] }}</p>
+              @if (editando() === f.id) {
+                <ion-textarea
+                  class="editar-estudios"
+                  label="Estudios en tu hospital"
+                  labelPlacement="stacked"
+                  [autoGrow]="true"
+                  [value]="borrador()"
+                  (ionInput)="borrador.set(valor($event))"
+                ></ion-textarea>
+                @for (e of errores(); track e) {
+                  <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+                }
+                <ion-button size="small" class="guardar-estudios" (click)="guardarEstudios(f.id)">Guardar</ion-button>
+                <ion-button size="small" fill="clear" (click)="editando.set(null)">Cancelar</ion-button>
+                @if (estudios.de(f.id)) {
+                  <ion-button size="small" fill="clear" color="medium" class="original-estudios" (click)="volverAlOriginal(f.id)">Volver al original</ion-button>
+                }
+              } @else {
+                <p class="estudios" [attr.data-fila]="f.id">
+                  {{ estudiosDe(f.id, f.celdas['estudios']) }}
+                  @if (estudios.de(f.id)) {
+                    <span class="propio">(de tu hospital)</span>
+                  }
+                </p>
+                <ion-button size="small" fill="clear" class="editar" [attr.aria-label]="'Editar estudios del tubo ' + colorDe(f.id, f.color).nombre" (click)="editar(f.id, estudiosDe(f.id, f.celdas['estudios']))">Editar estudios</ion-button>
+              }
               @if (f.celdas['nota']) {
                 <p class="ojo">Ojo: {{ f.celdas['nota'] }}</p>
               }
