@@ -6,6 +6,7 @@ import {
   IonButton,
   IonButtons,
   IonCheckbox,
+  IonChip,
   IonContent,
   IonInput,
   IonHeader,
@@ -14,6 +15,8 @@ import {
   IonList,
   IonListHeader,
   IonNote,
+  IonSegment,
+  IonSegmentButton,
   IonSpinner,
   IonText,
   IonTextarea,
@@ -22,7 +25,8 @@ import {
 } from '@ionic/angular';
 import { Registro } from '../../../core/datos/datos-locales.service';
 import { PacientesService, ResultadoFicha } from '../../../core/servicios/pacientes.service';
-import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegistro, ordenarTareas, resumenEdadSexo } from '../../../core/modelos/paciente';
+import { EtiquetasService } from '../../../core/servicios/etiquetas.service';
+import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, PRIORIDADES, Prioridad, SECCIONES_FICHA, ordenarRegistro, ordenarTareas, resumenEdadSexo } from '../../../core/modelos/paciente';
 
 /** Ficha del paciente: datos, secciones (AMBO-248), registro de enfermería (AMBO-253) y archivo (AMBO-249). */
 @Component({
@@ -46,6 +50,9 @@ import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegis
     IonTextarea,
     IonInput,
     IonCheckbox,
+    IonChip,
+    IonSegment,
+    IonSegmentButton,
     IonButton,
     IonSpinner,
     IonText,
@@ -54,6 +61,9 @@ import { FichaPaciente, OPCIONES_ALTA, OpcionAlta, SECCIONES_FICHA, ordenarRegis
 export class FichaPacientePage implements OnInit {
   private readonly pacientes = inject(PacientesService);
   private readonly router = inject(Router);
+  protected readonly etiquetasPropias = inject(EtiquetasService);
+  protected readonly prioridades = PRIORIDADES;
+  protected readonly nuevaEtiqueta = signal('');
   protected readonly id = inject(ActivatedRoute).snapshot.paramMap.get('id') ?? '';
 
   protected readonly registro = signal<Registro<FichaPaciente> | null>(null);
@@ -102,6 +112,32 @@ export class FichaPacientePage implements OnInit {
 
   protected async borrarNota(notaId: string): Promise<void> {
     this.aplicar(await this.pacientes.borrarNota(this.id, notaId));
+  }
+
+  /** Prioridad manual (AMBO-260): la define el profesional, la app no calcula riesgo. */
+  protected async cambiarPrioridad(evento: Event): Promise<void> {
+    const v = String((evento as CustomEvent<{ value?: string }>).detail.value ?? '');
+    this.aplicar(await this.pacientes.cambiarPrioridad(this.id, v ? (v as Prioridad) : null));
+  }
+
+  protected tieneEtiqueta(nombre: string): boolean {
+    return (this.ficha()?.etiquetas ?? []).includes(nombre);
+  }
+
+  protected async alternarEtiqueta(nombre: string): Promise<void> {
+    this.aplicar(await this.pacientes.alternarEtiqueta(this.id, nombre));
+  }
+
+  /** Crea una etiqueta propia (AMBO-262) y la pone en esta ficha. */
+  protected async crearEtiqueta(): Promise<void> {
+    const nombre = this.nuevaEtiqueta().trim();
+    const problemas = this.etiquetasPropias.crear(nombre);
+    if (problemas.length) {
+      this.errores.set(problemas);
+      return;
+    }
+    this.nuevaEtiqueta.set('');
+    this.aplicar(await this.pacientes.alternarEtiqueta(this.id, nombre));
   }
 
   /** Tareas y controles con hora (AMBO-255). */

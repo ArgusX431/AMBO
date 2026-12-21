@@ -113,4 +113,20 @@ describe('MiGuardiaPage (AMBO-254)', () => {
     expect(balance.movimientos()).toEqual([]);
     expect(el.querySelector('#mensaje-cierre')?.textContent).toContain('1 ficha archivada');
   });
+
+  it('muestra la prioridad y filtra por prioridad (AMBO-260 y 261)', async () => {
+    const pacientes = TestBed.inject(PacientesService);
+    const a = await pacientes.crear({ ...datosVacios(), identificador: 'JP', sector: 'UTI', cama: '4' });
+    await pacientes.crear({ ...datosVacios(), identificador: 'AG', sector: 'UTI', cama: '5' });
+    if (a.ok) await pacientes.cambiarPrioridad(a.registro.id, 'alta');
+    const fixture = await crear();
+    const el: HTMLElement = fixture.nativeElement;
+    expect(el.querySelector('.prioridad[data-prioridad="alta"]')?.textContent?.trim()).toBe('Alta');
+    el.querySelector('#filtro-prioridad')!.dispatchEvent(new CustomEvent('ionChange', { detail: { value: 'alta' } }));
+    fixture.detectChanges();
+    expect(Array.from(el.querySelectorAll('.paciente h2')).map((h) => h.textContent?.trim().split(/\s+/)[0])).toEqual(['JP']);
+    (el.querySelector('#limpiar-filtros') as HTMLElement).click();
+    fixture.detectChanges();
+    expect(el.querySelectorAll('.paciente').length).toBe(2);
+  });
 });

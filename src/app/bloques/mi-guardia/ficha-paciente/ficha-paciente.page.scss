@@ -26,3 +26,13 @@
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
+
+#prioridad-etiquetas h2 {
+  font-size: 1rem;
+  margin: 16px 0 8px;
+}
+
+.etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+}

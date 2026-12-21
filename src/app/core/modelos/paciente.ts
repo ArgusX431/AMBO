@@ -70,6 +70,13 @@ export interface Tarea {
   hecha: boolean;
 }
 
+export type Prioridad = 'alta' | 'media' | 'baja';
+export const PRIORIDADES: { id: Prioridad; texto: string }[] = [
+  { id: 'alta', texto: 'Alta' },
+  { id: 'media', texto: 'Media' },
+  { id: 'baja', texto: 'Baja' },
+];
+
 export interface FichaPaciente {
   identificador: string;
   edad: number | null;
@@ -84,6 +91,10 @@ export interface FichaPaciente {
   escalas?: EscalaAplicada[];
   /** Balances guardados (AMBO-252). */
   balances?: BalanceGuardado[];
+  /** Prioridad que define el profesional (AMBO-260). La app no la calcula. */
+  prioridad?: Prioridad | null;
+  /** Etiquetas propias asignadas (AMBO-262). */
+  etiquetas?: string[];
   /** Tareas y controles del turno (AMBO-255). */
   tareas?: Tarea[];
   /** Cuándo se archivó (al alta o a mano). Desde ahí corre el borrado automático (AMBO-251). */
@@ -310,8 +321,6 @@ export function armarPase(f: FichaPaciente, numero: number, incluirIdentificador
   const notas = ordenarRegistro(f.registro);
   const ultima = notas.at(-1);
   const anteriores = notas.slice(0, -1);
-  const ultimaPorEscala = new Map<string, EscalaAplicada>();
-  for (const e of [...(f.escalas ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha))) ultimaPorEscala.set(e.escalaId, e);
   const balance = [...(f.balances ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha)).at(-1);
   const pendientes = ordenarTareas(f.tareas ?? []).filter((t) => !t.hecha);
   const quien = incluirIdentificador ? f.identificador : `Paciente ${numero}`;
@@ -343,7 +352,7 @@ export function armarPase(f: FichaPaciente, numero: number, incluirIdentificador
         letra: 'A',
         titulo: 'Evaluación',
         lineas: conTexto([
-          ...[...ultimaPorEscala.values()].map(
+          ...ultimasEscalas(f).map(
             (e) => `${e.titulo}: ${e.puntaje} de ${e.maximo}${e.interpretacion ? ` (${e.interpretacion})` : ''}`,
           ),
           balance && `Balance: ${balance.texto}`,
@@ -371,4 +380,65 @@ export function textoPase(pases: PasePaciente[]): string {
       .join('\n'),
   );
   return ['Pase de guardia (ISBAR)', ...bloques].join('\n\n');
+}
+
+export const MAX_ETIQUETA = 20;
+
+export function problemasDeEtiqueta(nombre: string, existentes: string[]): string[] {
+  const n = nombre.trim();
+  if (!n) return ['Escribí el nombre de la etiqueta.'];
+  const problemas: string[] = [];
+  if (n.length > MAX_ETIQUETA) problemas.push(`Hasta ${MAX_ETIQUETA} caracteres.`);
+  if (pareceDocumento(n)) problemas.push('La etiqueta no puede tener números de documento.');
+  if (existentes.some((e) => e.toLocaleLowerCase('es') === n.toLocaleLowerCase('es'))) problemas.push('Esa etiqueta ya existe.');
+  return problemas;
+}
+
+/** Filtros de la guardia (AMBO-260 a 262). Vacío = sin filtrar. */
+export interface FiltrosGuardia {
+  prioridad: Prioridad | 'sin' | '';
+  etiqueta: string;
+  /** Id de la escala aplicada y categoría (texto de la interpretación de la propia escala). */
+  escalaId: string;
+  categoria: string;
+}
+
+export const SIN_FILTROS: FiltrosGuardia = { prioridad: '', etiqueta: '', escalaId: '', categoria: '' };
+
+/** Última aplicación de cada escala de la ficha. */
+export function ultimasEscalas(f: Pick<FichaPaciente, 'escalas'>): EscalaAplicada[] {
+  const ultima = new Map<string, EscalaAplicada>();
+  for (const e of [...(f.escalas ?? [])].sort((a, b) => a.fecha.localeCompare(b.fecha))) ultima.set(e.escalaId, e);
+  return [...ultima.values()];
+}
+
+/**
+ * Filtra las fichas. Por escala usa la categoría de la propia escala (su interpretación) en la última
+ * aplicación: la app no calcula ningún riesgo.
+ */
+export function filtrarGuardia<T extends { datos: FichaPaciente }>(fichas: T[], f: FiltrosGuardia): T[] {
+  return fichas.filter(({ datos }) => {
+    if (f.prioridad === 'sin' && datos.prioridad) return false;
+    if (f.prioridad && f.prioridad !== 'sin' && datos.prioridad !== f.prioridad) return false;
+    if (f.etiqueta && !(datos.etiquetas ?? []).includes(f.etiqueta)) return false;
+    if (f.escalaId) {
+      const e = ultimasEscalas(datos).find((x) => x.escalaId === f.escalaId);
+      if (!e) return false;
+      if (f.categoria && e.interpretacion !== f.categoria) return false;
+    }
+    return true;
+  });
+}
+
+/** Escalas aplicadas en la guardia, con sus categorías vistas, para armar el filtro. */
+export function opcionesFiltroEscalas(fichas: { datos: FichaPaciente }[]): { escalaId: string; titulo: string; categorias: string[] }[] {
+  const mapa = new Map<string, { titulo: string; categorias: Set<string> }>();
+  for (const { datos } of fichas) {
+    for (const e of ultimasEscalas(datos)) {
+      const item = mapa.get(e.escalaId) ?? { titulo: e.titulo.replace(/\s*\(.*\)$/, ''), categorias: new Set<string>() };
+      if (e.interpretacion) item.categorias.add(e.interpretacion);
+      mapa.set(e.escalaId, item);
+    }
+  }
+  return [...mapa.entries()].map(([escalaId, v]) => ({ escalaId, titulo: v.titulo, categorias: [...v.categorias].sort() }));
 }

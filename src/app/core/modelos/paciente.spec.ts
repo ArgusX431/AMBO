@@ -17,6 +17,10 @@ import {
   FichaPaciente,
   armarPase,
   textoPase,
+  filtrarGuardia,
+  opcionesFiltroEscalas,
+  problemasDeEtiqueta,
+  SIN_FILTROS,
 } from './paciente';
 
 describe('Ficha del paciente: identificador mínimo (AMBO-247)', () => {
@@ -181,5 +185,50 @@ describe('Pase ISBAR (AMBO-257 y 258)', () => {
     for (const titulo of ['I · Identificación', 'S · Situación', 'B · Antecedentes', 'A · Evaluación', 'R · Recomendación']) {
       expect(t).toContain(titulo);
     }
+  });
+});
+
+describe('Prioridad, etiquetas y filtros (AMBO-260 a 262)', () => {
+  const ficha = (id: string, cambios: Partial<FichaPaciente>) => ({
+    id,
+    datos: { ...datosVacios(), identificador: id, sector: 'UTI', cama: id, estado: 'activa', registro: [], ...cambios } as FichaPaciente,
+  });
+  const glasgow = (fecha: string, interpretacion: string) => ({
+    id: fecha,
+    fecha,
+    escalaId: 'glasgow',
+    titulo: 'Glasgow (O4 V5 M6)',
+    puntaje: 15,
+    maximo: 15,
+    interpretacion,
+  });
+  const fichas = [
+    ficha('A', { prioridad: 'alta', etiquetas: ['Aislamiento'], escalas: [glasgow('2026-12-21T08:00', 'Grave'), glasgow('2026-12-21T12:00', 'Leve')] }),
+    ficha('B', { prioridad: 'baja', escalas: [glasgow('2026-12-21T09:00', 'Grave')] }),
+    ficha('C', {}),
+  ];
+  const ids = (f: typeof fichas) => f.map((x) => x.id);
+
+  it('filtra por prioridad manual, incluida "sin prioridad"', () => {
+    expect(ids(filtrarGuardia(fichas, { ...SIN_FILTROS, prioridad: 'alta' }))).toEqual(['A']);
+    expect(ids(filtrarGuardia(fichas, { ...SIN_FILTROS, prioridad: 'sin' }))).toEqual(['C']);
+    expect(ids(filtrarGuardia(fichas, SIN_FILTROS))).toEqual(['A', 'B', 'C']);
+  });
+
+  it('filtra por etiqueta', () => {
+    expect(ids(filtrarGuardia(fichas, { ...SIN_FILTROS, etiqueta: 'Aislamiento' }))).toEqual(['A']);
+  });
+
+  it('filtra por la categoría de la escala en su última aplicación', () => {
+    expect(ids(filtrarGuardia(fichas, { ...SIN_FILTROS, escalaId: 'glasgow' }))).toEqual(['A', 'B']);
+    expect(ids(filtrarGuardia(fichas, { ...SIN_FILTROS, escalaId: 'glasgow', categoria: 'Grave' }))).toEqual(['B']);
+    expect(opcionesFiltroEscalas(fichas)).toEqual([{ escalaId: 'glasgow', titulo: 'Glasgow', categorias: ['Grave', 'Leve'] }]);
+  });
+
+  it('valida las etiquetas propias', () => {
+    expect(problemasDeEtiqueta('Ayuno', [])).toEqual([]);
+    expect(problemasDeEtiqueta('ayuno', ['Ayuno'])).toEqual(['Esa etiqueta ya existe.']);
+    expect(problemasDeEtiqueta('  ', [])[0]).toContain('Escribí');
+    expect(problemasDeEtiqueta('x'.repeat(21), []).join(' ')).toContain('20');
   });
 });

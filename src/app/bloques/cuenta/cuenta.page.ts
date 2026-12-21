@@ -1,6 +1,7 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import {
+  IonButton,
   IonButtons,
   IonContent,
   IonHeader,
@@ -20,6 +21,8 @@ import {
 import { addIcons } from 'ionicons';
 import { documentTextOutline, shieldCheckmarkOutline } from 'ionicons/icons';
 import { AjustesGuardiaService, PLAZOS_BORRADO } from '../../core/servicios/ajustes-guardia.service';
+import { EtiquetasService } from '../../core/servicios/etiquetas.service';
+import { PacientesService } from '../../core/servicios/pacientes.service';
 
 /** Documento legal que se lista en esta pantalla. */
 interface EnlaceLegal {
@@ -35,11 +38,13 @@ interface EnlaceLegal {
   styleUrls: ['./cuenta.page.scss'],
   imports: [
     RouterLink, IonRouterLink, IonHeader, IonToolbar, IonButtons, IonMenuButton, IonTitle, IonContent,
-    IonList, IonListHeader, IonItem, IonIcon, IonLabel, IonSelect, IonSelectOption, IonNote,
+    IonList, IonListHeader, IonItem, IonIcon, IonLabel, IonSelect, IonSelectOption, IonNote, IonButton,
   ],
 })
 export class CuentaPage {
   protected readonly ajustesGuardia = inject(AjustesGuardiaService);
+  protected readonly etiquetas = inject(EtiquetasService);
+  private readonly pacientes = inject(PacientesService);
   /** El select usa texto: "nunca" representa null. */
   protected readonly plazos = PLAZOS_BORRADO.map((p) => ({ valor: p.dias === null ? 'nunca' : String(p.dias), texto: p.texto }));
   protected readonly documentos: EnlaceLegal[] = [
@@ -60,5 +65,17 @@ export class CuentaPage {
   protected cambiarPlazo(evento: Event): void {
     const v = String((evento as CustomEvent<{ value?: string }>).detail.value ?? '');
     this.ajustesGuardia.cambiarDiasBorrado(v === 'nunca' ? null : Number(v));
+  }
+
+  /** Borra una etiqueta propia (AMBO-262) y la saca de las fichas. */
+  protected async borrarEtiqueta(nombre: string): Promise<void> {
+    this.etiquetas.borrar(nombre);
+    if (this.pacientes.disponible) {
+      try {
+        await this.pacientes.quitarEtiquetaDeTodas(nombre);
+      } catch {
+        // Si la base falla, la etiqueta queda en las fichas pero ya no se ofrece.
+      }
+    }
   }
 }

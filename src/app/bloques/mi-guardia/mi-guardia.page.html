@@ -67,21 +67,83 @@
       } @else {
         <p id="sin-tareas"><ion-note>No hay tareas. Se agregan desde la ficha de cada paciente.</ion-note></p>
       }
-    } @else if (lista().length) {
+    } @else {
+      @if (vista() === 'activas' && pacientes.activas().length) {
+        <details id="filtros" [open]="hayFiltros()">
+          <summary>Filtrar{{ hayFiltros() ? ' (activos)' : '' }}</summary>
+          <ion-item>
+            <ion-select id="filtro-prioridad" label="Prioridad" interface="popover" [value]="filtros().prioridad" (ionChange)="filtrar('prioridad', $event)">
+              <ion-select-option value="">Todas</ion-select-option>
+              @for (p of prioridades; track p.id) {
+                <ion-select-option [value]="p.id">{{ p.texto }}</ion-select-option>
+              }
+              <ion-select-option value="sin">Sin prioridad</ion-select-option>
+            </ion-select>
+          </ion-item>
+          @if (etiquetas.etiquetas().length) {
+            <ion-item>
+              <ion-select id="filtro-etiqueta" label="Etiqueta" interface="popover" [value]="filtros().etiqueta" (ionChange)="filtrar('etiqueta', $event)">
+                <ion-select-option value="">Todas</ion-select-option>
+                @for (e of etiquetas.etiquetas(); track e) {
+                  <ion-select-option [value]="e">{{ e }}</ion-select-option>
+                }
+              </ion-select>
+            </ion-item>
+          }
+          @if (opcionesEscalas().length) {
+            <ion-item>
+              <ion-select id="filtro-escala" label="Escala" interface="popover" [value]="filtros().escalaId" (ionChange)="filtrar('escalaId', $event)">
+                <ion-select-option value="">Cualquiera</ion-select-option>
+                @for (o of opcionesEscalas(); track o.escalaId) {
+                  <ion-select-option [value]="o.escalaId">{{ o.titulo }}</ion-select-option>
+                }
+              </ion-select>
+            </ion-item>
+            @if (categorias().length) {
+              <ion-item>
+                <ion-select id="filtro-categoria" label="Resultado" interface="popover" [value]="filtros().categoria" (ionChange)="filtrar('categoria', $event)">
+                  <ion-select-option value="">Cualquiera</ion-select-option>
+                  @for (c of categorias(); track c) {
+                    <ion-select-option [value]="c">{{ c }}</ion-select-option>
+                  }
+                </ion-select>
+              </ion-item>
+            }
+            <p><ion-note>Por escala se usa la categoría de la propia escala en su última aplicación.</ion-note></p>
+          }
+          @if (hayFiltros()) {
+            <ion-button size="small" fill="clear" id="limpiar-filtros" (click)="limpiarFiltros()">Sacar filtros</ion-button>
+          }
+        </details>
+      }
+    }
+    @if (vista() !== 'tareas' && lista().length) {
       <ion-list id="lista-pacientes">
         @for (r of lista(); track r.id) {
           <ion-item button detail class="paciente" [routerLink]="['/mi-guardia/ficha', r.id]">
             <ion-label>
-              <h2>{{ r.datos.identificador }}</h2>
+              <h2>
+                {{ r.datos.identificador }}
+                @if (r.datos.prioridad) {
+                  <ion-badge class="prioridad" [attr.data-prioridad]="r.datos.prioridad" [color]="r.datos.prioridad === 'alta' ? 'danger' : r.datos.prioridad === 'media' ? 'warning' : 'success'">
+                    {{ textoPrioridad(r.datos.prioridad) }}
+                  </ion-badge>
+                }
+              </h2>
+              @if (r.datos.etiquetas?.length) {
+                <p class="etiquetas-paciente">{{ r.datos.etiquetas?.join(' · ') }}</p>
+              }
               <p>{{ r.datos.sector }} · cama {{ r.datos.cama }}</p>
               <p>{{ resumen(r.datos) }}</p>
             </ion-label>
           </ion-item>
         }
       </ion-list>
-    } @else {
+    } @else if (vista() !== 'tareas') {
       <p id="lista-vacia">
-        <ion-note>{{ vista() === 'activas' ? 'No tenés pacientes a cargo cargados.' : 'No hay fichas archivadas.' }}</ion-note>
+        <ion-note>
+          {{ vista() === 'archivadas' ? 'No hay fichas archivadas.' : hayFiltros() ? 'Ningún paciente coincide con los filtros.' : 'No tenés pacientes a cargo cargados.' }}
+        </ion-note>
       </p>
     }
 

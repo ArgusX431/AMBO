@@ -34,6 +34,14 @@
         }
       </ion-select>
     </ion-item>
+    @for (e of etiquetas.etiquetas(); track e) {
+      <ion-item class="etiqueta-propia">
+        <ion-label>{{ e }}</ion-label>
+        <ion-button slot="end" fill="clear" color="danger" size="small" [attr.aria-label]="'Borrar etiqueta ' + e" (click)="borrarEtiqueta(e)">Borrar</ion-button>
+      </ion-item>
+    } @empty {
+      <ion-item lines="none"><ion-note>Las etiquetas propias se crean desde la ficha de un paciente.</ion-note></ion-item>
+    }
     <ion-item lines="none">
       <ion-note>El plazo corre desde que la ficha se archiva (al alta o a mano). Las fichas activas nunca se borran solas.</ion-note>
     </ion-item>
