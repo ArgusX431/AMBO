@@ -40,6 +40,27 @@ export interface NotaEnfermeria {
   texto: string;
 }
 
+/** Escala aplicada y guardada en la ficha (AMBO-252). */
+export interface EscalaAplicada {
+  id: string;
+  fecha: string;
+  escalaId: string;
+  titulo: string;
+  puntaje: number;
+  maximo: number;
+  interpretacion: string;
+}
+
+/** Balance del turno guardado en la ficha (AMBO-252). */
+export interface BalanceGuardado {
+  id: string;
+  fecha: string;
+  ingresos: number;
+  egresos: number;
+  /** Con signo, ej.: "+500 ml". */
+  texto: string;
+}
+
 export interface FichaPaciente {
   identificador: string;
   edad: number | null;
@@ -50,6 +71,12 @@ export interface FichaPaciente {
   estado: EstadoFicha;
   secciones: SeccionesFicha;
   registro: NotaEnfermeria[];
+  /** Escalas aplicadas (AMBO-252). Opcional: las fichas viejas no lo tienen. */
+  escalas?: EscalaAplicada[];
+  /** Balances guardados (AMBO-252). */
+  balances?: BalanceGuardado[];
+  /** Cuándo se archivó (al alta o a mano). Desde ahí corre el borrado automático (AMBO-251). */
+  archivadaEl?: string | null;
 }
 
 /** Lo que se completa en el formulario de la ficha. */
@@ -139,4 +166,62 @@ export function nuevoId(): string {
   const azar = new Uint8Array(6);
   crypto.getRandomValues(azar);
   return Date.now().toString(36) + '-' + Array.from(azar, (b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/** Opciones al dar de alta (AMBO-250). */
+export type OpcionAlta = 'archivar' | 'caso' | 'borrar';
+export const OPCIONES_ALTA: { id: OpcionAlta; titulo: string; detalle: string }[] = [
+  { id: 'archivar', titulo: 'Archivar', detalle: 'Queda en Archivadas hasta que se borre sola según el plazo de Ajustes.' },
+  { id: 'caso', titulo: 'Guardar como caso anónimo', detalle: 'Se guarda sin identificador, cama ni fechas, y se borra la ficha.' },
+  { id: 'borrar', titulo: 'Borrar', detalle: 'Se borra la ficha y todo lo que tiene.' },
+];
+
+/** Caso de estudio anónimo (AMBO-250): sin identificador, cama ni fechas; los tiempos son relativos. */
+export interface CasoAnonimo {
+  edad: number | null;
+  unidadEdad: UnidadEdad;
+  sexo: Sexo;
+  sector: string;
+  secciones: SeccionesFicha;
+  /** Minutos desde el primer registro. */
+  registro: { minutos: number; texto: string }[];
+  escalas: { minutos: number; titulo: string; puntaje: number; maximo: number; interpretacion: string }[];
+  balances: { minutos: number; ingresos: number; egresos: number; texto: string }[];
+}
+
+/** Convierte la ficha en un caso anónimo: saca identificador, cama y fechas. */
+export function anonimizar(f: FichaPaciente): CasoAnonimo {
+  const escalas = f.escalas ?? [];
+  const balances = f.balances ?? [];
+  const fechas = [...f.registro, ...escalas, ...balances].map((x) => Date.parse(x.fecha)).filter((n) => !Number.isNaN(n));
+  const inicio = fechas.length ? Math.min(...fechas) : 0;
+  const minutos = (fecha: string) => Math.max(0, Math.round((Date.parse(fecha) - inicio) / 60000));
+  return {
+    edad: f.edad,
+    unidadEdad: f.unidadEdad,
+    sexo: f.sexo,
+    sector: f.sector,
+    secciones: { ...f.secciones },
+    registro: ordenarRegistro(f.registro).map((n) => ({ minutos: minutos(n.fecha), texto: n.texto })),
+    escalas: [...escalas]
+      .sort((a, b) => a.fecha.localeCompare(b.fecha))
+      .map((e) => ({ minutos: minutos(e.fecha), titulo: e.titulo, puntaje: e.puntaje, maximo: e.maximo, interpretacion: e.interpretacion })),
+    balances: [...balances]
+      .sort((a, b) => a.fecha.localeCompare(b.fecha))
+      .map((b) => ({ minutos: minutos(b.fecha), ingresos: b.ingresos, egresos: b.egresos, texto: b.texto })),
+  };
+}
+
+/** "+2 h 30 min" desde el inicio del caso. */
+export function tiempoRelativo(minutos: number): string {
+  const h = Math.floor(minutos / 60);
+  const m = minutos % 60;
+  if (!h) return `+${m} min`;
+  return m ? `+${h} h ${m} min` : `+${h} h`;
+}
+
+/** true si la ficha archivada ya pasó el plazo de borrado (AMBO-251). dias null = nunca. */
+export function vencida(f: Pick<FichaPaciente, 'estado' | 'archivadaEl'>, dias: number | null, ahora: string): boolean {
+  if (dias === null || f.estado !== 'archivada' || !f.archivadaEl) return false;
+  return Date.parse(ahora) - Date.parse(f.archivadaEl) >= dias * 24 * 60 * 60 * 1000;
 }

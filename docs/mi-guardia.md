@@ -28,3 +28,16 @@ No hay ningún campo para fotos.
 
 `PacientesService` y las pantallas se prueban con `DatosLocalesFalso` (`core/datos/datos-locales-falso.ts`),
 una base en memoria con el mismo comportamiento que el servicio real.
+
+## Alta, borrado automático y casos anónimos (AMBO-250 a 252)
+
+- **Dar de alta** ofrece tres opciones: archivar, guardar como caso anónimo o borrar.
+- El **caso anónimo** (`anonimizar()`, colección `casos-anonimos`) guarda edad, sexo, sector, secciones, notas,
+  escalas y balances. No guarda el identificador, la cama ni las fechas: los tiempos quedan como "+2 h 30 min"
+  desde el primer registro. Antes de confirmar, la app pide revisar que el texto libre no tenga nombres.
+- **Borrado automático:** en *Cuenta y privacidad* se elige el plazo (1, 7, 30 o 90 días, o nunca; por defecto 30).
+  Corre desde que la ficha se archiva. Las fichas activas nunca se borran solas. Si una archivada vuelve a la guardia,
+  se cancela el borrado. Se revisa cada vez que se abre Mi guardia.
+- **Escalas y balances:** cuando una escala está completa, o el balance hídrico tiene movimientos, aparece
+  "Guardar en la ficha de…" con los pacientes a cargo. Se ven en la ficha con fecha y hora.
+- Casos guardados: `/mi-guardia/casos`.

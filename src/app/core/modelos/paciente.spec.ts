@@ -8,6 +8,8 @@ import {
   problemasDeFicha,
   problemasDeIdentificador,
   resumenEdadSexo,
+  tiempoRelativo,
+  vencida,
 } from './paciente';
 
 describe('Ficha del paciente: identificador mínimo (AMBO-247)', () => {
@@ -71,5 +73,23 @@ describe('Ficha del paciente: utilidades', () => {
       { sector: 'UTI', cama: '2' },
     ].sort(compararUbicacion);
     expect(lista.map((x) => `${x.sector} ${x.cama}`)).toEqual(['Clínica 3', 'UTI 2', 'UTI 10']);
+  });
+});
+
+describe('Alta y borrado automático (AMBO-250 y 251)', () => {
+  it('escribe tiempos relativos', () => {
+    expect(tiempoRelativo(0)).toBe('+0 min');
+    expect(tiempoRelativo(45)).toBe('+45 min');
+    expect(tiempoRelativo(120)).toBe('+2 h');
+    expect(tiempoRelativo(150)).toBe('+2 h 30 min');
+  });
+
+  it('vence solo si está archivada y pasó el plazo', () => {
+    const f = { estado: 'archivada' as const, archivadaEl: '2026-12-01T00:00:00.000Z' };
+    expect(vencida(f, 30, '2026-12-30T23:59:59.000Z')).toBe(false);
+    expect(vencida(f, 30, '2026-12-31T00:00:00.000Z')).toBe(true);
+    expect(vencida(f, null, '2030-01-01T00:00:00.000Z')).toBe(false);
+    expect(vencida({ ...f, estado: 'activa' }, 1, '2030-01-01T00:00:00.000Z')).toBe(false);
+    expect(vencida({ estado: 'archivada', archivadaEl: null }, 1, '2030-01-01T00:00:00.000Z')).toBe(false);
   });
 });
