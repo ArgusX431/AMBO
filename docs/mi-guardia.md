@@ -103,3 +103,13 @@ En *Estudio y prácticas > Bitácora*: horas por fecha y rotación (de a media h
 lista, marcados como hechos o vistos. El resumen muestra el total por rotación y cuántas veces se hizo o vio cada
 procedimiento. El PDF para la escuela lleva solo esos totales, sin notas ni datos de pacientes. Colecciones
 `bitacora-horas` y `bitacora-procedimientos`.
+
+## Seguridad: PIN, bloqueo y pantalla privada (AMBO-106, 108 y 109)
+
+- **PIN:** de 4 a 6 números, sin repetidos ni seguidos. Se guarda solo un hash PBKDF2-SHA256 con sal al azar
+  (`ambo.pin`), nunca el PIN. Con PIN activado, la app arranca bloqueada. Después de 5 errores hay que esperar 30 s.
+- **Bloqueo por inactividad:** 1, 5, 15 o 30 minutos sin tocar la app (o en segundo plano), o solo al abrirla. Se
+  configura en *Cuenta y privacidad > Seguridad*. Mientras está bloqueada, la app queda inerte detrás de la pantalla
+  de PIN. La huella o el rostro (AMBO-107) necesitan un plugin.
+- **Pantalla privada:** en Android, `MainActivity` activa `FLAG_SECURE` para toda la app: no se permiten capturas ni
+  grabaciones de pantalla, y en "apps recientes" se ve en blanco.
