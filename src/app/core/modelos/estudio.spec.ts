@@ -92,3 +92,13 @@ describe('Estudio: preguntas parte 1 (AMBO-314)', () => {
     expect(JSON.stringify(lista)).not.toMatch(/\b\d+([.,]\d+)?\s*(mg|mcg|ml|ui|j|joules?)\b/i);
   });
 });
+
+describe('Estudio: preguntas parte 2 (AMBO-315)', () => {
+  const lista = (preguntas as unknown as PaquetePreguntas).preguntas;
+
+  it('al menos 5 preguntas de pediatría, neonatología, maternidad y salud mental', () => {
+    for (const r of ['Pediatría', 'Neonatología', 'Maternidad', 'Salud mental']) {
+      expect(lista.filter((p) => p.rotaciones?.includes(r)).length, r).toBeGreaterThanOrEqual(5);
+    }
+  });
+});
