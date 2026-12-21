@@ -36,4 +36,13 @@ describe('Glosario (AMBO-318)', () => {
     expect(abreviaturas.filter((a) => a.termino === 'SV').length).toBe(2);
     expect(paquete.enlaces.length).toBeGreaterThan(0);
   });
+
+  it('AMBO-320: prefijos y sufijos médicos, cada uno con su ejemplo', () => {
+    const prefijos = paquete.terminos.filter((t) => t.tipo === 'prefijo');
+    const sufijos = paquete.terminos.filter((t) => t.tipo === 'sufijo');
+    expect(prefijos.length).toBeGreaterThanOrEqual(30);
+    expect(sufijos.length).toBeGreaterThanOrEqual(25);
+    expect(new Set(paquete.terminos.filter((t) => t.tipo !== 'abreviatura').map((t) => t.termino)).size).toBe(prefijos.length + sufijos.length);
+    expect(buscarGlosario(paquete.terminos, 'ectomia', null).map((t) => t.termino)).toContain('-ectomía');
+  });
 });
