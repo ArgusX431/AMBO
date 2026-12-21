@@ -1,0 +1,65 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Flashcards</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-flashcards">No se pudieron cargar las tarjetas. Probá de nuevo.</p></ion-text>
+  } @else {
+    <div class="filtros" role="group" aria-label="Filtrar por tema">
+      <ion-chip class="tema-chip" [outline]="tema() !== null" (click)="elegirTema(null)">Todos</ion-chip>
+      @for (t of temas; track t) {
+        <ion-chip class="tema-chip" [outline]="tema() !== t" (click)="elegirTema(t)">{{ t }}</ion-chip>
+      }
+    </div>
+    <ion-select label="Rotación" interface="popover" value="todas" (ionChange)="elegirRotacion($event)" id="rotacion">
+      <ion-select-option value="todas">Todas</ion-select-option>
+      @for (r of rotaciones; track r) {
+        <ion-select-option [value]="r">{{ r }}</ion-select-option>
+      }
+    </ion-select>
+    <p>
+      <ion-note id="contador-sabidas">Sabidas: {{ sabidasDelMazo() }}</ion-note>
+      <ion-button size="small" fill="clear" id="ocultar-sabidas" (click)="alternarOcultar()">
+        {{ ocultarSabidas() ? 'Mostrar las sabidas' : 'Ocultar las sabidas' }}
+      </ion-button>
+    </p>
+
+    @if (actual(); as t) {
+      <p class="posicion"><ion-note>Tarjeta {{ indice() + 1 }} de {{ mazo().length }} · {{ t.tema }}</ion-note></p>
+      <ion-card button class="tarjeta" [class.dada]="dada()" (click)="girar()" role="button" [attr.aria-label]="dada() ? 'Ver la pregunta' : 'Ver la respuesta'">
+        <ion-card-content>
+          @if (dada()) {
+            <p class="dorso">{{ t.dorso }}</p>
+          } @else {
+            <p class="frente">{{ t.frente }}</p>
+            <ion-note>Tocá para ver la respuesta</ion-note>
+          }
+        </ion-card-content>
+      </ion-card>
+      <ion-button expand="block" [fill]="progreso.esSabida(t.id) ? 'solid' : 'outline'" color="success" id="marcar-sabida" (click)="marcar()">
+        {{ progreso.esSabida(t.id) ? 'Sabida ✓' : 'La sé' }}
+      </ion-button>
+    } @else {
+      <p id="mazo-vacio">No hay tarjetas para ese filtro{{ ocultarSabidas() ? ' (o ya las sabés todas)' : '' }}.</p>
+    }
+  }
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button id="tarjeta-anterior" [disabled]="indice() === 0" (click)="anterior()">Anterior</ion-button>
+    </ion-buttons>
+    <ion-buttons slot="end">
+      <ion-button id="tarjeta-siguiente" fill="solid" [disabled]="indice() >= mazo().length - 1" (click)="siguiente()">Siguiente</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>
