@@ -66,6 +66,8 @@ export function motorCapacitor(): MotorSqlite {
 export const MOTOR_SQLITE = new InjectionToken<MotorSqlite>('MOTOR_SQLITE', { providedIn: 'root', factory: motorCapacitor });
 
 /** Clave aleatoria de 32 bytes en hexadecimal. No sale del teléfono: la guarda el plugin. */
-export function generarClave(aleatorio: (bytes: Uint8Array) => Uint8Array = (b) => crypto.getRandomValues(b)): string {
-  return Array.from(aleatorio(new Uint8Array(32)), (b) => b.toString(16).padStart(2, '0')).join('');
+export function generarClave(): string {
+  const bytes = new Uint8Array(32);
+  crypto.getRandomValues(bytes);
+  return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
 }
