@@ -2,39 +2,14 @@
   "version": 1,
   "fecha": "2026-12-20",
   "autor": "Equipo Ambo",
-  "fuente": "Glosario propio del Equipo Ambo. Las abreviaturas cambian entre instituciones: usá las aprobadas en la tuya.",
-  "enlaces": [],
+  "fuente": "Lista propia del Equipo Ambo de abreviaturas de uso frecuente en hospitales de Argentina. Cambian entre instituciones: usá las aprobadas en la tuya, y ante la duda escribí la palabra completa.",
+  "enlaces": [
+    {
+      "texto": "Estandarización de abreviaturas, símbolos y expresiones (Comunidad de Madrid, con ISMP-España)",
+      "url": "https://gestiona3.madrid.org/bvirtual/BVCM017661.pdf"
+    }
+  ],
   "terminos": [
-    {
-      "id": "abr-sv",
-      "tipo": "abreviatura",
-      "termino": "SV",
-      "significado": "Signos vitales"
-    },
-    {
-      "id": "abr-fc",
-      "tipo": "abreviatura",
-      "termino": "FC",
-      "significado": "Frecuencia cardíaca"
-    },
-    {
-      "id": "abr-fr",
-      "tipo": "abreviatura",
-      "termino": "FR",
-      "significado": "Frecuencia respiratoria"
-    },
-    {
-      "id": "abr-ta",
-      "tipo": "abreviatura",
-      "termino": "TA",
-      "significado": "Tensión arterial"
-    },
-    {
-      "id": "abr-npo",
-      "tipo": "abreviatura",
-      "termino": "NPO",
-      "significado": "Nada por boca"
-    },
     {
       "id": "pre-hiper",
       "tipo": "prefijo",
@@ -62,6 +37,514 @@
       "termino": "-algia",
       "significado": "Dolor",
       "ejemplo": "Mialgia: dolor muscular."
+    },
+    {
+      "id": "abr-sv",
+      "tipo": "abreviatura",
+      "termino": "SV",
+      "significado": "Signos vitales",
+      "nota": "También se usa para sonda vesical: mirá el contexto o escribilo completo."
+    },
+    {
+      "id": "abr-sv-2",
+      "tipo": "abreviatura",
+      "termino": "SV",
+      "significado": "Sonda vesical",
+      "nota": "También se usa para signos vitales: mirá el contexto o escribilo completo."
+    },
+    {
+      "id": "abr-fc",
+      "tipo": "abreviatura",
+      "termino": "FC",
+      "significado": "Frecuencia cardíaca"
+    },
+    {
+      "id": "abr-fr",
+      "tipo": "abreviatura",
+      "termino": "FR",
+      "significado": "Frecuencia respiratoria"
+    },
+    {
+      "id": "abr-ta",
+      "tipo": "abreviatura",
+      "termino": "TA",
+      "significado": "Tensión arterial"
+    },
+    {
+      "id": "abr-pa",
+      "tipo": "abreviatura",
+      "termino": "PA",
+      "significado": "Presión arterial"
+    },
+    {
+      "id": "abr-tam",
+      "tipo": "abreviatura",
+      "termino": "TAM",
+      "significado": "Tensión arterial media"
+    },
+    {
+      "id": "abr-t",
+      "tipo": "abreviatura",
+      "termino": "T°",
+      "significado": "Temperatura"
+    },
+    {
+      "id": "abr-sato2",
+      "tipo": "abreviatura",
+      "termino": "SatO2",
+      "significado": "Saturación de oxígeno"
+    },
+    {
+      "id": "abr-hgt",
+      "tipo": "abreviatura",
+      "termino": "HGT",
+      "significado": "Hemoglucotest: glucemia capilar"
+    },
+    {
+      "id": "abr-gcs",
+      "tipo": "abreviatura",
+      "termino": "GCS",
+      "significado": "Escala de coma de Glasgow"
+    },
+    {
+      "id": "abr-eva",
+      "tipo": "abreviatura",
+      "termino": "EVA",
+      "significado": "Escala visual analógica del dolor"
+    },
+    {
+      "id": "abr-pvc",
+      "tipo": "abreviatura",
+      "termino": "PVC",
+      "significado": "Presión venosa central"
+    },
+    {
+      "id": "abr-bh",
+      "tipo": "abreviatura",
+      "termino": "BH",
+      "significado": "Balance hídrico"
+    },
+    {
+      "id": "abr-i-e",
+      "tipo": "abreviatura",
+      "termino": "I/E",
+      "significado": "Ingresos y egresos"
+    },
+    {
+      "id": "abr-lotep",
+      "tipo": "abreviatura",
+      "termino": "LOTEP",
+      "significado": "Lúcido, orientado en tiempo, espacio y persona"
+    },
+    {
+      "id": "abr-vo",
+      "tipo": "abreviatura",
+      "termino": "VO",
+      "significado": "Vía oral"
+    },
+    {
+      "id": "abr-sl",
+      "tipo": "abreviatura",
+      "termino": "SL",
+      "significado": "Vía sublingual",
+      "nota": "Puede confundirse con SC: conviene escribir la vía completa."
+    },
+    {
+      "id": "abr-sc",
+      "tipo": "abreviatura",
+      "termino": "SC",
+      "significado": "Vía subcutánea",
+      "nota": "Puede confundirse con SL: conviene escribir la vía completa."
+    },
+    {
+      "id": "abr-im",
+      "tipo": "abreviatura",
+      "termino": "IM",
+      "significado": "Vía intramuscular"
+    },
+    {
+      "id": "abr-ev",
+      "tipo": "abreviatura",
+      "termino": "EV",
+      "significado": "Vía endovenosa"
+    },
+    {
+      "id": "abr-iv",
+      "tipo": "abreviatura",
+      "termino": "IV",
+      "significado": "Vía intravenosa (igual que endovenosa)"
+    },
+    {
+      "id": "abr-vvp",
+      "tipo": "abreviatura",
+      "termino": "VVP",
+      "significado": "Vía venosa periférica"
+    },
+    {
+      "id": "abr-cvc",
+      "tipo": "abreviatura",
+      "termino": "CVC",
+      "significado": "Catéter venoso central"
+    },
+    {
+      "id": "abr-picc",
+      "tipo": "abreviatura",
+      "termino": "PICC",
+      "significado": "Catéter central de inserción periférica"
+    },
+    {
+      "id": "abr-sng",
+      "tipo": "abreviatura",
+      "termino": "SNG",
+      "significado": "Sonda nasogástrica"
+    },
+    {
+      "id": "abr-sog",
+      "tipo": "abreviatura",
+      "termino": "SOG",
+      "significado": "Sonda orogástrica"
+    },
+    {
+      "id": "abr-ne",
+      "tipo": "abreviatura",
+      "termino": "NE",
+      "significado": "Nutrición enteral"
+    },
+    {
+      "id": "abr-npt",
+      "tipo": "abreviatura",
+      "termino": "NPT",
+      "significado": "Nutrición parenteral total"
+    },
+    {
+      "id": "abr-nbz",
+      "tipo": "abreviatura",
+      "termino": "NBZ",
+      "significado": "Nebulización"
+    },
+    {
+      "id": "abr-o2",
+      "tipo": "abreviatura",
+      "termino": "O2",
+      "significado": "Oxígeno"
+    },
+    {
+      "id": "abr-cn",
+      "tipo": "abreviatura",
+      "termino": "CN",
+      "significado": "Cánula nasal"
+    },
+    {
+      "id": "abr-arm",
+      "tipo": "abreviatura",
+      "termino": "ARM",
+      "significado": "Asistencia respiratoria mecánica"
+    },
+    {
+      "id": "abr-vni",
+      "tipo": "abreviatura",
+      "termino": "VNI",
+      "significado": "Ventilación no invasiva"
+    },
+    {
+      "id": "abr-rcp",
+      "tipo": "abreviatura",
+      "termino": "RCP",
+      "significado": "Reanimación cardiopulmonar"
+    },
+    {
+      "id": "abr-npo",
+      "tipo": "abreviatura",
+      "termino": "NPO",
+      "significado": "Nada por boca"
+    },
+    {
+      "id": "abr-sos",
+      "tipo": "abreviatura",
+      "termino": "SOS",
+      "significado": "Si fuera necesario"
+    },
+    {
+      "id": "abr-c",
+      "tipo": "abreviatura",
+      "termino": "c/",
+      "significado": "Cada (por ejemplo, c/8 h: cada 8 horas)"
+    },
+    {
+      "id": "abr-h",
+      "tipo": "abreviatura",
+      "termino": "h",
+      "significado": "Hora u horas"
+    },
+    {
+      "id": "abr-dx",
+      "tipo": "abreviatura",
+      "termino": "Dx",
+      "significado": "Diagnóstico"
+    },
+    {
+      "id": "abr-tx",
+      "tipo": "abreviatura",
+      "termino": "Tx",
+      "significado": "Tratamiento"
+    },
+    {
+      "id": "abr-qx",
+      "tipo": "abreviatura",
+      "termino": "Qx",
+      "significado": "Cirugía o quirúrgico"
+    },
+    {
+      "id": "abr-fx",
+      "tipo": "abreviatura",
+      "termino": "Fx",
+      "significado": "Fractura"
+    },
+    {
+      "id": "abr-rx",
+      "tipo": "abreviatura",
+      "termino": "Rx",
+      "significado": "Radiografía"
+    },
+    {
+      "id": "abr-ecg",
+      "tipo": "abreviatura",
+      "termino": "ECG",
+      "significado": "Electrocardiograma"
+    },
+    {
+      "id": "abr-tac",
+      "tipo": "abreviatura",
+      "termino": "TAC",
+      "significado": "Tomografía axial computada"
+    },
+    {
+      "id": "abr-rmn",
+      "tipo": "abreviatura",
+      "termino": "RMN",
+      "significado": "Resonancia magnética nuclear"
+    },
+    {
+      "id": "abr-hb",
+      "tipo": "abreviatura",
+      "termino": "Hb",
+      "significado": "Hemoglobina"
+    },
+    {
+      "id": "abr-hto",
+      "tipo": "abreviatura",
+      "termino": "Hto",
+      "significado": "Hematocrito"
+    },
+    {
+      "id": "abr-gb",
+      "tipo": "abreviatura",
+      "termino": "GB",
+      "significado": "Glóbulos blancos"
+    },
+    {
+      "id": "abr-pcr",
+      "tipo": "abreviatura",
+      "termino": "PCR",
+      "significado": "Paro cardiorrespiratorio",
+      "nota": "También significa proteína C reactiva y reacción en cadena de la polimerasa: mirá el contexto."
+    },
+    {
+      "id": "abr-hta",
+      "tipo": "abreviatura",
+      "termino": "HTA",
+      "significado": "Hipertensión arterial"
+    },
+    {
+      "id": "abr-dbt",
+      "tipo": "abreviatura",
+      "termino": "DBT",
+      "significado": "Diabetes"
+    },
+    {
+      "id": "abr-dm",
+      "tipo": "abreviatura",
+      "termino": "DM",
+      "significado": "Diabetes mellitus"
+    },
+    {
+      "id": "abr-ic",
+      "tipo": "abreviatura",
+      "termino": "IC",
+      "significado": "Insuficiencia cardíaca"
+    },
+    {
+      "id": "abr-epoc",
+      "tipo": "abreviatura",
+      "termino": "EPOC",
+      "significado": "Enfermedad pulmonar obstructiva crónica"
+    },
+    {
+      "id": "abr-iam",
+      "tipo": "abreviatura",
+      "termino": "IAM",
+      "significado": "Infarto agudo de miocardio"
+    },
+    {
+      "id": "abr-sca",
+      "tipo": "abreviatura",
+      "termino": "SCA",
+      "significado": "Síndrome coronario agudo"
+    },
+    {
+      "id": "abr-acv",
+      "tipo": "abreviatura",
+      "termino": "ACV",
+      "significado": "Accidente cerebrovascular"
+    },
+    {
+      "id": "abr-ait",
+      "tipo": "abreviatura",
+      "termino": "AIT",
+      "significado": "Accidente isquémico transitorio"
+    },
+    {
+      "id": "abr-tep",
+      "tipo": "abreviatura",
+      "termino": "TEP",
+      "significado": "Tromboembolismo pulmonar"
+    },
+    {
+      "id": "abr-tvp",
+      "tipo": "abreviatura",
+      "termino": "TVP",
+      "significado": "Trombosis venosa profunda"
+    },
+    {
+      "id": "abr-ira",
+      "tipo": "abreviatura",
+      "termino": "IRA",
+      "significado": "Insuficiencia renal aguda",
+      "nota": "También se usa para infección respiratoria aguda: mirá el contexto."
+    },
+    {
+      "id": "abr-irc",
+      "tipo": "abreviatura",
+      "termino": "IRC",
+      "significado": "Insuficiencia renal crónica"
+    },
+    {
+      "id": "abr-itu",
+      "tipo": "abreviatura",
+      "termino": "ITU",
+      "significado": "Infección del tracto urinario"
+    },
+    {
+      "id": "abr-nac",
+      "tipo": "abreviatura",
+      "termino": "NAC",
+      "significado": "Neumonía adquirida en la comunidad"
+    },
+    {
+      "id": "abr-fa",
+      "tipo": "abreviatura",
+      "termino": "FA",
+      "significado": "Fibrilación auricular"
+    },
+    {
+      "id": "abr-tbc",
+      "tipo": "abreviatura",
+      "termino": "TBC",
+      "significado": "Tuberculosis"
+    },
+    {
+      "id": "abr-vih",
+      "tipo": "abreviatura",
+      "termino": "VIH",
+      "significado": "Virus de la inmunodeficiencia humana"
+    },
+    {
+      "id": "abr-lpp",
+      "tipo": "abreviatura",
+      "termino": "LPP",
+      "significado": "Lesión por presión"
+    },
+    {
+      "id": "abr-hc",
+      "tipo": "abreviatura",
+      "termino": "HC",
+      "significado": "Historia clínica"
+    },
+    {
+      "id": "abr-uti",
+      "tipo": "abreviatura",
+      "termino": "UTI",
+      "significado": "Unidad de terapia intensiva"
+    },
+    {
+      "id": "abr-uco",
+      "tipo": "abreviatura",
+      "termino": "UCO",
+      "significado": "Unidad coronaria"
+    },
+    {
+      "id": "abr-rn",
+      "tipo": "abreviatura",
+      "termino": "RN",
+      "significado": "Recién nacido"
+    },
+    {
+      "id": "abr-rnpt",
+      "tipo": "abreviatura",
+      "termino": "RNPT",
+      "significado": "Recién nacido pretérmino"
+    },
+    {
+      "id": "abr-eg",
+      "tipo": "abreviatura",
+      "termino": "EG",
+      "significado": "Edad gestacional"
+    },
+    {
+      "id": "abr-fum",
+      "tipo": "abreviatura",
+      "termino": "FUM",
+      "significado": "Fecha de última menstruación"
+    },
+    {
+      "id": "abr-fpp",
+      "tipo": "abreviatura",
+      "termino": "FPP",
+      "significado": "Fecha probable de parto"
+    },
+    {
+      "id": "abr-epp",
+      "tipo": "abreviatura",
+      "termino": "EPP",
+      "significado": "Equipo de protección personal"
+    },
+    {
+      "id": "abr-u",
+      "tipo": "abreviatura",
+      "termino": "U",
+      "significado": "Unidades",
+      "nota": "Evitar: puede leerse como un cero o un cuatro. Escribir \"unidades\" completo."
+    },
+    {
+      "id": "abr-ui",
+      "tipo": "abreviatura",
+      "termino": "UI",
+      "significado": "Unidades internacionales",
+      "nota": "Evitar: puede confundirse con IV o con 10. Escribir \"unidades internacionales\" completo."
+    },
+    {
+      "id": "abr-cc",
+      "tipo": "abreviatura",
+      "termino": "cc",
+      "significado": "Centímetros cúbicos",
+      "nota": "Evitar: puede confundirse con \"u\". Usar mL."
+    },
+    {
+      "id": "abr-ug",
+      "tipo": "abreviatura",
+      "termino": "µg",
+      "significado": "Microgramos",
+      "nota": "Evitar: puede leerse como mg. Escribir mcg o \"microgramos\"."
     }
   ]
 }
