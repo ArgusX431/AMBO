@@ -1,0 +1,7 @@
+.opcion { text-transform: none; white-space: normal; }
+.reloj { font-variant-numeric: tabular-nums; font-weight: 600; }
+.reloj.poco { color: var(--ion-color-danger); }
+.resultado { text-align: center; margin-bottom: 12px; }
+.revision-item { --border-color: var(--ion-color-danger); border-left: 4px solid var(--ion-color-danger); }
+.revision-item.bien { border-left-color: var(--ion-color-success); }
+.explicacion { color: var(--ion-color-medium); }

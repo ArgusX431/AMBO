@@ -1,0 +1,109 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Modo examen</ion-title>
+    @if (fase() === 'rindiendo') {
+      <ion-note slot="end" class="ion-padding-end reloj" id="reloj" [class.poco]="restante() <= 30" aria-live="polite">
+        ⏱ {{ formatoTiempo(restante()) }}
+      </ion-note>
+    }
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-examen">No se pudieron cargar las preguntas. Probá de nuevo.</p></ion-text>
+  } @else {
+    @switch (fase()) {
+      @case ('configurar') {
+        <p>Preguntas al azar, con un minuto por pregunta. Las respuestas y el puntaje se ven al terminar.</p>
+        <ion-list>
+          <ion-item>
+            <ion-select label="Tema" interface="popover" value="todos" (ionChange)="elegirTema($event)" id="tema-examen">
+              <ion-select-option value="todos">Todos</ion-select-option>
+              @for (t of temas; track t) {
+                <ion-select-option [value]="t">{{ t }}</ion-select-option>
+              }
+            </ion-select>
+          </ion-item>
+          <ion-item>
+            <ion-select label="Cantidad" interface="popover" [value]="cantidad()" (ionChange)="elegirCantidad($event)" id="cantidad-examen">
+              @for (c of cantidades; track c) {
+                <ion-select-option [value]="c">{{ c }} preguntas</ion-select-option>
+              }
+            </ion-select>
+          </ion-item>
+        </ion-list>
+        <p><ion-note id="disponibles">Hay {{ disponibles() }} preguntas de este tema.</ion-note></p>
+        <ion-button expand="block" id="empezar-examen" [disabled]="disponibles() === 0" (click)="empezar()">Empezar</ion-button>
+      }
+      @case ('rindiendo') {
+        @if (actual(); as p) {
+          <p class="posicion"><ion-note>Pregunta {{ indice() + 1 }} de {{ examen().length }}</ion-note></p>
+          <h2 class="enunciado">{{ p.enunciado }}</h2>
+          <div class="opciones" role="radiogroup" aria-label="Opciones">
+            @for (o of p.opciones; track $index) {
+              <ion-button
+                class="opcion"
+                expand="block"
+                [fill]="respuestas()[indice()] === $index ? 'solid' : 'outline'"
+                role="radio"
+                [attr.aria-checked]="respuestas()[indice()] === $index"
+                (click)="responder($index)"
+                >{{ o }}</ion-button
+              >
+            }
+          </div>
+        }
+      }
+      @case ('resultado') {
+        <div class="resultado" id="resultado-examen">
+          @if (seAcaboElTiempo()) {
+            <p><ion-text color="warning">Se terminó el tiempo.</ion-text></p>
+          }
+          <h2 id="puntaje">{{ nota() }} / 100</h2>
+          <p>Acertaste {{ aciertos() }} de {{ examen().length }}.</p>
+        </div>
+        <ion-list id="revision">
+          @for (p of examen(); track p.id; let i = $index) {
+            <ion-item class="revision-item" [class.bien]="respuestas()[i] === p.correcta">
+              <ion-label class="ion-text-wrap">
+                <h3>{{ i + 1 }}. {{ p.enunciado }}</h3>
+                <p>
+                  Tu respuesta:
+                  <strong>{{ respuestas()[i] === null ? 'sin responder' : p.opciones[respuestas()[i]!] }}</strong>
+                  {{ respuestas()[i] === p.correcta ? '✓' : '✗' }}
+                </p>
+                @if (respuestas()[i] !== p.correcta) {
+                  <p>Correcta: <strong>{{ p.opciones[p.correcta] }}</strong></p>
+                }
+                <p class="explicacion">{{ p.explicacion }}</p>
+              </ion-label>
+            </ion-item>
+          }
+        </ion-list>
+        <ion-button expand="block" id="otro-examen" (click)="otraVez()">Hacer otro examen</ion-button>
+      }
+    }
+  }
+</ion-content>
+
+@if (fase() === 'rindiendo') {
+  <ion-footer>
+    <ion-toolbar>
+      <ion-buttons slot="start">
+        <ion-button id="examen-anterior" [disabled]="indice() === 0" (click)="irA(indice() - 1)">Anterior</ion-button>
+      </ion-buttons>
+      <ion-buttons slot="end">
+        @if (indice() < examen().length - 1) {
+          <ion-button id="examen-siguiente" (click)="irA(indice() + 1)">Siguiente</ion-button>
+        }
+        <ion-button id="terminar-examen" fill="solid" color="success" (click)="terminar()">Terminar</ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-footer>
+}

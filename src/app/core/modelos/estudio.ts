@@ -71,3 +71,33 @@ export function problemasDePregunta(p: PreguntaEstudio): string[] {
   if (!p.enunciado.trim() || !p.explicacion.trim()) r.push('Falta el enunciado o la explicación');
   return r;
 }
+
+/** Segundos por pregunta en el modo examen. */
+export const SEGUNDOS_POR_PREGUNTA = 60;
+
+/** Mezcla una copia de la lista (Fisher-Yates). */
+export function mezclar<T>(lista: readonly T[], azar: () => number = Math.random): T[] {
+  const copia = [...lista];
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(azar() * (i + 1));
+    [copia[i], copia[j]] = [copia[j], copia[i]];
+  }
+  return copia;
+}
+
+/** Arma un examen: elige al azar hasta `cantidad` preguntas del tema (o de todos). */
+export function armarExamen(preguntas: PreguntaEstudio[], tema: string | null, cantidad: number, azar: () => number = Math.random): PreguntaEstudio[] {
+  const pool = tema ? preguntas.filter((p) => p.tema === tema) : preguntas;
+  return mezclar(pool, azar).slice(0, Math.max(0, cantidad));
+}
+
+/** Puntaje sobre 100, redondeado. */
+export function puntaje(aciertos: number, total: number): number {
+  return total ? Math.round((aciertos / total) * 100) : 0;
+}
+
+/** Tiempo en formato m:ss. */
+export function formatoTiempo(segundos: number): string {
+  const s = Math.max(0, Math.floor(segundos));
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+}
