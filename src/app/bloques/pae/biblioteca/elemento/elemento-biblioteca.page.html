@@ -1,0 +1,103 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/pae/biblioteca" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ id() ? 'Editar ' + info.singular : info.nuevo }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (!biblioteca.disponible) {
+    <p class="ion-padding" id="sin-base">La biblioteca se guarda cifrada en el teléfono. Abrí Ambo desde la app instalada.</p>
+  } @else if (noEncontrado()) {
+    <p class="ion-padding" id="no-encontrado">Ya no existe en tu biblioteca.</p>
+  } @else {
+    <ion-list lines="full">
+      <ion-item>
+        <ion-input class="titulo" label="Título, con tus palabras" labelPlacement="stacked" [value]="titulo()" (ionInput)="titulo.set(valor($event))"></ion-input>
+      </ion-item>
+
+      @switch (tipo) {
+        @case ('diagnostico') {
+          <ion-segment class="tipo-diagnostico" [value]="tipoDiagnostico()" (ionChange)="elegirTipoDiagnostico($event)" aria-label="Tipo de diagnóstico">
+            @for (t of tiposDiagnostico; track t.id) {
+              <ion-segment-button [value]="t.id"><ion-label>{{ t.nombre }}</ion-label></ion-segment-button>
+            }
+          </ion-segment>
+          <ion-item>
+            <ion-input class="dominio" label="Dominio o área (opcional)" labelPlacement="stacked" [value]="dominio()" (ionInput)="dominio.set(valor($event))"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-textarea
+              class="rc"
+              [label]="tipoDiagnostico() === 'riesgo' ? 'Factores de riesgo (r/c), uno por línea' : 'Relacionado con (r/c), uno por línea'"
+              labelPlacement="stacked"
+              [autoGrow]="true"
+              [value]="rc()"
+              (ionInput)="rc.set(valor($event))"
+            ></ion-textarea>
+          </ion-item>
+          @if (tipoDiagnostico() !== 'riesgo') {
+            <ion-item>
+              <ion-textarea class="mp" label="Manifestado por (m/p), uno por línea" labelPlacement="stacked" [autoGrow]="true" [value]="mp()" (ionInput)="mp.set(valor($event))"></ion-textarea>
+            </ion-item>
+          }
+          <div class="ion-padding-horizontal">
+            <h3>Enunciado</h3>
+            <p class="vista-previa">{{ vistaPrevia() }}</p>
+          </div>
+
+          <ion-list-header><ion-label>Resultados relacionados</ion-label></ion-list-header>
+          @for (r of biblioteca.resultados(); track r.id) {
+            <ion-item lines="none">
+              <ion-checkbox class="relacion-resultado" [checked]="resultadosElegidos().includes(r.id)" (ionChange)="alternar('resultados', r.id)">{{ r.titulo }}</ion-checkbox>
+            </ion-item>
+          } @empty {
+            <ion-item lines="none"><ion-note>Cargá resultados para poder relacionarlos.</ion-note></ion-item>
+          }
+          <ion-list-header><ion-label>Intervenciones relacionadas</ion-label></ion-list-header>
+          @for (i of biblioteca.intervenciones(); track i.id) {
+            <ion-item lines="none">
+              <ion-checkbox class="relacion-intervencion" [checked]="intervencionesElegidas().includes(i.id)" (ionChange)="alternar('intervenciones', i.id)">{{ i.titulo }}</ion-checkbox>
+            </ion-item>
+          } @empty {
+            <ion-item lines="none"><ion-note>Cargá intervenciones para poder relacionarlas.</ion-note></ion-item>
+          }
+        }
+        @case ('resultado') {
+          <ion-item>
+            <ion-textarea class="indicadores" label="Indicadores, uno por línea" labelPlacement="stacked" [autoGrow]="true" [value]="indicadores()" (ionInput)="indicadores.set(valor($event))"></ion-textarea>
+          </ion-item>
+          <ion-list-header><ion-label>Escala de 1 (peor) a 5 (mejor)</ion-label></ion-list-header>
+          @for (n of escala(); track n.valor) {
+            <ion-item>
+              <ion-input [class]="'nivel nivel-' + n.valor" [label]="'' + n.valor" [value]="n.texto" (ionInput)="cambiarNivel(n.valor, $event)"></ion-input>
+            </ion-item>
+          }
+        }
+        @default {
+          <ion-item>
+            <ion-textarea class="actividades" label="Actividades, una por línea" labelPlacement="stacked" [autoGrow]="true" [value]="actividades()" (ionInput)="actividades.set(valor($event))"></ion-textarea>
+          </ion-item>
+        }
+      }
+    </ion-list>
+
+    <div class="ion-padding">
+      @for (e of errores(); track e) {
+        <p class="problema"><ion-text color="danger">{{ e }}</ion-text></p>
+      }
+      @if (guardado()) {
+        <p id="guardado" role="status">Guardado en tu biblioteca.</p>
+      }
+      <ion-button expand="block" id="guardar-elemento" (click)="guardar()">Guardar</ion-button>
+      @if (id()) {
+        <ion-button expand="block" fill="clear" color="danger" id="borrar-elemento" (click)="borrar()">
+          {{ confirmarBorrado() ? 'Tocá de nuevo para borrar' : 'Borrar' }}
+        </ion-button>
+      }
+      <p><ion-note>Es tu material: queda solo en este teléfono, cifrado.</ion-note></p>
+    </div>
+  }
+</ion-content>

@@ -133,6 +133,8 @@ export const routes: Routes = [
   { path: 'mi-guardia/ficha/:id', loadComponent: () => import('./bloques/mi-guardia/ficha-paciente/ficha-paciente.page').then((m) => m.FichaPacientePage) },
   { path: 'mi-guardia/ficha/:id/herida/:heridaId', loadComponent: () => import('./bloques/mi-guardia/herida/herida.page').then((m) => m.HeridaPage) },
   { path: 'mi-guardia/ficha/:id/editar', loadComponent: () => import('./bloques/mi-guardia/ficha-form/ficha-form.page').then((m) => m.FichaFormPage) },
+  { path: 'pae/biblioteca', loadComponent: () => import('./bloques/pae/biblioteca/biblioteca.page').then((m) => m.BibliotecaPage) },
+  { path: 'pae/biblioteca/:tipo/:id', loadComponent: () => import('./bloques/pae/biblioteca/elemento/elemento-biblioteca.page').then((m) => m.ElementoBibliotecaPage) },
   { path: 'pae/lenguaje', loadComponent: () => import('./bloques/pae/lenguaje/buscador-lenguaje.page').then((m) => m.BuscadorLenguajePage) },
   { path: 'pae', loadComponent: () => import('./bloques/pae/pae.page').then((m) => m.PaePage) },
   {
