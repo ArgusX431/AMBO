@@ -63,13 +63,13 @@
                 }
                 <ion-button size="small" class="guardar-estudios" (click)="guardarEstudios(f.id)">Guardar</ion-button>
                 <ion-button size="small" fill="clear" (click)="editando.set(null)">Cancelar</ion-button>
-                @if (estudios.de(f.id)) {
+                @if (propio(f.id)) {
                   <ion-button size="small" fill="clear" color="medium" class="original-estudios" (click)="volverAlOriginal(f.id)">Volver al original</ion-button>
                 }
               } @else {
                 <p class="estudios" [attr.data-fila]="f.id">
                   {{ estudiosDe(f.id, f.celdas['estudios']) }}
-                  @if (estudios.de(f.id)) {
+                  @if (propio(f.id)) {
                     <span class="propio">(de tu hospital)</span>
                   }
                 </p>

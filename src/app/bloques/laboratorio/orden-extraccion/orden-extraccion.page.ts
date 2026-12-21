@@ -82,24 +82,30 @@ export class OrdenExtraccionPage implements OnInit {
   }
 
   /** Estudios del tubo: los que anotó el usuario para su hospital o, si no, los de la tabla. */
-  protected estudiosDe(idFila: string, original: string | undefined): string {
-    return this.estudios.de(idFila) ?? original ?? '';
+  protected estudiosDe(idFila: string | undefined, original: string | undefined): string {
+    return (idFila ? this.estudios.de(idFila) : undefined) ?? original ?? '';
   }
 
-  protected editar(idFila: string, actual: string): void {
+  protected propio(idFila: string | undefined): boolean {
+    return !!idFila && this.estudios.de(idFila) !== undefined;
+  }
+
+  protected editar(idFila: string | undefined, actual: string): void {
+    if (!idFila) return;
     this.editando.set(idFila);
     this.borrador.set(actual);
     this.errores.set([]);
   }
 
-  protected guardarEstudios(idFila: string): void {
+  protected guardarEstudios(idFila: string | undefined): void {
+    if (!idFila) return;
     const problemas = this.estudios.cambiar(idFila, this.borrador());
     this.errores.set(problemas);
     if (!problemas.length) this.editando.set(null);
   }
 
-  protected volverAlOriginal(idFila: string): void {
-    this.estudios.restablecer(idFila);
+  protected volverAlOriginal(idFila: string | undefined): void {
+    if (idFila) this.estudios.restablecer(idFila);
     this.editando.set(null);
   }
 
