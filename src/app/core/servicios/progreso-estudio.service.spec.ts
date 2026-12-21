@@ -29,4 +29,13 @@ describe('ProgresoEstudioService', () => {
     expect(s.respuestas()).toEqual({ 'p-1': true });
     expect(JSON.parse(localStorage.getItem('ambo.estudio')!).respuestas).toEqual({ 'p-1': true });
   });
+
+  it('reinicia el progreso', () => {
+    const s = TestBed.inject(ProgresoEstudioService);
+    s.alternarSabida('a');
+    s.registrarRespuesta('p', true);
+    s.reiniciar();
+    expect(s.sabidas().size).toBe(0);
+    expect(s.respuestas()).toEqual({});
+  });
 });

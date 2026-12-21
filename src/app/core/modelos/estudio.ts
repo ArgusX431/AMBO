@@ -101,3 +101,32 @@ export function formatoTiempo(segundos: number): string {
   const s = Math.max(0, Math.floor(segundos));
   return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 }
+
+export interface ProgresoTema {
+  tema: string;
+  tarjetas: number;
+  sabidas: number;
+  preguntas: number;
+  respondidas: number;
+  acertadas: number;
+  /** Porcentaje de avance: tarjetas sabidas más preguntas acertadas sobre el total del tema. */
+  avance: number;
+}
+
+/** Avance por tema a partir de las tarjetas sabidas y la última respuesta a cada pregunta. */
+export function calcularProgreso(
+  tarjetas: Flashcard[],
+  preguntas: PreguntaEstudio[],
+  sabidas: ReadonlySet<string>,
+  respuestas: Readonly<Record<string, boolean>>,
+): ProgresoTema[] {
+  return TEMAS_ESTUDIO.map((tema) => {
+    const ts = tarjetas.filter((t) => t.tema === tema);
+    const ps = preguntas.filter((p) => p.tema === tema);
+    const sab = ts.filter((t) => sabidas.has(t.id)).length;
+    const resp = ps.filter((p) => p.id in respuestas).length;
+    const ok = ps.filter((p) => respuestas[p.id] === true).length;
+    const total = ts.length + ps.length;
+    return { tema, tarjetas: ts.length, sabidas: sab, preguntas: ps.length, respondidas: resp, acertadas: ok, avance: total ? Math.round(((sab + ok) / total) * 100) : 0 };
+  });
+}

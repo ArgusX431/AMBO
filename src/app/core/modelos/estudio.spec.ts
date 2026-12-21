@@ -5,6 +5,7 @@ import {
   PaqueteFlashcards,
   PaquetePreguntas,
   armarExamen,
+  calcularProgreso,
   filtrarFlashcards,
   formatoTiempo,
   mezclar,
@@ -60,5 +61,19 @@ describe('Estudio: modo examen (AMBO-312)', () => {
     expect(puntaje(0, 0)).toBe(0);
     expect(formatoTiempo(125)).toBe('2:05');
     expect(formatoTiempo(-3)).toBe('0:00');
+  });
+});
+
+describe('Estudio: progreso (AMBO-313)', () => {
+  it('calcula el avance por tema', () => {
+    const tarjetas = [
+      { id: 't1', tema: 'Bioseguridad', rotaciones: [], frente: 'a', dorso: 'b' },
+      { id: 't2', tema: 'Bioseguridad', rotaciones: [], frente: 'c', dorso: 'd' },
+    ];
+    const pregs = [{ id: 'p1', tema: 'Bioseguridad', enunciado: 'e', opciones: ['a', 'b', 'c'], correcta: 0, explicacion: 'x' }];
+    const filas = calcularProgreso(tarjetas, pregs, new Set(['t1']), { p1: true });
+    const bio = filas.find((f) => f.tema === 'Bioseguridad')!;
+    expect(bio).toMatchObject({ tarjetas: 2, sabidas: 1, preguntas: 1, respondidas: 1, acertadas: 1, avance: 67 });
+    expect(filas.find((f) => f.tema === 'Emergencias')!.avance).toBe(0);
   });
 });

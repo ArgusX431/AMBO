@@ -1,0 +1,45 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/estudio" text="" aria-label="Volver"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Mi progreso</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  @if (cargando()) {
+    <div class="ion-text-center"><ion-spinner aria-label="Cargando"></ion-spinner></div>
+  } @else if (error()) {
+    <ion-text color="danger"><p id="error-progreso">No se pudo cargar el progreso. Probá de nuevo.</p></ion-text>
+  } @else {
+    <h2 id="avance-general">Avance general: {{ general() }} %</h2>
+    <ion-progress-bar [value]="general() / 100" aria-hidden="true"></ion-progress-bar>
+    <p><ion-note>Cuenta las flashcards que marcaste como sabidas y las preguntas que acertaste la última vez.</ion-note></p>
+
+    <ion-list id="progreso-temas">
+      @for (f of filas(); track f.tema) {
+        <ion-item class="fila-tema">
+          <ion-label>
+            <h3>{{ f.tema }} <span class="avance">{{ f.avance }} %</span></h3>
+            <ion-progress-bar [value]="f.avance / 100" aria-hidden="true"></ion-progress-bar>
+            <p>
+              Flashcards: {{ f.sabidas }} de {{ f.tarjetas }} sabidas · Preguntas: {{ f.acertadas }} acertadas de {{ f.preguntas }}
+              ({{ f.respondidas }} respondidas)
+            </p>
+          </ion-label>
+        </ion-item>
+      }
+    </ion-list>
+
+    <p>
+      <a routerLink="/estudio/flashcards">Seguir con flashcards</a> ·
+      <a routerLink="/estudio/preguntas">Practicar preguntas</a> ·
+      <a routerLink="/estudio/examen">Hacer un examen</a>
+    </p>
+
+    <ion-button expand="block" fill="outline" color="danger" id="reiniciar-progreso" (click)="reiniciar()">
+      {{ confirmando() ? 'Tocá de nuevo para borrar todo el progreso' : 'Reiniciar progreso' }}
+    </ion-button>
+  }
+</ion-content>
